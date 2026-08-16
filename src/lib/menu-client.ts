@@ -72,18 +72,27 @@ export function useAbonne() {
   return abonne;
 }
 
-/** Cases cochées de la liste de courses — c'est la fonction qu'on utilise au magasin. */
-export function lireCoches(): Record<string, boolean> {
+/**
+ * Cases cochées de la liste de courses — c'est la fonction qu'on utilise vraiment,
+ * une main sur le caddie, l'autre sur le téléphone. L'état est donc sauvegardé à
+ * chaque geste, et il est rangé **par semaine** : la liste de la semaine prochaine
+ * ne doit pas s'ouvrir à moitié cochée avec les achats de la semaine dernière.
+ */
+export function lireCoches(semaine: string): Record<string, boolean> {
   if (typeof window === "undefined") return {};
   try {
-    return JSON.parse(window.localStorage.getItem(CLE_COCHES) ?? "{}");
+    return JSON.parse(window.localStorage.getItem(`${CLE_COCHES}.${semaine}`) ?? "{}");
   } catch {
     return {};
   }
 }
 
-export function ecrireCoches(c: Record<string, boolean>) {
-  window.localStorage.setItem(CLE_COCHES, JSON.stringify(c));
+export function ecrireCoches(semaine: string, c: Record<string, boolean>) {
+  window.localStorage.setItem(`${CLE_COCHES}.${semaine}`, JSON.stringify(c));
+}
+
+export function viderCoches(semaine: string) {
+  window.localStorage.removeItem(`${CLE_COCHES}.${semaine}`);
 }
 
 /** Le lundi de la semaine affichée, au format ISO. C'est la graine du tirage. */
@@ -101,7 +110,6 @@ export function avancerSemaine() {
   const d = new Date(`${lireSemaine()}T00:00:00`);
   d.setDate(d.getDate() + 7);
   window.localStorage.setItem(CLE_SEMAINE, d.toISOString().slice(0, 10));
-  window.localStorage.removeItem(CLE_COCHES);
   window.localStorage.removeItem(CLE_REMPLACEMENTS);
 }
 
