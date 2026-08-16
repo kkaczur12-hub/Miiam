@@ -1,4 +1,4 @@
-import type { Creneau, Objectif } from "./types";
+import { COEF_APPETIT, type Appetit, type Creneau, type Objectif } from "./types";
 
 /**
  * Cible calorique — Mifflin-St Jeor.
@@ -32,8 +32,10 @@ const AJUSTEMENT: Record<Objectif, number> = {
   petit_budget: 1.0,
 };
 
-export function kcalCible(objectif: Objectif): number {
-  return Math.round(metabolismeDeBase() * PROFIL_REFERENCE.niveau_activite * AJUSTEMENT[objectif]);
+export function kcalCible(objectif: Objectif, appetit: Appetit = "normale"): number {
+  return Math.round(
+    metabolismeDeBase() * PROFIL_REFERENCE.niveau_activite * AJUSTEMENT[objectif] * COEF_APPETIT[appetit]
+  );
 }
 
 /**
@@ -63,6 +65,11 @@ export function repartition(repasActifs: Creneau[]): Record<Creneau, number> {
 }
 
 /** Les kcal visées pour un créneau donné, sur la journée complète. */
-export function kcalCreneau(objectif: Objectif, repasActifs: Creneau[], creneau: Creneau): number {
-  return Math.round(kcalCible(objectif) * repartition(repasActifs)[creneau]);
+export function kcalCreneau(
+  objectif: Objectif,
+  repasActifs: Creneau[],
+  creneau: Creneau,
+  appetit: Appetit = "normale"
+): number {
+  return Math.round(kcalCible(objectif, appetit) * repartition(repasActifs)[creneau]);
 }

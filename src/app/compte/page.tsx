@@ -5,6 +5,9 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { Logo } from "@/components/Logo";
+import { Icone } from "@/components/Icones";
+import { euros } from "@/lib/courses";
+import { libelleSemaine, lireHistorique, type SemainePassee } from "@/lib/historique";
 import { avancerSemaine, estDebloque, useAcces, resilier } from "@/lib/menu-client";
 import { lireReponses } from "@/lib/reponses";
 
@@ -21,12 +24,26 @@ export default function Compte() {
   const [formule, setFormule] = useState<string | null>(null);
   const [magasin, setMagasin] = useState("");
   const [confirmation, setConfirmation] = useState(false);
+  const [historique, setHistorique] = useState<SemainePassee[]>([]);
 
   useEffect(() => {
     setAbonne(estDebloque());
     setFormule(window.localStorage.getItem("miam.formule"));
     setMagasin(lireReponses().magasin);
+    setHistorique(lireHistorique());
   }, []);
+
+  /**
+   * Revenir sur une semaine passée. On ne stocke pas les menus, seulement leur
+   * graine : le moteur étant déterministe, replacer la date suffit à reconstruire
+   * la semaine. Si les réglages ont changé entre-temps, le menu ne sera pas
+   * identique — c'est la contrepartie assumée de ne rien stocker.
+   */
+  function revoir(semaine: string) {
+    window.localStorage.setItem("miam.semaine", semaine);
+    window.localStorage.removeItem("miam.remplacements");
+    router.push("/menu");
+  }
 
   function resiliation() {
     // « Résiliable en un clic » : on tient la promesse, sans écran de rétention,
@@ -156,6 +173,43 @@ export default function Compte() {
         >
           Générer la semaine suivante
         </button>
+
+        {historique.length > 1 && (
+          <section className="mt-8">
+            <h2 className="mb-3 px-1 text-[0.75rem] font-bold uppercase tracking-wider text-texte-doux">
+              Tes semaines
+            </h2>
+            <ul className="space-y-2">
+              {historique.map((s) => (
+                <li key={s.semaine}>
+                  <button
+                    type="button"
+                    onClick={() => revoir(s.semaine)}
+                    className="flex w-full items-center gap-3 rounded-carte bg-carte p-4 text-left shadow-carte transition-transform active:scale-[0.99]"
+                  >
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-semibold text-texte">
+                        {libelleSemaine(s.semaine)}
+                      </span>
+                      <span className="block truncate text-[0.8125rem] text-texte-doux">
+                        {s.plats.join(" · ")}
+                      </span>
+                    </span>
+                    <span className="shrink-0 text-right">
+                      <span className="chiffre block text-[0.9375rem] text-sapin">
+                        {euros(s.cout, 0)}
+                      </span>
+                      <span className="block text-[0.75rem] text-texte-doux">
+                        {s.nbRepas} repas
+                      </span>
+                    </span>
+                    <Icone nom="recharger" className="h-4 w-4 shrink-0 text-texte-doux" />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <p className="mt-8 text-center text-sm text-texte-doux">
           Résiliation en un clic, à tout moment.

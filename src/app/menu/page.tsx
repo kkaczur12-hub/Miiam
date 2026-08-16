@@ -26,6 +26,7 @@ import {
   verifierRetourPaiement,
   type ReponseMenu,
 } from "@/lib/menu-client";
+import { bannirPlat } from "@/lib/refus";
 import { lireReponses } from "@/lib/reponses";
 import { suivre } from "@/lib/suivi";
 
@@ -118,6 +119,11 @@ function EcranMenu() {
   // des plats, pas assez pour se passer de l'abonnement.
   const joursVisibles = verrouille ? menu.jours.slice(0, 2) : menu.jours;
   const joursCaches = menu.jours.length - joursVisibles.length;
+
+  async function refuser(recipeId: string) {
+    bannirPlat(recipeId, recettes[recipeId]?.titre ?? "Plat refusé");
+    await recharger();
+  }
 
   async function changer(recipeId: string) {
     ajouterRemplacement(recipeId);
@@ -383,6 +389,7 @@ function EcranMenu() {
                         origine={p.origine}
                         foyer={foyer}
                         onChanger={verrouille ? undefined : () => changer(p.recipe_id)}
+                        onRefuser={verrouille ? undefined : () => refuser(p.recipe_id)}
                         proposition={prop}
                         onEchanger={prop ? () => echanger(p.recipe_id, prop.recette_id) : undefined}
                       />

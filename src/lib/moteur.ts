@@ -16,6 +16,21 @@ import type {
  * Les sept étapes suivent le PRD section 3.3.
  */
 
+/**
+ * **L'appétit ne touche pas au choix des recettes, mais aux portions.**
+ *
+ * On avait d'abord essayé l'inverse : viser des plats plus caloriques pour une
+ * grosse faim. Mesuré, ça ne marche que d'un côté — la bibliothèque descend bien
+ * (−14 % pour une petite faim) mais ne monte pas (+1,5 % seulement), parce que
+ * dix dîners seulement dépassent 800 kcal. Pire, le prix bougeait dans le sens
+ * contraire au bon sens : la grosse faim sortait moins chère que la petite, par
+ * simple effet de tirage.
+ *
+ * Un facteur de portion est symétrique, prévisible et honnête : une petite faim
+ * achète 15 % de moins et paie 15 % de moins. Il s'applique dans la route du
+ * menu, là où les portions deviennent des quantités.
+ */
+
 /** Un tirage reproductible : deux visites avec les mêmes réponses donnent le même menu. */
 function generateur(graine: number) {
   let etat = graine >>> 0 || 1;
@@ -47,10 +62,16 @@ export function graineDepuisReponses(r: Reponses, semaine: string): number {
  * quelqu'un qui n'a qu'une plaque, et le produit a l'air cassé dès la première seconde.
  */
 export function filtresDurs<T extends Recipe>(recettes: T[], r: Reponses): T[] {
+  const bannis = new Set(r.plats_bannis ?? []);
   return recettes.filter((rec) => {
     if (!rec.materiel.every((m) => r.equipement.includes(m))) return false;
     if (!r.regime.every((reg) => rec.regime.includes(reg))) return false;
     if (rec.allergenes.some((a) => r.allergies.includes(a))) return false;
+    // « Plus jamais ce plat » est définitif, comme une allergie : quelqu'un qui a
+    // pris la peine de refuser un plat ne doit jamais le revoir, pas même dans six
+    // mois. C'est le signal le plus fort qu'on collecte, il mérite d'être respecté
+    // à la lettre.
+    if (bannis.has(rec.id) || bannis.has(rec.slug)) return false;
     return true;
   });
 }
@@ -87,6 +108,12 @@ function score(rec: Recipe, kcalVisees: number, r: Reponses, pression = 0): numb
   if (r.ambiances.includes("rapide") || r.objectif === "petit_budget") {
     s -= Math.max(0, rec.temps_prep_min + rec.temps_cuisson_min - 30) * 0.4;
   }
+
+  // Un favori revient plus souvent — sans jamais écraser le reste. Le bonus est
+  // calibré pour départager des recettes de qualité voisine, pas pour servir les
+  // cinq mêmes plats toutes les semaines : la règle de variété reste au-dessus, et
+  // un favori qu'on verrait chaque semaine cesserait vite d'en être un.
+  if (r.favoris?.includes(rec.slug)) s += 12;
 
   return s;
 }

@@ -4,7 +4,7 @@ import { ECHANGE_GAIN_MIN, filtresDurs, remplacer, remplacerMoinsCher, remplacer
 import { kcalCible } from "@/lib/nutrition";
 import { planifier } from "@/lib/planifier";
 import { bibliotheque, magasinParId, magasins } from "@/lib/requetes";
-import { NB_JOURS, REPONSES_DEFAUT, type JourPlanifie, type Reponses } from "@/lib/types";
+import { COEF_APPETIT, NB_JOURS, REPONSES_DEFAUT, type JourPlanifie, type Reponses } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
 
@@ -38,6 +38,12 @@ export async function POST(req: Request) {
   };
 
   const reponses: Reponses = { ...REPONSES_DEFAUT, ...corps.reponses };
+
+  // L'appétit multiplie les portions : « petite faim » achète 15 % de moins et paie
+  // 15 % de moins. Il s'applique ici, au moment où les portions deviennent des
+  // quantités, et nulle part ailleurs — pour que le prix, les grammes et les
+  // calories affichées racontent tous la même histoire.
+  const coefAppetit = COEF_APPETIT[reponses.appetit] ?? 1;
   const semaine = corps.semaine ?? semaineCourante();
   const modeEconomie = corps.economie === true;
 
@@ -69,6 +75,7 @@ export async function POST(req: Request) {
   const plan = planifier(ajustees, reponses, semaine, coef, {
     moinsCher: modeEconomie,
     stock,
+    coefPortion: coefAppetit,
   });
   const { menu, recettes, alerte } = plan.resultat;
 
@@ -116,9 +123,9 @@ export async function POST(req: Request) {
     for (const p of j.repas) {
       const rec = finales.get(p.recipe_id);
       if (!rec) continue;
-      kcal += rec.kcal_portion;
-      prot += rec.proteines_portion;
-      cout += rec.cout_portion * reponses.foyer;
+      kcal += rec.kcal_portion * coefAppetit;
+      prot += rec.proteines_portion * coefAppetit;
+      cout += rec.cout_portion * coefAppetit * reponses.foyer;
     }
     j.kcal = Math.round(kcal);
     j.proteines = Math.round(prot);
@@ -320,7 +327,9 @@ export async function POST(req: Request) {
           proteines_portion: r.proteines_portion,
           glucides_portion: r.glucides_portion,
           lipides_portion: r.lipides_portion,
-          cout_portion: r.cout_portion,
+          // Le prix affiché sur un plat suit la portion réellement servie : à grosse
+          // faim on met 15 % de plus dans l'assiette, et ça se paie.
+          cout_portion: Math.round(r.cout_portion * coefAppetit * 100) / 100,
           image_url: r.image_url,
         },
       ])

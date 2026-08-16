@@ -6,10 +6,12 @@ import { useEffect, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { Choix } from "@/components/EcranQuestion";
 import { VideFrigo } from "@/components/VideFrigo";
+import { usePlatsBannis } from "@/lib/refus";
 import { lirePlacard, viderPlacard } from "@/lib/placard";
 import { bascule, useReponses } from "@/lib/reponses";
 import {
   LIBELLE_ALLERGENE,
+  LIBELLE_APPETIT,
   LIBELLE_AMBIANCE,
   LIBELLE_CRENEAU,
   LIBELLE_MATERIEL,
@@ -17,6 +19,7 @@ import {
   LIBELLE_REGIME,
   type Allergene,
   type Ambiance,
+  type Appetit,
   type Creneau,
   type Materiel,
   type Objectif,
@@ -45,6 +48,7 @@ export default function Preferences() {
   const [ingredients, setIngredients] = useState<IngredientBannissable[]>([]);
   const [articlesFrigo, setArticlesFrigo] = useState<IngredientBannissable[]>([]);
   const [nbPlacard, setNbPlacard] = useState(0);
+  const { bannis, reautoriser } = usePlatsBannis();
 
   useEffect(() => {
     fetch("/api/ingredients")
@@ -126,6 +130,31 @@ export default function Preferences() {
             >
               +
             </button>
+          </div>
+        </Section>
+
+        <Section titre="Appétit">
+          <p className="-mt-2 mb-3 text-sm text-texte-doux">
+            Ajuste les portions de tout le monde dans le foyer. Ça change les quantités
+            achetées, donc le prix.
+          </p>
+          <div className="grid grid-cols-3 gap-2">
+            {(["petite", "normale", "grosse"] as Appetit[]).map((a) => {
+              const actif = reponses.appetit === a;
+              return (
+                <button
+                  key={a}
+                  type="button"
+                  onClick={() => modifier({ appetit: a })}
+                  aria-pressed={actif}
+                  className={`rounded-douce border-2 px-2 py-3 text-[0.9375rem] font-medium transition-colors ${
+                    actif ? "border-vert-vif bg-menthe text-sapin" : "border-trait bg-carte text-texte"
+                  }`}
+                >
+                  {LIBELLE_APPETIT[a]}
+                </button>
+              );
+            })}
           </div>
         </Section>
 
@@ -296,6 +325,28 @@ export default function Preferences() {
             })}
           </div>
         </Section>
+
+        {bannis.length > 0 && (
+          <Section titre="Plats refusés">
+            <p className="-mt-2 mb-3 text-sm text-texte-doux">
+              Ces plats ne te sont plus proposés. Touche-en un pour l&apos;autoriser à
+              nouveau — un refus donné par erreur ne doit pas être irrémédiable.
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {bannis.map((p) => (
+                <button
+                  key={p.id}
+                  type="button"
+                  onClick={() => reautoriser(p.id)}
+                  className="flex items-center gap-2 rounded-full border border-trait bg-carte py-2 pl-3.5 pr-3 text-[0.875rem] text-texte"
+                >
+                  <span className="max-w-[190px] truncate line-through opacity-60">{p.titre}</span>
+                  <span className="font-semibold text-sapin">Annuler</span>
+                </button>
+              ))}
+            </div>
+          </Section>
+        )}
 
         <button
           type="button"

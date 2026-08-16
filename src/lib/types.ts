@@ -109,6 +109,27 @@ export const LIBELLE_CRENEAU: Record<Creneau, string> = {
   diner: "Dîner",
 };
 
+/**
+ * L'appétit. Trois boutons, aucun clavier — le PRD interdit de taper quoi que ce soit,
+ * pas de choisir. Il remplace avantageusement les questions de poids et de taille que
+ * la cible n'aurait de toute façon pas remplies : « grosse faim » dit la même chose
+ * qu'un formulaire de trois champs, et se répond en une seconde.
+ */
+export type Appetit = "petite" | "normale" | "grosse";
+
+export const LIBELLE_APPETIT: Record<Appetit, string> = {
+  petite: "Petite faim",
+  normale: "Normale",
+  grosse: "Grosse faim",
+};
+
+/** Le facteur appliqué aux calories visées et aux quantités achetées. */
+export const COEF_APPETIT: Record<Appetit, number> = {
+  petite: 0.85,
+  normale: 1,
+  grosse: 1.15,
+};
+
 export type Objectif = "manger_mieux" | "perdre_gras" | "prendre_muscle" | "petit_budget";
 
 export const LIBELLE_OBJECTIF: Record<Objectif, string> = {
@@ -220,6 +241,11 @@ export interface Reponses {
   allergies: Allergene[];
   ambiances: Ambiance[];
   ingredients_bannis: string[];
+  appetit: Appetit;
+  /** Plats écartés définitivement, par identifiant de recette. */
+  plats_bannis: string[];
+  /** Slugs mis en favori : ils reviennent plus souvent. */
+  favoris: string[];
 }
 
 export const REPONSES_DEFAUT: Reponses = {
@@ -233,6 +259,9 @@ export const REPONSES_DEFAUT: Reponses = {
   allergies: [],
   ambiances: [],
   ingredients_bannis: [],
+  appetit: "normale",
+  plats_bannis: [],
+  favoris: [],
 };
 
 /** Un repas placé dans la semaine. `origine` explique d'où il vient (reste de la veille ou non). */

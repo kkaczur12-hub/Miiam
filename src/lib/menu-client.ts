@@ -1,7 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { lireFavoris } from "./favoris";
+import { noterSemaine } from "./historique";
 import { stockComplet } from "./placard";
+import { lirePlatsBannis } from "./refus";
 import { lireReponses } from "./reponses";
 import type { LigneCourses, Magasin, Menu, Recipe } from "./types";
 
@@ -380,7 +383,10 @@ export function useMenu() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          reponses: lireReponses(),
+          // Les favoris et les refus vivent dans leurs propres réserves, pas dans le
+          // questionnaire : ils se collectent au fil de l'usage, pas à l'inscription.
+          // On les fond ici plutôt que de les dupliquer dans les réponses.
+          reponses: { ...lireReponses(), favoris: lireFavoris(), plats_bannis: lirePlatsBannis() },
           semaine: lireSemaine(),
           stock: stockComplet(),
           remplacements: lireRemplacements(),
@@ -389,8 +395,19 @@ export function useMenu() {
       });
       const json = await r.json();
       if (!r.ok) throw new Error(json.erreur ?? "Génération impossible");
-      setData(json as ReponseMenu);
+      const reponse = json as ReponseMenu;
+      setData(reponse);
       setErreur(null);
+
+      // On note la semaine au passage : l'historique n'a besoin que de sa date,
+      // le moteur étant déterministe.
+      noterSemaine(
+        lireSemaine(),
+        reponse.menu,
+        reponse.courses.resteAAcheter,
+        reponse.magasin?.nom ?? null,
+        Object.values(reponse.recettes).map((r) => r.titre)
+      );
     } catch (e) {
       setErreur((e as Error).message);
     } finally {

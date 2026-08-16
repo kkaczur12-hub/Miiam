@@ -79,6 +79,8 @@ export interface OptionsPlan {
    * une semaine plus riche à budget égal.
    */
   stock?: Stock;
+  /** Facteur de portion issu de l'appétit : il change les quantités, donc la note. */
+  coefPortion?: number;
 }
 
 export function planifier(
@@ -96,7 +98,7 @@ export function planifier(
 
   for (const pression of PALIERS) {
     const resultat = construireMenu(bibliotheque, reponses, semaine, [], pression);
-    const courses = listePour(resultat, coefMagasin, options.stock);
+    const courses = listePour(resultat, coefMagasin, options.stock, options.coefPortion ?? 1);
 
     // On garde toujours trace du moins cher : c'est lui qui donne le plancher,
     // et c'est lui qu'on affichera si le budget demandé est hors d'atteinte.
@@ -149,7 +151,8 @@ export function plancherBudget(
 function listePour(
   resultat: ResultatMenu<RecetteAvecIngredients>,
   coefMagasin: number,
-  stock?: Stock
+  stock?: Stock,
+  coefPortion = 1
 ): Liste {
   const pourCourses: RepasPourCourses[] = [];
   for (const j of resultat.menu.jours)
@@ -157,7 +160,7 @@ function listePour(
       // Un déjeuner repris de la veille n'achète rien : le dîner doublé l'a payé.
       if (p.origine !== "cuisine") continue;
       const rec = resultat.recettes.get(p.recipe_id);
-      if (rec) pourCourses.push({ recette: rec, portions: p.portions });
+      if (rec) pourCourses.push({ recette: rec, portions: p.portions * coefPortion });
     }
   return construireListe(pourCourses, coefMagasin, stock);
 }

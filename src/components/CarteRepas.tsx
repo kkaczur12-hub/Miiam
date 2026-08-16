@@ -29,6 +29,7 @@ export function CarteRepas({
   onChanger,
   proposition,
   onEchanger,
+  onRefuser,
 }: {
   recette: Recipe;
   creneau: Creneau;
@@ -38,6 +39,7 @@ export function CarteRepas({
   /** L'équivalent moins cher, quand il en existe un qui vaille le geste. */
   proposition?: { titre: string; economie: number };
   onEchanger?: () => void;
+  onRefuser?: () => void;
 }) {
   const temps = recette.temps_prep_min + recette.temps_cuisson_min;
   // Un plat repris de la veille ne s'échange pas seul : on toucherait au dîner d'hier.
@@ -118,14 +120,31 @@ export function CarteRepas({
 
       {/* Un plat repris de la veille ne se change pas seul : on changerait le dîner d'hier. */}
       {onChanger && origine === "cuisine" && (
-        <button
-          type="button"
-          onClick={onChanger}
-          className="flex w-full items-center justify-center gap-1.5 border-t border-trait py-2.5 text-[0.8125rem] font-medium text-texte-doux transition-colors active:bg-creme"
-        >
-          <Icone nom="recharger" className="h-3.5 w-3.5" />
-          Changer ce plat
-        </button>
+        <div className="flex border-t border-trait">
+          <button
+            type="button"
+            onClick={onChanger}
+            className="flex flex-1 items-center justify-center gap-1.5 py-2.5 text-[0.8125rem] font-medium text-texte-doux transition-colors active:bg-creme"
+          >
+            <Icone nom="recharger" className="h-3.5 w-3.5" />
+            Changer
+          </button>
+          {onRefuser && (
+            <button
+              type="button"
+              onClick={onRefuser}
+              // Un refus est définitif : on le dit au survol comme au lecteur d'écran,
+              // pour que personne ne le découvre après coup.
+              title="Ce plat ne te sera plus jamais proposé"
+              className="flex flex-1 items-center justify-center gap-1.5 border-l border-trait py-2.5 text-[0.8125rem] font-medium text-texte-doux transition-colors active:bg-creme"
+            >
+              <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M18 6L6 18M6 6l12 12" />
+              </svg>
+              Plus jamais
+            </button>
+          )}
+        </div>
       )}
     </article>
   );
