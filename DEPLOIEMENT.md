@@ -1,0 +1,156 @@
+# Mettre Miiam en production
+
+Compte une heure et demie, dont l'essentiel en attente de validations chez Stripe.
+L'ordre compte : chaque étape utilise ce que produit la précédente.
+
+---
+
+## 1. La base — Supabase (15 min)
+
+Le schéma est du Postgres ordinaire, sans extension exotique : il s'applique tel quel.
+
+1. Créer un projet sur [supabase.com](https://supabase.com), région **Paris (eu-west-3)**.
+   La latence compte : le moteur fait plusieurs requêtes par menu.
+2. Récupérer la chaîne de connexion dans **Settings → Database → Connection string**,
+   onglet **Session pooler**. Pas le pooler de transaction : le pool de `node-postgres`
+   garde ses connexions ouvertes, ce que le mode transaction ne supporte pas.
+3. Appliquer le schéma et charger la bibliothèque :
+
+```bash
+export DATABASE_URL="postgres://…"   # la chaîne Supabase
+npm run migrate
+npm run seed:magasins
+npm run seed:ingredients
+npm run seed:recettes
+npm run verif        # doit afficher 15/15 sur les profils standards
+```
+
+> Les 520 photos sont déjà dans le dépôt (`public/plats`), rien à téléverser.
+> Le jour où elles devront quitter le dépôt, elles iront dans un bucket Supabase
+> Storage et seules les URL en base changeront.
+
+---
+
+## 2. Le domaine et l'hébergement — Vercel (15 min)
+
+1. Pousser le dépôt sur GitHub.
+2. Sur [vercel.com](https://vercel.com), importer le dépôt. Next.js est détecté seul,
+   aucune configuration de build à toucher.
+3. Renseigner les variables d'environnement (voir `.env.example`) :
+   - `DATABASE_URL` — la chaîne Supabase
+   - `NEXT_PUBLIC_SITE_URL` — `https://miiam.fr`, sans slash final
+   - `NEXT_PUBLIC_PAYWALL_MOCK` — `1` pour l'instant, on l'enlèvera à l'étape 3
+4. Brancher le domaine dans **Settings → Domains**.
+
+Vérifier ensuite : la page d'accueil, un menu généré de bout en bout, une fiche
+recette, et que les photos se chargent.
+
+---
+
+## 3. Le paiement — Stripe (30 min, dont l'attente de validation)
+
+1. Créer le compte, activer le mode réel, renseigner l'IBAN.
+2. **Créer les trois prix** (Produits → Ajouter un produit) :
+
+   | Formule | Prix | Type |
+   | --- | --- | --- |
+   | Miiam annuel | 39,00 € | Récurrent, tous les ans |
+   | Miiam mensuel | 9,99 € | Récurrent, tous les mois |
+   | Miiam à vie | 79,00 € | Paiement unique |
+
+   Copier les identifiants `price_…` de chacun.
+
+3. **Activer Apple Pay et Google Pay** : Settings → Payment methods → Wallets.
+   Ajouter `miiam.fr` dans les domaines vérifiés d'Apple Pay. **Ce n'est pas
+   optionnel** — sans eux on demande un numéro de carte à quelqu'un qui scrollait
+   TikTok il y a quarante secondes, et on perd la moitié des gens.
+
+4. **Le libellé sur le relevé bancaire** : Settings → Public details → mettre
+   `MIIAM`. Un relevé illisible, c'est un litige ; un litige coûte 15 € et abîme
+   le compte, là où une résiliation coûte zéro.
+
+5. **Le webhook** : Developers → Webhooks → `https://miiam.fr/api/stripe-webhook`,
+   avec ces quatre événements :
+   `checkout.session.completed`, `customer.subscription.updated`,
+   `customer.subscription.deleted`, `invoice.payment_failed`.
+   Copier le secret `whsec_…`.
+
+6. Compléter les variables sur Vercel, puis **passer `NEXT_PUBLIC_PAYWALL_MOCK` à `0`** :
+
+```
+STRIPE_SECRET_KEY=sk_live_…
+STRIPE_WEBHOOK_SECRET=whsec_…
+STRIPE_PRICE_ANNUEL=price_…
+STRIPE_PRICE_MENSUEL=price_…
+STRIPE_PRICE_VIE=price_…
+NEXT_PUBLIC_PAYWALL_MOCK=0
+```
+
+7. Redéployer, puis **faire un vrai paiement à 39 €** avec sa propre carte, vérifier
+   l'arrivée dans la table `users`, et se rembourser. C'est le seul test qui compte.
+
+---
+
+## 4. L'e-mail — la brique qui manque encore
+
+L'écran de déverrouillage promet « un e-mail avant toute facturation ». Cette
+promesse est ce qui évite les litiges, **et elle n'est pas encore tenue** : rien
+n'envoie d'e-mail aujourd'hui.
+
+Deux options, une demi-journée de travail :
+
+- **Stripe seul, gratuit et immédiat.** Settings → Subscriptions → activer
+  « Send emails about upcoming renewals » et le rappel de fin d'essai. Stripe
+  envoie alors le rappel avant facturation. Ça suffit à tenir la promesse légale.
+- **Un vrai canal, pour la rétention.** [Resend](https://resend.com) (3 000
+  e-mails gratuits par mois) ou [Brevo](https://brevo.com), français. Nécessaire
+  le jour où l'on voudra envoyer « ton menu de la semaine est prêt » le vendredi.
+
+Tant que ce n'est pas fait, activer au minimum les rappels Stripe.
+
+---
+
+## 5. Suivre les chiffres
+
+Le PRD ne demande qu'un seul indicateur, le revenu net pour 1000 vues, mais il ne
+se lit que si l'on sait où les gens s'arrêtent. Tout est déjà en base :
+
+```sql
+select * from tunnel_du_jour;
+```
+
+| Ratio à surveiller | Cible |
+| --- | --- |
+| visiteurs pour 1000 vues | > 5 |
+| questionnaires terminés / visiteurs | > 50 % |
+| mur atteint / questionnaires | > 60 % |
+| payeurs / mur atteint | > 3 % |
+
+Par clippeur, pour savoir qui payer :
+
+```sql
+select source,
+       count(*) filter (where etape = 'visite')   as visites,
+       count(*) filter (where etape = 'essai')    as essais,
+       count(*) filter (where etape = 'paiement') as paiements
+from evenements
+where source is not null
+group by source
+order by paiements desc;
+```
+
+Le lien à donner à chaque créateur : `https://miiam.fr/?s=son-identifiant`.
+Un lien par créateur, sans exception — c'est ce qui permet de payer au bon RPM.
+
+---
+
+## 6. Avant d'ouvrir les vannes
+
+- [ ] Un menu généré, de bout en bout, sur un vrai téléphone
+- [ ] Un paiement réel encaissé puis remboursé
+- [ ] Une résiliation testée, et **effective en un clic** — la promesse est écrite
+      sur trois écrans, elle doit être vraie
+- [ ] `select * from tunnel_du_jour` renvoie des nombres non nuls
+- [ ] Les rappels d'e-mail Stripe activés (étape 4)
+- [ ] Mentions légales et CGV en ligne : obligatoires pour vendre à des
+      consommateurs français, et Stripe peut les réclamer

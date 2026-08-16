@@ -39,5 +39,10 @@ npx tsc --noEmit          # types
 npm run build             # build de production
 ```
 
+## Mettre en ligne
+
+Tout est dans [DEPLOIEMENT.md](DEPLOIEMENT.md) : Supabase, Vercel, Stripe, et les
+requêtes de suivi du tunnel. Compte une heure et demie.
+
 La documentation de travail, les invariants à ne pas casser et les scripts de
 génération sont dans [AGENTS.md](AGENTS.md). Le PRD fait autorité : [prd.MD](prd.MD).
