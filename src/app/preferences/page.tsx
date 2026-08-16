@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
@@ -51,10 +52,33 @@ export default function Preferences() {
   return (
     <>
       <main className="mx-auto w-full max-w-md px-5 pb-32 pt-6">
+        <Link
+          href="/menu"
+          className="-ml-2 mb-2 inline-flex h-10 w-10 items-center justify-center rounded-full text-texte-doux transition-colors hover:bg-creme-profond"
+          aria-label="Revenir au plan"
+        >
+          <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </Link>
         <h1 className="text-[2rem] leading-tight text-sapin">Préférences</h1>
         <p className="mt-2 text-texte-doux">
           Chaque changement est pris en compte au prochain menu.
         </p>
+
+        <Section titre="Magasin">
+          <Link
+            href="/"
+            className="flex items-center justify-between rounded-carte bg-carte px-5 py-4 shadow-carte"
+          >
+            <span className="font-medium capitalize text-texte">
+              {reponses.magasin || "Non choisi"}
+            </span>
+            <span className="text-[0.9375rem] text-sapin underline underline-offset-4">
+              Changer
+            </span>
+          </Link>
+        </Section>
 
         <Section titre="Repas">
           <div className="space-y-3">

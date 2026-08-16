@@ -58,8 +58,19 @@ export default function EcranMenu() {
       <main className="mx-auto w-full max-w-md px-5 pb-40 pt-6">
         <div className="flex items-center justify-between">
           <Logo className="h-6 w-auto text-sapin" />
-          <Link href="/" className="text-sm text-texte-doux underline underline-offset-4">
-            Changer de magasin
+          {/* Préférences n'a plus d'onglet — sa place est ici, à côté du plan
+              qu'elle règle, et dans l'écran Compte. */}
+          <Link
+            href="/preferences"
+            className="flex items-center gap-1.5 rounded-full border border-trait bg-carte px-3.5 py-1.5 text-sm text-texte-doux"
+          >
+            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M5 6h14M5 12h14M5 18h14" />
+              <circle cx="9" cy="6" r="2" />
+              <circle cx="15" cy="12" r="2" />
+              <circle cx="8" cy="18" r="2" />
+            </svg>
+            Préférences
           </Link>
         </div>
 

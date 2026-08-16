@@ -5,12 +5,19 @@ import { usePathname } from "next/navigation";
 
 /**
  * Après le résultat, quatre entrées et pas une de plus.
- * Cette barre n'existe jamais avant l'écran du menu : aucun menu de navigation
- * ne doit apparaître pendant le questionnaire.
+ *
+ * Le PRD proposait Plan · Préférences · Favoris · Compte. On garde le nombre —
+ * c'est ça, la règle — mais on échange Préférences contre **Courses**.
+ *
+ * La raison est l'usage réel : la liste de courses est la seule fonction qu'on
+ * ouvre debout, une main sur le caddie, toutes les semaines. La laisser au bas
+ * d'un écran de sept cartes de jours, c'est la cacher derrière un scroll au
+ * moment précis où on en a besoin. Les préférences, elles, se règlent une fois
+ * et se retrouvent très bien depuis le compte et depuis l'en-tête du plan.
  */
 const ONGLETS = [
   { href: "/menu", libelle: "Plan", icone: PlanIcone },
-  { href: "/preferences", libelle: "Préférences", icone: ReglagesIcone },
+  { href: "/courses", libelle: "Courses", icone: PanierIcone },
   { href: "/favoris", libelle: "Favoris", icone: CoeurIcone },
   { href: "/compte", libelle: "Compte", icone: CompteIcone },
 ];
@@ -27,6 +34,7 @@ export function BarreOnglets() {
             <Link
               key={href}
               href={href}
+              aria-current={actif ? "page" : undefined}
               className={`flex flex-1 flex-col items-center gap-1 pt-2.5 text-[0.6875rem] transition-colors ${
                 actif ? "text-sapin" : "text-texte-doux"
               }`}
@@ -53,13 +61,11 @@ function PlanIcone({ actif }: { actif: boolean }) {
   );
 }
 
-function ReglagesIcone({ actif }: { actif: boolean }) {
+function PanierIcone({ actif }: { actif: boolean }) {
   return (
     <svg viewBox="0 0 24 24" className="h-[22px] w-[22px]" {...T} strokeWidth={actif ? 1.9 : 1.5}>
-      <path d="M5 6h14M5 12h14M5 18h14" />
-      <circle cx="9" cy="6" r="2" />
-      <circle cx="15" cy="12" r="2" />
-      <circle cx="8" cy="18" r="2" />
+      <path d="M4 8h16l-1.4 10.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 8z" />
+      <path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2" />
     </svg>
   );
 }

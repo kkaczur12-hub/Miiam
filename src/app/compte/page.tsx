@@ -110,6 +110,21 @@ export default function Compte() {
           </Link>
         </div>
 
+        <Link
+          href="/preferences"
+          className="mt-4 flex items-center justify-between rounded-carte bg-carte p-5 shadow-carte"
+        >
+          <span>
+            <span className="block text-[0.75rem] font-bold uppercase tracking-wider text-texte-doux">
+              Préférences
+            </span>
+            <span className="mt-1.5 block text-lg text-texte">Repas, budget, équipement, régime</span>
+          </span>
+          <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0 text-texte-doux" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M9 18l6-6-6-6" />
+          </svg>
+        </Link>
+
         <button
           type="button"
           onClick={() => {
