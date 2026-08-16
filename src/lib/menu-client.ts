@@ -15,6 +15,7 @@ export interface ReponseMenu {
 const CLE_REMPLACEMENTS = "miam.remplacements";
 const CLE_ABONNE = "miam.abonne";
 const CLE_COCHES = "miam.coches";
+const CLE_SEMAINE = "miam.semaine";
 
 /** Les remplacements demandés via le bouton « Changer », par recette. */
 export function lireRemplacements(): Record<string, number> {
@@ -72,6 +73,31 @@ export function ecrireCoches(c: Record<string, boolean>) {
   window.localStorage.setItem(CLE_COCHES, JSON.stringify(c));
 }
 
+/** Le lundi de la semaine affichée, au format ISO. C'est la graine du tirage. */
+export function lireSemaine(): string {
+  if (typeof window === "undefined") return lundiCourant();
+  return window.localStorage.getItem(CLE_SEMAINE) ?? lundiCourant();
+}
+
+/**
+ * « Générer la semaine suivante » : on avance d'une semaine et on repart d'une
+ * liste de courses vierge. Le tirage étant indexé sur la semaine, le menu change
+ * réellement — sans quoi le bouton ne ferait que recharger le même écran.
+ */
+export function avancerSemaine() {
+  const d = new Date(`${lireSemaine()}T00:00:00`);
+  d.setDate(d.getDate() + 7);
+  window.localStorage.setItem(CLE_SEMAINE, d.toISOString().slice(0, 10));
+  window.localStorage.removeItem(CLE_COCHES);
+  window.localStorage.removeItem(CLE_REMPLACEMENTS);
+}
+
+function lundiCourant(): string {
+  const d = new Date();
+  d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+  return d.toISOString().slice(0, 10);
+}
+
 export function useMenu() {
   const [data, setData] = useState<ReponseMenu | null>(null);
   const [erreur, setErreur] = useState<string | null>(null);
@@ -85,6 +111,7 @@ export function useMenu() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           reponses: lireReponses(),
+          semaine: lireSemaine(),
           remplacements: lireRemplacements(),
         }),
       });

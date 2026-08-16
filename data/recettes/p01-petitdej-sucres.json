@@ -65,8 +65,7 @@
       { "slug": "flocons-avoine", "quantite_g": 100 },
       { "slug": "boisson-avoine", "quantite_g": 400 },
       { "slug": "fruits-rouges-surgeles", "quantite_g": 150 },
-      { "slug": "graines-de-chia", "quantite_g": 20 },
-      { "slug": "amandes", "quantite_g": 20 },
+      { "slug": "graines-de-chia", "quantite_g": 25 },
       { "slug": "miel", "quantite_g": 30 }
     ],
     "etapes": [
@@ -74,7 +73,7 @@
       "Chauffe 2 minutes, remue, ajoute les fruits rouges encore congelés et chauffe encore 2 à 3 minutes.",
       "Les fruits rouges doivent avoir rendu leur jus et coloré le porridge en rose ; c'est le signe qu'ils sont décongelés à cœur.",
       "Remue une dernière fois : les graines de chia auront épaissi l'ensemble.",
-      "Sers dans deux bols avec les amandes concassées et le miel."
+      "Répartis dans deux bols et arrose de miel."
     ],
     "astuce": "Les fruits rouges surgelés refroidissent le porridge : si tu le veux bien chaud, ajoute-les 30 secondes avant la fin seulement."
   },
@@ -377,15 +376,14 @@
       { "slug": "banane", "quantite_g": 240 },
       { "slug": "mangue", "quantite_g": 200 },
       { "slug": "skyr", "quantite_g": 250 },
-      { "slug": "flocons-avoine", "quantite_g": 60 },
-      { "slug": "beurre-de-cacahuete", "quantite_g": 30 }
+      { "slug": "flocons-avoine", "quantite_g": 80 }
     ],
     "etapes": [
       "Écrase les bananes à la fourchette dans un saladier jusqu'à obtenir une purée lisse, sans morceau.",
       "Coupe la chair de mangue en petits dés et écrase-la à son tour, en gardant quelques dés entiers de côté.",
       "Ajoute le skyr et mélange énergiquement : tu veux une texture épaisse qui tient à la cuillère, pas une boisson.",
-      "Répartis dans deux bols et pose dessus les dés de mangue réservés et les flocons d'avoine.",
-      "Ajoute le beurre de cacahuète en deux grosses gouttes sur chaque bol."
+      "Incorpore la moitié des flocons d'avoine et laisse poser deux minutes, le temps qu'ils épaississent le mélange.",
+      "Répartis dans deux bols et pose dessus les dés de mangue réservés et le reste des flocons."
     ],
     "astuce": "Plus la banane est tachée de noir, plus elle est sucrée et facile à écraser : garde les bananes trop mûres pour ce bol."
   },
@@ -403,16 +401,15 @@
       { "slug": "fruits-rouges-surgeles", "quantite_g": 250 },
       { "slug": "skyr", "quantite_g": 300 },
       { "slug": "banane", "quantite_g": 120 },
-      { "slug": "muesli", "quantite_g": 60 },
-      { "slug": "graines-de-chia", "quantite_g": 20 },
+      { "slug": "muesli", "quantite_g": 80 },
       { "slug": "miel", "quantite_g": 20 }
     ],
     "etapes": [
       "Sors les fruits rouges dix minutes avant : encore durs comme des cailloux, ils ne s'écrasent pas.",
       "Écrase-les à la fourchette avec la banane jusqu'à obtenir une purée rouge foncé.",
       "Incorpore le skyr et le miel en remuant fermement, jusqu'à ce que la couleur soit uniforme.",
-      "Ajoute les graines de chia, mélange et laisse poser deux minutes : elles épaississent le bol.",
-      "Répartis dans deux bols et couvre de muesli."
+      "Mélange un tiers du muesli à la préparation et laisse poser deux minutes : les flocons boivent le jus et épaississent le bol.",
+      "Répartis dans deux bols et couvre du reste de muesli."
     ],
     "astuce": "Trop liquide parce que les fruits ont trop dégelé ? Ajoute deux cuillères de flocons d'avoine, ça rattrape en une minute."
   },

@@ -1,0 +1,545 @@
+[
+  {
+    "slug": "airfryer-frites-maison-sauce-yaourt",
+    "titre": "Frites maison et sauce au yaourt à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "yaourt-grec", "quantite_g": 120 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "ail-en-poudre", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en bâtonnets d'un centimètre d'épaisseur, tous de la même taille pour qu'ils cuisent ensemble.",
+      "Rince-les à l'eau froide pour enlever l'amidon, puis sèche-les à fond dans un torchon : c'est l'étape qui décide du croustillant.",
+      "Mélange-les avec l'huile, juste assez pour qu'elles brillent, et étale-les en une seule couche dans le panier préchauffé à 200 °C.",
+      "Cuis vingt minutes à 200 °C en secouant le panier toutes les cinq minutes, sinon les frites du fond restent molles et pâles.",
+      "Mélange le yaourt grec avec l'ail en poudre, le sel et le poivre, et sale les frites dès qu'elles sortent du panier."
+    ],
+    "astuce": "Si tu doubles la quantité, fais deux fournées : un panier trop rempli produit des frites vapeur, jamais des frites dorées."
+  },
+  {
+    "slug": "airfryer-pommes-de-terre-herbes-emmental",
+    "titre": "Pommes de terre aux herbes et à l'emmental à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "emmental-rape", "quantite_g": 70 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "herbes-de-provence", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres sans les éplucher, la peau devient croustillante à l'air chaud.",
+      "Mélange-les avec l'huile, les herbes, le sel et le poivre jusqu'à ce que chaque cube soit enrobé.",
+      "Étale-les en une seule couche dans le panier préchauffé à 200 °C et cuis vingt minutes en secouant toutes les sept minutes.",
+      "Pique un cube avec la pointe d'un couteau : elle doit entrer sans résistance, sinon prolonge de trois minutes.",
+      "Parsème l'emmental râpé sur les cubes et remets deux minutes à 200 °C, juste le temps qu'il fonde et fasse des filaments."
+    ],
+    "astuce": "Ne mets jamais le fromage au début : il brûlerait et collerait au panier bien avant que les pommes de terre soient cuites."
+  },
+  {
+    "slug": "airfryer-patate-douce-cumin-feta",
+    "titre": "Patate douce au cumin et à la feta à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "patate-douce", "quantite_g": 500 },
+      { "slug": "feta", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Épluche les patates douces et coupe-les en cubes de deux centimètres : plus petits, ils se transforment en purée à l'intérieur du panier.",
+      "Mélange-les avec l'huile, le cumin, le sel et le poivre.",
+      "Étale-les en une seule couche dans le panier préchauffé à 190 °C et cuis vingt minutes en secouant toutes les sept minutes.",
+      "Baisse à 180 °C si les bords noircissent avant que le cœur soit fondant : la patate douce est sucrée et caramélise vite.",
+      "Émiette la feta froide sur les cubes brûlants au moment de servir, elle ramollit juste assez sans fondre."
+    ],
+    "astuce": "Sale léger : la feta est déjà très salée et il vaut mieux rectifier dans l'assiette."
+  },
+  {
+    "slug": "airfryer-chou-fleur-pois-chiches-curcuma",
+    "titre": "Chou-fleur et pois chiches au curcuma à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "chou-fleur", "quantite_g": 400 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 240 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "curcuma", "quantite_g": 3 },
+      { "slug": "cumin", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Détaille le chou-fleur en petits bouquets réguliers et égoutte les pois chiches, puis sèche-les dans un torchon.",
+      "Mélange le tout avec l'huile, le curcuma, le cumin et le sel jusqu'à obtenir une couleur jaune uniforme.",
+      "Étale en une seule couche dans le panier préchauffé à 190 °C : si ça dépasse, fais deux fournées.",
+      "Cuis vingt minutes à 190 °C en secouant énergiquement toutes les six minutes pour que les pois chiches roulent et sèchent de partout.",
+      "C'est prêt quand les bouquets sont dorés aux pointes et que les pois chiches craquent sous la dent."
+    ],
+    "astuce": "Sers avec un filet de citron : l'acidité réveille le curcuma, qui reste sinon un peu plat."
+  },
+  {
+    "slug": "airfryer-brocoli-parmesan-amandes",
+    "titre": "Brocoli rôti au parmesan et aux amandes à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "brocoli", "quantite_g": 450 },
+      { "slug": "parmesan", "quantite_g": 40 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Détaille le brocoli en bouquets pas plus gros qu'une noix et mélange-les avec l'huile, le sel et le poivre.",
+      "Étale-les en une seule couche dans le panier préchauffé à 190 °C et cuis huit minutes en secouant à mi-cuisson.",
+      "Ajoute l'ail haché et les amandes concassées et poursuis quatre minutes à 190 °C.",
+      "Surveille la fin : les pointes du brocoli doivent être brunes et croustillantes, mais elles passent au noir amer en une minute de trop.",
+      "Râpe le parmesan sur le brocoli encore brûlant, hors du panier, pour qu'il fonde sans coller nulle part."
+    ],
+    "astuce": "Ne mouille pas le brocoli avant de le cuire : des bouquets encore humides du lavage ne dorent jamais."
+  },
+  {
+    "slug": "airfryer-courgettes-panees-parmesan",
+    "titre": "Courgettes panées au parmesan à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "courgette", "quantite_g": 500 },
+      { "slug": "chapelure", "quantite_g": 70 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "parmesan", "quantite_g": 30 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les courgettes en bâtonnets épais et sèche-les dans un torchon : leur eau est l'ennemie de la panure.",
+      "Bats l'œuf dans une assiette creuse et mélange la chapelure, le parmesan râpé et le sel dans une autre.",
+      "Trempe chaque bâtonnet dans l'œuf puis roule-le dans la chapelure en pressant bien pour que la couche adhère.",
+      "Badigeonne d'un filet d'huile et dépose les bâtonnets espacés dans le panier préchauffé à 190 °C.",
+      "Cuis quatorze minutes à 190 °C en retournant à sept minutes ; ils sont prêts quand la panure est dorée et ferme au toucher."
+    ],
+    "astuce": "Fais deux fournées plutôt qu'un panier plein : des bâtonnets qui se touchent restent mous là où ils se collent."
+  },
+  {
+    "slug": "airfryer-aubergines-roties-feta",
+    "titre": "Aubergines rôties à la feta à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "aubergine", "quantite_g": 500 },
+      { "slug": "feta", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les aubergines en cubes de trois centimètres : plus petits, ils absorberaient toute l'huile et s'effondreraient.",
+      "Mélange-les avec l'huile, l'origan et le poivre, en remuant jusqu'à ce que l'huile soit entièrement bue.",
+      "Étale-les en une seule couche dans le panier préchauffé à 190 °C et cuis dix-huit minutes en secouant toutes les six minutes.",
+      "Les cubes sont cuits quand ils sont dorés dehors et complètement fondants dedans : s'ils résistent au couteau, c'est trop tôt.",
+      "Sale à la sortie et émiette la feta par-dessus pendant que les aubergines sont encore chaudes."
+    ],
+    "astuce": "Si les aubergines te semblent sèches en cours de cuisson, ne rajoute pas d'huile : elles la reboiront et deviendront grasses."
+  },
+  {
+    "slug": "airfryer-poivrons-rotis-mozzarella",
+    "titre": "Poivrons rôtis à la mozzarella à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "poivron-rouge", "quantite_g": 250 },
+      { "slug": "poivron-vert", "quantite_g": 250 },
+      { "slug": "mozzarella", "quantite_g": 125 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les poivrons en larges lanières et retire soigneusement toutes les graines et les parties blanches, qui sont amères.",
+      "Mélange-les avec l'huile, l'origan et le sel.",
+      "Étale-les peau vers le bas dans le panier préchauffé à 200 °C et cuis quatorze minutes en secouant deux fois.",
+      "Ils sont prêts quand la peau se marque de taches brunes et que les lanières s'affaissent, signe que la chair est fondante.",
+      "Égoutte et déchire la mozzarella en morceaux, pose-la sur les poivrons et remets deux minutes à 180 °C pour qu'elle fonde."
+    ],
+    "astuce": "Sèche la mozzarella dans du papier absorbant avant de l'ajouter, sinon son eau détrempe les poivrons."
+  },
+  {
+    "slug": "airfryer-pois-chiches-croustillants-paprika",
+    "titre": "Pois chiches croustillants au paprika à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "yaourt-grec", "quantite_g": 120 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "cumin", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte les pois chiches, rince-les et roule-les longuement dans un torchon jusqu'à ce qu'ils soient parfaitement secs.",
+      "Mélange-les avec l'huile, le paprika, le cumin et le sel.",
+      "Verse-les dans le panier préchauffé à 190 °C en une couche fine et cuis dix-huit minutes.",
+      "Secoue le panier toutes les cinq minutes : les pois chiches doivent rouler pour sécher sur toutes leurs faces.",
+      "Ils sont prêts quand ils craquent sous la dent ; sers-les avec le yaourt grec à côté pour tremper."
+    ],
+    "astuce": "Ils ramollissent en refroidissant : mange-les dans le quart d'heure ou repasse-les trois minutes à 190 °C."
+  },
+  {
+    "slug": "airfryer-tofu-croustillant-soja-poivron",
+    "titre": "Tofu croustillant au soja et poivron à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 300 },
+      { "slug": "poivron-rouge", "quantite_g": 200 },
+      { "slug": "farine", "quantite_g": 30 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Presse le tofu entre deux assiettes avec du papier absorbant pendant cinq minutes : moins il contient d'eau, plus il croustille.",
+      "Coupe-le en cubes de deux centimètres, arrose-les de sauce soja puis roule-les dans la farine jusqu'à ce qu'ils soient poudrés partout.",
+      "Ajoute l'huile et mélange doucement, puis étale les cubes espacés dans le panier préchauffé à 200 °C.",
+      "Cuis douze minutes à 200 °C en secouant toutes les quatre minutes, en décollant les cubes avec une spatule s'ils accrochent.",
+      "Ajoute le poivron en lanières et poursuis six minutes : le tofu doit être doré et ferme, le poivron encore un peu croquant."
+    ],
+    "astuce": "Si les cubes collent au panier, laisse-les dix secondes de plus avant de les bouger : la croûte se détache seule une fois formée."
+  },
+  {
+    "slug": "airfryer-tofu-fume-brocoli-ail",
+    "titre": "Tofu fumé et brocoli à l'ail à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-fume", "quantite_g": 250 },
+      { "slug": "brocoli", "quantite_g": 400 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "ail-en-poudre", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le tofu fumé en bâtonnets épais et détaille le brocoli en petits bouquets.",
+      "Mélange le tout avec l'huile, l'ail en poudre, le sel et le poivre.",
+      "Étale en une seule couche dans le panier préchauffé à 190 °C, en gardant les bâtonnets bien séparés.",
+      "Cuis seize minutes à 190 °C en secouant toutes les cinq minutes pour que le brocoli ne brûle pas d'un seul côté.",
+      "Le plat est prêt quand le tofu a des arêtes dorées et fermes et que le brocoli reste ferme au centre."
+    ],
+    "astuce": "Le tofu fumé est déjà salé : goûte avant d'ajouter du sel dans l'assiette."
+  },
+  {
+    "slug": "airfryer-buche-de-chevre-panee-miel",
+    "titre": "Bûche de chèvre panée au miel à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "chevre-buche", "quantite_g": 200 },
+      { "slug": "chapelure", "quantite_g": 60 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "miel", "quantite_g": 15 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la bûche de chèvre en tronçons épais de trois centimètres, en essuyant le couteau entre chaque coupe.",
+      "Passe chaque tronçon dans l'œuf battu puis dans la chapelure poivrée, et recommence une deuxième fois : une double panure empêche le fromage de fuir.",
+      "Remets les tronçons panés dix minutes au congélateur pendant que l'air fryer préchauffe à 190 °C.",
+      "Badigeonne-les d'huile, pose-les debout et espacés dans le panier, et cuis dix minutes à 190 °C sans les retourner.",
+      "Sors-les dès que la panure est dorée, arrose de miel et sers tout de suite avant que le cœur ne se répande."
+    ],
+    "astuce": "Si un tronçon commence à couler dans le panier, sors tout immédiatement : quelques secondes de plus et il n'en restera rien."
+  },
+  {
+    "slug": "airfryer-gnocchis-croustillants-pesto",
+    "titre": "Gnocchis croustillants au pesto à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "gnocchis", "quantite_g": 400 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "pesto", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sors les gnocchis du paquet et mélange-les crus avec l'huile, le sel et le poivre : ne les passe pas à l'eau, l'air fryer les cuit directement.",
+      "Étale-les en une seule couche dans le panier préchauffé à 200 °C et cuis dix minutes en secouant deux fois.",
+      "Ajoute les tomates cerises entières et poursuis cinq minutes à 200 °C.",
+      "Les gnocchis sont prêts quand ils sont dorés et gonflés, croustillants dehors et moelleux dedans.",
+      "Verse-les dans un saladier, ajoute le pesto et mélange hors du panier pour ne pas le faire brûler."
+    ],
+    "astuce": "S'ils collent entre eux au début, sépare-les à la spatule dès la première secousse, avant que la croûte ne se forme."
+  },
+  {
+    "slug": "airfryer-tortillas-haricots-rouges-cheddar",
+    "titre": "Tortillas croustillantes aux haricots rouges et cheddar à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["rapide", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 240 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 80 },
+      { "slug": "mais-en-conserve", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "cumin", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Égoutte les haricots rouges et le maïs, puis écrase grossièrement la moitié des haricots à la fourchette avec le cumin et le sel.",
+      "Répartis ce mélange, le maïs et le cheddar sur la moitié de chaque tortilla, puis replie-la en demi-lune en appuyant sur les bords.",
+      "Badigeonne les deux faces d'un peu d'huile : c'est ce film de gras qui rend la tortilla cassante au lieu de sèche.",
+      "Pose les demi-lunes à plat dans le panier préchauffé à 190 °C, sans les superposer, et cuis dix minutes.",
+      "Retourne-les à cinq minutes avec une pince ; elles sont prêtes quand elles sont brunes par endroits et rigides."
+    ],
+    "astuce": "Cale chaque tortilla avec un cure-dent ou une petite grille : le souffle de l'air fryer soulève les garnitures légères."
+  },
+  {
+    "slug": "airfryer-legumes-surgeles-rotis-feta",
+    "titre": "Légumes surgelés rôtis à la feta à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "poelee-de-legumes-surgelee", "quantite_g": 500 },
+      { "slug": "feta", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "herbes-de-provence", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse les légumes encore surgelés dans un saladier et mélange-les avec l'huile, les herbes et le poivre, sans les décongeler.",
+      "Étale-les en une seule couche dans le panier préchauffé à 200 °C : entassés, le givre fond et ils cuisent à la vapeur.",
+      "Cuis vingt minutes à 200 °C en secouant le panier toutes les cinq minutes pour évacuer l'humidité.",
+      "Les cinq premières minutes servent à faire partir l'eau du givre, c'est normal que rien ne dore avant.",
+      "Sale à la fin, émiette la feta sur les légumes brûlants et sers immédiatement."
+    ],
+    "astuce": "Si le sachet a fait des blocs de glace, casse-les avant : un bloc au centre restera froid pendant que le reste brûle."
+  },
+  {
+    "slug": "airfryer-haricots-verts-ail-amandes",
+    "titre": "Haricots verts à l'ail et aux amandes à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "haricots-verts-surgeles", "quantite_g": 450 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mélange les haricots verts encore surgelés avec l'huile, le sel et le poivre, sans attendre qu'ils décongèlent.",
+      "Étale-les dans le panier préchauffé à 200 °C et cuis onze minutes en secouant toutes les quatre minutes.",
+      "Ajoute l'ail haché et les amandes concassées et poursuis quatre minutes à 190 °C.",
+      "L'ail n'entre qu'à la fin parce qu'il noircit et devient amer s'il reste plus de cinq minutes dans l'air chaud.",
+      "Sers quand les haricots sont ridés et marqués de brun et que les amandes sentent le grillé."
+    ],
+    "astuce": "Des haricots encore mouillés après cuisson veulent dire panier trop chargé : partage-les en deux fournées."
+  },
+  {
+    "slug": "airfryer-butternut-miel-noix",
+    "titre": "Courge butternut au miel et aux noix à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "courge-butternut", "quantite_g": 500 },
+      { "slug": "noix", "quantite_g": 40 },
+      { "slug": "miel", "quantite_g": 20 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Épluche la butternut, retire les graines et coupe la chair en cubes de trois centimètres.",
+      "Mélange-les avec l'huile, le thym et le sel, en gardant le miel de côté pour la fin.",
+      "Étale les cubes en une seule couche dans le panier préchauffé à 190 °C et cuis quinze minutes en secouant deux fois.",
+      "Arrose de miel, ajoute les noix concassées et poursuis trois minutes à 180 °C, pas plus : le miel noircit très vite.",
+      "Les cubes sont prêts quand la pointe d'un couteau les traverse sans effort et que les bords sont caramélisés."
+    ],
+    "astuce": "Une butternut se coupe mal quand elle est entière : tranche-la d'abord en deux dans la longueur pour avoir une base stable."
+  },
+  {
+    "slug": "airfryer-carottes-roties-cumin-yaourt",
+    "titre": "Carottes rôties au cumin et yaourt à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "carotte", "quantite_g": 500 },
+      { "slug": "yaourt-grec", "quantite_g": 120 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les carottes en bâtonnets épais comme un doigt : trop fins, ils sécheraient avant de caraméliser.",
+      "Mélange-les avec l'huile, le cumin, le sel et le poivre.",
+      "Étale-les en une seule couche dans le panier préchauffé à 190 °C et cuis vingt minutes.",
+      "Secoue le panier toutes les six minutes ; les carottes doivent se rider et brunir sur les arêtes.",
+      "Sers-les tièdes sur le yaourt grec étalé au fond de l'assiette, le contraste chaud-froid fait tout le plat."
+    ],
+    "astuce": "Des carottes très épaisses ? Coupe-les en deux dans la longueur, elles cuiront à la même vitesse que les fines."
+  },
+  {
+    "slug": "airfryer-champignons-farcis-fromage-herbes",
+    "titre": "Champignons farcis au fromage ail et fines herbes à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["gourmand", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "champignon-de-paris", "quantite_g": 400 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 120 },
+      { "slug": "chapelure", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Retire les pieds des champignons en les faisant pivoter et essuie les chapeaux avec un papier, sans les laver à l'eau.",
+      "Garnis chaque chapeau d'une cuillère de fromage ail et fines herbes, sans déborder.",
+      "Mélange la chapelure avec l'huile, le sel et le poivre, puis parsème ce mélange sur la farce.",
+      "Pose les chapeaux à plat, farce vers le haut, dans le panier préchauffé à 180 °C, sans les empiler.",
+      "Cuis douze minutes à 180 °C sans les retourner : ils sont prêts quand la chapelure est dorée et que le jus perle autour."
+    ],
+    "astuce": "Choisis des champignons larges et bien creux : les petits n'accueillent presque pas de farce et se dessèchent."
+  },
+  {
+    "slug": "airfryer-galettes-de-pois-chiches",
+    "titre": "Galettes de pois chiches à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "chapelure", "quantite_g": 50 },
+      { "slug": "oignon", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte et sèche les pois chiches, puis écrase-les à la fourchette en laissant des morceaux : une purée trop lisse donne des galettes pâteuses.",
+      "Hache l'oignon très finement et mélange-le aux pois chiches avec l'œuf, la chapelure, le cumin et le sel.",
+      "Forme six galettes plates d'environ deux centimètres d'épaisseur en tassant bien entre les paumes.",
+      "Badigeonne-les d'huile sur les deux faces et pose-les espacées dans le panier préchauffé à 190 °C.",
+      "Cuis seize minutes à 190 °C en les retournant délicatement à huit minutes, quand la première face est dorée et tient toute seule."
+    ],
+    "astuce": "Si la pâte colle aux mains, mets-la dix minutes au frais : elle se façonnera sans se déliter."
+  }
+]

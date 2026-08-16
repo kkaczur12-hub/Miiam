@@ -1,9 +1,10 @@
+import { cookies } from "next/headers";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BoutonFavori } from "@/components/BoutonFavori";
 import { EtapesRecette } from "@/components/EtapesRecette";
-import { euros, formaterQuantite } from "@/lib/courses";
-import { recetteParSlug } from "@/lib/requetes";
+import { coutPortion, euros, formaterQuantite } from "@/lib/courses";
+import { magasinParId, recetteParSlug } from "@/lib/requetes";
 import { LIBELLE_ALLERGENE, LIBELLE_AMBIANCE, type Etape } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
@@ -16,6 +17,11 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
   const { slug } = await params;
   const r = await recetteParSlug(slug);
   if (!r) notFound();
+
+  // Le prix doit être exactement celui affiché sur le menu : même enseigne,
+  // même coefficient. L'enseigne vient du cookie posé au premier écran.
+  const magasin = await magasinParId((await cookies()).get("miam_magasin")?.value ?? "");
+  const prixPortion = coutPortion(r, magasin?.coef_prix ?? 1);
 
   const temps = r.temps_prep_min + r.temps_cuisson_min;
   const etapes = (r.etapes ?? []) as Etape[];
@@ -70,7 +76,7 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
           <Chiffre valeur={`${arrondi(r.glucides_portion)} g`} libelle="Glucides" />
           <Chiffre valeur={`${arrondi(r.lipides_portion)} g`} libelle="Lipides" />
           <Chiffre valeur={String(Math.round(r.kcal_portion))} libelle="Calories" fort />
-          <Chiffre valeur={euros(r.cout_portion)} libelle="€ / pers." fort />
+          <Chiffre valeur={euros(prixPortion)} libelle="€ / pers." fort />
           <Chiffre valeur={`${temps} min`} libelle="Temps" fort />
         </div>
 

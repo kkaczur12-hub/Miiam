@@ -1,0 +1,550 @@
+[
+  {
+    "slug": "wrap-au-thon-et-crudites",
+    "titre": "Wrap au thon et crudités",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "carotte", "quantite_g": 150 },
+      { "slug": "poivron-rouge", "quantite_g": 100 },
+      { "slug": "mayonnaise", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte le thon en pressant le couvercle contre la boîte jusqu'à ce qu'il ne coule plus rien, puis écrase-le à la fourchette avec la mayonnaise, le sel et le poivre.",
+      "Râpe les carottes en gros fils et coupe le poivron en fines lanières : ces deux légumes-là ne rendent pas d'eau, contrairement à la tomate ou à la salade.",
+      "Étale la moitié du mélange de thon au centre de chaque tortilla en laissant trois centimètres de bord libre tout autour.",
+      "Pose les crudités en ligne sur le thon, rabats les deux côtés vers l'intérieur puis roule serré : c'est le rabat qui empêche la garniture de sortir.",
+      "Enroule chaque wrap dans du papier absorbant ou un film alimentaire et garde-le au frais couture vers le bas pour qu'il ne se déroule pas."
+    ],
+    "astuce": "Coupe le wrap en deux en biais seulement au moment de manger : entamé le matin, il sèche par les bouts."
+  },
+  {
+    "slug": "wrap-au-saumon-fume-et-fromage-frais",
+    "titre": "Wrap au saumon fumé et fromage frais",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "saumon-fume", "quantite_g": 160 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 120 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "citron", "quantite_g": 20 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mélange le fromage frais avec la ciboulette ciselée, le jus du citron et le poivre jusqu'à ce qu'il soit souple et étalable.",
+      "Étale-le jusqu'aux bords des tortillas : cette couche de gras fait barrière et empêche le pain de s'imbiber.",
+      "Couvre toute la surface de tranches de saumon fumé en les faisant se chevaucher légèrement.",
+      "Roule très serré en partant d'un bord, sans rabattre les côtés, puis serre le rouleau dans du film alimentaire.",
+      "Garde au frais au moins vingt minutes avant de partir : le rouleau se raffermit et se coupe net en tronçons."
+    ],
+    "astuce": "Coupe le rouleau en six tronçons épais plutôt qu'en deux : ça se mange à la main sans que la garniture s'échappe."
+  },
+  {
+    "slug": "wrap-au-jambon-comte-et-moutarde",
+    "titre": "Wrap au jambon, comté et moutarde",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "jambon-blanc", "quantite_g": 180 },
+      { "slug": "comte", "quantite_g": 100 },
+      { "slug": "cornichons", "quantite_g": 40 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Étale une fine couche de moutarde sur chaque tortilla en t'arrêtant à deux centimètres du bord.",
+      "Pose les tranches de jambon à plat sur toute la surface, elles forment une couche étanche qui protège la tortilla.",
+      "Coupe le comté en bâtonnets et les cornichons en longueur, puis aligne-les au centre.",
+      "Rabats les deux côtés puis roule serré en poussant la garniture vers l'intérieur avec les pouces.",
+      "Emballe dans du film et garde au frais : sans aucun ingrédient qui rend de l'eau, ce wrap est encore parfait huit heures plus tard."
+    ],
+    "astuce": "Si tu n'aimes pas la moutarde forte, remplace-la par une cuillère de mayonnaise, mais garde une couche grasse contre le pain."
+  },
+  {
+    "slug": "wrap-aux-pois-chiches-ecrases-et-curry",
+    "titre": "Wrap aux pois chiches écrasés et curry",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 350 },
+      { "slug": "yaourt-grec", "quantite_g": 80 },
+      { "slug": "carotte", "quantite_g": 120 },
+      { "slug": "curry", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince et égoutte les pois chiches, puis écrase-les à la fourchette en gardant des morceaux entiers pour la mâche.",
+      "Mélange-les avec le yaourt grec, le curry, le sel et le poivre jusqu'à obtenir une pâte épaisse qui tient sur la fourchette.",
+      "Râpe les carottes en gros fils et incorpore-les à la pâte.",
+      "Répartis la garniture au centre des tortillas, rabats les côtés et roule bien serré.",
+      "Emballe dans du film et garde au frais ; la pâte de pois chiches est assez ferme pour ne pas traverser le pain de la journée."
+    ],
+    "astuce": "Si la pâte est trop sèche, ajoute une cuillère du jus de la boîte de pois chiches plutôt que de l'eau, elle lie mieux."
+  },
+  {
+    "slug": "wrap-a-la-feta-poivron-et-olives",
+    "titre": "Wrap à la feta, poivron et olives",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "feta", "quantite_g": 200 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "olives-vertes", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Écrase la feta à la fourchette avec l'huile, l'origan et le poivre jusqu'à obtenir une pâte grumeleuse mais tartinable.",
+      "Étale cette pâte sur les tortillas jusqu'à deux centimètres du bord.",
+      "Coupe le poivron en fines lanières et les olives en rondelles, puis répartis-les en ligne au centre.",
+      "Rabats les côtés, roule serré et coupe chaque wrap en deux en biais.",
+      "Range-les debout dans la boîte, coupe vers le haut : posés à plat, ils s'écrasent et la feta sort par les bouts."
+    ],
+    "astuce": "N'ajoute pas de sel : la feta et les olives en apportent déjà largement assez pour deux."
+  },
+  {
+    "slug": "wrap-au-tofu-fume-et-carotte",
+    "titre": "Wrap au tofu fumé et carotte",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "tofu-fume", "quantite_g": 200 },
+      { "slug": "carotte", "quantite_g": 150 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 30 },
+      { "slug": "sauce-soja", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mélange le beurre de cacahuète avec la sauce soja et deux cuillères d'eau jusqu'à obtenir une sauce épaisse et lisse.",
+      "Coupe le tofu fumé en bâtonnets fins : il se mange tel quel, inutile de le cuire, et il ne rend aucune eau.",
+      "Râpe les carottes en gros fils et mélange-les au tofu avec la moitié de la sauce.",
+      "Étale le reste de sauce sur les tortillas, garnis au centre, rabats les côtés et roule serré.",
+      "Emballe dans du film et garde au frais ; la sauce épaisse reste en place et ne coule pas dans le sac."
+    ],
+    "astuce": "Une pointe de piment en poudre dans la sauce cacahuète change complètement le wrap si tu le trouves trop sage."
+  },
+  {
+    "slug": "wrap-aux-haricots-rouges-et-cheddar",
+    "titre": "Wrap aux haricots rouges et cheddar",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 350 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 100 },
+      { "slug": "mais-en-conserve", "quantite_g": 100 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les haricots rouges, égoutte-les et écrase-en les deux tiers à la fourchette avec le cumin, le sel et le poivre.",
+      "Ajoute les haricots entiers restants et le maïs bien égoutté : la purée sert de colle, les grains entiers donnent la mâche.",
+      "Étale la garniture sur les tortillas et pose les tranches de cheddar par-dessus.",
+      "Rabats les côtés et roule très serré, puis coupe chaque rouleau en deux.",
+      "Emballe dans du film et garde au frais : la purée de haricots ne rend pas d'eau, le wrap reste ferme jusqu'au soir."
+    ],
+    "astuce": "Passe une pointe de piment en poudre dans la purée si tu veux la version qui réveille vraiment le déjeuner."
+  },
+  {
+    "slug": "sandwich-au-thon-et-cornichons",
+    "titre": "Sandwich au thon et cornichons",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 180 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "cornichons", "quantite_g": 50 },
+      { "slug": "oignon-rouge", "quantite_g": 40 },
+      { "slug": "mayonnaise", "quantite_g": 40 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte le thon à fond en pressant la boîte, puis laisse-le encore deux minutes dans la passoire : c'est l'eau du thon qui détrempe les sandwichs.",
+      "Écrase-le avec la mayonnaise et le poivre jusqu'à obtenir une pâte homogène qui ne coule pas.",
+      "Coupe les cornichons en rondelles et l'oignon rouge en tout petits dés, puis incorpore-les.",
+      "Étale une fine couche de garniture sur une tranche de pain de mie, referme, et appuie légèrement pour souder.",
+      "Emballe chaque sandwich serré dans du film alimentaire : le contact empêche le pain de sécher par les bords."
+    ],
+    "astuce": "Si tu prépares la veille, tartine d'abord un voile de mayonnaise sur les deux tranches de pain : ça isole la mie de l'humidité."
+  },
+  {
+    "slug": "sandwich-jambon-comte",
+    "titre": "Sandwich jambon-comté",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 180 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "jambon-blanc", "quantite_g": 180 },
+      { "slug": "comte", "quantite_g": 80 },
+      { "slug": "cornichons", "quantite_g": 40 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sors le beurre dix minutes avant pour qu'il s'étale sans déchirer la mie du pain de mie.",
+      "Beurre les deux faces intérieures jusqu'aux bords : le beurre est la meilleure barrière contre l'humidité du jambon.",
+      "Pose le jambon plié en deux plutôt qu'à plat, ça donne de l'épaisseur et une meilleure bouchée.",
+      "Ajoute le comté en fines lamelles, les cornichons coupés en longueur et le poivre, puis referme.",
+      "Emballe serré et garde au frais ; sans crudité ni sauce liquide, ce sandwich ne bouge pas de la matinée."
+    ],
+    "astuce": "Coupe le sandwich en deux en diagonale seulement au moment de manger, la mie tient mieux entière dans le sac."
+  },
+  {
+    "slug": "club-sandwich-au-jambon-et-cheddar",
+    "titre": "Club sandwich au jambon et cheddar",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 240 },
+      { "slug": "jambon-blanc", "quantite_g": 180 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 80 },
+      { "slug": "tomate", "quantite_g": 100 },
+      { "slug": "mayonnaise", "quantite_g": 40 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la tomate en rondelles, pose-les sur du papier absorbant et laisse-les s'égoutter pendant que tu prépares le reste.",
+      "Tartine six tranches de pain de mie de mayonnaise sur une seule face, en allant jusqu'aux bords.",
+      "Monte chaque club en trois étages : jambon sur la première tranche, pain, cheddar et tomate épongée sur la deuxième, pain par-dessus.",
+      "Presse fermement avec la paume pendant cinq secondes pour que les étages se tiennent, puis coupe en deux triangles.",
+      "Pique chaque triangle d'un cure-dent, emballe serré dans du film et garde au frais bien à plat."
+    ],
+    "astuce": "Si tu prépares la veille, laisse la tomate de côté dans un petit sachet et glisse-la dans le sandwich le matin."
+  },
+  {
+    "slug": "sandwich-nicois-au-thon-et-olives",
+    "titre": "Sandwich niçois au thon et olives",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 180 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "olives-vertes", "quantite_g": 50 },
+      { "slug": "tomate", "quantite_g": 120 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la tomate en rondelles fines, sale-les et laisse-les dégorger dix minutes sur du papier absorbant.",
+      "Égoutte le thon à fond, émiette-le et mélange-le avec les olives coupées en rondelles et le poivre.",
+      "Arrose les faces intérieures du pain d'huile d'olive : ici l'huile remplace le beurre et fait la même barrière.",
+      "Garnis de thon, pose les rondelles de tomate épongées, referme et presse dix secondes avec la paume.",
+      "Emballe serré et garde au frais ; ce sandwich est meilleur après deux heures, le temps que le pain prenne le goût de l'huile."
+    ],
+    "astuce": "Un tour de moulin à poivre supplémentaire au moment de manger relance complètement le sandwich sorti du frigo."
+  },
+  {
+    "slug": "sandwich-au-saumon-fume-et-concombre",
+    "titre": "Sandwich au saumon fumé et concombre",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 180 },
+      { "slug": "saumon-fume", "quantite_g": 160 },
+      { "slug": "skyr", "quantite_g": 100 },
+      { "slug": "concombre", "quantite_g": 100 },
+      { "slug": "citron", "quantite_g": 20 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le concombre en rondelles très fines, sale-les légèrement et laisse-les dégorger cinq minutes puis éponge-les.",
+      "Mélange le skyr avec le jus du citron et le poivre pour obtenir une crème épaisse et acidulée.",
+      "Tartine généreusement les deux faces intérieures du pain avec cette crème.",
+      "Pose les tranches de saumon fumé, puis le concombre épongé, et referme le sandwich.",
+      "Emballe serré et garde au frais ; le concombre dégorgé ne mouillera pas la mie même après quatre heures."
+    ],
+    "astuce": "Un skyr trop liquide se rattrape en le laissant dix minutes dans une passoire fine avant de le mélanger."
+  },
+  {
+    "slug": "roules-de-tortilla-ricotta-poivron",
+    "titre": "Roulés de tortilla à la ricotta et au poivron",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "ricotta", "quantite_g": 250 },
+      { "slug": "poivron-vert", "quantite_g": 120 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Concasse les amandes au couteau en gros éclats et mélange-les à la ricotta avec l'huile, le sel et le poivre.",
+      "Bats la ricotta une trentaine de secondes à la fourchette : elle passe de granuleuse à crémeuse et s'étale bien mieux.",
+      "Étale-la sur toute la surface des tortillas jusqu'aux bords.",
+      "Coupe le poivron en fines lanières, aligne-les sur un bord et roule le plus serré possible.",
+      "Serre chaque rouleau dans du film, laisse-le vingt minutes au frais puis coupe-le en tronçons de trois centimètres."
+    ],
+    "astuce": "Le froid est ce qui fait tenir les roulés : si tu coupes tout de suite, la ricotta s'échappe par les tranches."
+  },
+  {
+    "slug": "wrap-aux-crevettes-et-avocat",
+    "titre": "Wrap aux crevettes et avocat",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "crevettes-cuites", "quantite_g": 200 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "citron-vert", "quantite_g": 30 },
+      { "slug": "mayonnaise", "quantite_g": 30 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Écrase l'avocat à la fourchette avec tout le jus du citron vert : l'acidité l'empêche de noircir jusqu'à midi.",
+      "Ajoute la mayonnaise et le poivre et mélange jusqu'à obtenir une crème épaisse.",
+      "Étale cette crème sur les tortillas et aligne les crevettes entières au centre.",
+      "Rabats les côtés, roule serré et coupe chaque wrap en deux en biais.",
+      "Emballe dans du film et garde au frais avec un pack de froid si tu manges plus de trois heures après : les crevettes cuites n'aiment pas le sac tiède."
+    ],
+    "astuce": "Si les crevettes sont grosses, coupe-les en deux dans la longueur : le wrap se roule bien plus serré."
+  },
+  {
+    "slug": "sandwich-a-l-oeuf-dur-et-ciboulette",
+    "titre": "Sandwich à l'œuf dur et à la ciboulette",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 180 },
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "cornichons", "quantite_g": 40 },
+      { "slug": "mayonnaise", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Plonge les œufs dans l'eau bouillante et compte 10 minutes : au-delà le jaune devient sec et friable, en dessous il coule dans le pain.",
+      "Refroidis-les sous l'eau froide deux minutes avant d'écaler, la coquille se retire alors d'un seul morceau.",
+      "Écrase-les à la fourchette avec la mayonnaise, la ciboulette ciselée, le sel et le poivre.",
+      "Ajoute les cornichons en petits dés, garnis le pain de mie et referme en pressant légèrement.",
+      "Emballe serré dans du film et garde au frais : la garniture doit être froide avant d'être emballée, sinon la vapeur ramollit le pain."
+    ],
+    "astuce": "Garde un blanc d'œuf coupé en rondelles pour poser sur la garniture : ça donne de la mâche à un sandwich sinon très lisse."
+  },
+  {
+    "slug": "wrap-au-poulet-grille-et-paprika",
+    "titre": "Wrap au poulet grillé et paprika",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "poivron-rouge", "quantite_g": 120 },
+      { "slug": "yaourt-grec", "quantite_g": 80 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le poulet en lanières d'un centimètre, mélange-le avec le paprika, le sel et le poivre.",
+      "Fais chauffer l'huile à feu vif et cuis les lanières 8 minutes en les retournant à mi-cuisson : elles sont cuites quand plus aucune trace rosée n'apparaît en coupant la plus grosse.",
+      "Laisse le poulet refroidir complètement sur une assiette avant de garnir, sinon la vapeur détrempe la tortilla.",
+      "Étale le yaourt grec sur les tortillas, ajoute le poulet froid et le poivron en fines lanières.",
+      "Rabats les côtés, roule serré, emballe dans du film et garde au frais."
+    ],
+    "astuce": "Cuis le poulet la veille au soir pendant que tu prépares le dîner : le matin, le wrap se monte en trois minutes."
+  },
+  {
+    "slug": "wrap-aux-sardines-et-tomate",
+    "titre": "Wrap aux sardines et tomate",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "sardines-a-l-huile", "quantite_g": 180 },
+      { "slug": "tomate", "quantite_g": 150 },
+      { "slug": "oignon-rouge", "quantite_g": 40 },
+      { "slug": "citron", "quantite_g": 20 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte les sardines et écrase-les à la fourchette avec le jus du citron et le poivre jusqu'à obtenir une pâte grossière.",
+      "Coupe la tomate en dés en jetant les pépins et le jus, puis éponge les dés sur du papier absorbant.",
+      "Émince l'oignon rouge très fin et mélange-le à la pâte de sardines.",
+      "Étale la pâte sur les tortillas, ajoute les dés de tomate, rabats les côtés et roule serré.",
+      "Emballe dans du film et garde au frais ; la pâte de sardines fait joint et retient le peu de jus que la tomate rendra."
+    ],
+    "astuce": "Si l'odeur de sardine te gêne dans le sac, double l'emballage film : ça suffit à la contenir totalement."
+  },
+  {
+    "slug": "wrap-mozzarella-tomate-pesto",
+    "titre": "Wrap mozzarella, tomate et pesto",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "mozzarella", "quantite_g": 220 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "pesto", "quantite_g": 40 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte la mozzarella, coupe-la en tranches et pose-les dix minutes sur du papier absorbant : elle contient beaucoup d'eau qui finirait dans la tortilla.",
+      "Coupe les tomates cerises en deux et retire les graines avec la pointe du couteau.",
+      "Étale le pesto sur les tortillas jusqu'aux bords, il sert de couche imperméable.",
+      "Pose la mozzarella épongée puis les tomates, rabats les côtés et roule serré.",
+      "Emballe dans du film et garde au frais debout dans la boîte pour que le jus éventuel ne s'accumule pas d'un seul côté."
+    ],
+    "astuce": "Si la mozzarella reste très humide, sale-la légèrement avant de l'éponger, elle rendra son eau bien plus vite."
+  },
+  {
+    "slug": "sandwich-au-chevre-pomme-et-noix",
+    "titre": "Sandwich au chèvre, pomme et noix",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 180 },
+      { "slug": "chevre-buche", "quantite_g": 160 },
+      { "slug": "pomme", "quantite_g": 150 },
+      { "slug": "noix", "quantite_g": 40 },
+      { "slug": "miel", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Écrase le chèvre à la fourchette avec le miel et le poivre jusqu'à obtenir une pâte souple et tartinable.",
+      "Concasse les noix grossièrement et mélange-les à la pâte : entières elles se coincent, en poudre elles disparaissent.",
+      "Coupe la pomme en lamelles fines sans l'éplucher, la peau les empêche de se casser dans le sandwich.",
+      "Tartine le pain de la pâte au chèvre, pose les lamelles de pomme et referme.",
+      "Emballe serré : la couche de chèvre entoure la pomme et l'empêche de brunir avant midi."
+    ],
+    "astuce": "Une pomme ferme et acide tient bien mieux qu'une pomme farineuse, qui s'écrase dès qu'on referme le sandwich."
+  },
+  {
+    "slug": "wrap-au-tofu-betterave-et-graines-de-courge",
+    "titre": "Wrap au tofu, betterave et graines de courge",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "tofu-nature", "quantite_g": 250 },
+      { "slug": "betterave-cuite", "quantite_g": 150 },
+      { "slug": "graines-de-courge", "quantite_g": 40 },
+      { "slug": "sauce-soja", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Presse le bloc de tofu entre deux feuilles de papier absorbant avec le plat de la main pour en chasser l'eau, puis écrase-le à la fourchette.",
+      "Mélange-le avec la sauce soja et le poivre et laisse-le prendre le goût pendant que tu prépares le reste.",
+      "Éponge les betteraves cuites et coupe-les en petits dés, sinon elles teignent tout et mouillent la tortilla.",
+      "Étale le tofu sur les tortillas, ajoute les betteraves et les graines de courge, puis roule serré après avoir rabattu les côtés.",
+      "Emballe dans du film et garde au frais ; le tofu pressé absorbe le jus des betteraves au lieu de le laisser couler."
+    ],
+    "astuce": "Sans tofu fumé sous la main, ce tofu nature soja-poivre fait le travail, mais laisse-le mariner dix minutes si tu as le temps."
+  }
+]

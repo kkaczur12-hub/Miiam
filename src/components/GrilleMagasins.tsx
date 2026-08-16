@@ -20,6 +20,10 @@ export function GrilleMagasins({ magasins }: { magasins: Magasin[] }) {
   function choisir(id: string) {
     setChoisi(id);
     ecrireReponses({ ...lireReponses(), magasin: id });
+    // Doublé en cookie : les pages rendues côté serveur (la fiche recette) doivent
+    // pouvoir appliquer le coefficient de l'enseigne. Sans ça, un plat affiché à
+    // 2,20 € dans le menu apparaît à 2,59 € sur sa fiche, et le prix perd toute crédibilité.
+    document.cookie = `miam_magasin=${id}; path=/; max-age=31536000; samesite=lax`;
     // Un battement pour que la sélection soit visible avant la transition.
     setTimeout(() => router.push("/q/1"), 160);
   }

@@ -151,9 +151,13 @@ function Contenu() {
 
         {/* Apple Pay et Google Pay dès le premier écran : sans ça on demande un numéro
             de carte à quelqu'un qui scrollait TikTok il y a quarante secondes. */}
-        <div className="mt-6 flex items-center justify-center gap-3 text-sm text-texte-doux">
-          <span className="rounded-lg border border-trait bg-carte px-3 py-1.5"> Pay</span>
-          <span className="rounded-lg border border-trait bg-carte px-3 py-1.5">G Pay</span>
+        <div className="mt-6 flex items-center justify-center gap-2 text-sm text-texte-doux">
+          <span className="rounded-lg border border-trait bg-carte px-3 py-1.5 font-medium text-texte">
+            Apple&nbsp;Pay
+          </span>
+          <span className="rounded-lg border border-trait bg-carte px-3 py-1.5 font-medium text-texte">
+            Google&nbsp;Pay
+          </span>
           <span>acceptés</span>
         </div>
 

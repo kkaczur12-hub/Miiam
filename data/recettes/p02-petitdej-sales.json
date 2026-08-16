@@ -1,0 +1,546 @@
+[
+  {
+    "slug": "oeufs-brouilles-fromage-frais-ciboulette",
+    "titre": "Œufs brouillés au fromage frais et à la ciboulette",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 60 },
+      { "slug": "pain-de-mie", "quantite_g": 120 },
+      { "slug": "beurre", "quantite_g": 10 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Bats les œufs à la fourchette avec le sel et le poivre, juste assez pour que jaunes et blancs se mélangent.",
+      "Fais fondre le beurre à feu doux dans une poêle : à feu vif, les œufs deviennent caoutchouteux en trente secondes.",
+      "Verse les œufs et remue lentement avec une spatule en ramenant les bords vers le centre.",
+      "Coupe le feu quand les œufs sont encore brillants et un peu coulants : la chaleur de la poêle finit la cuisson toute seule.",
+      "Ajoute le fromage frais hors du feu, remue deux fois, et sers sur le pain de mie avec la ciboulette ciselée."
+    ],
+    "astuce": "Si tu as raté et que les œufs sont secs, une cuillère de fromage frais supplémentaire hors du feu leur redonne du crémeux."
+  },
+  {
+    "slug": "omelette-du-matin-jambon-ciboulette",
+    "titre": "Omelette du matin au jambon et à la ciboulette",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "jambon-blanc", "quantite_g": 100 },
+      { "slug": "emmental-rape", "quantite_g": 30 },
+      { "slug": "pain-de-mie", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le jambon en lanières et cisèle la ciboulette pendant que la poêle chauffe à feu moyen avec l'huile.",
+      "Bats les œufs avec le sel, le poivre et la ciboulette, sans chercher à les faire mousser.",
+      "Verse les œufs dans la poêle chaude et laisse prendre 1 minute sans toucher, le temps que le dessous prenne.",
+      "Répartis le jambon et l'emmental sur une moitié, puis rabats l'autre moitié dessus avec une spatule.",
+      "Compte encore 1 à 2 minutes : l'omelette est prête quand le fromage coule sur les côtés ; sers avec le pain."
+    ],
+    "astuce": "Une omelette pour deux tient mieux dans une petite poêle : dans une grande, elle s'étale trop fin et sèche."
+  },
+  {
+    "slug": "oeufs-durs-avocat-pain",
+    "titre": "Œufs durs, avocat et pain",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "pain-de-mie", "quantite_g": 120 },
+      { "slug": "citron", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Plonge les œufs dans une casserole d'eau déjà bouillante, à la cuillère, pour qu'ils ne se fêlent pas en tombant.",
+      "Compte 8 minutes exactement : au-delà, le jaune vire au gris-vert et devient farineux.",
+      "Pendant ce temps, écrase l'avocat sur les tranches de pain avec le jus de citron, le sel et le poivre.",
+      "Passe les œufs sous l'eau froide 30 secondes : le choc décolle la coquille et l'écalage devient facile.",
+      "Écale, coupe les œufs en rondelles et pose-les sur l'avocat."
+    ],
+    "astuce": "Le citron n'est pas décoratif : il empêche l'avocat de noircir si tu prépares les tartines cinq minutes à l'avance."
+  },
+  {
+    "slug": "oeufs-brouilles-epinards-feta",
+    "titre": "Œufs brouillés aux épinards et à la feta",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "epinard-frais", "quantite_g": 100 },
+      { "slug": "feta", "quantite_g": 60 },
+      { "slug": "pain-de-mie", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais chauffer l'huile à feu moyen et jette les épinards frais : ils vont réduire des trois quarts en une minute.",
+      "Bats les œufs avec le poivre et un peu de sel seulement, la feta étant déjà très salée.",
+      "Verse les œufs sur les épinards et remue en continu à la spatule, à feu doux.",
+      "Coupe le feu quand les œufs sont pris mais encore luisants, sinon ils rendront de l'eau dans l'assiette.",
+      "Émiette la feta par-dessus, mélange une fois et sers sur le pain de mie."
+    ],
+    "astuce": "Si les épinards rendent beaucoup d'eau, incline la poêle et retire ce jus avant de verser les œufs."
+  },
+  {
+    "slug": "tartines-fondantes-jambon-emmental",
+    "titre": "Tartines fondantes jambon et emmental",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 2,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "jambon-blanc", "quantite_g": 120 },
+      { "slug": "emmental-rape", "quantite_g": 60 },
+      { "slug": "moutarde", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Étale une fine couche de moutarde sur les quatre tranches de pain : elle relève le jambon sans qu'on la reconnaisse.",
+      "Pose une tranche de jambon pliée sur chaque tartine, en la gardant à l'intérieur des bords pour qu'elle ne brûle pas.",
+      "Répartis l'emmental râpé par-dessus, en tas plutôt qu'en couche fine.",
+      "Passe 1 à 2 minutes au micro-ondes, sur une assiette, jusqu'à ce que le fromage soit complètement fondu et brillant.",
+      "Poivre et mange tout de suite : au micro-ondes, le pain durcit en refroidissant."
+    ],
+    "astuce": "Le micro-ondes fait fondre mais ne dore pas : si tu veux du croustillant, fais plutôt chauffer les tartines à sec dans une poêle couverte."
+  },
+  {
+    "slug": "tartine-avocat-graines-de-courge",
+    "titre": "Tartine à l'avocat et aux graines de courge",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "avocat", "quantite_g": 250 },
+      { "slug": "graines-de-courge", "quantite_g": 25 },
+      { "slug": "citron", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Vérifie que l'avocat est mûr : il doit céder sous le pouce près du pédoncule, sinon il sera impossible à écraser.",
+      "Ouvre-le, récupère la chair à la cuillère et écrase-la grossièrement à la fourchette dans un bol.",
+      "Ajoute le jus de citron, le sel et le poivre, et remue : l'acidité réveille l'avocat, qui est fade tout seul.",
+      "Étale en couche épaisse sur les quatre tranches de pain, en laissant du relief plutôt qu'en lissant.",
+      "Parsème les graines de courge et appuie légèrement pour qu'elles tiennent."
+    ],
+    "astuce": "Avocat trop dur ? Écrase-le avec deux cuillères de fromage blanc, la texture redevient tartinable."
+  },
+  {
+    "slug": "tartine-avocat-saumon-fume",
+    "titre": "Tartine à l'avocat et au saumon fumé",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "saumon-fume", "quantite_g": 100 },
+      { "slug": "citron", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Écrase la chair d'avocat à la fourchette avec la moitié du jus de citron, une pincée de sel et du poivre.",
+      "Étale l'avocat sur les quatre tranches de pain jusqu'aux bords, sinon la première bouchée sera du pain sec.",
+      "Pose les tranches de saumon fumé en les froissant légèrement plutôt qu'à plat : ça donne du volume et de la mâche.",
+      "Arrose du reste de jus de citron, qui coupe le gras du saumon.",
+      "Poivre généreusement et ne resale pas : le saumon fumé apporte déjà tout le sel nécessaire."
+    ],
+    "astuce": "Sors le saumon du frigo cinq minutes avant : glacé, il n'a presque aucun goût."
+  },
+  {
+    "slug": "tartines-fromage-frais-saumon-fume",
+    "titre": "Tartines au fromage frais et au saumon fumé",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 80 },
+      { "slug": "saumon-fume", "quantite_g": 100 },
+      { "slug": "citron", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Travaille le fromage frais à la fourchette une dizaine de secondes pour qu'il s'étale sans arracher la mie.",
+      "Étale-le en couche épaisse sur les quatre tranches de pain.",
+      "Dépose le saumon fumé par-dessus, en repliant les tranches sur elles-mêmes.",
+      "Presse quelques gouttes de citron sur le saumon et poivre.",
+      "Coupe chaque tartine en deux en diagonale : ça se tient mieux à la main."
+    ],
+    "astuce": "Un tour de moulin à poivre au dernier moment vaut mieux que du poivre déjà moulu : c'est là que tout le parfum se joue."
+  },
+  {
+    "slug": "tartines-saumon-fume-concombre",
+    "titre": "Tartines au saumon fumé et au concombre",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "saumon-fume", "quantite_g": 120 },
+      { "slug": "fromage-blanc", "quantite_g": 100 },
+      { "slug": "concombre", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 8 },
+      { "slug": "sel", "quantite_g": 1 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mélange le fromage blanc avec l'huile d'olive, une pincée de sel et du poivre : l'huile lui donne du corps et l'empêche de détremper le pain.",
+      "Coupe le concombre en rondelles très fines, presque transparentes, pour qu'elles ne fassent pas glisser la garniture.",
+      "Étale le fromage blanc sur les tranches de pain.",
+      "Range les rondelles de concombre en les faisant se chevaucher, puis pose le saumon fumé dessus.",
+      "Poivre une dernière fois et sers immédiatement."
+    ],
+    "astuce": "Si le concombre rend de l'eau, sale les rondelles dans une passoire deux minutes et éponge-les avant de les poser."
+  },
+  {
+    "slug": "tartines-jambon-fromage-frais",
+    "titre": "Tartines au jambon et au fromage ail et fines herbes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 80 },
+      { "slug": "jambon-blanc", "quantite_g": 120 },
+      { "slug": "tomate", "quantite_g": 120 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la tomate en rondelles et pose-les deux minutes sur du papier absorbant : c'est ce qui évite le pain détrempé.",
+      "Étale le fromage ail et fines herbes sur les quatre tranches, généreusement.",
+      "Pose une tranche de jambon repliée sur chaque tartine.",
+      "Ajoute les rondelles de tomate épongées et poivre.",
+      "Referme deux par deux pour en faire des sandwichs, ou laisse ouvert et mange à la fourchette."
+    ],
+    "astuce": "Emballé dans du papier alu, ce sandwich se transporte : c'est le petit-déjeuner des matins où tu pars en courant."
+  },
+  {
+    "slug": "bol-fromage-blanc-radis-ciboulette",
+    "titre": "Bol de fromage blanc aux radis et à la ciboulette",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 400 },
+      { "slug": "radis", "quantite_g": 150 },
+      { "slug": "pain-de-mie", "quantite_g": 140 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Lave les radis, coupe les extrémités et taille-les en rondelles fines.",
+      "Cisèle la ciboulette aux ciseaux directement au-dessus du bol de fromage blanc.",
+      "Ajoute l'huile d'olive, le sel et le poivre au fromage blanc et mélange jusqu'à ce qu'il devienne lisse et brillant.",
+      "Incorpore les rondelles de radis en remuant délicatement pour ne pas les casser.",
+      "Répartis dans deux bols et sers avec le pain de mie coupé en bâtonnets pour tremper."
+    ],
+    "astuce": "Sale au dernier moment : le sel fait dégorger les radis et rend le bol liquide si tu l'ajoutes trop tôt."
+  },
+  {
+    "slug": "bol-skyr-concombre-feta",
+    "titre": "Bol de skyr, concombre et feta",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "skyr", "quantite_g": 300 },
+      { "slug": "concombre", "quantite_g": 200 },
+      { "slug": "feta", "quantite_g": 80 },
+      { "slug": "pain-de-mie", "quantite_g": 120 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 1 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le concombre en petits dés d'un demi-centimètre, en gardant la peau pour le croquant.",
+      "Détends le skyr avec l'huile d'olive et le poivre : seul, il est trop compact pour un bol salé.",
+      "Mélange les dés de concombre au skyr et goûte avant de saler, la feta apportant déjà beaucoup de sel.",
+      "Répartis dans deux bols et émiette la feta grossièrement par-dessus.",
+      "Sers avec le pain de mie coupé en morceaux pour saucer le bol."
+    ],
+    "astuce": "Une pincée d'origan ou quelques olives vertes transforment ce bol en petit-déjeuner grec en dix secondes."
+  },
+  {
+    "slug": "wrap-du-matin-jambon-fromage-frais",
+    "titre": "Wrap du matin au jambon et au fromage frais",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 120 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 70 },
+      { "slug": "jambon-blanc", "quantite_g": 120 },
+      { "slug": "tomate", "quantite_g": 100 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Étale le fromage frais sur toute la surface des deux tortillas, en insistant sur les bords : c'est la colle qui tiendra le wrap fermé.",
+      "Coupe la tomate en petits dés et éponge-les rapidement dans un torchon.",
+      "Dispose le jambon puis les dés de tomate sur la moitié basse de chaque tortilla, pas au centre.",
+      "Rabats les deux côtés vers l'intérieur, puis roule fermement du bas vers le haut.",
+      "Coupe chaque wrap en deux en biais et poivre les tranches ouvertes."
+    ],
+    "astuce": "Une tortilla sortie du frigo craque en la roulant : laisse-la deux minutes à température ambiante avant de la garnir."
+  },
+  {
+    "slug": "wrap-avocat-thon-mais",
+    "titre": "Wrap à l'avocat, thon et maïs",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 120 },
+      { "slug": "thon-au-naturel", "quantite_g": 140 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "mais-en-conserve", "quantite_g": 80 },
+      { "slug": "sel", "quantite_g": 1 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte le thon et le maïs à fond dans une passoire : c'est l'eau de conserve qui fait s'effondrer un wrap.",
+      "Écrase l'avocat à la fourchette avec le sel et le poivre pour en faire une pâte tartinable.",
+      "Étale l'avocat sur les deux tortillas, il servira de liant à la place de la mayonnaise.",
+      "Répartis le thon émietté et le maïs sur la moitié basse de chaque tortilla.",
+      "Rabats les côtés, roule serré et coupe en deux."
+    ],
+    "astuce": "Roulé dans du film alimentaire, ce wrap se garde jusqu'à midi et se mange aussi bien en déjeuner."
+  },
+  {
+    "slug": "tomate-mozzarella-du-matin",
+    "titre": "Tomate-mozzarella du matin",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "tomate", "quantite_g": 360 },
+      { "slug": "mozzarella", "quantite_g": 200 },
+      { "slug": "pain-de-mie", "quantite_g": 140 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "basilic-frais", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte la mozzarella et tapote-la dans un torchon : son eau diluerait tout le reste.",
+      "Coupe les tomates et la mozzarella en tranches d'un demi-centimètre, à peu près de la même épaisseur.",
+      "Alterne les tranches dans deux assiettes, en les faisant se chevaucher.",
+      "Sale, poivre, arrose d'huile d'olive et déchire le basilic à la main plutôt qu'au couteau, qui le noircit.",
+      "Sers avec le pain de mie pour éponger le jus au fond de l'assiette."
+    ],
+    "astuce": "Sale les tomates deux minutes avant de servir : elles rendent un jus qui, mélangé à l'huile, fait la sauce."
+  },
+  {
+    "slug": "tartines-ricotta-tomate-cerise-origan",
+    "titre": "Tartines à la ricotta, tomates cerises et origan",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "ricotta", "quantite_g": 180 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 12 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Bats la ricotta à la fourchette avec le sel et le poivre jusqu'à ce qu'elle devienne crémeuse au lieu de granuleuse.",
+      "Coupe les tomates cerises en deux et mélange-les avec l'huile d'olive et l'origan dans un bol.",
+      "Laisse-les mariner pendant que tu étales la ricotta sur les quatre tranches de pain.",
+      "Répartis les tomates et leur huile parfumée sur les tartines.",
+      "Poivre une dernière fois et mange sans attendre, tant que le pain est encore sec dessous."
+    ],
+    "astuce": "Frotter le pain avec une demi-gousse d'ail avant la ricotta change complètement la tartine, pour dix secondes de travail."
+  },
+  {
+    "slug": "bol-fromage-blanc-thon-mais",
+    "titre": "Bol de fromage blanc, thon et maïs",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 300 },
+      { "slug": "thon-au-naturel", "quantite_g": 140 },
+      { "slug": "mais-en-conserve", "quantite_g": 100 },
+      { "slug": "pain-de-mie", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 8 },
+      { "slug": "sel", "quantite_g": 1 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte le thon et le maïs et presse le thon avec le dos d'une fourchette pour en chasser le reste d'eau.",
+      "Mélange le fromage blanc avec l'huile d'olive, le sel et le poivre.",
+      "Ajoute le thon émietté et le maïs, puis remue jusqu'à ce que tout soit enrobé.",
+      "Goûte et rectifie le poivre : le fromage blanc adoucit beaucoup, il en faut plus qu'on ne croit.",
+      "Répartis dans deux bols et sers avec le pain de mie."
+    ],
+    "astuce": "C'est aussi une garniture de sandwich : étale-la entre deux tranches et emporte-la."
+  },
+  {
+    "slug": "tartines-thon-cornichons",
+    "titre": "Tartines au thon et aux cornichons",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 180 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "fromage-blanc", "quantite_g": 80 },
+      { "slug": "cornichons", "quantite_g": 40 },
+      { "slug": "mayonnaise", "quantite_g": 25 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte le thon en pressant bien, puis émiette-le à la fourchette dans un bol.",
+      "Hache les cornichons en tout petits morceaux : entiers, ils dominent tout, hachés ils réveillent le thon.",
+      "Ajoute le fromage blanc, la mayonnaise et le poivre, et mélange jusqu'à obtenir une pâte qui tient sur la fourchette.",
+      "Étale généreusement sur les tranches de pain de mie.",
+      "Poivre une dernière fois et coupe chaque tartine en deux."
+    ],
+    "astuce": "Le fromage blanc allège la mayonnaise sans que ça se sente : garde ce ratio deux tiers - un tiers."
+  },
+  {
+    "slug": "tartines-sardines-ecrasees-citron",
+    "titre": "Tartines de sardines écrasées au citron",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 180 },
+      { "slug": "sardines-a-l-huile", "quantite_g": 150 },
+      { "slug": "beurre", "quantite_g": 10 },
+      { "slug": "citron", "quantite_g": 20 },
+      { "slug": "persil-frais", "quantite_g": 5 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte les sardines et retire l'arête centrale si elle te gêne, même si elle est comestible et pleine de calcium.",
+      "Écrase-les à la fourchette avec le jus de citron et le poivre jusqu'à obtenir une pâte grossière, pas une purée.",
+      "Beurre les tranches de pain en couche fine : le beurre isole le pain de l'huile des sardines.",
+      "Étale les sardines écrasées par-dessus.",
+      "Cisèle le persil et parsème-le au dernier moment, sa fraîcheur équilibre le côté fort du poisson."
+    ],
+    "astuce": "Sans citron sous la main, une pointe de moutarde joue le même rôle et coupe le gras aussi bien."
+  },
+  {
+    "slug": "tartines-chevre-miel-noix",
+    "titre": "Tartines au chèvre, miel et noix",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "chevre-buche", "quantite_g": 120 },
+      { "slug": "noix", "quantite_g": 30 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Coupe la bûche de chèvre en rondelles d'un demi-centimètre ; passe la lame sous l'eau chaude entre deux coupes si elle colle.",
+      "Répartis les rondelles sur les quatre tranches de pain, en les faisant se toucher.",
+      "Écrase les cerneaux de noix entre tes doigts et parsème-les par-dessus.",
+      "Fais couler le miel en filet sur le chèvre : c'est le sucré qui rend le chèvre facile à manger dès le matin.",
+      "Appuie légèrement avec le plat d'un couteau pour que tout tienne ensemble."
+    ],
+    "astuce": "Sors le chèvre du frigo dix minutes avant : froid, il est crayeux, à température il devient crémeux."
+  }
+]

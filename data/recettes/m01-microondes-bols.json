@@ -1,0 +1,549 @@
+[
+  {
+    "slug": "riz-poulet-curry-au-bol",
+    "titre": "Riz au poulet et curry au bol",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "riz-basmati", "quantite_g": 160 },
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 150 },
+      { "slug": "lait-de-coco", "quantite_g": 100 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe le blanc de poulet en cubes de deux centimètres pour qu'ils cuisent tous à la même vitesse.",
+      "Mets le riz dans un grand bol avec 400 ml d'eau froide, le sel et le curry, puis pose les cubes de poulet dessus.",
+      "Couvre d'une assiette posée sans la coincer et fais cuire 15 minutes à pleine puissance : un bol deux fois plus grand que le contenu évite le débordement.",
+      "Remue à 8 minutes et ajoute les petits pois encore surgelés à ce moment-là.",
+      "Sors le bol avec un torchon, vérifie que le poulet est blanc jusqu'au cœur, verse le lait de coco et l'huile, mélange et laisse reposer 2 minutes couvert."
+    ],
+    "astuce": "Si le riz reste ferme, ajoute deux cuillères d'eau et remets 2 minutes à pleine puissance, toujours couvert."
+  },
+  {
+    "slug": "semoule-au-poulet-et-raisins-secs",
+    "titre": "Semoule au poulet et raisins secs",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "semoule-de-couscous", "quantite_g": 160 },
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "raisins-secs", "quantite_g": 40 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le poulet en lanières fines d'un centimètre et pose-les à plat dans un plat creux avec trois cuillères d'eau.",
+      "Couvre d'une assiette et cuis 6 minutes à pleine puissance, en retournant les lanières à 3 minutes pour qu'aucune ne reste rosée au milieu.",
+      "Dans un autre bol, chauffe 200 ml d'eau 2 minutes à pleine puissance, jusqu'à ce qu'elle fume franchement.",
+      "Verse la semoule, les raisins secs, le sel et le cumin dans cette eau brûlante, couvre et laisse gonfler 5 minutes sans y toucher.",
+      "Égrène la semoule à la fourchette, mélange-la au poulet et à son jus, ajoute l'huile et poivre."
+    ],
+    "astuce": "Si la semoule reste croquante, verse deux cuillères d'eau chaude, couvre et attends deux minutes de plus."
+  },
+  {
+    "slug": "boulgour-au-poulet-et-citron",
+    "titre": "Boulgour au poulet et citron",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "boulgour", "quantite_g": 150 },
+      { "slug": "blanc-de-poulet", "quantite_g": 260 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse le boulgour dans un grand bol avec 350 ml d'eau froide et le sel.",
+      "Coupe le poulet en dés de deux centimètres et dépose-les sur le boulgour, en une seule couche.",
+      "Couvre d'une assiette et cuis 12 minutes à pleine puissance.",
+      "Remue à 6 minutes pour que les dés du dessus passent en dessous et cuisent aussi vite que les autres.",
+      "Laisse reposer 2 minutes couvert, puis presse le citron, ajoute l'huile, le persil ciselé et le poivre."
+    ],
+    "astuce": "Un dé de poulet coupé en deux doit être blanc au centre ; s'il est rosé, remets 90 secondes couvert."
+  },
+  {
+    "slug": "omelette-au-bol-jambon-emmental",
+    "titre": "Omelette au bol au jambon et emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 4,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "jambon-blanc", "quantite_g": 100 },
+      { "slug": "emmental-rape", "quantite_g": 40 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Casse les quatre œufs dans un bol large et bas, ajoute le lait, le sel et le poivre, et bats à la fourchette une bonne trentaine de secondes.",
+      "Coupe le jambon en lanières et mélange-le aux œufs avec l'emmental.",
+      "Cuis 2 minutes à pleine puissance sans jamais couvrir hermétiquement : la vapeur doit pouvoir s'échapper, sinon l'œuf explose.",
+      "Sors le bol, ramène les bords déjà pris vers le centre à la fourchette, puis remets 1 minute 30.",
+      "Arrête dès que le centre est juste figé et encore brillant, il finit de cuire tout seul dans le bol chaud."
+    ],
+    "astuce": "Un bol large donne une omelette fine qui cuit vite ; un mug étroit donne un bloc caoutchouteux."
+  },
+  {
+    "slug": "oeufs-brouilles-au-bol-comte-ciboulette",
+    "titre": "Œufs brouillés au bol au comté et ciboulette",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 3,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "comte", "quantite_g": 60 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Casse les cinq œufs dans un bol, ajoute le beurre en petits morceaux, le sel et le poivre, et bats jusqu'à ce que le mélange soit homogène.",
+      "Chauffe 45 secondes à pleine puissance, sors le bol et remue énergiquement à la fourchette.",
+      "Répète trois fois : 30 secondes, puis un coup de fourchette ; c'est ce brassage qui donne des œufs crémeux au lieu d'un bloc sec.",
+      "Ne couvre jamais le bol hermétiquement, la vapeur emprisonnée fait éclater les œufs.",
+      "Hors du micro-ondes, ajoute le comté coupé en petits dés et la ciboulette ciselée : la chaleur restante suffit à faire fondre le fromage."
+    ],
+    "astuce": "Sors les œufs quand ils sont encore un peu baveux, ils continuent de cuire une bonne minute dans le bol."
+  },
+  {
+    "slug": "bol-de-riz-oeuf-et-epinards",
+    "titre": "Bol de riz, œuf et épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 160 },
+      { "slug": "epinards-surgeles", "quantite_g": 250 },
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "sauce-soja", "quantite_g": 15 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Mets le riz dans un grand bol avec 400 ml d'eau froide et le sel, couvre d'une assiette et cuis 14 minutes à pleine puissance.",
+      "Remue à 7 minutes et surveille le niveau : si l'eau monte, décale l'assiette quelques secondes pour laisser sortir la vapeur.",
+      "Sors le riz, garde-le couvert, puis chauffe les épinards encore surgelés dans un autre bol couvert 4 minutes à pleine puissance et presse-les pour retirer l'eau.",
+      "Casse les œufs dans deux petits bols huilés, pique chaque jaune avec la pointe d'un couteau pour qu'il n'éclate pas, et cuis 1 minute à mi-puissance sans couvrir hermétiquement.",
+      "Répartis le riz dans deux bols, pose les épinards et les œufs dessus, arrose de sauce soja et sers."
+    ],
+    "astuce": "Un jaune non piqué monte en pression et éclabousse toute la paroi : ce coup de couteau n'est pas facultatif."
+  },
+  {
+    "slug": "curry-de-pois-chiches-au-lait-de-coco-au-bol",
+    "titre": "Curry de pois chiches au lait de coco au bol",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 500 },
+      { "slug": "lait-de-coco", "quantite_g": 150 },
+      { "slug": "epinards-surgeles", "quantite_g": 150 },
+      { "slug": "semoule-de-couscous", "quantite_g": 100 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte et rince les pois chiches à l'eau froide, l'eau de conserve donne un goût métallique.",
+      "Verse-les dans un plat creux avec le lait de coco, le curry et le sel, puis pose les épinards encore surgelés dessus.",
+      "Couvre d'une assiette et chauffe 7 minutes à pleine puissance, en remuant à 4 minutes pour casser le bloc d'épinards.",
+      "Dans un bol à part, chauffe 150 ml d'eau 2 minutes à pleine puissance, verse la semoule dedans, couvre et laisse gonfler 5 minutes.",
+      "Égrène la semoule à la fourchette, arrose-la d'huile et sers le curry brûlant par-dessus."
+    ],
+    "astuce": "Écrase une petite louche de pois chiches à la fourchette dans le plat : la sauce devient épaisse et nappante."
+  },
+  {
+    "slug": "chili-de-haricots-rouges-au-bol",
+    "titre": "Chili de haricots rouges au bol",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 480 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "coulis-de-tomate", "quantite_g": 200 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte et rince les haricots rouges et le maïs pour enlever le goût de conserve.",
+      "Mélange-les dans un grand plat creux avec le coulis de tomate, le cumin, le piment et le sel.",
+      "Couvre d'une assiette et chauffe 6 minutes à pleine puissance : la sauce doit frémir sur les bords.",
+      "Remue à 3 minutes, sinon le centre reste tiède pendant que les bords bouillonnent et éclaboussent.",
+      "Prolonge 3 minutes à mi-puissance pour que les épices se fondent dans la sauce, puis ajoute l'huile et mélange."
+    ],
+    "astuce": "Trop liquide ? Laisse tourner 2 minutes de plus à mi-puissance sans couvrir, l'eau s'évapore."
+  },
+  {
+    "slug": "lentilles-corail-au-lait-de-coco-et-epinards",
+    "titre": "Lentilles corail au lait de coco et épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 150 },
+      { "slug": "lait-de-coco", "quantite_g": 150 },
+      { "slug": "epinards-surgeles", "quantite_g": 150 },
+      { "slug": "curcuma", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Rince les lentilles corail à l'eau froide, puis verse-les dans un très grand bol avec 450 ml d'eau, le curcuma et le sel.",
+      "Prends un bol beaucoup plus grand que nécessaire : les lentilles moussent énormément et débordent en quelques secondes.",
+      "Cuis 12 minutes à pleine puissance sans couvrir, en remuant toutes les 4 minutes.",
+      "Ajoute les épinards encore surgelés et le lait de coco, puis remets 3 minutes à pleine puissance.",
+      "Mélange : les lentilles doivent être complètement fondues et la texture épaisse comme une purée souple, ajoute alors l'huile."
+    ],
+    "astuce": "Si ça déborde malgré tout, baisse à mi-puissance et allonge de 3 minutes, le résultat est identique."
+  },
+  {
+    "slug": "colin-vapeur-au-citron-et-petits-pois",
+    "titre": "Colin vapeur au citron et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 9,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "filet-de-colin", "quantite_g": 300 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 250 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les petits pois encore surgelés dans un plat avec trois cuillères d'eau, couvre d'une assiette et chauffe 5 minutes à pleine puissance.",
+      "Pose les filets de colin dessus, la partie la plus épaisse vers l'extérieur du plat, là où ça chauffe le plus.",
+      "Sale, arrose d'un filet d'huile, recouvre de l'assiette et cuis 4 minutes à mi-puissance.",
+      "Le poisson est cuit quand la chair est opaque et se sépare en gros flocons sous la fourchette ; si elle est encore translucide, remets 1 minute.",
+      "Presse le citron par-dessus, poivre et sers directement dans le plat avec son jus."
+    ],
+    "astuce": "À pleine puissance le colin se rétracte et rend toute son eau : la mi-puissance est ce qui le garde moelleux."
+  },
+  {
+    "slug": "cabillaud-vapeur-au-brocoli",
+    "titre": "Cabillaud vapeur au brocoli",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "dos-de-cabillaud", "quantite_g": 300 },
+      { "slug": "brocoli", "quantite_g": 350 },
+      { "slug": "ail", "quantite_g": 6 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Détaille le brocoli en petits bouquets réguliers et mets-les dans un plat avec quatre cuillères d'eau.",
+      "Couvre d'une assiette et cuis 6 minutes à pleine puissance : les bouquets doivent être vert vif et céder sous la pointe du couteau.",
+      "Écarte le brocoli vers les bords, pose les dos de cabillaud au centre, sale et ajoute l'ail écrasé.",
+      "Recouvre et cuis 4 minutes à mi-puissance, jusqu'à ce que la chair devienne blanche et opaque jusqu'au milieu.",
+      "Arrose d'huile d'olive et du jus de citron juste avant de servir, pour garder le parfum."
+    ],
+    "astuce": "Deux morceaux d'épaisseur très différente ne cuisent pas ensemble : replie la partie fine sous le filet."
+  },
+  {
+    "slug": "saumon-vapeur-au-soja-et-haricots-verts",
+    "titre": "Saumon vapeur au soja et haricots verts",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 13,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-saumon", "quantite_g": 260 },
+      { "slug": "haricots-verts-surgeles", "quantite_g": 300 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "gingembre-frais", "quantite_g": 8 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les haricots verts encore surgelés dans un plat avec quatre cuillères d'eau et le sel, couvre d'une assiette et cuis 8 minutes à pleine puissance.",
+      "Pendant ce temps, râpe le gingembre et mélange-le à la sauce soja et à l'huile.",
+      "Égoutte l'eau des haricots, pousse-les sur les côtés et pose les filets de saumon peau vers le bas au centre du plat.",
+      "Nappe le saumon de sauce, recouvre et cuis 5 minutes à mi-puissance : à mi-puissance la chair reste fondante au lieu de se dessécher.",
+      "Vérifie au centre du filet, la chair doit être rose pâle et se détacher facilement, puis sers avec le jus du plat."
+    ],
+    "astuce": "Un dépôt blanc à la surface du saumon signifie qu'il a chauffé trop fort : baisse la puissance la prochaine fois."
+  },
+  {
+    "slug": "truite-vapeur-a-la-courgette",
+    "titre": "Truite vapeur à la courgette",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 9,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-truite", "quantite_g": 260 },
+      { "slug": "courgette", "quantite_g": 350 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la courgette en rondelles de cinq millimètres, plus fines qu'on ne le croit, sinon elles restent crues au centre.",
+      "Étale-les dans un plat, sale, ajoute deux cuillères d'eau, couvre d'une assiette et cuis 5 minutes à pleine puissance.",
+      "Pose les filets de truite sur les rondelles, arrose d'huile et dispose deux rondelles de citron dessus.",
+      "Recouvre et cuis 4 minutes à mi-puissance, jusqu'à ce que la chair passe du rose translucide au rose mat.",
+      "Poivre, presse le reste du citron et sers directement dans le plat de cuisson."
+    ],
+    "astuce": "La truite continue de cuire dans le plat chaud : sors-la dès qu'elle se détache, jamais après."
+  },
+  {
+    "slug": "poulet-poche-au-bouillon-et-carottes",
+    "titre": "Poulet poché au bouillon et carottes",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 280 },
+      { "slug": "carotte", "quantite_g": 300 },
+      { "slug": "semoule-de-couscous", "quantite_g": 100 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 10 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les carottes en rondelles fines et mets-les dans un plat creux avec 300 ml d'eau et le bouillon cube émietté.",
+      "Pose les blancs de poulet entiers dessus, ajoute le thym, couvre d'une assiette et cuis 12 minutes à mi-puissance.",
+      "À mi-puissance le poulet poche doucement et reste moelleux ; à pleine puissance il durcit et devient filandreux.",
+      "Pique le blanc au plus épais : le jus qui sort doit être clair, sans la moindre trace rosée.",
+      "Prélève 150 ml de bouillon brûlant du plat, verse-le sur la semoule dans un bol, couvre et laisse gonfler 5 minutes.",
+      "Égrène la semoule, tranche le poulet, sers-le avec les carottes, l'huile et le poivre."
+    ],
+    "astuce": "Garde le reste du bouillon dans un mug : il se boit à côté et récupère tout le goût du poulet."
+  },
+  {
+    "slug": "escalope-de-dinde-vapeur-au-miel-et-poivrons",
+    "titre": "Escalope de dinde vapeur au miel et poivrons",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 11,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 280 },
+      { "slug": "poivron-rouge", "quantite_g": 300 },
+      { "slug": "miel", "quantite_g": 15 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les poivrons en lanières d'un centimètre et étale-les dans un plat avec trois cuillères d'eau.",
+      "Couvre d'une assiette et cuis 5 minutes à pleine puissance, jusqu'à ce qu'ils s'assouplissent.",
+      "Coupe les escalopes en deux et badigeonne-les du miel mélangé au paprika, au sel et à l'huile.",
+      "Pose-les sur les poivrons, recouvre et cuis 6 minutes à mi-puissance en les retournant à mi-cuisson.",
+      "La dinde est cuite quand elle est blanche au centre ; laisse-la reposer 2 minutes couverte pour qu'elle se détende."
+    ],
+    "astuce": "Le miel colle au fond : mélange bien les lanières de poivron au jus avant de servir, c'est là qu'est le goût."
+  },
+  {
+    "slug": "quinoa-aux-crevettes-et-citron-vert",
+    "titre": "Quinoa aux crevettes et citron vert",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 150 },
+      { "slug": "crevettes-cuites", "quantite_g": 200 },
+      { "slug": "citron-vert", "quantite_g": 50 },
+      { "slug": "coriandre-fraiche", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Rince le quinoa dans une passoire sous l'eau froide pour enlever son amertume naturelle.",
+      "Verse-le dans un grand bol avec 400 ml d'eau et le sel, couvre d'une assiette et cuis 13 minutes à pleine puissance.",
+      "Remue à 7 minutes ; le quinoa est prêt quand le petit germe blanc se détache en spirale autour du grain.",
+      "Ajoute les crevettes déjà cuites et remets 1 minute seulement à mi-puissance, juste pour les réchauffer sans les rendre caoutchouteuses.",
+      "Presse le citron vert, ajoute l'huile et la coriandre ciselée, mélange et sers tiède."
+    ],
+    "astuce": "S'il reste de l'eau au fond, laisse le bol couvert 3 minutes hors du micro-ondes, le quinoa l'absorbe."
+  },
+  {
+    "slug": "bol-de-tofu-fume-brocoli-et-nouilles",
+    "titre": "Bol de tofu fumé, brocoli et nouilles",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 11,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-fume", "quantite_g": 300 },
+      { "slug": "brocoli", "quantite_g": 300 },
+      { "slug": "nouilles-chinoises", "quantite_g": 120 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "gingembre-frais", "quantite_g": 8 }
+    ],
+    "etapes": [
+      "Détaille le brocoli en petits bouquets et le tofu fumé en cubes de deux centimètres.",
+      "Mets le brocoli dans un plat avec trois cuillères d'eau, couvre d'une assiette et cuis 5 minutes à pleine puissance.",
+      "Dans un grand bol, chauffe 500 ml d'eau 4 minutes à pleine puissance, plonge les nouilles dedans, couvre et laisse-les gonfler 4 minutes hors du micro-ondes.",
+      "Ajoute les cubes de tofu au brocoli, recouvre et remets 2 minutes à pleine puissance pour les réchauffer à cœur.",
+      "Égoutte les nouilles et mélange le tout avec la sauce soja, l'huile et le gingembre râpé."
+    ],
+    "astuce": "Le tofu fumé est déjà cuit : deux minutes suffisent, plus longtemps il devient sec et spongieux."
+  },
+  {
+    "slug": "tofu-au-lait-de-coco-et-petits-pois",
+    "titre": "Tofu au lait de coco et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 11,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 350 },
+      { "slug": "lait-de-coco", "quantite_g": 150 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Presse le tofu une minute entre deux feuilles de papier absorbant : moins il est gorgé d'eau, mieux il prend le goût du curry.",
+      "Coupe-le en cubes de deux centimètres et mets-les dans un plat creux avec le lait de coco, le curry, le sel et l'huile.",
+      "Ajoute les petits pois encore surgelés, couvre d'une assiette et chauffe 6 minutes à pleine puissance.",
+      "Remue à 3 minutes pour que la sauce enrobe tous les cubes et que rien ne reste froid au centre.",
+      "Prolonge 5 minutes à mi-puissance : la sauce épaissit doucement et le tofu s'en imprègne."
+    ],
+    "astuce": "Salé en début de cuisson, le tofu s'assaisonne en profondeur ; salé à la fin, il reste fade au cœur."
+  },
+  {
+    "slug": "boulgour-a-la-mozzarella-et-tomates-cerises",
+    "titre": "Boulgour à la mozzarella et tomates cerises",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 11,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "boulgour", "quantite_g": 150 },
+      { "slug": "mozzarella", "quantite_g": 200 },
+      { "slug": "tomate-cerise", "quantite_g": 250 },
+      { "slug": "basilic-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Verse le boulgour dans un grand bol avec 350 ml d'eau froide et le sel.",
+      "Couvre d'une assiette et cuis 10 minutes à pleine puissance, en remuant à 5 minutes.",
+      "Pendant ce temps, coupe les tomates cerises en deux et la mozzarella bien égouttée en petits cubes.",
+      "Laisse reposer le boulgour 2 minutes couvert, puis égrène-le à la fourchette : il doit être tendre et sans eau au fond.",
+      "Ajoute les tomates et la mozzarella dans le boulgour encore chaud, mélange, arrose d'huile et parsème de basilic."
+    ],
+    "astuce": "Égoutte la mozzarella dix minutes à l'avance, sinon son eau détrempe tout le boulgour."
+  },
+  {
+    "slug": "oeufs-cocotte-au-bol-aux-epinards",
+    "titre": "Œufs cocotte au bol aux épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "epinards-surgeles", "quantite_g": 250 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 60 },
+      { "slug": "emmental-rape", "quantite_g": 50 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les épinards encore surgelés dans un bol, couvre d'une assiette et chauffe 5 minutes à pleine puissance.",
+      "Presse-les dans une passoire pour chasser l'eau, sinon les œufs vont baigner et ne prendront jamais.",
+      "Répartis les épinards dans deux bols, ajoute la crème, sale, poivre, puis casse deux œufs dans chaque bol.",
+      "Pique chaque jaune avec la pointe d'un couteau : sans ça la pression le fait éclater dans le micro-ondes.",
+      "Parsème d'emmental et cuis 3 minutes à mi-puissance sans couvrir hermétiquement, jusqu'à ce que le blanc soit pris et le jaune encore coulant."
+    ],
+    "astuce": "Si les blancs sont encore transparents, remets par tranches de 20 secondes seulement, ça va très vite à la fin."
+  }
+]

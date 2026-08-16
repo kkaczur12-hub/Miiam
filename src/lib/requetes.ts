@@ -32,7 +32,12 @@ export async function bibliotheque(): Promise<RecetteAvecIngredients[]> {
             allergenes::text[] as allergenes, famille_proteine,
             kcal_portion::float, proteines_portion::float, glucides_portion::float,
             lipides_portion::float, cout_portion::float, image_url, etapes, astuce
-     from recipes`
+     from recipes
+     -- L'ordre doit être stable : le tirage départage les recettes à score voisin
+     -- avec un aléa indexé sur leur position. Sans ORDER BY, Postgres renvoie les
+     -- lignes dans l'ordre physique, qui change à chaque écriture (la génération
+     -- d'images, par exemple) — et le même profil obtiendrait deux menus différents.
+     order by slug`
   );
 
   const liens = await sql<{ recipe_id: string; quantite_g: number } & Ingredient>(
@@ -43,7 +48,8 @@ export async function bibliotheque(): Promise<RecetteAvecIngredients[]> {
             i.lipides_100g::float, i.allergenes::text[] as allergenes,
             i.regimes_exclus::text[] as regimes_exclus, i.famille_proteine, i.placard
      from recipe_ingredients ri
-     join ingredients i on i.id = ri.ingredient_id`
+     join ingredients i on i.id = ri.ingredient_id
+     order by ri.recipe_id, i.slug`
   );
 
   const parRecette = new Map<string, { ingredient: Ingredient; quantite_g: number }[]>();

@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { Logo } from "@/components/Logo";
-import { estAbonne, resilier } from "@/lib/menu-client";
+import { avancerSemaine, estAbonne, resilier } from "@/lib/menu-client";
 import { lireReponses } from "@/lib/reponses";
 
 const LIBELLE_FORMULE: Record<string, string> = {
@@ -112,9 +112,14 @@ export default function Compte() {
 
         <button
           type="button"
-          onClick={() =>
-            router.push(abonne ? "/menu" : "/paywall?de=semaine")
-          }
+          onClick={() => {
+            if (!abonne) {
+              router.push("/paywall?de=semaine");
+              return;
+            }
+            avancerSemaine();
+            router.push("/menu");
+          }}
           className="mt-4 flex h-14 w-full items-center justify-center rounded-full border border-trait bg-carte font-semibold text-sapin shadow-carte"
         >
           Générer la semaine suivante

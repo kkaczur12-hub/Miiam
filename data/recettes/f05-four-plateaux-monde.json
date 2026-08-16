@@ -1,0 +1,581 @@
+[
+  {
+    "slug": "tajine-de-poulet-au-four-abricots-secs",
+    "titre": "Tajine de poulet au four aux abricots secs",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "cuisse-de-poulet", "quantite_g": 400 },
+      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "abricots-secs", "quantite_g": 60 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "curcuma", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les carottes en rondelles épaisses et l'oignon en gros quartiers, puis étale-les au fond d'un plat à four.",
+      "Pose les cuisses de poulet peau vers le haut sur les légumes et glisse les abricots secs entre les morceaux.",
+      "Arrose d'huile d'olive, saupoudre le cumin, le curcuma et le sel, et frotte le poulet avec les doigts pour que les épices tiennent sur la peau.",
+      "Verse 15 cl d'eau du robinet dans le fond du plat : c'est cette eau qui va faire un jus sirupeux et empêcher les abricots de brûler.",
+      "Enfourne à 200 °C pendant 33 minutes ; le poulet est cuit quand le jus qui perle près de l'os est clair et plus du tout rosé."
+    ],
+    "astuce": "Si le plat sèche avant la fin, rajoute une demi-tasse d'eau chaude du robinet et poursuis la cuisson."
+  },
+  {
+    "slug": "poulet-tandoori-au-yaourt-four",
+    "titre": "Poulet tandoori au yaourt",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "yaourt-grec", "quantite_g": 150 },
+      { "slug": "oignon-rouge", "quantite_g": 120 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "curcuma", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Dans un plat à four, mélange le yaourt à la grecque, le paprika, le cumin, le curcuma, le sel et le jus du citron jusqu'à obtenir une pâte orange bien homogène.",
+      "Entaille chaque blanc de poulet trois fois sur le dessus : les entailles laissent la marinade entrer et raccourcissent la cuisson.",
+      "Roule le poulet dans la marinade, laisse-le dedans et répartis l'oignon rouge coupé en lamelles tout autour.",
+      "Enfourne à 210 °C pour 30 minutes, sans retourner la viande.",
+      "C'est prêt quand le yaourt a formé une croûte tachée de brun et que la chair est blanche jusqu'au centre quand tu l'entailles."
+    ],
+    "astuce": "Les petites marques noires sur la croûte de yaourt ne sont pas un raté : c'est ce qui imite le passage au four tandoor."
+  },
+  {
+    "slug": "riz-au-four-a-l-espagnole",
+    "titre": "Riz au four à l'espagnole",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "famille"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 160 },
+      { "slug": "crevettes-surgelees", "quantite_g": 200 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 100 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "curcuma", "quantite_g": 2 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Émiette le bouillon cube dans un plat à four, ajoute le riz, le curcuma, le paprika et le sel, puis verse 40 cl d'eau chaude du robinet et remue pour tout dissoudre.",
+      "Coupe le poivron en fines lanières et enfonce-les dans le riz avec les petits pois encore surgelés.",
+      "Couvre le plat d'une feuille d'aluminium bien pincée sur les bords : sans cette vapeur enfermée, le riz resterait dur au centre.",
+      "Enfourne à 200 °C pour 25 minutes sans soulever l'aluminium.",
+      "Découvre, pose les crevettes sur le riz et remets 10 minutes à découvert : le riz doit avoir bu toute l'eau et commencer à dorer sur les bords.",
+      "Laisse reposer deux minutes hors du four avant de servir, le temps que les derniers grains finissent de gonfler."
+    ],
+    "astuce": "Si le riz est encore ferme à la fin, rajoute 5 cl d'eau chaude, recouvre d'aluminium et laisse 5 minutes de plus."
+  },
+  {
+    "slug": "chili-au-four-patate-douce",
+    "titre": "Chili au four à la patate douce",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "famille"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 240 },
+      { "slug": "patate-douce", "quantite_g": 250 },
+      { "slug": "tomates-concassees", "quantite_g": 200 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "piment-en-poudre", "quantite_g": 1 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe la patate douce en cubes d'un centimètre : plus gros, ils resteraient croquants au bout de 35 minutes.",
+      "Dans un plat à four, écrase le steak haché cru en petits morceaux à la fourchette, puis mélange-le aux tomates concassées, aux haricots rouges égouttés et aux cubes de patate douce.",
+      "Ajoute le cumin, le paprika, le piment et le sel et remue jusqu'à ce que tout soit teinté de rouge de façon uniforme.",
+      "Couvre d'aluminium et enfourne à 200 °C pour 25 minutes.",
+      "Retire l'aluminium et poursuis 10 minutes : le dessus doit épaissir et les bords accrocher un peu au plat, c'est là que le goût se concentre."
+    ],
+    "astuce": "Un filet de jus de citron au moment de servir réveille tout le plat si le chili te semble plat."
+  },
+  {
+    "slug": "enchiladas-de-haricots-rouges",
+    "titre": "Enchiladas de haricots rouges",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "famille"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 180 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 240 },
+      { "slug": "coulis-de-tomate", "quantite_g": 250 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 80 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "piment-en-poudre", "quantite_g": 1 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Écrase grossièrement les haricots rouges égouttés à la fourchette avec le cumin, le paprika, le piment et le sel : garde des morceaux entiers, c'est meilleur en bouche.",
+      "Étale un tiers du coulis de tomate au fond d'un plat à four, sinon les tortillas colleront au fond.",
+      "Dépose une bande de haricots au bord de chaque tortilla, roule-la bien serrée et pose-la dans le plat, la fermeture en dessous pour qu'elle ne s'ouvre pas.",
+      "Nappe du reste de coulis en couvrant bien les extrémités, puis recouvre de tranches de cheddar.",
+      "Enfourne à 200 °C pour 25 minutes : c'est prêt quand le fromage bulle et que les bords des tortillas ont bruni."
+    ],
+    "astuce": "Toute tortilla laissée à nu sèche et devient cassante : recouvre-les entièrement de sauce avant d'enfourner."
+  },
+  {
+    "slug": "lasagnes-de-tortillas-au-boeuf",
+    "titre": "Lasagnes de tortillas au bœuf",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 180 },
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "sauce-tomate-cuisinee", "quantite_g": 300 },
+      { "slug": "emmental-rape", "quantite_g": 80 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mélange dans un saladier le steak haché cru, la sauce tomate, l'origan, le sel et le poivre jusqu'à obtenir une farce souple et homogène.",
+      "Huile un plat à four de la taille d'une tortilla, pose une tortilla au fond puis étale un tiers de la farce dessus.",
+      "Continue en alternant tortilla et farce et termine par une tortilla, en appuyant à chaque couche pour chasser l'air.",
+      "Couvre d'emmental râpé, pose une feuille d'aluminium et enfourne à 200 °C pour 20 minutes.",
+      "Retire l'aluminium et laisse 10 minutes de plus pour gratiner ; enfonce la pointe d'un couteau au centre, elle doit ressortir brûlante."
+    ],
+    "astuce": "Attends 5 minutes avant de couper des parts : tièdes, les couches tiennent au lieu de glisser."
+  },
+  {
+    "slug": "moussaka-de-lentilles-corail",
+    "titre": "Moussaka de lentilles corail",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 120 },
+      { "slug": "aubergine", "quantite_g": 400 },
+      { "slug": "tomates-concassees", "quantite_g": 300 },
+      { "slug": "yaourt-grec", "quantite_g": 150 },
+      { "slug": "cumin", "quantite_g": 2 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les aubergines en rondelles d'un demi-centimètre : fines, elles fondent au four sans avoir besoin d'être dorées avant.",
+      "Dans un plat à four, mélange les lentilles corail sèches, les tomates concassées, 20 cl d'eau du robinet, le cumin, l'origan et le sel.",
+      "Range les rondelles d'aubergine sur le dessus en les faisant se chevaucher comme des tuiles, puis badigeonne-les d'huile d'olive.",
+      "Couvre d'aluminium et enfourne à 200 °C pour 25 minutes ; les lentilles boivent le liquide et deviennent une purée épaisse.",
+      "Retire l'aluminium, étale le yaourt à la grecque sur les aubergines et remets 8 minutes, jusqu'à ce que le dessus soit pris et taché de doré."
+    ],
+    "astuce": "Sale le yaourt avant de l'étaler : posé nature, il fait une couche fade au-dessus d'un plat bien assaisonné."
+  },
+  {
+    "slug": "patates-douces-a-la-mexicaine",
+    "titre": "Patates douces à la mexicaine",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 37,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "famille"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "patate-douce", "quantite_g": 500 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 200 },
+      { "slug": "mais-en-conserve", "quantite_g": 100 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 60 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les patates douces en deux dans la longueur sans les éplucher, puis quadrille la chair au couteau : les entailles laissent la chaleur pénétrer et divisent le temps de cuisson.",
+      "Pose-les chair vers le haut dans un plat, arrose d'huile d'olive et saupoudre la moitié du paprika, du cumin et du sel.",
+      "Enfourne à 210 °C pour 30 minutes ; la chair doit s'écraser sans résistance quand tu appuies avec une fourchette.",
+      "Mélange les haricots rouges et le maïs égouttés avec le reste des épices, entasse-les sur les demi-patates douces et recouvre de cheddar.",
+      "Remets 7 minutes au four, le temps que le fromage fonde et que la garniture soit brûlante."
+    ],
+    "astuce": "Choisis deux patates douces plutôt allongées que trapues : elles cuisent bien plus vite une fois fendues en deux."
+  },
+  {
+    "slug": "saumon-teriyaki-au-four",
+    "titre": "Saumon teriyaki au four",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-saumon", "quantite_g": 300 },
+      { "slug": "brocoli", "quantite_g": 300 },
+      { "slug": "sauce-soja", "quantite_g": 30 },
+      { "slug": "miel", "quantite_g": 25 },
+      { "slug": "gingembre-frais", "quantite_g": 10 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Râpe le gingembre et mélange-le à la sauce soja et au miel dans un bol : c'est ta sauce teriyaki maison, en trois ingrédients.",
+      "Détache le brocoli en petits bouquets, étale-les dans un plat à four, arrose d'huile de tournesol et sale.",
+      "Pose les filets de saumon au milieu des bouquets, peau en dessous, et verse la sauce dessus.",
+      "Enfourne à 200 °C pour 22 minutes, en arrosant le saumon avec le jus du plat à mi-cuisson pour qu'il se laque au lieu de sécher.",
+      "Le saumon est cuit quand la chair se sépare en gros pétales sous la fourchette ; au-delà, il devient sec et pâle."
+    ],
+    "astuce": "Le miel brunit vite : si la sauce fonce trop tôt, pose une feuille d'aluminium sur le plat pour finir la cuisson."
+  },
+  {
+    "slug": "poulet-au-citron-et-olives-vertes",
+    "titre": "Poulet au citron et aux olives vertes",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "cuisse-de-poulet", "quantite_g": 400 },
+      { "slug": "citron", "quantite_g": 120 },
+      { "slug": "olives-vertes", "quantite_g": 80 },
+      { "slug": "oignon", "quantite_g": 120 },
+      { "slug": "curcuma", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe un citron en fines rondelles et presse le second au-dessus d'un plat à four.",
+      "Ajoute l'oignon en lamelles, les olives vertes égouttées, l'huile d'olive, le curcuma, le sel et le poivre, puis mélange du bout des doigts.",
+      "Pose les cuisses de poulet dessus, peau vers le haut, et glisse les rondelles de citron entre les morceaux.",
+      "Verse 10 cl d'eau du robinet dans le fond du plat : sans ce liquide, les rondelles de citron noircissent et deviennent amères.",
+      "Enfourne à 200 °C pour 35 minutes ; la peau doit être dorée et la chair se détacher de l'os quand tu tires dessus."
+    ],
+    "astuce": "Sers avec le jus du plat cuillère par cuillère : c'est là que se concentrent le citron et les olives."
+  },
+  {
+    "slug": "plateau-grec-a-la-feta",
+    "titre": "Plateau grec à la feta",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "healthy"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "feta", "quantite_g": 200 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "origan", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les courgettes en demi-lunes épaisses et le poivron en larges morceaux, puis étale-les dans un plat à four.",
+      "Ajoute les tomates cerises entières, arrose de la moitié de l'huile d'olive, sale, poivre et mélange à la main.",
+      "Pose le bloc de feta entier au centre des légumes, arrose-le du reste d'huile et saupoudre l'origan.",
+      "Enfourne à 200 °C pour 30 minutes sans remuer : la feta doit rester en un seul morceau pour dorer sur le dessus.",
+      "Écrase la feta à la fourchette dans les légumes juste avant de servir, elle se transforme alors en sauce crémeuse."
+    ],
+    "astuce": "Garde les tomates cerises entières : elles éclatent en fin de cuisson et lâchent leur jus, qui devient le liquide de la sauce."
+  },
+  {
+    "slug": "gratin-dauphinois-du-dimanche",
+    "titre": "Gratin dauphinois du dimanche",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 700 },
+      { "slug": "creme-liquide-legere", "quantite_g": 200 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 150 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Épluche les pommes de terre et coupe-les en tranches de deux millimètres, aussi fines que tu peux : c'est la seule condition pour qu'elles cuisent en 33 minutes.",
+      "Frotte le fond et les bords du plat avec la gousse d'ail coupée en deux, puis beurre-le généreusement.",
+      "Range les tranches en couches serrées, en salant et poivrant entre chaque couche plutôt qu'à la fin.",
+      "Mélange la crème et le lait, puis verse jusqu'à ce que le liquide affleure sans noyer la dernière couche.",
+      "Enfourne à 200 °C pour 33 minutes ; le gratin est prêt quand la pointe d'un couteau traverse sans effort et que le dessus est doré."
+    ],
+    "astuce": "Ne rince jamais les tranches de pomme de terre : leur amidon est ce qui épaissit la crème pendant la cuisson."
+  },
+  {
+    "slug": "roti-de-porc-aux-pommes-et-au-miel",
+    "titre": "Rôti de porc aux pommes et au miel",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "filet-mignon-de-porc", "quantite_g": 350 },
+      { "slug": "pomme", "quantite_g": 300 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "miel", "quantite_g": 20 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Mélange le miel, la moutarde, le thym et le sel dans un bol, puis badigeonne le filet mignon sur toutes ses faces avec cette pâte.",
+      "Coupe les pommes en quartiers épais sans les éplucher et l'oignon en lamelles, étale-les au fond d'un plat à four avec l'huile.",
+      "Pose le filet mignon au milieu de ce lit de pommes et d'oignon, qui l'empêchera d'accrocher au plat.",
+      "Enfourne à 200 °C pour 35 minutes en arrosant la viande avec le jus du plat à mi-cuisson.",
+      "Laisse reposer 5 minutes hors du four avant de trancher : le jus se répartit et la viande reste rosée au centre."
+    ],
+    "astuce": "Prends des pommes fermes type Golden : les variétés molles se transforment en compote avant la fin de la cuisson."
+  },
+  {
+    "slug": "boulettes-de-porc-a-la-sauce-tomate",
+    "titre": "Boulettes de porc à la sauce tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "chair-a-saucisse", "quantite_g": 300 },
+      { "slug": "chapelure", "quantite_g": 40 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "sauce-tomate-cuisinee", "quantite_g": 350 },
+      { "slug": "ail-en-poudre", "quantite_g": 2 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mélange à la main la chair à saucisse, la chapelure, l'œuf, l'ail en poudre, l'origan, le sel et le poivre jusqu'à ce que la masse soit homogène et collante.",
+      "Forme des boulettes de la taille d'une grosse noix en te mouillant les mains, sinon la farce reste accrochée aux doigts.",
+      "Verse la sauce tomate dans un plat à four et pose les boulettes dedans, à moitié immergées : le bas mijote, le haut dore.",
+      "Enfourne à 200 °C pour 30 minutes sans couvrir et sans les retourner.",
+      "Les boulettes sont cuites quand elles sont fermes sous le doigt et que la sauce a réduit en formant un liseré foncé autour d'elles."
+    ],
+    "astuce": "Si tu doutes de la cuisson, coupe une boulette en deux : la chair doit être grise jusqu'au centre, sans zone rose."
+  },
+  {
+    "slug": "riz-pilaf-au-four-amandes-raisins",
+    "titre": "Riz pilaf au four aux amandes et raisins secs",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "riz-basmati", "quantite_g": 160 },
+      { "slug": "raisins-secs", "quantite_g": 40 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "curcuma", "quantite_g": 2 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Émiette le bouillon cube dans un plat à four et verse 40 cl d'eau chaude du robinet avec le curcuma et le sel, en remuant pour dissoudre.",
+      "Ajoute le riz basmati rincé, l'oignon coupé très finement et les raisins secs, puis répartis le beurre en petits morceaux sur le dessus.",
+      "Couvre d'une feuille d'aluminium pincée sur tout le tour : c'est la vapeur enfermée qui cuit le riz, pas la chaleur sèche du four.",
+      "Enfourne à 200 °C pour 30 minutes sans jamais soulever l'aluminium, sinon la vapeur s'échappe et le riz reste dur.",
+      "Découvre, parsème les amandes et remets 5 minutes pour qu'elles grillent, puis aère le riz à la fourchette avant de servir."
+    ],
+    "astuce": "Rince le riz jusqu'à ce que l'eau soit claire : c'est ce qui donne des grains détachés au lieu d'un bloc collant."
+  },
+  {
+    "slug": "poulet-lait-de-coco-curry-au-four",
+    "titre": "Poulet au lait de coco et curry au four",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "patate-douce", "quantite_g": 300 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "curcuma", "quantite_g": 2 },
+      { "slug": "citron-vert", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe la patate douce en cubes d'un centimètre et le poivron en lanières, puis étale-les dans un plat à four.",
+      "Mélange le lait de coco avec le curry, le curcuma, le sel et le jus du citron vert, puis verse sur les légumes.",
+      "Coupe les blancs de poulet en gros morceaux et enfonce-les dans la sauce : immergés, ils cuisent sans sécher.",
+      "Couvre d'aluminium et enfourne à 200 °C pour 25 minutes.",
+      "Retire l'aluminium et poursuis 8 minutes ; la sauce est prête quand elle nappe le dos d'une cuillère au lieu de couler comme de l'eau."
+    ],
+    "astuce": "Le curry en poudre s'adoucit à la cuisson : goûte la sauce avant d'enfourner, elle doit te sembler légèrement trop épicée."
+  },
+  {
+    "slug": "couscous-au-four-aux-merguez",
+    "titre": "Couscous au four aux merguez",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "famille"],
+    "famille_proteine": "agneau",
+    "ingredients": [
+      { "slug": "semoule-de-couscous", "quantite_g": 160 },
+      { "slug": "merguez", "quantite_g": 300 },
+      { "slug": "courgette", "quantite_g": 250 },
+      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "Coupe les carottes en rondelles fines et les courgettes en demi-lunes, étale-les dans un plat à four avec l'huile, le cumin et le paprika.",
+      "Pose les merguez entières sur les légumes et enfourne à 200 °C pour 20 minutes ; leur gras va parfumer tout le plat.",
+      "Pendant ce temps, émiette le bouillon cube dans un saladier, ajoute la semoule et verse 25 cl d'eau chaude du robinet.",
+      "Sors le plat, transvase la semoule mouillée autour des merguez, couvre d'aluminium et remets 10 minutes au four.",
+      "Aère la semoule à la fourchette : elle doit être gonflée et se détacher grain par grain, sans paquets."
+    ],
+    "astuce": "Pique les merguez avant d'enfourner : elles rendent leur gras dans les légumes au lieu d'éclater n'importe comment."
+  },
+  {
+    "slug": "plateau-italien-mozzarella-basilic",
+    "titre": "Plateau italien à la mozzarella et au basilic",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "healthy"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "mozzarella", "quantite_g": 250 },
+      { "slug": "tomate", "quantite_g": 400 },
+      { "slug": "aubergine", "quantite_g": 300 },
+      { "slug": "basilic-frais", "quantite_g": 10 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les aubergines et les tomates en rondelles d'un demi-centimètre, la même épaisseur pour les deux afin que tout cuise ensemble.",
+      "Range-les debout et serrées en alternance dans un plat à four, comme les pages d'un livre posé sur la tranche.",
+      "Arrose d'huile d'olive, sale, poivre, saupoudre l'origan et enfourne à 200 °C pour 22 minutes.",
+      "Sors le plat, glisse des tranches de mozzarella entre les rondelles et remets 8 minutes au four.",
+      "Sers dès que la mozzarella file, avec le basilic ciselé par-dessus : ajouté avant cuisson, il noircirait et perdrait tout son parfum."
+    ],
+    "astuce": "Sale les rondelles d'aubergine dès le début : le sel fait sortir leur eau et les empêche de rester spongieuses."
+  },
+  {
+    "slug": "colin-a-la-provencale-au-four",
+    "titre": "Colin à la provençale",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "filet-de-colin", "quantite_g": 300 },
+      { "slug": "tomate", "quantite_g": 350 },
+      { "slug": "olives-vertes", "quantite_g": 60 },
+      { "slug": "chapelure", "quantite_g": 30 },
+      { "slug": "ail", "quantite_g": 8 },
+      { "slug": "herbes-de-provence", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les tomates en rondelles et étale-les au fond d'un plat à four avec l'ail haché, la moitié de l'huile, le sel et les herbes de Provence.",
+      "Pose les filets de colin sur ce lit de tomates et répartis les olives vertes tout autour.",
+      "Mélange la chapelure avec le reste d'huile jusqu'à ce qu'elle devienne sableuse, puis saupoudre-la uniquement sur le poisson.",
+      "Enfourne à 200 °C pour 25 minutes.",
+      "Le colin est cuit quand la chair est opaque et s'ouvre en lamelles sous la fourchette ; la chapelure doit être dorée et croustillante."
+    ],
+    "astuce": "Si les filets sont encore surgelés, laisse-les décongeler au réfrigérateur : mis tels quels, ils rendent de l'eau et détrempent la chapelure."
+  },
+  {
+    "slug": "poivrons-farcis-au-riz-et-a-la-feta",
+    "titre": "Poivrons farcis au riz et à la feta",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "healthy"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "poivron-rouge", "quantite_g": 400 },
+      { "slug": "riz-blanc", "quantite_g": 130 },
+      { "slug": "feta", "quantite_g": 120 },
+      { "slug": "tomates-concassees", "quantite_g": 200 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les poivrons en deux dans la hauteur et retire les graines ainsi que les cloisons blanches, qui sont amères.",
+      "Dans un saladier, mélange le riz cru, les tomates concassées, la feta émiettée, l'origan, l'huile, le sel et le poivre.",
+      "Remplis les demi-poivrons sans tasser et en laissant un demi-centimètre libre en haut : le riz va gonfler du double.",
+      "Pose-les dans un plat, verse 20 cl d'eau chaude du robinet dans le fond et couvre d'aluminium bien pincé sur les bords.",
+      "Enfourne à 200 °C pour 28 minutes, puis découvre et laisse 5 minutes ; le riz doit être tendre et la peau du poivron plissée."
+    ],
+    "astuce": "Si le riz croque encore, remets l'aluminium avec deux cuillères d'eau chaude et prolonge de 5 minutes."
+  }
+]

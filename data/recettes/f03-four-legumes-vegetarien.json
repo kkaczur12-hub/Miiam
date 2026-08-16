@@ -28,8 +28,8 @@
     "astuce": "Si les cubes se touchent trop, ils cuisent à la vapeur : prends un plat plus grand plutôt que d'en empiler."
   },
   {
-    "slug": "aubergines-roties-feta-origan",
-    "titre": "Aubergines rôties à la feta et à l'origan",
+    "slug": "aubergines-roties-fromage-raclette",
+    "titre": "Aubergines rôties au fromage à raclette",
     "type_repas": "diner",
     "temps_prep_min": 10,
     "temps_cuisson_min": 30,
@@ -39,20 +39,20 @@
     "famille_proteine": "fromage",
     "ingredients": [
       { "slug": "aubergine", "quantite_g": 500 },
-      { "slug": "feta", "quantite_g": 120 },
+      { "slug": "fromage-a-raclette", "quantite_g": 120 },
       { "slug": "tomate-cerise", "quantite_g": 150 },
       { "slug": "ail", "quantite_g": 10 },
       { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "thym", "quantite_g": 2 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
       "Allume le four à 220 °C et coupe les aubergines en cubes de trois centimètres, peau comprise.",
-      "Mets les cubes dans un plat avec l'ail écrasé, l'huile, l'origan, le sel et le poivre, et remue longuement : l'aubergine boit l'huile, il faut insister pour qu'elle soit répartie.",
+      "Mets les cubes dans un plat avec l'ail écrasé, l'huile, le thym, le sel et le poivre, et remue longuement : l'aubergine boit l'huile, il faut insister pour qu'elle soit répartie.",
       "Ajoute les tomates cerises entières, étale le tout sans superposer et enfourne 25 minutes.",
-      "Sors le plat quand les aubergines sont dorées et molles au centre, puis émiette la feta par-dessus.",
-      "Remets 5 minutes au four, juste le temps que la feta tiédisse et colle aux légumes, et sers directement dans le plat."
+      "Sors le plat quand les aubergines sont dorées et molles au centre, puis couvre-les de tranches de fromage à raclette.",
+      "Remets 5 minutes au four, le temps que le fromage fonde et forme une nappe dorée, et sers directement dans le plat."
     ],
     "astuce": "Ne sale pas les aubergines à l'avance : elles rendraient leur eau et fondraient au lieu de rôtir."
   },
@@ -85,8 +85,8 @@
     "astuce": "Presse la mozzarella entre tes mains avant de la poser, sinon son eau détrempe les courgettes."
   },
   {
-    "slug": "pommes-de-terre-four-raclette",
-    "titre": "Pommes de terre au four à la raclette",
+    "slug": "pommes-de-terre-roties-camembert",
+    "titre": "Pommes de terre rôties au camembert",
     "type_repas": "diner",
     "temps_prep_min": 10,
     "temps_cuisson_min": 32,
@@ -96,7 +96,7 @@
     "famille_proteine": "fromage",
     "ingredients": [
       { "slug": "pomme-de-terre", "quantite_g": 500 },
-      { "slug": "fromage-a-raclette", "quantite_g": 120 },
+      { "slug": "camembert", "quantite_g": 140 },
       { "slug": "oignon", "quantite_g": 80 },
       { "slug": "huile-d-olive", "quantite_g": 15 },
       { "slug": "thym", "quantite_g": 2 },
@@ -108,38 +108,39 @@
       "Émince l'oignon en fines lamelles et mélange-le aux pommes de terre dans un plat avec l'huile, le thym, le sel et le poivre.",
       "Étale en une seule couche, face coupée contre le fond du plat : c'est ce contact qui donne la croûte dorée.",
       "Enfourne 25 minutes sans remuer, puis vérifie avec la pointe d'un couteau qu'elles sont tendres à cœur.",
-      "Recouvre de tranches de raclette et remets 7 minutes, jusqu'à ce que le fromage bulle et brunisse par endroits."
+      "Coupe le camembert en tranches, répartis-les sur les pommes de terre et remets 7 minutes, jusqu'à ce que le fromage bulle et brunisse par endroits."
     ],
     "astuce": "Si les pommes de terre restent fermes au bout de 25 minutes, prolonge de 5 minutes avant de mettre le fromage, jamais après."
   },
   {
-    "slug": "gratin-pommes-de-terre-camembert",
-    "titre": "Gratin de pommes de terre au camembert",
+    "slug": "champignons-farcis-chevre-thym",
+    "titre": "Champignons farcis au chèvre et au thym",
     "type_repas": "diner",
-    "temps_prep_min": 10,
-    "temps_cuisson_min": 35,
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 22,
     "portions_base": 2,
     "materiel": ["four"],
-    "tags": ["gourmand", "famille"],
+    "tags": ["gourmand", "healthy"],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "pomme-de-terre", "quantite_g": 500 },
-      { "slug": "camembert", "quantite_g": 120 },
-      { "slug": "creme-liquide-legere", "quantite_g": 100 },
-      { "slug": "lait-demi-ecreme", "quantite_g": 100 },
-      { "slug": "ail", "quantite_g": 5 },
+      { "slug": "champignon-de-paris", "quantite_g": 500 },
+      { "slug": "chevre-buche", "quantite_g": 120 },
+      { "slug": "chapelure", "quantite_g": 40 },
+      { "slug": "ail", "quantite_g": 8 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
-      "Allume le four à 200 °C et frotte le fond d'un plat avec la gousse d'ail coupée en deux pour parfumer sans morceaux.",
-      "Épluche les pommes de terre et coupe-les en rondelles très fines, deux à trois millimètres : c'est la finesse qui leur permet de cuire directement au four.",
-      "Range les rondelles en couches serrées dans le plat, sale et poivre entre chaque couche, puis verse la crème et le lait jusqu'à les recouvrir presque entièrement.",
-      "Couvre le plat de papier aluminium et enfourne 30 minutes : la vapeur emprisonnée cuit les pommes de terre à cœur.",
-      "Retire l'aluminium, dispose le camembert coupé en tranches sur le dessus et remets 5 minutes pour qu'il fonde et dore.",
-      "Laisse reposer 3 minutes avant de servir, le temps que la crème épaississe et arrête de couler."
+      "Allume le four à 200 °C, essuie les champignons avec du papier absorbant sans les passer sous l'eau, qu'ils boiraient comme des éponges.",
+      "Détache les pieds en les faisant pivoter, hache-les finement et garde les chapeaux entiers, creux vers le haut.",
+      "Mélange les pieds hachés avec le chèvre écrasé, la chapelure, l'ail écrasé, le thym, le sel et le poivre jusqu'à obtenir une pâte souple.",
+      "Remplis chaque chapeau d'une bonne cuillère de farce, tasse légèrement et arrose d'un filet d'huile pour que le dessus gratine.",
+      "Range-les serrés dans un plat et enfourne 22 minutes : ils sont prêts quand la farce est dorée et que du jus brun perle autour des champignons.",
+      "Sers-les tout de suite dans le plat, avant qu'ils ne rendent trop d'eau en refroidissant."
     ],
-    "astuce": "Ne rince pas les rondelles après les avoir coupées : leur amidon est ce qui lie la crème."
+    "astuce": "Prends les plus gros champignons du bac : les petits se remplissent mal et cuisent trop vite."
   },
   {
     "slug": "tomates-roties-ricotta-basilic",
@@ -228,31 +229,32 @@
     "astuce": "Les épinards rendent de l'eau : si le fond est humide, remets 5 minutes, le liquide s'évapore vite."
   },
   {
-    "slug": "oeufs-cocotte-creme-epinards",
-    "titre": "Œufs cocotte à la crème et aux épinards",
+    "slug": "oeufs-cocotte-petits-pois-creme",
+    "titre": "Œufs cocotte aux petits pois",
     "type_repas": "diner",
     "temps_prep_min": 8,
-    "temps_cuisson_min": 16,
+    "temps_cuisson_min": 18,
     "portions_base": 2,
     "materiel": ["four"],
     "tags": ["proteines", "gourmand"],
     "famille_proteine": "oeuf",
     "ingredients": [
       { "slug": "oeufs", "quantite_g": 240 },
-      { "slug": "epinard-frais", "quantite_g": 120 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
       { "slug": "creme-fraiche-epaisse", "quantite_g": 80 },
       { "slug": "emmental-rape", "quantite_g": 30 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
-      "Allume le four à 200 °C et hache les épinards crus au couteau.",
-      "Répartis les épinards au fond de quatre petits ramequins, tasse-les un peu et pose une cuillère de crème par-dessus.",
-      "Casse un œuf dans chaque ramequin en visant le centre, sale et poivre le blanc mais pas le jaune, qui se tacherait.",
-      "Parsème d'emmental râpé et enfourne 16 minutes : le blanc doit être opaque et tremblotant, le jaune encore coulant.",
-      "Sors les ramequins dès que le blanc a pris, ils continuent de cuire quelques secondes avec leur propre chaleur."
+      "Allume le four à 200 °C et répartis les petits pois encore surgelés au fond de quatre petits ramequins.",
+      "Ajoute une cuillère de crème sur les petits pois, sale et poivre : la crème les empêche de se dessécher pendant qu'ils dégèlent.",
+      "Casse un œuf dans chaque ramequin en visant le centre, sans crever le jaune.",
+      "Parsème d'emmental râpé et enfourne 18 minutes, un peu plus longtemps que d'habitude parce que les petits pois partent glacés.",
+      "Sors les ramequins quand le blanc est opaque et ne tremble plus sur les bords, le jaune doit rester brillant.",
+      "Attends une minute avant de servir : la chaleur du ramequin finit de faire prendre le blanc."
     ],
-    "astuce": "Pour un jaune bien coulant, vise 13 minutes ; pour un jaune pris, va jusqu'à 20."
+    "astuce": "Si le blanc est encore transparent au centre, remets 3 minutes et vérifie à nouveau, jamais plus d'un coup."
   },
   {
     "slug": "oeufs-au-four-poivrons-oignons",
@@ -341,32 +343,32 @@
     "astuce": "Ajoute les haricots seulement en fin de cuisson : mis dès le départ, ils éclatent et se dessèchent."
   },
   {
-    "slug": "chou-fleur-roti-pois-chiches-curry",
-    "titre": "Chou-fleur rôti aux pois chiches et au curry",
+    "slug": "brocoli-roti-pois-chiches-citron",
+    "titre": "Brocoli rôti aux pois chiches et au citron",
     "type_repas": "diner",
     "temps_prep_min": 10,
-    "temps_cuisson_min": 30,
+    "temps_cuisson_min": 25,
     "portions_base": 2,
     "materiel": ["four"],
-    "tags": ["healthy", "monde"],
+    "tags": ["healthy", "proteines"],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "chou-fleur", "quantite_g": 500 },
+      { "slug": "brocoli", "quantite_g": 450 },
       { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
-      { "slug": "yaourt-grec", "quantite_g": 80 },
+      { "slug": "citron", "quantite_g": 60 },
       { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "ail-en-poudre", "quantite_g": 3 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
-      "Allume le four à 220 °C et détache le chou-fleur en petits bouquets de la taille d'une noix, les grosses têtes resteraient crues au centre.",
-      "Rince et égoutte les pois chiches, puis sèche-les bien pour qu'ils rôtissent au lieu de cuire à la vapeur.",
-      "Mélange bouquets et pois chiches dans un plat avec l'huile, le curry, le sel et le poivre, jusqu'à ce que tout soit jaune uniformément.",
-      "Étale sans superposer et enfourne 30 minutes, en remuant une fois : les pointes du chou-fleur doivent être brunes, presque brûlées, c'est là qu'il devient sucré.",
-      "Sers avec le yaourt grec froid à côté, salé et poivré, qui rafraîchit les épices."
+      "Allume le four à 220 °C et détache le brocoli en petits bouquets, en fendant les plus gros en deux pour qu'ils cuisent à la même vitesse.",
+      "Rince les pois chiches, égoutte-les et sèche-les dans un torchon : c'est l'eau restante qui les empêche de croustiller.",
+      "Mélange bouquets et pois chiches dans un plat avec l'huile, l'ail en poudre, le sel et le poivre, puis étale sans superposer.",
+      "Enfourne 25 minutes en remuant une fois : les pointes du brocoli doivent être brunes et croquantes, pas vert pâle et molles.",
+      "Presse le citron sur le plat brûlant à la sortie du four et mélange une dernière fois avant de servir."
     ],
-    "astuce": "Garde les feuilles vertes du chou-fleur et rôtis-les avec : elles deviennent croustillantes comme des chips."
+    "astuce": "N'épluche pas le tronc du brocoli : coupe-le en bâtonnets et rôtis-le avec, c'est la partie la plus sucrée."
   },
   {
     "slug": "butternut-haricots-rouges-au-four",
@@ -542,33 +544,32 @@
     "astuce": "Le navet peut être amer : choisis-en de petits, à la peau lisse, et rôtis-les bien pour qu'ils deviennent sucrés."
   },
   {
-    "slug": "tian-courgettes-tomates-four",
-    "titre": "Tian de courgettes et tomates",
+    "slug": "chou-fleur-roti-amandes-curcuma",
+    "titre": "Chou-fleur rôti aux amandes et au curcuma",
     "type_repas": "diner",
-    "temps_prep_min": 12,
-    "temps_cuisson_min": 32,
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
     "portions_base": 2,
     "materiel": ["four"],
-    "tags": ["healthy", "famille"],
+    "tags": ["healthy", "monde"],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "courgette", "quantite_g": 350 },
-      { "slug": "tomate", "quantite_g": 350 },
-      { "slug": "oignon", "quantite_g": 100 },
-      { "slug": "ail", "quantite_g": 8 },
+      { "slug": "chou-fleur", "quantite_g": 600 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "citron", "quantite_g": 60 },
       { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "herbes-de-provence", "quantite_g": 3 },
+      { "slug": "curcuma", "quantite_g": 3 },
+      { "slug": "cumin", "quantite_g": 3 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
-      "Allume le four à 200 °C et coupe courgettes et tomates en rondelles de trois millimètres : plus épaisses, elles ne cuiraient pas en 30 minutes.",
-      "Émince l'oignon et l'ail très finement et étale-les au fond du plat avec la moitié de l'huile, ils serviront de lit parfumé.",
-      "Range les rondelles debout, serrées et alternées, une courgette une tomate, en les inclinant comme des dominos.",
-      "Arrose du reste d'huile, sale, poivre et saupoudre d'herbes de Provence sur toute la surface.",
-      "Enfourne 32 minutes : le tian est prêt quand les tranches ont réduit, que les bords sont grillés et qu'il ne reste presque plus de jus.",
-      "Laisse reposer 5 minutes avant de servir, les saveurs se mélangent en refroidissant un peu."
+      "Allume le four à 220 °C et détache le chou-fleur en bouquets de la taille d'une noix : les grosses têtes resteraient crues au cœur.",
+      "Dans un plat, mélange les bouquets avec l'huile, le curcuma, le cumin, le sel et le poivre jusqu'à ce que tout soit jaune uniformément.",
+      "Étale en une seule couche, faces plates contre le fond du plat, et enfourne 25 minutes sans y toucher.",
+      "Concasse grossièrement les amandes au couteau, répartis-les sur le chou-fleur et remets 5 minutes pour qu'elles grillent sans brûler.",
+      "Sers quand les pointes du chou-fleur sont brunes, presque noires par endroits, avec le jus du citron pressé par-dessus."
     ],
-    "astuce": "Si les tomates rendent beaucoup d'eau, poursuis 5 minutes de plus : c'est l'évaporation qui concentre le goût."
+    "astuce": "Garde les feuilles vertes du chou-fleur et rôtis-les avec les bouquets : elles deviennent croustillantes comme des chips."
   }
 ]

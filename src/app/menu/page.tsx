@@ -7,7 +7,7 @@ import { CarteRepas } from "@/components/CarteRepas";
 import { InvitationEcranAccueil } from "@/components/InvitationEcranAccueil";
 import { Logo } from "@/components/Logo";
 import { euros } from "@/lib/courses";
-import { ajouterRemplacement, JOURS, useMenu } from "@/lib/menu-client";
+import { ajouterRemplacement, avancerSemaine, estAbonne, JOURS, useMenu } from "@/lib/menu-client";
 
 /**
  * Écran 10 — le résultat, entièrement gratuit.
@@ -41,6 +41,16 @@ export default function EcranMenu() {
   async function changer(recipeId: string) {
     ajouterRemplacement(recipeId);
     await recharger();
+  }
+
+  async function semaineSuivante() {
+    if (!estAbonne()) {
+      router.push("/paywall?de=semaine");
+      return;
+    }
+    avancerSemaine();
+    await recharger();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   return (
@@ -131,12 +141,13 @@ export default function EcranMenu() {
           </p>
 
           {/* Troisième et dernier déclencheur du mur de paiement. */}
-          <Link
-            href="/paywall?de=semaine"
-            className="mt-4 flex h-13 w-full items-center justify-center rounded-full border border-trait bg-carte py-3.5 font-semibold text-sapin"
+          <button
+            type="button"
+            onClick={semaineSuivante}
+            className="mt-4 flex w-full items-center justify-center rounded-full border border-trait bg-carte py-3.5 font-semibold text-sapin"
           >
             Générer la semaine suivante
-          </Link>
+          </button>
         </div>
       </main>
 

@@ -1,0 +1,574 @@
+[
+  {
+    "slug": "salade-de-pates-thon-tomates-cerises",
+    "titre": "Salade de pâtes au thon et tomates cerises",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "olives-vertes", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "vinaigre-de-vin", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Cuis les penne 10 minutes dans une grande casserole d'eau salée et sors-les encore fermes sous la dent : elles vont continuer à s'attendrir en refroidissant dans la boîte.",
+      "Égoutte-les, passe-les 30 secondes sous l'eau froide pour arrêter la cuisson, puis mélange-les tout de suite avec l'huile pour qu'elles ne se collent pas en paquet.",
+      "Ouvre le thon et presse bien le couvercle contre la boîte pour chasser l'eau, sinon la salade sera trempée à midi, puis émiette-le sur les pâtes.",
+      "Coupe les tomates cerises en deux, ajoute-les avec les olives, le vinaigre, le sel et le poivre, et mélange sans écraser.",
+      "Tasse le tout dans une boîte hermétique et garde-la au frais : elle tient sans broncher jusqu'au lendemain midi."
+    ],
+    "astuce": "Garde une cuillère d'huile d'olive à part et verse-la au moment de manger : les pâtes froides boivent la sauce et ça les réveille."
+  },
+  {
+    "slug": "salade-de-riz-jambon-mais",
+    "titre": "Salade de riz au jambon et au maïs",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 160 },
+      { "slug": "jambon-blanc", "quantite_g": 200 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "cornichons", "quantite_g": 50 },
+      { "slug": "huile-de-tournesol", "quantite_g": 20 },
+      { "slug": "moutarde", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Cuis le riz 10 minutes dans une grande quantité d'eau salée, puis égoutte-le et rince-le à l'eau froide jusqu'à ce qu'il soit tiède et que les grains se séparent.",
+      "Pendant ce temps, coupe le jambon en lanières d'un centimètre et les cornichons en rondelles fines.",
+      "Fouette la moutarde avec l'huile dans un bol jusqu'à obtenir une sauce lisse, puis sale et poivre.",
+      "Mélange le riz froid avec le jambon, le maïs bien égoutté et les cornichons, puis verse la sauce et remue.",
+      "Répartis dans deux boîtes et laisse au frais : le riz absorbe la sauce en reposant, c'est meilleur au bout de quelques heures."
+    ],
+    "astuce": "Si tu trouves la salade sèche le lendemain, une cuillère de moutarde délayée dans un filet d'eau la relance sans la graisser."
+  },
+  {
+    "slug": "salade-de-quinoa-feta-concombre",
+    "titre": "Salade de quinoa à la feta et au concombre",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 160 },
+      { "slug": "feta", "quantite_g": 150 },
+      { "slug": "concombre", "quantite_g": 200 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Cuis le quinoa 10 minutes dans deux fois son volume d'eau salée : il est prêt quand le petit germe blanc se détache en spirale autour du grain.",
+      "Égoutte-le et étale-le sur une assiette pour qu'il refroidisse vite, sinon la vapeur retenue le rend pâteux.",
+      "Coupe le concombre en quatre dans la longueur, gratte les graines du centre avec une cuillère puis taille en dés : c'est le cœur du concombre qui rend toute l'eau.",
+      "Mélange le quinoa froid avec le concombre, la feta écrasée à la fourchette, le jus du citron, l'huile, le sel et le poivre.",
+      "Mets en boîte et garde au frais ; la feta sale la salade en reposant, goûte avant de resaler."
+    ],
+    "astuce": "Sale le concombre en dés et laisse-le égoutter 5 minutes dans une passoire si tu prépares la salade la veille."
+  },
+  {
+    "slug": "salade-de-boulgour-crevettes-citron",
+    "titre": "Salade de boulgour aux crevettes et citron",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 7,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "boulgour", "quantite_g": 150 },
+      { "slug": "crevettes-cuites", "quantite_g": 220 },
+      { "slug": "concombre", "quantite_g": 200 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse le boulgour dans une casserole avec une fois et demie son volume d'eau salée, porte à ébullition, coupe le feu et couvre 7 minutes.",
+      "Égraine-le à la fourchette et étale-le pour le refroidir : un boulgour tiède mis en boîte continue de cuire et devient collant.",
+      "Coupe le concombre en dés après avoir retiré les graines du centre, et garde les crevettes entières.",
+      "Mélange le boulgour froid avec le concombre, le jus du citron, l'huile, le sel et le poivre.",
+      "Pose les crevettes par-dessus sans les mélanger et ferme la boîte : elles restent fermes et tu remues au moment de manger."
+    ],
+    "astuce": "Les crevettes cuites du rayon frais se gardent mal au chaud : transporte la boîte avec un pack de froid si tu manges après 13 heures."
+  },
+  {
+    "slug": "salade-de-pommes-de-terre-thon-oignon-rouge",
+    "titre": "Salade de pommes de terre au thon et oignon rouge",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "oignon-rouge", "quantite_g": 60 },
+      { "slug": "cornichons", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "vinaigre-de-vin", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre non épluchées en cubes de deux centimètres et cuis-les 12 minutes dans l'eau salée : la pointe d'un couteau doit entrer sans forcer mais le cube doit rester entier.",
+      "Égoutte-les et arrose-les de vinaigre pendant qu'elles sont encore chaudes, c'est le seul moment où elles absorbent l'assaisonnement.",
+      "Laisse-les tiédir dix minutes pendant que tu émince l'oignon rouge très fin et que tu coupes les cornichons en rondelles.",
+      "Égoutte le thon en pressant la boîte, émiette-le et mélange tout avec l'huile, le sel et le poivre.",
+      "Mets en boîte une fois complètement refroidi : chaud, ça fait de la buée et la salade devient molle."
+    ],
+    "astuce": "Passe l'oignon rouge émincé sous l'eau froide une minute : il perd son piquant agressif et ne dominera pas la boîte à midi."
+  },
+  {
+    "slug": "salade-d-oeufs-durs-mais-cornichons",
+    "titre": "Salade d'œufs durs, maïs et cornichons",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "cornichons", "quantite_g": 50 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "mayonnaise", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Plonge les œufs dans l'eau bouillante et compte 10 minutes exactement pour un jaune ferme qui ne s'effrite pas.",
+      "Passe-les aussitôt sous l'eau froide deux minutes : le choc décolle la coquille et évite le cerne gris autour du jaune.",
+      "Écale-les, coupe-les en quartiers, puis ciselle la ciboulette et coupe les cornichons en rondelles.",
+      "Mélange le maïs égoutté, les cornichons, la ciboulette, la mayonnaise, le sel et le poivre dans la boîte.",
+      "Pose les quartiers d'œufs par-dessus sans remuer, ferme et garde au frais : mélangés trop tôt, ils se défont en purée."
+    ],
+    "astuce": "Si tu n'as pas de mayonnaise, deux cuillères de fromage blanc avec une pointe de moutarde font une liaison plus légère qui ne tourne pas."
+  },
+  {
+    "slug": "salade-de-coquillettes-jambon-comte",
+    "titre": "Salade de coquillettes au jambon et comté",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 9,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "famille", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "coquillettes", "quantite_g": 160 },
+      { "slug": "jambon-blanc", "quantite_g": 150 },
+      { "slug": "comte", "quantite_g": 80 },
+      { "slug": "cornichons", "quantite_g": 50 },
+      { "slug": "mayonnaise", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Cuis les coquillettes 9 minutes dans l'eau salée, égoutte-les et rince-les à l'eau froide pour qu'elles arrêtent de cuire et ne collent pas.",
+      "Coupe le jambon et le comté en petits dés de la taille des coquillettes : c'est ce format qui rend la salade agréable à manger à la fourchette.",
+      "Ajoute les cornichons en rondelles, la mayonnaise, le sel et le poivre, puis mélange jusqu'à ce que tout soit enrobé.",
+      "Répartis dans deux boîtes bien fermées et garde au frais jusqu'au départ.",
+      "Sors la boîte du sac dix minutes avant de manger : le comté froid est dur et sans goût, tiède il redevient fondant."
+    ],
+    "astuce": "Remplace la moitié de la mayonnaise par du fromage blanc si tu la trouves trop lourde à midi."
+  },
+  {
+    "slug": "salade-de-pois-chiches-feta-concombre",
+    "titre": "Salade de pois chiches à la feta et au concombre",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "feta", "quantite_g": 120 },
+      { "slug": "concombre", "quantite_g": 200 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse les pois chiches dans une passoire, rince-les à l'eau froide jusqu'à ce que la mousse disparaisse et secoue bien pour les sécher.",
+      "Coupe le concombre en deux dans la longueur, retire le cœur plein de graines à la cuillère et taille le reste en demi-lunes.",
+      "Coupe les tomates cerises en deux et écrase la feta en gros morceaux avec les doigts plutôt qu'au couteau, elle s'accroche mieux à la salade.",
+      "Mélange tout avec l'huile, l'origan, le sel et le poivre, puis mets en boîte.",
+      "Garde au frais : plus elle repose, plus les pois chiches prennent le goût de l'origan, c'est une salade qui gagne à attendre."
+    ],
+    "astuce": "Une cuillère du jus de la boîte de pois chiches ajoutée à l'huile lie la sauce et évite d'en rajouter."
+  },
+  {
+    "slug": "salade-grecque-au-thon",
+    "titre": "Salade grecque au thon",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "tomate", "quantite_g": 300 },
+      { "slug": "concombre", "quantite_g": 200 },
+      { "slug": "feta", "quantite_g": 120 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les tomates en quartiers épais et retire la partie gélatineuse pleine de pépins avec le doigt : c'est elle qui noie la boîte.",
+      "Taille le concombre épépiné en gros dés et coupe la feta en cubes d'un centimètre.",
+      "Égoutte le thon en pressant fort la boîte, puis émiette-le en gros morceaux.",
+      "Assemble dans la boîte en couches, thon en bas, légumes au milieu, feta sur le dessus, et poivre.",
+      "Transporte l'huile, l'origan et le sel dans un petit pot à part et verse-les au dernier moment : salés le matin, les légumes rendent leur eau."
+    ],
+    "astuce": "Si tu n'as pas de petit pot, mets l'huile dans le fond de la boîte et les légumes par-dessus sans mélanger."
+  },
+  {
+    "slug": "salade-de-betterave-chevre-noix",
+    "titre": "Salade de betterave, chèvre et noix",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "betterave-cuite", "quantite_g": 300 },
+      { "slug": "chevre-buche", "quantite_g": 160 },
+      { "slug": "noix", "quantite_g": 40 },
+      { "slug": "graines-de-courge", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Éponge les betteraves cuites dans du papier absorbant avant de les couper : elles arrivent trempées du sachet et coloreraient tout en rose délavé.",
+      "Coupe-les en cubes de deux centimètres et le chèvre en rondelles épaisses d'un centimètre.",
+      "Casse grossièrement les noix entre tes doigts pour garder de gros morceaux qui restent croquants.",
+      "Mélange les betteraves avec l'huile, le vinaigre, le sel et le poivre, puis verse-les dans la boîte.",
+      "Pose le chèvre, les noix et les graines de courge par-dessus sans remuer : au contact du jus, ils ramollissent en une heure."
+    ],
+    "astuce": "Si le chèvre s'écrase au transport, prends-le très froid et coupe-le avec un couteau passé sous l'eau chaude."
+  },
+  {
+    "slug": "salade-de-chou-blanc-au-jambon",
+    "titre": "Salade de chou blanc au jambon",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "chou-blanc", "quantite_g": 300 },
+      { "slug": "jambon-blanc", "quantite_g": 200 },
+      { "slug": "carotte", "quantite_g": 150 },
+      { "slug": "mayonnaise", "quantite_g": 50 },
+      { "slug": "moutarde", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Émince le chou blanc le plus finement possible, presque en fils : épais, il reste dur et impossible à mâcher froid.",
+      "Sale-le, masse-le une minute entre tes mains et laisse-le dégorger pendant que tu râpes les carottes.",
+      "Presse le chou dans tes poings pour en chasser l'eau : c'est cette étape qui empêche la sauce de se diluer dans le sac.",
+      "Coupe le jambon en lanières et mélange tout avec la mayonnaise, la moutarde et le poivre.",
+      "Mets en boîte bien tassé et garde au frais : contrairement à la salade verte, ce chou reste croquant jusqu'au lendemain."
+    ],
+    "astuce": "Un trait de vinaigre à la place d'un peu de mayonnaise allège la sauce et fait tenir le chou encore plus longtemps."
+  },
+  {
+    "slug": "salade-de-thon-mais-haricots-rouges",
+    "titre": "Salade de thon, maïs et haricots rouges",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 250 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "oignon-rouge", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "vinaigre-de-vin", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les haricots rouges à l'eau froide jusqu'à ce que l'eau ressorte claire, sinon la salade garde un goût de conserve.",
+      "Égoutte le maïs et le thon en pressant bien, puis laisse-les cinq minutes dans la passoire pour finir de se vider.",
+      "Émince l'oignon rouge en tout petits dés pour qu'il se répartisse partout sans faire de bouchée trop forte.",
+      "Mélange tout avec l'huile, le vinaigre, le sel et le poivre, en écrasant légèrement quelques haricots pour épaissir la sauce.",
+      "Mets en boîte : entièrement composée de produits de conserve, cette salade ne rend pas d'eau et tient deux jours au frais."
+    ],
+    "astuce": "Une pincée de cumin transforme complètement cette salade sans rien changer d'autre."
+  },
+  {
+    "slug": "salade-de-haricots-rouges-cheddar-poivron",
+    "titre": "Salade de haricots rouges au cheddar et poivron",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 100 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "mais-en-conserve", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "cumin", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince et égoutte les haricots rouges et le maïs, puis étale-les quelques minutes sur un torchon pour les sécher.",
+      "Épépine le poivron et coupe-le en dés d'un centimètre : cru, il reste croquant toute la journée là où la tomate se serait effondrée.",
+      "Empile les tranches de cheddar et coupe-les en lanières puis en petits carrés.",
+      "Mélange tout avec l'huile, le cumin, le sel et le poivre jusqu'à ce que la poudre de cumin colore les haricots.",
+      "Ferme la boîte et garde au frais ; le cheddar durcit au froid mais redevient souple dix minutes après l'avoir sorti."
+    ],
+    "astuce": "Écrase une cuillère de haricots contre la paroi du saladier avant de mélanger : ça crée une sauce crémeuse sans ajouter de matière grasse."
+  },
+  {
+    "slug": "salade-de-concombre-au-saumon-fume",
+    "titre": "Salade de concombre au saumon fumé",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "concombre", "quantite_g": 300 },
+      { "slug": "saumon-fume", "quantite_g": 160 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 100 },
+      { "slug": "citron", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le concombre en rondelles épaisses, sale-les et laisse-les dégorger cinq minutes dans une passoire.",
+      "Presse-les entre deux feuilles de papier absorbant : un concombre non dégorgé rend un demi-verre d'eau dans la boîte.",
+      "Détends le fromage ail et fines herbes avec le jus du citron, l'huile et le poivre jusqu'à obtenir une crème souple.",
+      "Coupe le saumon fumé en larges lanières avec des ciseaux, c'est plus net qu'au couteau.",
+      "Mets le concombre au fond de la boîte, le saumon dessus, et transporte la crème dans un petit pot à mélanger sur place."
+    ],
+    "astuce": "Si tu n'as pas de petit pot, étale la crème directement sur les lanières de saumon : elle tient dessus au lieu de couler."
+  },
+  {
+    "slug": "taboule-de-boulgour-aux-pois-chiches",
+    "titre": "Taboulé de boulgour aux pois chiches",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "boulgour", "quantite_g": 120 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 350 },
+      { "slug": "tomate", "quantite_g": 300 },
+      { "slug": "persil-frais", "quantite_g": 25 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse le boulgour dans un saladier avec le jus du citron et 15 cl d'eau froide : le boulgour fin gonfle sans cuisson, il suffit de le laisser tremper.",
+      "Pendant qu'il gonfle, coupe les tomates en petits dés en jetant le jus et les pépins, et hache le persil finement.",
+      "Au bout de 15 minutes, presse le boulgour entre tes mains pour retirer le trop-plein de liquide, il doit être tendre et non détrempé.",
+      "Ajoute les pois chiches rincés, les tomates, le persil, l'huile, le sel et le poivre, puis mélange.",
+      "Mets en boîte et garde au frais ; le boulgour continue d'absorber les jus, la texture est meilleure après quelques heures."
+    ],
+    "astuce": "Si le boulgour reste dur au bout de 15 minutes, il est trop gros : ajoute deux cuillères d'eau chaude du robinet et attends cinq minutes de plus."
+  },
+  {
+    "slug": "salade-de-tomates-mozzarella-jambon",
+    "titre": "Salade de tomates, mozzarella et jambon",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "tomate", "quantite_g": 350 },
+      { "slug": "mozzarella", "quantite_g": 200 },
+      { "slug": "jambon-blanc", "quantite_g": 100 },
+      { "slug": "basilic-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sors la mozzarella de son sachet dix minutes avant et laisse-la s'égoutter sur du papier absorbant, elle est gorgée de saumure.",
+      "Coupe les tomates en quartiers, retire les pépins et le jus, et taille la mozzarella en cubes.",
+      "Roule les tranches de jambon sur elles-mêmes et coupe-les en lanières épaisses.",
+      "Range le tout dans la boîte, poivre, et déchire le basilic à la main juste avant de fermer, le couteau le fait noircir.",
+      "Emporte l'huile, le vinaigre et le sel à part : versés le matin, ils font rendre leur eau aux tomates."
+    ],
+    "astuce": "Une mozzarella trop humide se rattrape en la salant légèrement dix minutes avant de l'égoutter."
+  },
+  {
+    "slug": "salade-de-radis-avocat-crevettes",
+    "titre": "Salade de radis, avocat et crevettes",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "crevettes-cuites", "quantite_g": 220 },
+      { "slug": "radis", "quantite_g": 200 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les radis en rondelles fines : crus et fermes, ils tiennent des heures sans ramollir contrairement à une salade verte.",
+      "Coupe l'avocat en gros cubes et arrose-le immédiatement de la moitié du jus de citron, sinon il noircit avant midi.",
+      "Mélange les crevettes avec les radis, l'huile, le reste du citron, le sel et le poivre.",
+      "Verse dans la boîte et pose l'avocat sur le dessus, sans remuer, pour qu'il ne s'écrase pas dans le sac.",
+      "Ferme et garde au frais ; mélange d'un coup de fourchette au moment de manger."
+    ],
+    "astuce": "Choisis un avocat qui cède à peine sous le pouce : trop mûr, il devient de la purée dans le transport."
+  },
+  {
+    "slug": "carottes-rapees-au-thon-et-graines",
+    "titre": "Carottes râpées au thon et graines de tournesol",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "carotte", "quantite_g": 350 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "raisins-secs", "quantite_g": 40 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "vinaigre-de-vin", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Râpe les carottes avec les gros trous de la râpe : en fils épais elles restent croquantes, en purée fine elles rendent leur eau.",
+      "Égoutte le thon en pressant la boîte et émiette-le sur les carottes.",
+      "Ajoute les raisins secs et mélange avec l'huile, le vinaigre, le sel et le poivre.",
+      "Mets en boîte et garde les graines de tournesol dans un coin de sac à part.",
+      "Verse les graines juste avant de manger : au contact des carottes elles s'humidifient et perdent tout leur croquant."
+    ],
+    "astuce": "Fais gonfler les raisins secs deux minutes dans le vinaigre avant de mélanger, ils deviennent moelleux et parfument toute la salade."
+  },
+  {
+    "slug": "salade-de-sardines-et-pois-chiches",
+    "titre": "Salade de sardines et pois chiches au citron",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "sardines-a-l-huile", "quantite_g": 200 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 300 },
+      { "slug": "oignon-rouge", "quantite_g": 50 },
+      { "slug": "persil-frais", "quantite_g": 15 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les pois chiches et secoue-les bien dans la passoire pour qu'ils ne diluent pas la sauce.",
+      "Égoutte les sardines en gardant deux cuillères de leur huile, qui vaut mieux que n'importe quel assaisonnement ici.",
+      "Émince l'oignon rouge très fin et hache le persil.",
+      "Mélange les pois chiches avec l'oignon, le persil, le jus de citron, l'huile des sardines, l'huile d'olive, le sel et le poivre.",
+      "Pose les filets de sardines entiers sur le dessus dans la boîte : mélangés, ils partiraient en bouillie avant midi."
+    ],
+    "astuce": "Écrase quelques pois chiches à la fourchette avec le jus de citron : ça fait une base crémeuse qui tient les sardines en place."
+  },
+  {
+    "slug": "salade-de-celeri-pomme-comte",
+    "titre": "Salade de céleri, pomme et comté",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "celeri-branche", "quantite_g": 200 },
+      { "slug": "pomme", "quantite_g": 200 },
+      { "slug": "comte", "quantite_g": 160 },
+      { "slug": "noix", "quantite_g": 40 },
+      { "slug": "mayonnaise", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Retire les fils du céleri en tirant dessus avec la lame d'un couteau, puis coupe les branches en fines demi-lunes.",
+      "Coupe la pomme en bâtonnets sans l'éplucher et mélange-la tout de suite avec la mayonnaise : le gras l'empêche de brunir.",
+      "Taille le comté en petits dés plutôt qu'en râpé, ils gardent leur mâche au froid.",
+      "Ajoute le céleri, le sel et le poivre et remue jusqu'à ce que tout soit enrobé.",
+      "Mets en boîte et garde les noix concassées dans un petit sachet à verser au moment de manger, sinon elles ramollissent."
+    ],
+    "astuce": "Une pointe de moutarde dans la mayonnaise réveille cette salade qui peut vite paraître douce."
+  }
+]
