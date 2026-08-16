@@ -1,0 +1,553 @@
+[
+  {
+    "slug": "dahl-lentilles-corail-lait-de-coco",
+    "titre": "Dahl de lentilles corail au lait de coco",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 120 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Émince l'oignon finement et fais-le fondre dans l'huile à feu moyen pendant 3 minutes, jusqu'à ce qu'il devienne translucide et non doré.",
+      "Verse le curry sur l'oignon et remue 30 secondes : la poudre chauffée dans le gras libère son parfum, sinon le plat reste plat.",
+      "Ajoute les lentilles corail rincées, le lait de coco et 250 ml d'eau, puis porte à petits bouillons.",
+      "Laisse cuire 12 minutes sans couvercle en remuant de temps en temps ; c'est prêt quand les lentilles se sont défaites en purée épaisse.",
+      "Sale, poivre et sers bien chaud."
+    ],
+    "astuce": "Si le dahl épaissit trop en refroidissant, rallonge-le avec un fond d'eau chaude et remue."
+  },
+  {
+    "slug": "chili-sin-carne-haricots-rouges",
+    "titre": "Chili sin carne aux haricots rouges",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde", "famille"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe l'oignon et le poivron en dés d'un centimètre pour qu'ils cuisent à la même vitesse.",
+      "Fais-les revenir dans l'huile à feu vif 5 minutes, jusqu'à ce que les bords du poivron marquent légèrement.",
+      "Ajoute le cumin et le paprika, remue 30 secondes, puis verse les tomates concassées.",
+      "Égoutte et rince les haricots rouges, ajoute-les et laisse mijoter 15 minutes à feu doux sans couvercle.",
+      "C'est prêt quand la sauce nappe la cuillère et ne coule plus au fond de la poêle ; sale à ce moment-là."
+    ],
+    "astuce": "Une pincée de sucre corrige l'acidité si tes tomates concassées piquent trop."
+  },
+  {
+    "slug": "curry-pois-chiches-epinards",
+    "titre": "Curry de pois chiches aux épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "epinards-surgeles", "quantite_g": 200 },
+      { "slug": "lait-de-coco", "quantite_g": 150 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Chauffe l'huile et le curry ensemble 30 secondes à feu moyen, jusqu'à ce que ça sente fort.",
+      "Ajoute les épinards surgelés encore gelés et couvre 5 minutes : ils vont rendre leur eau et se détendre tout seuls.",
+      "Découvre et laisse l'eau s'évaporer 2 minutes, sinon la sauce sera fade et liquide.",
+      "Verse le lait de coco et les pois chiches égouttés et rincés, puis laisse frémir 7 minutes à feu doux.",
+      "Sale, poivre, et sers quand la sauce a la texture d'une crème légère."
+    ],
+    "astuce": "Écrase une dizaine de pois chiches à la fourchette dans la poêle : ça épaissit la sauce sans farine."
+  },
+  {
+    "slug": "poelee-haricots-rouges-mais",
+    "titre": "Poêlée de haricots rouges au maïs",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "poivron-vert", "quantite_g": 150 },
+      { "slug": "concentre-de-tomate", "quantite_g": 30 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe le poivron en lanières fines et fais-le sauter dans l'huile à feu vif 4 minutes, sans remuer sans arrêt pour qu'il colore.",
+      "Ajoute le concentré de tomate et le piment, remue 1 minute : le concentré doit foncer et coller un peu au fond.",
+      "Verse 100 ml d'eau et gratte le fond de la poêle avec la cuillère pour récupérer tout ce qui a attaché.",
+      "Ajoute les haricots rouges et le maïs égouttés et rincés, puis chauffe 6 minutes à feu moyen en remuant doucement.",
+      "Sale en fin de cuisson et sers quand il ne reste presque plus de liquide."
+    ],
+    "astuce": "Sers avec une tortilla de blé réchauffée dans la poêle sèche 30 secondes par face."
+  },
+  {
+    "slug": "soupe-epaisse-lentilles-vertes-carottes",
+    "titre": "Soupe épaisse de lentilles vertes et carottes",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-vertes", "quantite_g": 120 },
+      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les carottes en rondelles fines et l'oignon en dés, puis fais-les suer 4 minutes dans l'huile à feu moyen.",
+      "Ajoute les lentilles vertes rincées, le bouillon cube émietté et 700 ml d'eau.",
+      "Porte à ébullition puis baisse tout de suite à petits bouillons : à gros bouillons les lentilles éclatent et la soupe devient trouble.",
+      "Laisse cuire 22 minutes à couvert ; les lentilles sont prêtes quand elles s'écrasent sans résistance sous la fourchette.",
+      "Écrase grossièrement un tiers de la casserole à la fourchette pour épaissir, puis sale et poivre."
+    ],
+    "astuce": "Sale seulement à la fin : le sel ajouté trop tôt durcit la peau des lentilles et rallonge la cuisson."
+  },
+  {
+    "slug": "pois-chiches-courgettes-cumin",
+    "titre": "Pois chiches poêlés aux courgettes et cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "courgette", "quantite_g": 250 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte les pois chiches, rince-les et sèche-les dans un torchon : humides, ils bouillent au lieu de dorer.",
+      "Fais-les sauter seuls dans l'huile bien chaude 6 minutes sans y toucher toutes les dix secondes, jusqu'à ce que la peau se tende et craquelle.",
+      "Coupe la courgette en demi-lunes d'un demi-centimètre et ajoute-la avec le cumin.",
+      "Poursuis 7 minutes à feu vif : la courgette doit rester ferme au centre et marquée sur les faces.",
+      "Ajoute l'ail écrasé les 2 dernières minutes seulement, puis sale et poivre."
+    ],
+    "astuce": "L'ail mis dès le début brûle et rend le plat amer, d'où le passage tardif dans la poêle."
+  },
+  {
+    "slug": "lentilles-corail-curcuma-tomates",
+    "titre": "Lentilles corail au curcuma et tomates",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 120 },
+      { "slug": "tomates-concassees", "quantite_g": 300 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "curcuma", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais revenir l'oignon émincé dans l'huile 4 minutes à feu moyen, jusqu'à ce qu'il soit tendre et brillant.",
+      "Ajoute le curcuma et remue 30 secondes hors de la zone la plus chaude, car il brûle vite et devient amer.",
+      "Verse les tomates concassées, les lentilles corail rincées et 300 ml d'eau.",
+      "Laisse mijoter 14 minutes à découvert en remuant toutes les 4 minutes pour que rien n'accroche au fond.",
+      "Sale et poivre quand les lentilles sont fondantes et que la préparation tient sur la cuillère."
+    ],
+    "astuce": "Un filet de jus de citron au moment de servir réveille tout le plat."
+  },
+  {
+    "slug": "semoule-pois-chiches-legumes",
+    "titre": "Semoule aux pois chiches et légumes",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "famille"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "semoule-de-couscous", "quantite_g": 160 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "carotte", "quantite_g": 150 },
+      { "slug": "courgette", "quantite_g": 150 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Râpe grossièrement la carotte et la courgette : râpées, elles cuisent en 6 minutes au lieu de 15.",
+      "Fais-les sauter dans l'huile à feu vif 6 minutes avec le cumin, jusqu'à ce que l'eau rendue se soit évaporée.",
+      "Ajoute les pois chiches égouttés et rincés, sale et coupe le feu.",
+      "Fais bouillir 200 ml d'eau dans une casserole, verse-la sur la semoule dans un saladier et couvre 5 minutes sans y toucher.",
+      "Égraine la semoule à la fourchette puis mélange-la aux légumes encore chauds."
+    ],
+    "astuce": "Volume d'eau égal au volume de semoule : c'est la seule règle qui évite la semoule collante."
+  },
+  {
+    "slug": "shakshuka-poivrons",
+    "titre": "Shakshuka aux poivrons",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Émince l'oignon et le poivron et fais-les fondre 6 minutes dans l'huile à feu moyen, jusqu'à ce que le poivron plie sans casser.",
+      "Ajoute le cumin puis les tomates concassées, sale, et laisse réduire 7 minutes à feu doux.",
+      "Creuse quatre puits dans la sauce avec le dos d'une cuillère et casse un œuf dans chacun.",
+      "Couvre et laisse cuire 5 minutes à feu doux : les blancs doivent être opaques et les jaunes encore tremblants au centre.",
+      "Sers directement dans la poêle, avec du pain pour saucer."
+    ],
+    "astuce": "Si les blancs restent liquides, remets le couvercle une minute plutôt que de monter le feu, sinon le dessous brûle."
+  },
+  {
+    "slug": "omelette-champignons-persil",
+    "titre": "Omelette aux champignons et persil",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "champignon-de-paris", "quantite_g": 250 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les champignons en lamelles et fais-les sauter dans le beurre à feu vif 7 minutes.",
+      "Attends qu'ils aient rendu toute leur eau et qu'ils commencent à dorer : versés trop tôt dans les œufs, ils détrempent l'omelette.",
+      "Bats les œufs à la fourchette avec le sel, le poivre et le persil ciselé, juste assez pour mélanger blancs et jaunes.",
+      "Baisse le feu à moyen-doux et verse les œufs sur les champignons.",
+      "Ramène les bords vers le centre avec une spatule pendant 4 minutes, puis plie l'omelette en deux quand le dessus est encore un peu brillant."
+    ],
+    "astuce": "Une omelette qui paraît parfaitement cuite dans la poêle sera sèche dans l'assiette : coupe le feu un peu avant."
+  },
+  {
+    "slug": "oeufs-au-plat-poelee-de-legumes",
+    "titre": "Œufs au plat sur poêlée de légumes",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "healthy", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "poelee-de-legumes-surgelee", "quantite_g": 400 },
+      { "slug": "paprika", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse les légumes encore surgelés dans la poêle avec l'huile, à feu vif et sans couvercle.",
+      "Laisse cuire 10 minutes en remuant peu : l'eau doit s'évaporer complètement avant que les légumes puissent dorer.",
+      "Saupoudre le paprika, sale, poivre et étale les légumes en couche régulière.",
+      "Creuse quatre espaces et casse les œufs directement dessus, puis baisse le feu à doux.",
+      "Couvre 4 minutes : c'est prêt quand un voile blanc opaque recouvre le jaune."
+    ],
+    "astuce": "Casse chaque œuf dans un bol avant de le verser, ça évite les coquilles au milieu des légumes."
+  },
+  {
+    "slug": "riz-saute-petits-pois-oeuf",
+    "titre": "Riz sauté aux petits pois et œuf",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde", "famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 160 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Fais cuire le riz 12 minutes dans une casserole d'eau salée, égoutte-le et étale-le pour qu'il refroidisse et sèche un peu.",
+      "Chauffe l'huile à feu vif dans une poêle et jette-y les petits pois encore surgelés pendant 4 minutes.",
+      "Pousse les petits pois sur un côté, casse les œufs dans l'espace libre et brouille-les vite à la spatule.",
+      "Ajoute le riz et la sauce soja, puis fais sauter 4 minutes en écrasant les paquets de riz contre le fond.",
+      "Goûte avant de saler : la sauce soja apporte déjà beaucoup de sel."
+    ],
+    "astuce": "Du riz encore brûlant et humide colle en bouillie ; s'il te reste du riz de la veille, c'est encore mieux."
+  },
+  {
+    "slug": "omelette-pommes-de-terre-oignon",
+    "titre": "Omelette aux pommes de terre et oignon",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "pomme-de-terre", "quantite_g": 300 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre non épluchées en dés d'un centimètre maximum, sinon elles ne cuiront jamais en 15 minutes.",
+      "Fais-les cuire dans l'huile à feu moyen et à couvert pendant 12 minutes, en secouant la poêle de temps en temps.",
+      "Ajoute l'oignon émincé et poursuis 4 minutes à découvert, jusqu'à ce que les pommes de terre soient tendres au couteau.",
+      "Bats les œufs avec le sel et le poivre, verse-les dans la poêle et baisse le feu au minimum.",
+      "Laisse prendre 4 minutes à couvert : c'est cuit quand le dessus n'est plus liquide mais reste souple au toucher."
+    ],
+    "astuce": "Pour retourner l'omelette sans la casser, pose une assiette dessus, retourne la poêle, puis fais-la reglisser."
+  },
+  {
+    "slug": "poelee-courgettes-feta",
+    "titre": "Poêlée de courgettes à la feta",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "courgette", "quantite_g": 400 },
+      { "slug": "feta", "quantite_g": 150 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les courgettes en rondelles épaisses d'un demi-centimètre et range-les à plat dans la poêle bien chaude avec l'huile.",
+      "Laisse-les 4 minutes sans les bouger : c'est ce contact immobile qui les fait dorer au lieu de les faire rendre de l'eau.",
+      "Retourne-les, ajoute les tomates cerises coupées en deux et poursuis 5 minutes à feu moyen.",
+      "Coupe le feu, émiette la feta par-dessus et couvre 2 minutes pour qu'elle ramollisse sans fondre complètement.",
+      "Poivre et saupoudre l'origan avant de servir."
+    ],
+    "astuce": "Ne sale pas : la feta apporte déjà tout le sel dont le plat a besoin."
+  },
+  {
+    "slug": "gratin-pommes-de-terre-raclette-poele",
+    "titre": "Gratin de pommes de terre à la raclette, à la poêle",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "fromage-a-raclette", "quantite_g": 120 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "creme-liquide-legere", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en rondelles très fines, environ 2 millimètres : c'est la seule façon d'obtenir un gratin en 20 minutes.",
+      "Fais revenir l'oignon émincé dans l'huile 3 minutes, puis étale les rondelles de pommes de terre par-dessus en couches régulières.",
+      "Verse la crème, sale, poivre, couvre et laisse cuire 14 minutes à feu doux sans remuer.",
+      "Vérifie avec la pointe d'un couteau : elle doit traverser une rondelle sans effort.",
+      "Pose les tranches de raclette sur le dessus, remets le couvercle 3 minutes et sers dès que le fromage a fondu."
+    ],
+    "astuce": "Si le fond attache, glisse une cuillère à soupe d'eau sur le bord de la poêle et referme aussitôt le couvercle."
+  },
+  {
+    "slug": "poelee-aubergines-mozzarella",
+    "titre": "Poêlée d'aubergines à la mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "monde"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "aubergine", "quantite_g": 400 },
+      { "slug": "mozzarella", "quantite_g": 150 },
+      { "slug": "coulis-de-tomate", "quantite_g": 200 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les aubergines en cubes de deux centimètres et sale-les tout de suite dans la poêle : le sel les aide à rendre leur eau.",
+      "Fais-les cuire 12 minutes à feu moyen dans l'huile, à couvert les 6 premières minutes puis à découvert.",
+      "Elles sont prêtes quand elles sont fondantes au centre et dorées sur les faces, sans être spongieuses.",
+      "Verse le coulis de tomate et l'origan, puis laisse mijoter 4 minutes à feu doux.",
+      "Coupe le feu, dépose la mozzarella en morceaux, couvre 2 minutes et sers dès qu'elle file."
+    ],
+    "astuce": "L'aubergine boit énormément d'huile au début : n'en rajoute pas, elle la relâche en fin de cuisson."
+  },
+  {
+    "slug": "gnocchis-poeles-chevre-epinards",
+    "titre": "Gnocchis poêlés au chèvre et aux épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "gnocchis", "quantite_g": 400 },
+      { "slug": "chevre-buche", "quantite_g": 120 },
+      { "slug": "epinard-frais", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse les gnocchis crus directement dans la poêle avec l'huile, sans les faire bouillir avant.",
+      "Fais-les dorer 8 minutes à feu moyen en les remuant seulement toutes les 2 minutes, pour qu'une croûte se forme sur chaque face.",
+      "Ajoute les épinards frais par grosses poignées : ils occupent beaucoup de place mais fondent en 2 minutes.",
+      "Coupe le feu, émiette le chèvre par-dessus et remue une fois pour qu'il enrobe les gnocchis.",
+      "Poivre généreusement et sale seulement si tu goûtes que ça manque."
+    ],
+    "astuce": "Une poêle trop chargée fait cuire les gnocchis à la vapeur : si ta poêle est petite, dore-les en deux fois."
+  },
+  {
+    "slug": "tofu-saute-soja-brocoli",
+    "titre": "Tofu sauté au soja et brocoli",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-fume", "quantite_g": 250 },
+      { "slug": "brocoli", "quantite_g": 300 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "gingembre-frais", "quantite_g": 8 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Presse le tofu entre deux feuilles de papier absorbant pendant 2 minutes, puis coupe-le en cubes de deux centimètres.",
+      "Fais-le sauter dans l'huile très chaude 6 minutes en le retournant seulement quand une face est brune et se décolle toute seule.",
+      "Détaille le brocoli en petits bouquets et ajoute-les avec 3 cuillères à soupe d'eau, puis couvre 4 minutes.",
+      "Découvre, ajoute le gingembre râpé et la sauce soja, et fais sauter 2 minutes à feu vif.",
+      "Le brocoli doit rester vert vif et croquant sous la dent ; poivre et sers immédiatement."
+    ],
+    "astuce": "Du tofu humide colle à la poêle et se déchire : le sécher avant est ce qui change tout."
+  },
+  {
+    "slug": "tofu-curry-carottes-coco",
+    "titre": "Tofu au curry et carottes",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 250 },
+      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Sèche le tofu au papier absorbant, coupe-le en cubes et fais-le dorer 6 minutes dans l'huile chaude sur deux faces.",
+      "Sors les cubes de la poêle et réserve-les : ils ramolliraient dans la sauce s'ils y cuisaient tout du long.",
+      "Coupe les carottes en rondelles fines, fais-les revenir 3 minutes avec le curry dans la même poêle.",
+      "Verse le lait de coco et laisse frémir 5 minutes, jusqu'à ce que les carottes soient tendres mais pas molles.",
+      "Remets le tofu, réchauffe 1 minute, sale et sers."
+    ],
+    "astuce": "Le lait de coco ne doit jamais bouillir fort, sinon il se sépare et devient granuleux."
+  },
+  {
+    "slug": "nouilles-sautees-tofu-legumes",
+    "titre": "Nouilles sautées au tofu et légumes",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "monde", "proteines"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "nouilles-chinoises", "quantite_g": 160 },
+      { "slug": "tofu-fume", "quantite_g": 200 },
+      { "slug": "melange-wok-surgele", "quantite_g": 300 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais bouillir de l'eau dans une casserole et cuis les nouilles 3 minutes, puis égoutte-les et rince-les à l'eau froide pour stopper la cuisson.",
+      "Coupe le tofu en bâtonnets et fais-le dorer 5 minutes dans l'huile très chaude, sans remuer en permanence.",
+      "Ajoute le mélange wok encore surgelé et fais sauter 5 minutes à feu vif jusqu'à évaporation complète de l'eau.",
+      "Ajoute les nouilles et la sauce soja, et mélange 2 minutes en soulevant le tout avec deux spatules.",
+      "Poivre et sers tout de suite, tant que les légumes sont encore croquants."
+    ],
+    "astuce": "Si les nouilles collent en paquet, arrose-les d'un filet d'huile juste après les avoir égouttées."
+  }
+]

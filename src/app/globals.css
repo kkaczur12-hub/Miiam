@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   MIAM — direction artistique
+   Fond crème chaud (jamais blanc pur), vert sapin, un seul accent vert pâle.
+   Titres en serif à fort contraste, textes en sans-serif neutre et généreuse.
+   Pas de mode sombre : le produit se reconnaît à sa couleur crème sur TikTok,
+   un thème sombre casserait cette signature.
+--------------------------------------------------------------------------- */
+
+@theme {
+  --color-creme: #faf5ec;
+  --color-creme-profond: #f2ebde;
+  --color-sapin: #133a2b;
+  --color-sapin-clair: #1d5440;
+  --color-sapin-encre: #0b241a;
+  --color-menthe: #e4efe4;
+  --color-menthe-trait: #cfe1d1;
+  --color-carte: #ffffff;
+  --color-texte: #1c2320;
+  --color-texte-doux: #5c6660;
+  --color-trait: #e8e0d2;
+  --color-corail: #d9552f;
+
+  --font-titre: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-texte: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-carte: 1.5rem;
+  --radius-douce: 1rem;
+
+  --shadow-carte: 0 1px 2px rgb(19 58 43 / 0.04), 0 8px 24px -12px rgb(19 58 43 / 0.16);
+  --shadow-flottant: 0 -1px 0 rgb(19 58 43 / 0.06), 0 -12px 32px -20px rgb(19 58 43 / 0.25);
+
+  --animate-monte: monte 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-fondu: fondu 0.4s ease both;
+}
+
+@keyframes monte {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fondu {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+html {
+  background: var(--color-creme);
+  /* Empêche le rebond horizontal sur mobile quand une rangée déborde. */
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--color-creme);
+  color: var(--color-texte);
+  font-family: var(--font-texte);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  /* Le produit est un tunnel : on ne veut jamais de sélection de texte accidentelle
+     pendant qu'on tape sur des grosses cartes. Réactivé sur les zones de lecture. */
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-titre);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+/* Le chiffre qui porte tout le produit : le prix. */
+.chiffre {
+  font-family: var(--font-titre);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+
+/* Zone de lecture (fiche recette, étapes) : on rend la sélection au texte. */
+.lecture {
+  user-select: text;
+}
+
+/* Barre du bas fixe : on garde la place pour l'encoche iPhone. */
+.zone-sure {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

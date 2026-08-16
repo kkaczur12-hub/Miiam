@@ -1,0 +1,544 @@
+[
+  {
+    "slug": "airfryer-poulet-paprika-pommes-de-terre",
+    "titre": "Poulet au paprika et pommes de terre à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres sans les éplucher, coupe le poulet en gros morceaux, et mélange le tout dans un saladier avec l'huile, le paprika, le sel et le poivre.",
+      "Préchauffe l'air fryer trois minutes à 200 °C : un panier déjà chaud saisit la surface au lieu de dessécher lentement les aliments.",
+      "Verse d'abord les pommes de terre seules, étalées en une seule couche, et lance douze minutes à 200 °C en secouant le panier au bout de six minutes.",
+      "Pose les morceaux de poulet par-dessus sans les empiler et poursuis huit minutes à 190 °C, en secouant une fois à mi-parcours.",
+      "Coupe le plus gros morceau de poulet en deux : la chair doit être blanche jusqu'au centre et le jus qui coule parfaitement clair."
+    ],
+    "astuce": "Si le panier est petit, fais deux tournées de pommes de terre plutôt qu'une couche épaisse : entassées, elles cuisent à la vapeur et ne dorent jamais."
+  },
+  {
+    "slug": "airfryer-cuisses-poulet-herbes-courgette",
+    "titre": "Cuisses de poulet aux herbes et courgettes à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "cuisse-de-poulet", "quantite_g": 400 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "herbes-de-provence", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Frotte les cuisses de poulet avec la moitié de l'huile, les herbes, le sel et le poivre, en insistant sur la peau qui deviendra croustillante.",
+      "Dépose les cuisses peau vers le haut dans le panier de l'air fryer, sans qu'elles se touchent, et lance quinze minutes à 190 °C.",
+      "Pendant ce temps, coupe les courgettes en demi-rondelles épaisses et mélange-les avec le reste d'huile.",
+      "Ajoute les courgettes autour des cuisses et poursuis sept minutes à 190 °C, en secouant le panier une fois.",
+      "Le poulet est prêt quand la peau est dorée et croquante et que le jus, en piquant la cuisse, sort clair et non rosé."
+    ],
+    "astuce": "Ne sale pas les courgettes avant de les mettre dans le panier : elles rendraient leur eau et ramolliraient au lieu de rôtir."
+  },
+  {
+    "slug": "airfryer-poulet-miel-moutarde-carottes",
+    "titre": "Poulet miel-moutarde et carottes à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "carotte", "quantite_g": 300 },
+      { "slug": "miel", "quantite_g": 20 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mélange le miel, la moutarde, l'huile, le sel et le poivre dans un bol, puis enrobe les blancs de poulet coupés en deux dans le sens de l'épaisseur.",
+      "Coupe les carottes en bâtonnets de la taille d'un doigt : plus fins, ils brûleraient avant que le poulet soit cuit.",
+      "Étale les carottes dans le panier et lance dix minutes à 190 °C, en secouant à mi-cuisson.",
+      "Pose le poulet nappé de sauce sur les carottes, en une seule couche, et poursuis dix minutes à 180 °C.",
+      "Baisse la température plutôt que de prolonger si la sauce fonce trop vite : le miel caramélise et peut noircir en une minute."
+    ],
+    "astuce": "Garde une cuillère de sauce de côté pour en badigeonner le poulet à la sortie, ça relance le goût que la chaleur a atténué."
+  },
+  {
+    "slug": "airfryer-nuggets-de-poulet-maison",
+    "titre": "Nuggets de poulet maison à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "chapelure", "quantite_g": 60 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe le poulet en morceaux de la taille d'une bouchée, tous à peu près identiques pour qu'ils cuisent en même temps.",
+      "Bats l'œuf dans une assiette creuse, mélange la chapelure avec le paprika et le sel dans une autre, puis passe chaque morceau d'abord dans l'œuf puis dans la chapelure en pressant bien.",
+      "Vaporise ou badigeonne les nuggets d'huile sur toutes leurs faces : sans matière grasse, la chapelure reste pâle et farineuse.",
+      "Dépose-les en une seule couche dans le panier préchauffé à 190 °C et lance quatorze minutes, en les retournant à la moitié du temps.",
+      "Ils sont prêts quand la panure est dorée et sonne creux sous la pince ; coupe-en un pour vérifier que la chair est blanche au centre."
+    ],
+    "astuce": "S'il te reste des morceaux, fais deux tournées : entassés, les nuggets se collent entre eux et perdent leur croûte."
+  },
+  {
+    "slug": "airfryer-escalope-dinde-panee",
+    "titre": "Escalope de dinde panée à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "chapelure", "quantite_g": 60 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sale et poivre les escalopes sur les deux faces, puis trempe-les dans l'œuf battu et presse-les fermement dans la chapelure.",
+      "Badigeonne chaque face d'un filet d'huile : c'est cette fine couche de gras qui transforme la chapelure en croûte dorée.",
+      "Préchauffe l'air fryer trois minutes à 190 °C et pose les escalopes à plat, une seule couche, sans les faire se chevaucher.",
+      "Cuis quatorze minutes à 190 °C en retournant délicatement à sept minutes avec une pince, pour ne pas arracher la panure.",
+      "La dinde est cuite quand la panure est bien dorée et que la chair, entamée au couteau, est uniformément blanche."
+    ],
+    "astuce": "Si la panure se décolle, c'est que l'escalope était humide : sèche-la avec du papier absorbant avant de la passer dans l'œuf."
+  },
+  {
+    "slug": "airfryer-dinde-citron-courgette",
+    "titre": "Dinde au citron et aux courgettes à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la dinde en lanières larges et les courgettes en demi-rondelles épaisses, puis mélange-les avec l'huile, le sel et le poivre.",
+      "Préchauffe l'air fryer trois minutes à 190 °C, sinon les premières minutes servent juste à monter en température et la dinde sèche.",
+      "Étale les courgettes seules dans le panier et cuis six minutes à 190 °C en secouant une fois.",
+      "Ajoute les lanières de dinde en une seule couche et poursuis dix minutes à 180 °C, en secouant à mi-cuisson.",
+      "Presse le citron par-dessus dès la sortie du panier, quand tout est encore brûlant : le jus s'accroche mieux à chaud."
+    ],
+    "astuce": "Coupe les lanières de dinde épaisses plutôt que fines : trop fines, elles deviennent sèches et filandreuses en air fryer."
+  },
+  {
+    "slug": "airfryer-saucisses-toulouse-poivrons",
+    "titre": "Saucisses de Toulouse et poivrons à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "saucisse-de-toulouse", "quantite_g": 300 },
+      { "slug": "poivron-rouge", "quantite_g": 200 },
+      { "slug": "oignon", "quantite_g": 120 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le poivron en lanières larges et l'oignon en quartiers épais, puis mélange-les avec l'huile, le sel et le poivre.",
+      "Ne pique surtout pas les saucisses : la peau intacte garde le gras à l'intérieur et la chair reste moelleuse.",
+      "Dépose les saucisses et les légumes en une seule couche dans le panier préchauffé à 180 °C.",
+      "Cuis vingt minutes à 180 °C en retournant les saucisses et en secouant les légumes toutes les sept minutes environ.",
+      "Les saucisses sont prêtes quand elles sont uniformément brunes et fermes au toucher, sans jus rose à la coupe."
+    ],
+    "astuce": "Le gras qui tombe dans le tiroir peut fumer : verse deux cuillères d'eau au fond du tiroir avant de lancer la cuisson."
+  },
+  {
+    "slug": "airfryer-chipolatas-pommes-de-terre",
+    "titre": "Chipolatas et pommes de terre rôties à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "chipolata", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "herbes-de-provence", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en quartiers de la taille d'une bouchée et mélange-les avec l'huile, les herbes, le sel et le poivre.",
+      "Étale les quartiers en une seule couche dans le panier préchauffé à 200 °C et cuis quatorze minutes en secouant deux fois.",
+      "Pose les chipolatas sur le dessus, sans les piquer, et poursuis huit minutes à 180 °C.",
+      "Retourne les chipolatas à mi-parcours pour qu'elles brunissent des deux côtés au lieu de rester pâles dessous.",
+      "Sers dès la sortie : les pommes de terre air fryer perdent leur croustillant en cinq minutes si tu les laisses attendre."
+    ],
+    "astuce": "Des pommes de terre bien sèches croustillent mieux : si tu les as rincées, essuie-les avant de les huiler."
+  },
+  {
+    "slug": "airfryer-filet-mignon-porc-thym",
+    "titre": "Filet mignon de porc au thym à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "filet-mignon-de-porc", "quantite_g": 350 },
+      { "slug": "pomme-de-terre", "quantite_g": 350 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Frotte le filet mignon entier avec la moitié de l'huile, le thym, le sel et le poivre, sans le couper : entier, il reste juteux.",
+      "Coupe les pommes de terre en cubes de deux centimètres et enrobe-les du reste d'huile.",
+      "Étale les cubes dans le panier préchauffé à 200 °C et cuis dix minutes en secouant à mi-cuisson.",
+      "Pousse les pommes de terre sur les côtés, couche le filet mignon au centre et poursuis dix minutes à 180 °C en le retournant à mi-temps.",
+      "Sors la viande et laisse-la reposer trois minutes sur une assiette avant de la trancher, sinon tout le jus s'échappe sur la planche."
+    ],
+    "astuce": "Le filet mignon doit rester légèrement rosé au cœur : trop cuit, il devient sec et cotonneux."
+  },
+  {
+    "slug": "airfryer-lardons-croustillants-pommes-de-terre",
+    "titre": "Lardons croustillants et pommes de terre à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "lardons", "quantite_g": 150 },
+      { "slug": "pomme-de-terre", "quantite_g": 450 },
+      { "slug": "oignon-rouge", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres et l'oignon rouge en quartiers, puis mélange-les avec l'huile et le poivre.",
+      "Étale-les en une seule couche dans le panier préchauffé à 200 °C et lance quatorze minutes en secouant deux fois.",
+      "Éparpille les lardons par-dessus, bien séparés les uns des autres pour qu'ils grillent au lieu de coller en paquet.",
+      "Poursuis six minutes à 200 °C : les lardons doivent être brun foncé et raides, c'est là qu'ils croquent.",
+      "Sale seulement à la fin, en goûtant : les lardons apportent déjà beaucoup de sel au plat."
+    ],
+    "astuce": "Si de la fumée sort du panier, c'est le gras des lardons qui brûle : mets une cuillère d'eau dans le tiroir et continue."
+  },
+  {
+    "slug": "airfryer-boulettes-de-boeuf-cumin",
+    "titre": "Boulettes de bœuf au cumin à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "chapelure", "quantite_g": 40 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mélange à la main la viande hachée, la chapelure, l'œuf, le cumin, le sel et le poivre, sans écraser : trop travaillée, la viande devient compacte.",
+      "Forme des boulettes de la taille d'une balle de golf, en te mouillant les mains pour que la viande ne colle pas.",
+      "Roule-les légèrement dans l'huile et pose-les dans le panier préchauffé à 190 °C, espacées les unes des autres.",
+      "Cuis quatorze minutes à 190 °C en secouant le panier à sept minutes pour qu'elles dorent sur tout leur tour.",
+      "Ouvre une boulette pour vérifier : la viande doit être brune jusqu'au cœur, sans zone rouge humide."
+    ],
+    "astuce": "Fais-en une double fournée et garde les boulettes froides : réchauffées quatre minutes à 180 °C, elles redeviennent croustillantes."
+  },
+  {
+    "slug": "airfryer-steaks-haches-oignons-rouges",
+    "titre": "Steaks hachés et oignons rouges à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-5", "quantite_g": 300 },
+      { "slug": "oignon-rouge", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les oignons rouges en rondelles épaisses d'un centimètre et mélange-les avec l'huile et le paprika.",
+      "Étale les rondelles dans le panier préchauffé à 190 °C et cuis six minutes en secouant une fois.",
+      "Assaisonne les steaks hachés de sel et de poivre sur les deux faces et pose-les sur les oignons, sans qu'ils se touchent.",
+      "Cuis huit minutes à 190 °C en les retournant à quatre minutes ; ils resteront rosés au centre.",
+      "Prolonge de deux minutes si tu les préfères à cœur bien cuit, mais pas plus : au-delà, la viande hachée devient sèche."
+    ],
+    "astuce": "Creuse un léger cratère au centre de chaque steak avant cuisson, ils gonfleront moins et resteront plats."
+  },
+  {
+    "slug": "airfryer-merguez-poivrons-cumin",
+    "titre": "Merguez et poivrons au cumin à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "agneau",
+    "ingredients": [
+      { "slug": "merguez", "quantite_g": 300 },
+      { "slug": "poivron-rouge", "quantite_g": 200 },
+      { "slug": "poivron-vert", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Coupe les deux poivrons en lanières larges et mélange-les avec l'huile, le cumin et le sel.",
+      "Étale les lanières en une seule couche dans le panier préchauffé à 190 °C et cuis huit minutes en secouant une fois.",
+      "Pose les merguez entières sur les poivrons, sans les piquer, pour que leur gras parfumé coule sur les légumes.",
+      "Poursuis dix minutes à 180 °C en retournant les merguez à mi-cuisson.",
+      "Elles sont cuites quand la peau est tendue et brune et qu'aucun jus rouge ne sort quand tu appuies dessus."
+    ],
+    "astuce": "Les merguez rendent beaucoup de gras : vide le tiroir avant de refaire une fournée, sinon ça fume."
+  },
+  {
+    "slug": "airfryer-cotelettes-agneau-ail-haricots-verts",
+    "titre": "Côtelettes d'agneau à l'ail et haricots verts à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "agneau",
+    "ingredients": [
+      { "slug": "cotelettes-d-agneau", "quantite_g": 350 },
+      { "slug": "haricot-vert-frais", "quantite_g": 300 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Hache l'ail finement et mélange-le à l'huile, au sel et au poivre, puis frotte les côtelettes avec la moitié de ce mélange.",
+      "Équeute les haricots verts et enrobe-les du reste d'ail à l'huile.",
+      "Étale les haricots dans le panier préchauffé à 190 °C et cuis dix minutes en secouant à mi-cuisson.",
+      "Pose les côtelettes à plat par-dessus, en une seule couche, et poursuis huit minutes à 200 °C en les retournant à quatre minutes.",
+      "L'agneau doit rester rosé au centre : appuie dessus, la chair doit résister sans être dure comme du bois."
+    ],
+    "astuce": "Sors les côtelettes du réfrigérateur dix minutes avant : une viande glacée au cœur cuit inégalement en air fryer."
+  },
+  {
+    "slug": "airfryer-saumon-citron-tomates-cerises",
+    "titre": "Saumon au citron et tomates cerises à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "rapide"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-saumon", "quantite_g": 280 },
+      { "slug": "tomate-cerise", "quantite_g": 250 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sèche les filets de saumon avec du papier absorbant, huile-les légèrement, puis sale et poivre les deux faces.",
+      "Mélange les tomates cerises entières avec le reste d'huile et étale-les dans le panier préchauffé à 190 °C.",
+      "Pose les filets peau vers le bas à côté des tomates, sans les superposer, et lance douze minutes à 180 °C.",
+      "Ne retourne pas le saumon : la peau au contact du panier protège la chair et l'air chaud cuit le dessus tout seul.",
+      "Le saumon est prêt quand la chair s'ouvre en gros flocons sous la fourchette ; presse le citron dessus juste avant de servir."
+    ],
+    "astuce": "Si les filets sont fins, retire-les à dix minutes : le saumon passe de fondant à sec en deux minutes."
+  },
+  {
+    "slug": "airfryer-saumon-soja-miel-brocoli",
+    "titre": "Saumon laqué soja-miel et brocoli à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-saumon", "quantite_g": 280 },
+      { "slug": "brocoli", "quantite_g": 300 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "miel", "quantite_g": 20 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Mélange la sauce soja et le miel dans un bol, puis badigeonne généreusement les filets de saumon.",
+      "Détaille le brocoli en petits bouquets, enrobe-les d'huile et de sel et étale-les dans le panier préchauffé à 190 °C.",
+      "Cuis le brocoli seul six minutes à 190 °C en secouant une fois : les pointes doivent commencer à brunir.",
+      "Ajoute le saumon laqué et poursuis huit minutes à 180 °C, en repassant un peu de sauce dessus à mi-cuisson.",
+      "Sers dès que la chair du saumon se détache en flocons ; le brocoli doit rester ferme sous la dent."
+    ],
+    "astuce": "Le miel colle au panier : pose le saumon sur un morceau de papier cuisson perforé si tu n'as pas envie de frotter."
+  },
+  {
+    "slug": "airfryer-cabillaud-pane-citron",
+    "titre": "Dos de cabillaud pané au citron à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "dos-de-cabillaud", "quantite_g": 300 },
+      { "slug": "chapelure", "quantite_g": 50 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Sèche soigneusement les dos de cabillaud : un poisson humide ne garde pas sa panure.",
+      "Passe-les dans l'œuf battu puis dans la chapelure salée, en pressant fort pour que la couche tienne.",
+      "Badigeonne la panure d'huile sur toutes les faces, sinon elle ressortira blanche et poudreuse.",
+      "Dépose les dos en une seule couche dans le panier préchauffé à 190 °C et cuis douze minutes en les retournant à six minutes.",
+      "Le cabillaud est cuit quand la chair est opaque et s'écarte en feuillets ; arrose de citron au moment de servir."
+    ],
+    "astuce": "Si le poisson est surgelé, décongèle-le complètement avant : l'eau qui s'échappe détremperait toute la panure."
+  },
+  {
+    "slug": "airfryer-colin-tomates-cerises-olives",
+    "titre": "Colin aux tomates cerises et olives à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "rapide"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "filet-de-colin", "quantite_g": 300 },
+      { "slug": "tomate-cerise", "quantite_g": 250 },
+      { "slug": "olives-vertes", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Mélange les tomates cerises entières et les olives avec l'huile et l'origan.",
+      "Étale-les dans le panier préchauffé à 190 °C et cuis six minutes : les tomates doivent commencer à se fendre.",
+      "Sale les filets de colin et pose-les sur les légumes, en une seule couche, sans les faire chevaucher.",
+      "Poursuis huit minutes à 180 °C sans retourner le poisson : les filets de colin sont fragiles et se cassent à la pince.",
+      "La chair est cuite quand elle passe du translucide au blanc mat et se détache facilement en gros morceaux."
+    ],
+    "astuce": "Écrase deux tomates cuites à la fourchette dans le panier : leur jus fait une sauce instantanée pour le poisson."
+  },
+  {
+    "slug": "airfryer-crevettes-ail-paprika-courgette",
+    "titre": "Crevettes à l'ail et au paprika à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "crevettes-surgelees", "quantite_g": 300 },
+      { "slug": "courgette", "quantite_g": 250 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Décongèle les crevettes en les passant sous l'eau froide, puis sèche-les bien : mouillées, elles bouillent au lieu de rôtir.",
+      "Hache l'ail et mélange-le avec l'huile, le paprika et le sel, puis enrobe les crevettes et les courgettes coupées en demi-rondelles.",
+      "Étale les courgettes dans le panier préchauffé à 190 °C et cuis huit minutes en secouant une fois.",
+      "Ajoute les crevettes en une seule couche et poursuis quatre minutes à 190 °C, en secouant à deux minutes.",
+      "Sors-les dès qu'elles sont roses et recourbées en C : au-delà, elles se referment en O et deviennent caoutchouteuses."
+    ],
+    "astuce": "Ajoute l'ail haché seulement avec les crevettes : sur huit minutes de plus, il brûlerait et deviendrait amer."
+  },
+  {
+    "slug": "airfryer-truite-amandes-haricots-verts",
+    "titre": "Filet de truite aux amandes à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-truite", "quantite_g": 280 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "haricots-verts-surgeles", "quantite_g": 300 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sors les haricots verts du sachet sans les décongeler, mélange-les avec le beurre coupé en petits morceaux, le sel et le poivre.",
+      "Étale-les dans le panier préchauffé à 190 °C et cuis huit minutes en secouant deux fois pour évacuer l'eau du givre.",
+      "Pose les filets de truite peau vers le bas sur les haricots et parsème les amandes concassées dessus.",
+      "Poursuis six minutes à 180 °C sans retourner : les amandes doivent juste blondir, pas noircir.",
+      "La truite est cuite quand la chair devient rose pâle et opaque et se sépare en flocons à la fourchette."
+    ],
+    "astuce": "Si les amandes brunissent trop vite, couvre-les d'un petit morceau de papier cuisson pour les deux dernières minutes."
+  }
+]

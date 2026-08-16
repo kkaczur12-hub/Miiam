@@ -1,0 +1,131 @@
+import { NextResponse } from "next/server";
+import { construireListe, coutPortion, type RepasPourCourses } from "@/lib/courses";
+import { construireMenu, remplacer } from "@/lib/moteur";
+import { bibliotheque, magasinParId } from "@/lib/requetes";
+import { REPONSES_DEFAUT, type Reponses } from "@/lib/types";
+
+export const dynamic = "force-dynamic";
+
+/**
+ * Génère le menu de la semaine. Aucune IA, aucune écriture : une lecture en mémoire
+ * et une centaine de lignes de calcul. Ça prend quelques millisecondes — l'attente
+ * visible de quatre secondes est ajoutée côté écran, volontairement.
+ */
+export async function POST(req: Request) {
+  const corps = (await req.json()) as {
+    reponses?: Partial<Reponses>;
+    semaine?: string;
+    /** Remplacements demandés depuis le bouton « Changer » : recipe_id → nombre de clics. */
+    remplacements?: Record<string, number>;
+  };
+
+  const reponses: Reponses = { ...REPONSES_DEFAUT, ...corps.reponses };
+  const semaine = corps.semaine ?? semaineCourante();
+
+  const toutes = await bibliotheque();
+  if (toutes.length === 0) {
+    return NextResponse.json(
+      { erreur: "La bibliothèque de recettes est vide." },
+      { status: 503 }
+    );
+  }
+
+  const magasin = await magasinParId(reponses.magasin);
+  const coef = magasin?.coef_prix ?? 1;
+
+  // Les coûts en base sont des prix nationaux : on les module par l'enseigne choisie.
+  const ajustees = toutes.map((r) => ({ ...r, cout_portion: coutPortion(r, coef) }));
+
+  const { menu, recettes, alerte } = construireMenu(ajustees, reponses, semaine);
+
+  // Le bouton « Changer » : chaque clic décale d'un cran dans la liste des équivalents.
+  const substitutions = new Map<string, (typeof ajustees)[number]>();
+  const utilisees = [...recettes.keys()];
+  for (const [id, clics] of Object.entries(corps.remplacements ?? {})) {
+    const actuelle = recettes.get(id);
+    if (!actuelle || clics <= 0) continue;
+    const autre = remplacer(ajustees, reponses, actuelle, utilisees, clics - 1);
+    if (autre) substitutions.set(id, autre);
+  }
+
+  const finales = new Map(recettes);
+  for (const [id, autre] of substitutions) finales.set(autre.id, autre);
+
+  const joursFinaux = menu.jours.map((j) => ({
+    ...j,
+    repas: j.repas.map((p) => {
+      const sub = substitutions.get(p.recipe_id);
+      return sub ? { ...p, recipe_id: sub.id } : p;
+    }),
+  }));
+
+  // Recalcul des totaux après remplacement — sinon le prix affiché ment.
+  // Même règle qu'au moteur : on compte ce qui est mangé ce jour-là, pour le foyer,
+  // et jamais les portions cuisinées (sinon le reste de la veille est payé deux fois).
+  for (const j of joursFinaux) {
+    let kcal = 0, prot = 0, cout = 0;
+    for (const p of j.repas) {
+      const rec = finales.get(p.recipe_id);
+      if (!rec) continue;
+      kcal += rec.kcal_portion;
+      prot += rec.proteines_portion;
+      cout += rec.cout_portion * reponses.foyer;
+    }
+    j.kcal = Math.round(kcal);
+    j.proteines = Math.round(prot);
+    j.cout = Math.round(cout * 100) / 100;
+  }
+
+  // La liste de courses : seulement ce qu'on cuisine vraiment. Un déjeuner
+  // « reste de la veille » ne rachète rien, il est déjà payé par le dîner doublé.
+  const pourCourses: RepasPourCourses[] = [];
+  for (const j of joursFinaux) {
+    for (const p of j.repas) {
+      if (p.origine !== "cuisine") continue;
+      const rec = finales.get(p.recipe_id);
+      if (rec) pourCourses.push({ recette: rec, portions: p.portions });
+    }
+  }
+  const liste = construireListe(pourCourses, coef);
+
+  return NextResponse.json({
+    menu: {
+      ...menu,
+      jours: joursFinaux,
+      cout_total: Math.round(joursFinaux.reduce((s, j) => s + j.cout, 0) * 100) / 100,
+      nb_articles: liste.nbArticles,
+    },
+    recettes: Object.fromEntries(
+      [...finales.values()].map((r) => [
+        r.id,
+        {
+          id: r.id,
+          slug: r.slug,
+          titre: r.titre,
+          type_repas: r.type_repas,
+          temps_prep_min: r.temps_prep_min,
+          temps_cuisson_min: r.temps_cuisson_min,
+          tags: r.tags,
+          famille_proteine: r.famille_proteine,
+          kcal_portion: r.kcal_portion,
+          proteines_portion: r.proteines_portion,
+          glucides_portion: r.glucides_portion,
+          lipides_portion: r.lipides_portion,
+          cout_portion: r.cout_portion,
+          image_url: r.image_url,
+        },
+      ])
+    ),
+    courses: liste,
+    magasin,
+    alerte,
+  });
+}
+
+/** Le lundi de la semaine en cours, au format ISO — la graine du tirage. */
+function semaineCourante(): string {
+  const d = new Date();
+  const jour = (d.getDay() + 6) % 7;
+  d.setDate(d.getDate() - jour);
+  return d.toISOString().slice(0, 10);
+}

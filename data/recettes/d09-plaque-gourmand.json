@@ -1,0 +1,557 @@
+[
+  {
+    "slug": "poulet-moutarde-champignons-creme",
+    "titre": "Poulet à la moutarde et champignons",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "champignon-de-paris", "quantite_g": 250 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
+      { "slug": "moutarde", "quantite_g": 25 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le poulet en gros morceaux et les champignons en lamelles épaisses : trop fines, elles rendraient trop d'eau et bouilliraient.",
+      "Fais chauffer l'huile à feu vif, pose le poulet et laisse-le tranquille 4 minutes sans y toucher, le temps qu'une croûte dorée se forme et se décolle toute seule.",
+      "Retourne le poulet, ajoute les champignons et monte le feu 5 minutes : attends que l'eau qu'ils rendent se soit évaporée et qu'ils dorent.",
+      "Baisse à feu doux, verse la crème et la moutarde, remue pour décoller les sucs bruns au fond de la poêle, c'est là qu'est tout le goût.",
+      "Laisse épaissir 5 minutes à découvert jusqu'à ce que la sauce nappe le dos d'une cuillère, sale et poivre."
+    ],
+    "astuce": "Ajoute la moutarde hors du gros bouillon : trop chauffée, elle devient amère."
+  },
+  {
+    "slug": "emince-poulet-creme-poireaux",
+    "titre": "Émincé de poulet à la crème et poireaux",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "poireau", "quantite_g": 350 },
+      { "slug": "creme-liquide-legere", "quantite_g": 120 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fends les poireaux en deux dans la longueur et rince-les sous l'eau en écartant les feuilles, c'est là que se cache la terre, puis coupe-les en demi-rondelles.",
+      "Fais fondre le beurre à feu moyen, verse les poireaux avec deux cuillères d'eau et couvre 8 minutes : ils doivent devenir souples et translucides, jamais colorés.",
+      "Pousse les poireaux sur un côté de la poêle, monte le feu et fais dorer l'émincé de poulet 5 minutes en le retournant à mi-temps.",
+      "Verse la crème, mélange le tout et laisse frémir 5 minutes à feu doux, sans bouillon violent qui ferait grainer la crème.",
+      "Sale, poivre généreusement et sers quand la sauce est juste assez épaisse pour tenir sur les poireaux."
+    ],
+    "astuce": "Garde le vert clair des poireaux, il fond très bien ; ne jette que le vert foncé et fibreux du bout."
+  },
+  {
+    "slug": "blanquette-poulet-express-carottes",
+    "titre": "Blanquette de poulet express aux carottes",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "carotte", "quantite_g": 300 },
+      { "slug": "champignon-de-paris", "quantite_g": 150 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les carottes en rondelles fines de 3 millimètres : plus épaisses, elles ne seront pas cuites en 20 minutes.",
+      "Mets les carottes dans une casserole avec 20 centilitres d'eau et une pincée de sel, porte à petits bouillons et laisse 8 minutes à couvert.",
+      "Ajoute le poulet coupé en cubes et les champignons en quartiers, puis laisse cuire 8 minutes à feu doux : le poulet est cuit quand il est blanc jusqu'au cœur.",
+      "Retire le couvercle, monte le feu 2 minutes pour réduire le liquide de moitié, sinon la sauce restera trop claire.",
+      "Coupe le feu, incorpore la crème et remue : la chaleur restante suffit à la lier, sale et poivre."
+    ],
+    "astuce": "Un filet de jus de citron au dernier moment réveille la sauce et rappelle la vraie blanquette."
+  },
+  {
+    "slug": "escalope-dinde-camembert-fondu",
+    "titre": "Escalope de dinde au camembert fondu",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "camembert", "quantite_g": 100 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en rondelles de 5 millimètres sans les éplucher, et fais-les revenir dans l'huile à feu moyen, à couvert, 12 minutes en remuant deux fois.",
+      "Pousse les pommes de terre sur le bord, pose les escalopes dans la poêle et laisse 3 minutes sans bouger pour qu'elles dorent au lieu de rendre leur jus.",
+      "Retourne les escalopes, dépose dessus le camembert coupé en tranches avec la croûte.",
+      "Couvre et laisse 4 minutes à feu doux : le fromage doit couler sur les bords, c'est le signal que la dinde est cuite.",
+      "Sale, poivre et sers directement de la poêle pendant que le camembert est encore coulant."
+    ],
+    "astuce": "Si les pommes de terre accrochent, ajoute deux cuillères d'eau et remets le couvercle, la vapeur les décolle."
+  },
+  {
+    "slug": "dinde-roquefort-noix",
+    "titre": "Dinde au roquefort et aux noix",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "roquefort", "quantite_g": 70 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "noix", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les escalopes en lanières de deux centimètres pour qu'elles cuisent vite et restent moelleuses.",
+      "Fais chauffer l'huile à feu vif et saisis la dinde 4 minutes en remuant seulement à mi-cuisson, le temps qu'elle prenne couleur.",
+      "Baisse le feu, verse la crème et émiette le roquefort dedans : remue jusqu'à ce qu'il ait totalement disparu dans la sauce, environ 3 minutes.",
+      "Laisse mijoter 5 minutes à petit feu pour que la sauce épaississe et enrobe la viande.",
+      "Concasse les noix à la main, parsème-les au dernier moment pour garder leur croquant, poivre et sale très peu car le roquefort est déjà salé."
+    ],
+    "astuce": "Sale seulement à la fin et goûte d'abord : selon le roquefort, le sel devient inutile."
+  },
+  {
+    "slug": "dinde-cremeuse-ecrase-patate-douce",
+    "titre": "Dinde crémeuse et écrasé de patate douce",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "patate-douce", "quantite_g": 400 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 80 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Épluche la patate douce et coupe-la en cubes de deux centimètres, puis fais-la cuire 15 minutes dans une casserole d'eau salée à petits bouillons.",
+      "Pendant ce temps, fais dorer les escalopes dans le beurre à feu moyen, 4 minutes par face, jusqu'à ce qu'une pointe de couteau ressorte sans jus rosé.",
+      "Verse la crème sur la dinde, gratte le fond de la poêle avec la cuillère et laisse épaissir 3 minutes à feu doux.",
+      "Égoutte la patate douce, écrase-la à la fourchette avec une pincée de sel : la fourchette donne une texture rustique, le mixeur la rendrait collante.",
+      "Sers l'écrasé dans les assiettes, pose la dinde dessus et nappe de sauce, poivre au moulin."
+    ],
+    "astuce": "Si l'écrasé est trop épais, détends-le avec une cuillère de l'eau de cuisson plutôt qu'avec du lait froid."
+  },
+  {
+    "slug": "boulettes-boeuf-sauce-tomate-cremeuse",
+    "titre": "Boulettes de bœuf en sauce tomate crémeuse",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "chapelure", "quantite_g": 30 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mélange la viande avec la chapelure, le sel et le poivre, puis forme douze boulettes en roulant sans trop serrer : trop tassées, elles deviennent caoutchouteuses.",
+      "Fais chauffer l'huile à feu vif et pose les boulettes espacées, laisse-les 3 minutes sans y toucher pour qu'elles se colorent et ne collent plus.",
+      "Roule-les dans la poêle encore 3 minutes pour dorer tous les côtés.",
+      "Verse les tomates concassées, baisse le feu et laisse mijoter 10 minutes à couvert, les boulettes finissent de cuire dans la sauce.",
+      "Coupe le feu, ajoute la crème et remue doucement : la sauce doit passer du rouge vif à l'orange velouté."
+    ],
+    "astuce": "Mouille-toi les mains avant de rouler les boulettes, la viande ne collera plus aux doigts."
+  },
+  {
+    "slug": "boeuf-hache-ecrase-pommes-de-terre",
+    "titre": "Bœuf haché et écrasé de pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 450 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 80 },
+      { "slug": "oignon", "quantite_g": 80 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Épluche les pommes de terre, coupe-les en cubes de deux centimètres et fais-les cuire 15 minutes dans une casserole d'eau salée : elles sont prêtes quand un couteau entre sans résistance.",
+      "Pendant ce temps, fais revenir l'oignon émincé dans un tiers du beurre à feu moyen, 5 minutes, jusqu'à ce qu'il soit translucide et sucré.",
+      "Ajoute la viande hachée, écrase-la à la cuillère pour l'émietter et laisse-la colorer 6 minutes sans remuer en permanence.",
+      "Égoutte les pommes de terre, remets-les dans la casserole chaude avec le lait tiédi et le reste du beurre, puis écrase à la fourchette.",
+      "Sale, poivre les deux préparations et sers la viande sur l'écrasé."
+    ],
+    "astuce": "Chauffe le lait avant de l'incorporer : froid, il refroidit la purée et la rend pâteuse."
+  },
+  {
+    "slug": "croque-monsieur-poele-jambon",
+    "titre": "Croque-monsieur poêlé au jambon",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "rapide", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "jambon-blanc", "quantite_g": 100 },
+      { "slug": "emmental-rape", "quantite_g": 80 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 40 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mélange la crème avec la moitié de l'emmental et du poivre : cette pâte remplace la béchamel et fond sans couler.",
+      "Tartine quatre tranches de pain de mie avec ce mélange, pose le jambon plié dessus puis referme avec les tranches restantes.",
+      "Fais fondre le beurre à feu doux dans la poêle et pose les croques : un feu trop vif brûlerait le pain avant que le fromage fonde.",
+      "Couvre et laisse 4 minutes, puis retourne délicatement à la spatule et remets le couvercle 4 minutes.",
+      "Parsème le reste d'emmental sur le dessus, couvre 2 minutes de plus et sers dès que le fromage file."
+    ],
+    "astuce": "Le couvercle est indispensable : c'est la vapeur emprisonnée qui fait fondre le cœur du croque."
+  },
+  {
+    "slug": "galettes-pommes-de-terre-jambon-comte",
+    "titre": "Galettes de pommes de terre au jambon et comté",
+    "type_repas": "diner",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 450 },
+      { "slug": "jambon-blanc", "quantite_g": 100 },
+      { "slug": "comte", "quantite_g": 60 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "huile-de-tournesol", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Râpe les pommes de terre crues avec une râpe à gros trous, puis presse-les fort entre tes mains au-dessus de l'évier : sans cette étape, les galettes ne tiendront pas.",
+      "Mélange-les avec l'œuf battu, le comté râpé, le jambon coupé en petits dés, le sel et le poivre.",
+      "Chauffe l'huile à feu moyen et dépose quatre tas aplatis à la spatule sur un centimètre d'épaisseur.",
+      "Laisse 7 minutes sans toucher : la galette se retourne facilement seulement quand le dessous est bien doré et pris.",
+      "Retourne et poursuis 7 minutes, jusqu'à ce que les bords soient croustillants et le centre tendre."
+    ],
+    "astuce": "Trop d'huile ramollit les galettes, trop peu les fait accrocher : le fond de la poêle doit juste briller."
+  },
+  {
+    "slug": "poelee-poireaux-lardons-creme",
+    "titre": "Poêlée de poireaux aux lardons et crème",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "poireau", "quantite_g": 450 },
+      { "slug": "lardons", "quantite_g": 150 },
+      { "slug": "pomme-de-terre", "quantite_g": 300 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais rissoler les lardons à sec dans la poêle froide puis à feu moyen 5 minutes : ils rendent leur gras, qui servira de matière grasse pour la suite.",
+      "Ajoute les pommes de terre coupées en rondelles fines et laisse-les dorer 5 minutes en remuant.",
+      "Ajoute les poireaux en demi-rondelles bien rincés, couvre et baisse le feu 6 minutes pour qu'ils fondent à la vapeur.",
+      "Verse la crème, mélange et laisse encore 2 minutes à découvert, le temps qu'elle nappe les légumes.",
+      "Poivre largement et sale seulement après avoir goûté, les lardons salent déjà beaucoup."
+    ],
+    "astuce": "Si le fond attache, une cuillère d'eau et un coup de spatule décollent les sucs et parfument la crème."
+  },
+  {
+    "slug": "chipolatas-ecrase-carottes-moutarde",
+    "titre": "Chipolatas et écrasé de carottes à la moutarde",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "chipolata", "quantite_g": 300 },
+      { "slug": "carotte", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 300 },
+      { "slug": "moutarde", "quantite_g": 20 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe carottes et pommes de terre en cubes de deux centimètres et mets-les à cuire 18 minutes dans une casserole d'eau salée.",
+      "Pendant ce temps, pique les chipolatas une fois chacune avec la pointe d'un couteau pour qu'elles n'éclatent pas, et pose-les dans une poêle à feu doux sans matière grasse.",
+      "Fais-les rouler doucement 15 minutes : à feu doux elles cuisent jusqu'au cœur et dorent régulièrement au lieu de noircir.",
+      "Égoutte les légumes, écrase-les à la fourchette avec le beurre et la moutarde, sale et poivre.",
+      "Sers les chipolatas sur l'écrasé encore chaud et arrose du peu de gras resté dans la poêle."
+    ],
+    "astuce": "La moutarde s'ajoute hors du feu dans l'écrasé, sinon elle perd tout son piquant."
+  },
+  {
+    "slug": "oeufs-creme-epinards-poele",
+    "titre": "Œufs à la crème et aux épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "rapide"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "epinards-surgeles", "quantite_g": 400 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
+      { "slug": "emmental-rape", "quantite_g": 50 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais fondre le beurre à feu moyen et jette les épinards encore surgelés dans la poêle, couvre 6 minutes.",
+      "Retire le couvercle et laisse 2 minutes à feu vif pour évaporer l'eau : s'il reste du liquide, la crème sera fade et coulante.",
+      "Ajoute la crème, le sel et le poivre, mélange puis creuse quatre nids avec le dos d'une cuillère.",
+      "Casse un œuf dans chaque nid, parsème d'emmental, couvre et laisse 4 minutes à feu doux.",
+      "Sers quand le blanc est pris et opaque mais que le jaune tremble encore au centre."
+    ],
+    "astuce": "Casse chaque œuf d'abord dans un bol : un morceau de coquille se retire beaucoup plus facilement là que dans la poêle."
+  },
+  {
+    "slug": "oeufs-brouilles-comte-pain-grille",
+    "titre": "Œufs brouillés au comté sur pain grillé",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "rapide"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "comte", "quantite_g": 60 },
+      { "slug": "pain-de-mie", "quantite_g": 120 },
+      { "slug": "creme-liquide-legere", "quantite_g": 50 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais dorer les tranches de pain de mie 2 minutes par face dans la poêle sèche, puis réserve-les sur les assiettes.",
+      "Bats les œufs avec la crème juste assez pour mélanger le jaune et le blanc, sans les faire mousser.",
+      "Fais fondre le beurre à feu très doux et verse les œufs : c'est la lenteur qui rend les œufs brouillés crémeux plutôt que granuleux.",
+      "Remue sans arrêt avec une spatule pendant 5 minutes, en ramenant les bords vers le centre.",
+      "Coupe le feu quand les œufs sont encore brillants et un peu liquides, ajoute le comté râpé, sale, poivre et verse sur le pain."
+    ],
+    "astuce": "Les œufs continuent de cuire hors du feu : retire-les toujours une minute avant qu'ils te semblent prêts."
+  },
+  {
+    "slug": "tartine-chaude-cheddar-oeuf",
+    "titre": "Tartine chaude au cheddar et à l'œuf",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "rapide"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 140 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 80 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "tomate", "quantite_g": 120 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Beurre les tranches de pain sur une face et pose-les côté beurré dans la poêle chaude à feu moyen.",
+      "Dispose le cheddar et les rondelles de tomate dessus, couvre et laisse 4 minutes : le couvercle fait fondre le fromage sans brûler le pain.",
+      "Sors les tartines quand le dessous est doré et le fromage coulant, garde-les au chaud dans les assiettes.",
+      "Casse les œufs dans la même poêle et laisse-les 3 minutes à feu doux, sans les remuer, jusqu'à ce que le blanc soit opaque.",
+      "Pose un œuf sur chaque tartine, sale, poivre et sers pendant que le jaune est encore coulant."
+    ],
+    "astuce": "Sale le blanc et jamais le jaune pendant la cuisson : le sel sur le jaune y laisse des taches blanches."
+  },
+  {
+    "slug": "coquillettes-gratinees-comte-poele",
+    "titre": "Coquillettes gratinées au comté, à la poêle",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "coquillettes", "quantite_g": 180 },
+      { "slug": "comte", "quantite_g": 90 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 200 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 60 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse les coquillettes dans une grande poêle avec le lait, 20 centilitres d'eau et le sel, puis porte à frémissement à feu moyen.",
+      "Laisse cuire 12 minutes en remuant souvent : les pâtes accrochent vite dans le lait, et c'est ce brassage qui libère l'amidon et crée la sauce.",
+      "Quand il ne reste qu'un fond de liquide crémeux, ajoute la crème et le beurre, mélange et coupe le feu.",
+      "Parsème le comté râpé sur toute la surface, couvre et laisse 5 minutes sur la plaque éteinte encore chaude.",
+      "Sers dès que le fromage a formé une couche fondue et filante, avec beaucoup de poivre."
+    ],
+    "astuce": "Si les pâtes boivent tout le liquide avant d'être cuites, rajoute de l'eau chaude par petites louches."
+  },
+  {
+    "slug": "tartine-chaude-chevre-noix",
+    "titre": "Tartine chaude au chèvre et aux noix",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "rapide"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 140 },
+      { "slug": "chevre-buche", "quantite_g": 120 },
+      { "slug": "noix", "quantite_g": 30 },
+      { "slug": "miel", "quantite_g": 15 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "thym", "quantite_g": 1 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais griller les noix concassées 2 minutes dans la poêle sèche à feu moyen, en remuant : dès qu'elles sentent, retire-les, elles brûlent en quelques secondes.",
+      "Badigeonne les tranches de pain d'huile d'olive sur une face et pose-les côté huilé dans la poêle.",
+      "Répartis dessus les rondelles de chèvre et le thym, couvre et laisse 5 minutes à feu doux.",
+      "Vérifie que le dessous est doré et que le chèvre s'affaisse en surface, signe qu'il est fondu à cœur.",
+      "Sors les tartines, arrose de miel, parsème les noix grillées et poivre."
+    ],
+    "astuce": "Coupe la bûche encore froide, avec une lame passée sous l'eau chaude : elle ne s'écrasera pas."
+  },
+  {
+    "slug": "ecrase-pommes-de-terre-raclette",
+    "titre": "Écrasé de pommes de terre au fromage à raclette",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "fromage-a-raclette", "quantite_g": 150 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 100 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Épluche les pommes de terre, coupe-les en cubes de deux centimètres et fais-les cuire 18 minutes dans une casserole d'eau salée avec la gousse d'ail entière.",
+      "Égoutte, remets dans la casserole sur feu très doux et écrase à la fourchette avec l'ail devenu fondant, le beurre et le lait chaud.",
+      "Coupe le fromage à raclette en lanières fines, croûte retirée, et incorpore-le en trois fois.",
+      "Remue énergiquement 3 minutes en soulevant la masse : le fromage doit filer derrière la cuillère.",
+      "Poivre, rectifie le sel et sers immédiatement, car l'écrasé au fromage fige en refroidissant."
+    ],
+    "astuce": "Ne mixe jamais cette purée : le mixeur casse l'amidon et transforme le tout en colle."
+  },
+  {
+    "slug": "cabillaud-cremeux-petits-pois",
+    "titre": "Cabillaud crémeux aux petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "dos-de-cabillaud", "quantite_g": 300 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 300 },
+      { "slug": "creme-liquide-legere", "quantite_g": 120 },
+      { "slug": "echalote", "quantite_g": 40 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais fondre le beurre à feu doux et laisse blondir l'échalote hachée 3 minutes sans la brûler, sinon elle amèrise toute la sauce.",
+      "Ajoute les petits pois encore surgelés et 5 centilitres d'eau, couvre et laisse 5 minutes.",
+      "Pose les dos de cabillaud sur les petits pois, sale, couvre à nouveau et laisse 5 minutes à feu doux.",
+      "Verse la crème autour du poisson et laisse frémir 2 minutes sans remuer, pour ne pas casser les filets.",
+      "Le poisson est cuit quand la chair se sépare en gros flocons sous la fourchette : poivre et sers aussitôt."
+    ],
+    "astuce": "Si les dos sont épais, coupe-les en deux dans l'épaisseur plutôt que de rallonger la cuisson, qui les dessèche."
+  },
+  {
+    "slug": "poelee-butternut-creme-thym",
+    "titre": "Poêlée de butternut à la crème et au thym",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "courge-butternut", "quantite_g": 600 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
+      { "slug": "comte", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Épluche la butternut à l'économe, retire les graines à la cuillère et coupe la chair en cubes de deux centimètres.",
+      "Fais chauffer l'huile à feu vif et fais colorer les cubes 5 minutes sans trop remuer : ces faces dorées apportent le goût sucré grillé.",
+      "Ajoute l'oignon émincé, le thym et trois cuillères d'eau, couvre et laisse 10 minutes à feu moyen.",
+      "Vérifie avec la pointe d'un couteau que la courge est tendre, puis verse la crème et mélange 2 minutes.",
+      "Coupe le feu, parsème le comté râpé, couvre 1 minute pour le faire fondre, sale et poivre."
+    ],
+    "astuce": "Passe la butternut 2 minutes dans l'eau bouillante avant de l'éplucher si la peau résiste à l'économe."
+  }
+]

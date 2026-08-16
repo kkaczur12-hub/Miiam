@@ -1,0 +1,522 @@
+[
+  {
+    "slug": "porridge-avoine-lait-banane",
+    "titre": "Porridge d'avoine au lait et à la banane",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 4,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "flocons-avoine", "quantite_g": 100 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 400 },
+      { "slug": "banane", "quantite_g": 120 },
+      { "slug": "miel", "quantite_g": 30 },
+      { "slug": "amandes", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Verse les flocons d'avoine et le lait dans un grand bol : prends-le deux fois plus grand que nécessaire, le porridge gonfle et déborde très vite au micro-ondes.",
+      "Chauffe 2 minutes à pleine puissance, sors le bol, remue, puis remets 2 minutes.",
+      "Le porridge est prêt quand la cuillère laisse un sillon qui se referme lentement ; s'il est encore liquide, remets 30 secondes.",
+      "Coupe la banane en rondelles et concasse les amandes entre tes doigts ou sous la lame d'un couteau.",
+      "Répartis dans deux bols, pose la banane et les amandes dessus, et fais couler le miel en dernier."
+    ],
+    "astuce": "Si tu as oublié de remuer à mi-cuisson, le fond aura pris : ajoute deux cuillères de lait froid et écrase à la fourchette, ça redevient crémeux."
+  },
+  {
+    "slug": "porridge-cacao-beurre-de-cacahuete",
+    "titre": "Porridge cacao et beurre de cacahuète",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "flocons-avoine", "quantite_g": 100 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 350 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 40 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 10 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Mets les flocons, le lait et le cacao dans une casserole à feu moyen et remue tout de suite : le cacao fait des grumeaux si tu le laisses flotter.",
+      "Remue sans t'arrêter pendant 4 à 5 minutes, en raclant le fond, sinon l'avoine accroche et brûle.",
+      "Coupe le feu dès que le mélange nappe la cuillère et fait des bulles paresseuses.",
+      "Ajoute le beurre de cacahuète hors du feu et mélange jusqu'à ce qu'il ait complètement fondu dans le porridge.",
+      "Verse dans deux bols et arrose de miel."
+    ],
+    "astuce": "Le cacao non sucré est amer : goûte avant de servir et ajoute un peu de miel si ça pique encore."
+  },
+  {
+    "slug": "porridge-avoine-fruits-rouges",
+    "titre": "Porridge à la boisson d'avoine et aux fruits rouges",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "flocons-avoine", "quantite_g": 100 },
+      { "slug": "boisson-avoine", "quantite_g": 400 },
+      { "slug": "fruits-rouges-surgeles", "quantite_g": 150 },
+      { "slug": "graines-de-chia", "quantite_g": 20 },
+      { "slug": "amandes", "quantite_g": 20 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Mélange les flocons, les graines de chia et la boisson d'avoine dans un grand bol, largement plus haut que le niveau du liquide.",
+      "Chauffe 2 minutes, remue, ajoute les fruits rouges encore congelés et chauffe encore 2 à 3 minutes.",
+      "Les fruits rouges doivent avoir rendu leur jus et coloré le porridge en rose ; c'est le signe qu'ils sont décongelés à cœur.",
+      "Remue une dernière fois : les graines de chia auront épaissi l'ensemble.",
+      "Sers dans deux bols avec les amandes concassées et le miel."
+    ],
+    "astuce": "Les fruits rouges surgelés refroidissent le porridge : si tu le veux bien chaud, ajoute-les 30 secondes avant la fin seulement."
+  },
+  {
+    "slug": "pain-perdu-express-du-matin",
+    "titre": "Pain perdu express du matin",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand", "famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 150 },
+      { "slug": "sucre-vanille", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Bats les œufs, le lait et le sucre vanillé dans une assiette creuse jusqu'à ce que le mélange soit homogène et sans filament de blanc.",
+      "Trempe chaque tranche de pain 5 secondes par face : plus longtemps et elle se déchire, moins longtemps et le cœur reste sec.",
+      "Fais fondre le beurre dans une poêle à feu moyen, sans le laisser noircir.",
+      "Pose les tranches et laisse-les 2 minutes sans y toucher : c'est ce temps immobile qui dore l'œuf en surface.",
+      "Retourne, compte encore 2 minutes, puis sers avec le miel par-dessus."
+    ],
+    "astuce": "Le pain de la veille absorbe mieux que le pain du jour : s'il est trop frais, laisse-le deux minutes à l'air avant de le tremper."
+  },
+  {
+    "slug": "overnight-oats-banane-cacahuete",
+    "titre": "Overnight oats banane et beurre de cacahuète",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "flocons-avoine", "quantite_g": 90 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 250 },
+      { "slug": "banane", "quantite_g": 120 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 40 },
+      { "slug": "miel", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "La veille au soir, écrase la banane à la fourchette dans un bol jusqu'à obtenir une purée sans gros morceaux.",
+      "Ajoute les flocons, le lait, le beurre de cacahuète et le miel, et mélange bien pour que le beurre de cacahuète se disperse au lieu de rester en boule au fond.",
+      "Répartis dans deux pots ou deux bols, couvre et mets au frigo pour la nuit.",
+      "Le matin, remue : les flocons ont bu le lait et la texture doit être épaisse mais encore souple.",
+      "Si c'est trop compact, détends avec deux cuillères de lait froid et mange directement."
+    ],
+    "astuce": "Prépare quatre pots d'un coup le dimanche soir : ça tient trois jours au frigo sans bouger."
+  },
+  {
+    "slug": "overnight-oats-cacao-chia",
+    "titre": "Overnight oats cacao et graines de chia",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "flocons-avoine", "quantite_g": 90 },
+      { "slug": "boisson-avoine", "quantite_g": 300 },
+      { "slug": "graines-de-chia", "quantite_g": 25 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 10 },
+      { "slug": "noisettes", "quantite_g": 20 },
+      { "slug": "miel", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "La veille, délaie le cacao avec un fond de boisson d'avoine dans un bol : en pâte, il ne fera pas de grumeaux.",
+      "Ajoute le reste de la boisson d'avoine, les flocons, les graines de chia et le miel, puis mélange une bonne dizaine de secondes.",
+      "Répartis dans deux pots, couvre et laisse une nuit au frigo, le temps que le chia gonfle et prenne en gelée.",
+      "Le matin, remue pour casser la prise : la texture doit ressembler à un riz au lait épais.",
+      "Concasse les noisettes et pose-les dessus au dernier moment pour qu'elles restent croquantes."
+    ],
+    "astuce": "Remue une deuxième fois dix minutes après avoir mélangé : le chia coule au fond et prend en bloc si tu ne le fais pas."
+  },
+  {
+    "slug": "overnight-oats-raisins-miel",
+    "titre": "Overnight oats aux raisins secs et au miel",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "flocons-avoine", "quantite_g": 90 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 300 },
+      { "slug": "raisins-secs", "quantite_g": 40 },
+      { "slug": "amandes", "quantite_g": 25 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "La veille, mets les flocons, le lait, les raisins secs et le miel dans un bol et mélange.",
+      "Les raisins doivent être immergés : s'ils dépassent, ils resteront durs alors que le reste sera moelleux.",
+      "Couvre et laisse au frigo toute la nuit.",
+      "Le matin, remue : les raisins ont gonflé et sucré le lait, l'avoine est tendre.",
+      "Répartis dans deux bols et parsème d'amandes concassées."
+    ],
+    "astuce": "Trop sucré à ton goût ? Supprime le miel : les raisins réhydratés suffisent largement."
+  },
+  {
+    "slug": "bol-skyr-fruits-rouges-muesli",
+    "titre": "Bol de skyr aux fruits rouges et au muesli",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "skyr", "quantite_g": 300 },
+      { "slug": "fruits-rouges-surgeles", "quantite_g": 150 },
+      { "slug": "muesli", "quantite_g": 80 },
+      { "slug": "amandes", "quantite_g": 20 },
+      { "slug": "miel", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "Sors les fruits rouges du congélateur et laisse-les dans un bol pendant que tu prépares le reste : ils vont dégeler en partie et rendre un jus.",
+      "Fouette le skyr avec le miel à la cuillère pour le détendre ; brut, il est trop compact et colle au palais.",
+      "Répartis le skyr dans deux bols et lisse la surface.",
+      "Verse les fruits rouges avec leur jus par-dessus, puis le muesli et les amandes.",
+      "Mange tout de suite, avant que le muesli ne ramollisse."
+    ],
+    "astuce": "Sans fruits rouges surgelés, une banane en rondelles et une poignée de raisins secs font le même travail."
+  },
+  {
+    "slug": "bol-fromage-blanc-graines-miel",
+    "titre": "Bol de fromage blanc aux graines et au miel",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 350 },
+      { "slug": "flocons-avoine", "quantite_g": 60 },
+      { "slug": "graines-de-courge", "quantite_g": 30 },
+      { "slug": "graines-de-tournesol", "quantite_g": 20 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Verse le fromage blanc dans deux bols et mélange-le d'abord seul, à la cuillère, pour casser la couche ferme du dessus.",
+      "Ajoute les flocons d'avoine crus et remue : ils vont s'attendrir en quelques minutes au contact du fromage blanc.",
+      "Parsème les graines de courge et de tournesol sur le dessus.",
+      "Fais couler le miel en spirale, sans le mélanger, pour garder des zones sucrées et des zones acidulées.",
+      "Laisse reposer trois minutes avant de manger, le temps que l'avoine ramollisse."
+    ],
+    "astuce": "Si tu n'aimes pas les flocons crus, verse deux cuillères d'eau chaude dessus et attends une minute avant d'ajouter le fromage blanc."
+  },
+  {
+    "slug": "yaourt-grec-miel-noix",
+    "titre": "Yaourt grec au miel et aux noix",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "yaourt-grec", "quantite_g": 300 },
+      { "slug": "noix", "quantite_g": 40 },
+      { "slug": "flocons-avoine", "quantite_g": 40 },
+      { "slug": "miel", "quantite_g": 40 }
+    ],
+    "etapes": [
+      "Casse grossièrement les cerneaux de noix avec les doigts : des morceaux inégaux donnent plus de croquant qu'une poudre.",
+      "Répartis le yaourt grec dans deux bols sans le battre, pour garder sa texture dense.",
+      "Parsème les flocons d'avoine crus, puis les noix.",
+      "Verse le miel juste avant de manger : versé à l'avance, il se dissout et le bol devient uniformément sucré.",
+      "Mélange à peine, en deux tours de cuillère, pour garder des couches distinctes."
+    ],
+    "astuce": "Les noix rances gâchent tout : goûte-en une avant, elle doit être douce et pas piquante en fin de bouche."
+  },
+  {
+    "slug": "tartines-cacahuete-banane",
+    "titre": "Tartines au beurre de cacahuète et à la banane",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 60 },
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "miel", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "Sors le beurre de cacahuète cinq minutes avant : sorti du placard il s'étale, sorti du frigo il déchire le pain.",
+      "Étale-le sur les quatre tranches de pain, jusqu'aux bords, en couche épaisse.",
+      "Coupe les bananes en rondelles fines et pose-les en les faisant se chevaucher légèrement.",
+      "Fais couler un filet de miel sur chaque tartine.",
+      "Presse doucement les rondelles avec le plat du couteau pour qu'elles collent et ne tombent pas à la première bouchée."
+    ],
+    "astuce": "Si le beurre de cacahuète a séparé son huile dans le pot, remue-le à fond avec un couteau à long manche avant d'en prendre."
+  },
+  {
+    "slug": "tartines-pate-a-tartiner-noisettes",
+    "titre": "Tartines à la pâte à tartiner et aux noisettes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "pate-a-tartiner-chocolat-noisette", "quantite_g": 60 },
+      { "slug": "banane", "quantite_g": 120 },
+      { "slug": "noisettes", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Concasse les noisettes en morceaux grossiers sous la lame d'un couteau posé à plat.",
+      "Étale la pâte à tartiner sur les quatre tranches, en couche fine : trop épaisse, elle écrase tout le reste au goût.",
+      "Coupe la banane en rondelles et répartis-les sur deux des tartines.",
+      "Parsème les noisettes concassées sur l'ensemble et appuie légèrement pour les enfoncer dans la pâte à tartiner.",
+      "Referme les tartines deux par deux si tu veux les manger en marchant."
+    ],
+    "astuce": "Les noisettes changent tout : c'est ce croquant qui empêche la tartine de n'être qu'un bloc sucré et mou."
+  },
+  {
+    "slug": "muesli-lait-pomme-rapee",
+    "titre": "Muesli au lait et à la pomme râpée",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "muesli", "quantite_g": 120 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 350 },
+      { "slug": "pomme", "quantite_g": 150 },
+      { "slug": "amandes", "quantite_g": 20 },
+      { "slug": "miel", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "Râpe la pomme avec sa peau au-dessus d'un bol, pour récupérer le jus qui coule.",
+      "Ajoute le muesli et le miel sur la pomme râpée et mélange : le jus de pomme commence déjà à humidifier les flocons.",
+      "Répartis dans deux bols et verse le lait par-dessus.",
+      "Attends deux minutes avant de manger : le muesli sec racle la bouche, réhydraté il devient moelleux.",
+      "Parsème les amandes concassées juste avant la première cuillère."
+    ],
+    "astuce": "Râpe la pomme au dernier moment, elle brunit en cinq minutes à l'air libre."
+  },
+  {
+    "slug": "compote-flocons-amandes",
+    "titre": "Compote, flocons d'avoine et amandes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "compote-de-pomme-sans-sucre", "quantite_g": 400 },
+      { "slug": "flocons-avoine", "quantite_g": 90 },
+      { "slug": "skyr", "quantite_g": 200 },
+      { "slug": "amandes", "quantite_g": 30 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Mélange les flocons d'avoine directement dans la compote et laisse reposer trois minutes : la compote les attendrit sans cuisson.",
+      "Pendant ce temps, fouette le skyr avec le miel pour le rendre coulant.",
+      "Répartis le mélange compote-flocons au fond de deux bols.",
+      "Recouvre d'une couche de skyr au miel, en lissant à la cuillère.",
+      "Termine par les amandes concassées et mange en creusant jusqu'au fond pour attraper les deux couches."
+    ],
+    "astuce": "Prépare le mélange compote-flocons la veille : au matin, il a la texture d'un gâteau moelleux."
+  },
+  {
+    "slug": "smoothie-bowl-banane-mangue",
+    "titre": "Smoothie bowl banane et mangue",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "mangue", "quantite_g": 200 },
+      { "slug": "skyr", "quantite_g": 250 },
+      { "slug": "flocons-avoine", "quantite_g": 60 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Écrase les bananes à la fourchette dans un saladier jusqu'à obtenir une purée lisse, sans morceau.",
+      "Coupe la chair de mangue en petits dés et écrase-la à son tour, en gardant quelques dés entiers de côté.",
+      "Ajoute le skyr et mélange énergiquement : tu veux une texture épaisse qui tient à la cuillère, pas une boisson.",
+      "Répartis dans deux bols et pose dessus les dés de mangue réservés et les flocons d'avoine.",
+      "Ajoute le beurre de cacahuète en deux grosses gouttes sur chaque bol."
+    ],
+    "astuce": "Plus la banane est tachée de noir, plus elle est sucrée et facile à écraser : garde les bananes trop mûres pour ce bol."
+  },
+  {
+    "slug": "smoothie-bowl-fruits-rouges-skyr",
+    "titre": "Smoothie bowl aux fruits rouges et au skyr",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fruits-rouges-surgeles", "quantite_g": 250 },
+      { "slug": "skyr", "quantite_g": 300 },
+      { "slug": "banane", "quantite_g": 120 },
+      { "slug": "muesli", "quantite_g": 60 },
+      { "slug": "graines-de-chia", "quantite_g": 20 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Sors les fruits rouges dix minutes avant : encore durs comme des cailloux, ils ne s'écrasent pas.",
+      "Écrase-les à la fourchette avec la banane jusqu'à obtenir une purée rouge foncé.",
+      "Incorpore le skyr et le miel en remuant fermement, jusqu'à ce que la couleur soit uniforme.",
+      "Ajoute les graines de chia, mélange et laisse poser deux minutes : elles épaississent le bol.",
+      "Répartis dans deux bols et couvre de muesli."
+    ],
+    "astuce": "Trop liquide parce que les fruits ont trop dégelé ? Ajoute deux cuillères de flocons d'avoine, ça rattrape en une minute."
+  },
+  {
+    "slug": "bol-fromage-blanc-muesli-abricots",
+    "titre": "Bol de fromage blanc, muesli et abricots secs",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 300 },
+      { "slug": "muesli", "quantite_g": 90 },
+      { "slug": "abricots-secs", "quantite_g": 60 },
+      { "slug": "noisettes", "quantite_g": 20 },
+      { "slug": "miel", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "Coupe les abricots secs en petits morceaux aux ciseaux : au couteau ils collent et glissent.",
+      "Mélange le fromage blanc et le miel dans un bol jusqu'à ce qu'il n'y ait plus de traînée de miel au fond.",
+      "Répartis dans deux bols et ajoute les morceaux d'abricots en les enfonçant à moitié.",
+      "Recouvre de muesli et de noisettes concassées.",
+      "Mange dans les cinq minutes, tant que le muesli croque encore."
+    ],
+    "astuce": "Des abricots secs trop durs ? Laisse-les tremper deux minutes dans un fond d'eau tiède avant de les couper."
+  },
+  {
+    "slug": "skyr-dattes-amandes",
+    "titre": "Skyr aux dattes et aux amandes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "skyr", "quantite_g": 300 },
+      { "slug": "dattes", "quantite_g": 60 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "flocons-avoine", "quantite_g": 60 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 5 }
+    ],
+    "etapes": [
+      "Dénoyaute les dattes et coupe-les en petits morceaux ; s'ils collent au couteau, passe la lame sous l'eau froide.",
+      "Mélange le skyr et le cacao dans un bol : commence par une cuillère de skyr seule avec le cacao, ça évite les grumeaux.",
+      "Incorpore le reste du skyr jusqu'à obtenir une couleur brun clair uniforme.",
+      "Ajoute les flocons d'avoine et les morceaux de dattes, et remue.",
+      "Répartis dans deux bols et termine par les amandes concassées."
+    ],
+    "astuce": "Les dattes remplacent tout le sucre ajouté ici : ne rajoute du miel qu'après avoir goûté."
+  },
+  {
+    "slug": "corn-flakes-lait-banane",
+    "titre": "Corn flakes, lait et banane",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "corn-flakes", "quantite_g": 90 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 400 },
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "amandes", "quantite_g": 35 }
+    ],
+    "etapes": [
+      "Répartis les corn flakes dans deux bols larges plutôt que profonds : ils restent croustillants plus longtemps.",
+      "Coupe les bananes en rondelles et pose-les sur les céréales.",
+      "Concasse les amandes et parsème-les par-dessus.",
+      "Verse le lait au dernier moment, juste avant de t'asseoir : versé à l'avance, tout est ramolli en trois minutes.",
+      "Mange en commençant par les bords, où les flocons sont encore secs."
+    ],
+    "astuce": "Un bol de corn flakes seul ne tient pas jusqu'à midi : ce sont les amandes et la banane qui font le petit-déjeuner."
+  },
+  {
+    "slug": "bol-ricotta-fraises-miel",
+    "titre": "Bol de ricotta aux fraises et au miel",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "ricotta", "quantite_g": 250 },
+      { "slug": "fraise", "quantite_g": 200 },
+      { "slug": "flocons-avoine", "quantite_g": 50 },
+      { "slug": "amandes", "quantite_g": 20 },
+      { "slug": "miel", "quantite_g": 40 }
+    ],
+    "etapes": [
+      "Équeute les fraises et coupe-les en quartiers ; garde-en quatre entières pour le dessus.",
+      "Fouette la ricotta à la fourchette avec la moitié du miel pendant vingt secondes, jusqu'à ce qu'elle devienne lisse et crémeuse au lieu de granuleuse.",
+      "Répartis la ricotta dans deux bols et creuse un petit puits au centre.",
+      "Remplis le puits de fraises, ajoute les flocons d'avoine et les amandes concassées autour.",
+      "Fais couler le reste du miel sur les fraises."
+    ],
+    "astuce": "Hors saison des fraises, remplace-les par 200 g de fruits rouges surgelés sortis dix minutes avant."
+  }
+]

@@ -1,0 +1,544 @@
+[
+  {
+    "slug": "oeufs-brouilles-creme-ciboulette",
+    "titre": "Œufs brouillés à la crème et ciboulette",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 40 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "pain-de-mie", "quantite_g": 100 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Casse les quatre œufs dans un bol, ajoute la crème, le sel et le poivre, et bats à la fourchette dix secondes.",
+      "Fais dorer les tranches de pain de mie à sec dans la poêle, une minute par face, puis pose-les dans les assiettes.",
+      "Baisse le feu au minimum et fais fondre le beurre : c'est le feu doux qui rend les œufs crémeux au lieu de caoutchouteux.",
+      "Verse les œufs et remue sans arrêt avec une spatule en raclant le fond de la poêle.",
+      "Coupe le feu quand les œufs sont encore brillants et un peu coulants, ajoute la ciboulette ciselée et verse sur le pain."
+    ],
+    "astuce": "Si les œufs ont trop cuit, une cuillère de crème froide mélangée hors du feu les redétend."
+  },
+  {
+    "slug": "omelette-comte-ciboulette",
+    "titre": "Omelette au comté et à la ciboulette",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "comte", "quantite_g": 70 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le comté en petits dés : plus ils sont fins, plus vite ils fondent dans l'omelette.",
+      "Bats les œufs avec le sel et le poivre jusqu'à ce que jaunes et blancs soient bien mélangés, sans traînée claire.",
+      "Fais fondre le beurre à feu moyen et verse les œufs dès qu'il mousse, sans attendre qu'il brunisse.",
+      "Ramène les bords vers le centre à la spatule pendant une minute, puis laisse prendre sans toucher deux minutes.",
+      "Parsème le comté et la ciboulette sur une moitié, plie l'omelette en deux et sers dès que le fromage file."
+    ],
+    "astuce": "Une omelette baveuse au centre continue de cuire dans l'assiette : sors-la un peu avant d'être sûr."
+  },
+  {
+    "slug": "oeufs-au-plat-tomates-cerises",
+    "titre": "Œufs au plat aux tomates cerises",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 7,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "tomate-cerise", "quantite_g": 250 },
+      { "slug": "pain-de-mie", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les tomates cerises en deux et fais-les revenir dans l'huile à feu vif, face coupée vers le bas, trois minutes.",
+      "Écrase-les légèrement à la spatule pour qu'elles rendent leur jus et forment une sauce, puis sale et ajoute l'origan.",
+      "Casse les quatre œufs directement par-dessus, baisse le feu et couvre trois minutes.",
+      "C'est prêt quand le blanc est opaque partout et que le jaune tremble encore quand tu bouges la poêle.",
+      "Poivre, et sers avec les tranches de pain de mie que tu auras fait dorer à sec dans la poêle avant les tomates."
+    ],
+    "astuce": "Pas de couvercle ? Une assiette posée sur la poêle fait exactement le même travail."
+  },
+  {
+    "slug": "wrap-poele-oeuf-cheddar",
+    "titre": "Wrap poêlé à l'œuf et au cheddar",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 120 },
+      { "slug": "oeufs", "quantite_g": 180 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 60 },
+      { "slug": "ketchup", "quantite_g": 20 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Bats les trois œufs avec le sel et le poivre dans un bol.",
+      "Chauffe l'huile à feu moyen et verse la moitié des œufs en une couche fine, comme une crêpe.",
+      "Pose une tortilla par-dessus dès que le dessous est pris et appuie dix secondes pour la coller à l'œuf, puis retourne l'ensemble.",
+      "Mets la moitié du cheddar et un trait de ketchup sur une moitié, replie la tortilla en deux et laisse une minute par face.",
+      "Recommence avec le reste et coupe chaque wrap en deux avant de servir."
+    ],
+    "astuce": "Le cheddar en tranches fond plus vite si tu le coupes en lanières avant de le poser."
+  },
+  {
+    "slug": "croque-monsieur-a-la-poele",
+    "titre": "Croque-monsieur à la poêle",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "jambon-blanc", "quantite_g": 100 },
+      { "slug": "emmental-rape", "quantite_g": 70 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Beurre une face de chaque tranche de pain de mie : c'est cette face qui ira contre la poêle et qui dorera.",
+      "Monte deux sandwichs, face beurrée vers l'extérieur, avec le jambon puis l'emmental à l'intérieur et un tour de poivre.",
+      "Pose-les dans une poêle froide et allume à feu moyen-doux : partir à froid laisse au fromage le temps de fondre avant que le pain ne brûle.",
+      "Laisse trois à quatre minutes sans toucher, jusqu'à ce que le dessous soit brun doré.",
+      "Retourne, appuie avec la spatule et laisse encore trois minutes, puis coupe en deux en diagonale."
+    ],
+    "astuce": "Si le pain dore avant que le fromage ne fonde, baisse le feu et couvre une minute."
+  },
+  {
+    "slug": "nouilles-jambon-petits-pois",
+    "titre": "Nouilles sautées au jambon et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "nouilles-chinoises", "quantite_g": 160 },
+      { "slug": "jambon-blanc", "quantite_g": 120 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les nouilles et les petits pois encore surgelés dans une casserole d'eau bouillante et compte quatre minutes.",
+      "Pendant ce temps, coupe le jambon en lanières de la largeur d'un doigt.",
+      "Égoutte nouilles et petits pois, et passe-les sous l'eau froide dix secondes pour qu'ils ne collent pas.",
+      "Chauffe l'huile à feu vif, jette le jambon une minute, puis ajoute les nouilles et les petits pois.",
+      "Verse la sauce soja, remue deux minutes pour que tout soit bien enrobé et brillant, poivre et sers."
+    ],
+    "astuce": "Pas de jambon ? Deux œufs battus versés dans la poêle en fin de cuisson font aussi bien l'affaire."
+  },
+  {
+    "slug": "penne-lardons-epinards-creme",
+    "titre": "Penne aux lardons et épinards à la crème",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 13,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "lardons", "quantite_g": 120 },
+      { "slug": "epinards-surgeles", "quantite_g": 200 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets une grande casserole d'eau salée à bouillir et lance les penne pour le temps indiqué sur le paquet.",
+      "Dans une poêle sans matière grasse, fais dorer les lardons à feu moyen cinq minutes : ils rendent assez de gras pour cuire seuls.",
+      "Ajoute les épinards surgelés directement dans la poêle, couvre et laisse cinq minutes le temps qu'ils décongèlent.",
+      "Verse la crème, poivre, et laisse réduire deux minutes jusqu'à ce que la sauce nappe la spatule.",
+      "Égoutte les pâtes, verse-les dans la poêle et remue trente secondes pour qu'elles s'imprègnent de sauce."
+    ],
+    "astuce": "Garde une louche d'eau de cuisson : si la sauce est trop épaisse, deux cuillères suffisent à la relancer."
+  },
+  {
+    "slug": "gnocchis-poeles-thon-tomate",
+    "titre": "Gnocchis poêlés au thon et à la tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "gnocchis", "quantite_g": 400 },
+      { "slug": "thon-au-naturel", "quantite_g": 140 },
+      { "slug": "coulis-de-tomate", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Chauffe l'huile à feu moyen-vif et verse les gnocchis directement du paquet, sans les faire bouillir avant.",
+      "Étale-les en une seule couche et laisse-les quatre minutes sans y toucher : c'est ce contact immobile qui les rend dorés et croustillants.",
+      "Remue une fois, laisse encore deux minutes, puis égoutte le thon et ajoute-le en l'émiettant.",
+      "Verse le coulis de tomate et l'origan, sale, poivre et remue deux minutes à feu doux.",
+      "Sers dès que le coulis a épaissi et enrobe les gnocchis."
+    ],
+    "astuce": "Si les gnocchis collent, ne les décolle pas de force : attends dix secondes de plus, ils se libèrent seuls."
+  },
+  {
+    "slug": "tortillas-poelees-thon-fromage-frais",
+    "titre": "Tortillas poêlées au thon et fromage frais",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 120 },
+      { "slug": "thon-au-naturel", "quantite_g": 120 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 80 },
+      { "slug": "mais-en-conserve", "quantite_g": 100 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte le thon et le maïs en pressant bien : l'eau qui reste ramollirait les tortillas.",
+      "Mélange-les dans un bol avec le fromage ail et fines herbes et un tour de poivre.",
+      "Étale la garniture sur la moitié de chaque tortilla, en laissant un centimètre libre sur le bord, puis replie en demi-lune.",
+      "Pose une tortilla dans une poêle sèche à feu moyen et laisse deux minutes, jusqu'à ce que des taches brunes apparaissent.",
+      "Retourne avec une large spatule, compte encore une minute, puis fais la seconde et coupe chacune en deux."
+    ],
+    "astuce": "Appuie sur la tortilla avec le dos de la spatule pendant la cuisson : la garniture se soude et rien ne s'échappe."
+  },
+  {
+    "slug": "coquillettes-thon-creme",
+    "titre": "Coquillettes au thon et à la crème",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "coquillettes", "quantite_g": 160 },
+      { "slug": "thon-au-naturel", "quantite_g": 140 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 80 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais bouillir une casserole d'eau salée et cuis les coquillettes le temps indiqué sur le paquet.",
+      "Pendant ce temps, égoutte le thon et émiette-le grossièrement à la fourchette.",
+      "Égoutte les pâtes en gardant une petite louche d'eau de cuisson, puis remets-les dans la casserole hors du feu.",
+      "Ajoute la crème, le thon, du poivre et remue : la chaleur des pâtes suffit à réchauffer la sauce sans la faire grainer.",
+      "Détends avec un peu d'eau de cuisson si c'est trop épais, parsème de ciboulette ciselée et sers."
+    ],
+    "astuce": "Une cuillère de moutarde dans la crème réveille l'ensemble sans qu'on sente le goût de moutarde."
+  },
+  {
+    "slug": "tartines-chaudes-saumon-fume",
+    "titre": "Tartines chaudes au saumon fumé et fromage frais",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 4,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 120 },
+      { "slug": "saumon-fume", "quantite_g": 100 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 80 },
+      { "slug": "citron", "quantite_g": 30 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais dorer les tranches de pain de mie dans une poêle sèche à feu moyen, deux minutes par face, jusqu'à ce qu'elles soient fermes.",
+      "Sors-les de la poêle et laisse-les une minute sur une planche : elles finissent de croustiller en refroidissant un peu.",
+      "Tartine généreusement de fromage ail et fines herbes pendant que le pain est encore tiède.",
+      "Dépose les tranches de saumon fumé en les repliant sur elles-mêmes, pour du volume plutôt qu'une couche plate.",
+      "Presse quelques gouttes de citron par-dessus, poivre, et coupe chaque tartine en deux."
+    ],
+    "astuce": "Ne sale pas : le saumon fumé apporte déjà tout le sel nécessaire."
+  },
+  {
+    "slug": "courgettes-poelees-saumon-fume",
+    "titre": "Courgettes poêlées au saumon fumé",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 9,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "courgette", "quantite_g": 400 },
+      { "slug": "saumon-fume", "quantite_g": 100 },
+      { "slug": "creme-liquide-legere", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les courgettes en rondelles fines, de l'épaisseur d'une pièce : plus c'est fin, plus ça cuit vite.",
+      "Chauffe l'huile à feu vif et étale les rondelles en une couche, sans les empiler.",
+      "Laisse-les trois minutes sans remuer pour qu'elles colorent, puis mélange et poursuis cinq minutes à feu moyen.",
+      "Elles sont prêtes quand elles sont tendres sous la spatule mais gardent leur forme.",
+      "Verse la crème, coupe le feu, ajoute le saumon fumé en lanières, poivre et remue juste une fois pour ne pas le cuire."
+    ],
+    "astuce": "Le saumon fumé s'ajoute toujours hors du feu : cuit, il devient sec et perd son goût."
+  },
+  {
+    "slug": "penne-sardines-citron",
+    "titre": "Penne aux sardines et au citron",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 13,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "sardines-a-l-huile", "quantite_g": 120 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Cuis les penne dans une grande casserole d'eau salée pour le temps indiqué sur le paquet.",
+      "Pendant ce temps, égoutte les sardines et écrase-les grossièrement à la fourchette, en retirant les arêtes centrales si elles te gênent.",
+      "Cisèle le persil et prélève le jus du demi-citron.",
+      "Égoutte les pâtes en gardant une louche d'eau de cuisson, remets-les dans la casserole hors du feu.",
+      "Ajoute sardines, huile d'olive, jus de citron, persil et poivre, remue avec un peu d'eau de cuisson jusqu'à obtenir une sauce qui enrobe."
+    ],
+    "astuce": "Râpe un peu de zeste du citron avant de le presser : c'est là que se trouve tout le parfum."
+  },
+  {
+    "slug": "poelee-pois-chiches-citron-persil",
+    "titre": "Poêlée de pois chiches au citron et persil",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte les pois chiches et sèche-les dans un torchon : c'est la seule façon qu'ils dorent au lieu de bouillir.",
+      "Chauffe l'huile à feu vif et jette les pois chiches en une couche, puis laisse quatre minutes sans remuer.",
+      "Secoue la poêle, ajoute l'ail écrasé et poursuis trois minutes : arrête dès que l'ail sent bon, avant qu'il ne brunisse.",
+      "Sale, poivre, coupe le feu et presse le demi-citron par-dessus.",
+      "Ajoute le persil ciselé et sers tout de suite, tant que les pois chiches sont encore croustillants."
+    ],
+    "astuce": "Une cuillère de fromage blanc ou de yaourt à côté transforme ça en plat complet."
+  },
+  {
+    "slug": "quesadillas-haricots-rouges-cheddar",
+    "titre": "Quesadillas aux haricots rouges et cheddar",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 250 },
+      { "slug": "tortillas-de-ble", "quantite_g": 120 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 60 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Égoutte et rince les haricots rouges, puis écrase-les à la fourchette avec le cumin et le sel jusqu'à obtenir une purée grossière.",
+      "Étale cette purée sur la moitié de chaque tortilla et couvre de cheddar coupé en lanières.",
+      "Replie les tortillas en demi-lune et appuie légèrement avec la paume.",
+      "Chauffe l'huile à feu moyen et pose une quesadilla : compte deux minutes, jusqu'à ce que le dessous soit tacheté de brun.",
+      "Retourne à la spatule, compte encore une minute et coupe en parts après une minute de repos, le temps que le fromage se tienne."
+    ],
+    "astuce": "Un peu de coulis de tomate mélangé aux haricots rend la garniture plus fondante."
+  },
+  {
+    "slug": "pois-chiches-poeles-oeuf-au-plat",
+    "titre": "Pois chiches poêlés et œuf au plat",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 9,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 300 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "persil-frais", "quantite_g": 8 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte les pois chiches et sèche-les rapidement dans un torchon pour qu'ils dorent au lieu de coller.",
+      "Chauffe la moitié de l'huile à feu vif, verse les pois chiches et laisse-les cinq minutes en secouant la poêle deux fois.",
+      "Saupoudre le paprika, sale, mélange trente secondes puis pousse les pois chiches sur les bords de la poêle.",
+      "Verse le reste d'huile au centre et casse les deux œufs dedans, baisse le feu et laisse trois minutes.",
+      "Coupe le feu quand le blanc est opaque et le jaune encore coulant, poivre et parsème de persil."
+    ],
+    "astuce": "Le jaune coulant sert de sauce : casse-le à table et mélange-le aux pois chiches."
+  },
+  {
+    "slug": "croque-chevre-miel-poele",
+    "titre": "Croque au chèvre et au miel à la poêle",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "chevre-buche", "quantite_g": 100 },
+      { "slug": "noix", "quantite_g": 20 },
+      { "slug": "miel", "quantite_g": 20 },
+      { "slug": "beurre", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "Coupe la bûche de chèvre en rondelles d'un demi-centimètre et concasse les noix entre tes doigts.",
+      "Monte deux sandwichs avec le chèvre, les noix et un filet de miel à l'intérieur.",
+      "Beurre la face extérieure des tranches du dessus et du dessous : c'est ce beurre qui fait la croûte dorée.",
+      "Pose les croques dans une poêle froide, allume à feu moyen-doux et laisse trois minutes sans bouger.",
+      "Retourne, appuie avec la spatule, compte trois minutes de plus et sers quand le chèvre est crémeux."
+    ],
+    "astuce": "Ajoute quelques feuilles de mâche dans le croque après cuisson, jamais avant : elles cuiraient et deviendraient tristes."
+  },
+  {
+    "slug": "tortilla-poelee-mozzarella-tomate",
+    "titre": "Tortilla poêlée à la mozzarella et à la tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 120 },
+      { "slug": "mozzarella", "quantite_g": 125 },
+      { "slug": "tomate", "quantite_g": 150 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Égoutte la mozzarella, coupe-la en tranches et éponge-les avec du papier absorbant pour éviter que la tortilla ne détrempe.",
+      "Coupe les tomates en rondelles fines, sale-les légèrement et laisse-les sur une assiette le temps de chauffer la poêle.",
+      "Répartis mozzarella, tomate et origan sur la moitié de chaque tortilla, puis replie en demi-lune.",
+      "Chauffe l'huile à feu moyen et pose une tortilla : deux minutes de chaque côté suffisent pour que la mozzarella fonde.",
+      "Sers dès la sortie de la poêle, coupée en deux, quand le fromage file encore."
+    ],
+    "astuce": "Quelques feuilles de basilic frais glissées après cuisson font toute la différence."
+  },
+  {
+    "slug": "crevettes-minute-coco-epinards",
+    "titre": "Crevettes minute au lait de coco et épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "crevettes-surgelees", "quantite_g": 250 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "epinards-surgeles", "quantite_g": 150 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse le lait de coco dans une poêle avec le curry et porte à petits bouillons à feu moyen.",
+      "Ajoute les épinards surgelés, couvre et laisse cinq minutes le temps qu'ils fondent dans la sauce.",
+      "Ajoute les crevettes encore surgelées et remue : elles cuisent en quatre à cinq minutes, pas plus.",
+      "Elles sont prêtes quand elles sont roses et repliées en C ; en O, elles sont déjà trop cuites et caoutchouteuses.",
+      "Sale, poivre et sers dans des bols creux avec la sauce."
+    ],
+    "astuce": "Trop liquide ? Laisse mijoter deux minutes de plus à découvert, la sauce épaissit toute seule."
+  },
+  {
+    "slug": "nouilles-crevettes-legumes-sautes",
+    "titre": "Nouilles sautées aux crevettes et légumes",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "monde"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "nouilles-chinoises", "quantite_g": 160 },
+      { "slug": "crevettes-cuites", "quantite_g": 200 },
+      { "slug": "melange-wok-surgele", "quantite_g": 250 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 }
+    ],
+    "etapes": [
+      "Fais bouillir de l'eau et cuis les nouilles chinoises quatre minutes, puis égoutte-les et rince-les à l'eau froide.",
+      "Chauffe l'huile à feu vif dans une grande poêle et verse le mélange de légumes encore surgelé.",
+      "Laisse-les cinq minutes en remuant peu : le feu vif fait s'évaporer l'eau au lieu de les faire bouillir.",
+      "Ajoute les crevettes et les nouilles, mélange une minute pour tout réchauffer.",
+      "Verse la sauce soja, remue trente secondes de plus et sers immédiatement."
+    ],
+    "astuce": "Un trait de jus de citron vert au moment de servir réveille le plat mieux que n'importe quelle épice."
+  }
+]

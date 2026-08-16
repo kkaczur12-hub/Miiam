@@ -1,0 +1,161 @@
+"use client";
+
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { BarreOnglets } from "@/components/BarreOnglets";
+import { CarteRepas } from "@/components/CarteRepas";
+import { InvitationEcranAccueil } from "@/components/InvitationEcranAccueil";
+import { Logo } from "@/components/Logo";
+import { euros } from "@/lib/courses";
+import { ajouterRemplacement, JOURS, useMenu } from "@/lib/menu-client";
+
+/**
+ * Écran 10 — le résultat, entièrement gratuit.
+ *
+ * Le prix en premier, les plats ensuite. On montre TOUT : pas de flou, pas de photo
+ * cachée. Sur du trafic froid, montrer le résultat complet avant de demander l'argent
+ * double le taux de paiement.
+ */
+export default function EcranMenu() {
+  const { data, erreur, chargement, recharger } = useMenu();
+  const router = useRouter();
+
+  if (chargement && !data) return <Squelette />;
+
+  if (erreur || !data) {
+    return (
+      <main className="flex min-h-dvh flex-col items-center justify-center px-8 text-center">
+        <p className="text-texte-doux">{erreur ?? "Une erreur est survenue."}</p>
+        <button
+          onClick={() => router.push("/")}
+          className="mt-6 rounded-full bg-sapin px-6 py-3 font-semibold text-creme"
+        >
+          Recommencer
+        </button>
+      </main>
+    );
+  }
+
+  const { menu, recettes, magasin, courses } = data;
+
+  async function changer(recipeId: string) {
+    ajouterRemplacement(recipeId);
+    await recharger();
+  }
+
+  return (
+    <>
+      <main className="mx-auto w-full max-w-md px-5 pb-40 pt-6">
+        <div className="flex items-center justify-between">
+          <Logo className="h-6 w-auto text-sapin" />
+          <Link href="/" className="text-sm text-texte-doux underline underline-offset-4">
+            Changer de magasin
+          </Link>
+        </div>
+
+        {/* Le prix, avant tout le reste.
+            On affiche le montant des COURSES, pas celui de la nourriture consommée :
+            c'est ce qu'on paiera en caisse. Annoncer le coût consommé (plus bas, parce
+            qu'un paquet de riz sert plusieurs semaines) ferait une promesse démentie
+            au passage en caisse — et c'est exactement la promesse qui porte le produit. */}
+        <div className="mt-7 animate-monte">
+          <div className="chiffre text-[3.5rem] leading-none text-sapin">
+            {euros(courses.resteAAcheter)}
+          </div>
+          <p className="mt-1 text-lg text-texte">pour ta semaine</p>
+
+          <p className="mt-3 text-[0.9375rem] leading-relaxed text-texte-doux">
+            {menu.nb_recettes} repas · {menu.nb_sessions_cuisine}{" "}
+            {menu.nb_sessions_cuisine > 1 ? "sessions de cuisine" : "session de cuisine"}
+            {magasin && ` · Prévu pour ${magasin.nom}`} · {courses.nbArticles} articles
+          </p>
+        </div>
+
+        {data.alerte && (
+          <p className="mt-4 rounded-douce bg-creme-profond px-4 py-3 text-sm text-texte-doux">
+            {data.alerte}
+          </p>
+        )}
+
+        <InvitationEcranAccueil />
+
+        <div className="mt-8 space-y-4">
+          {menu.jours.map((jour) => (
+            <section
+              key={jour.jour}
+              className="rounded-carte bg-carte px-4 pb-3 pt-4 shadow-carte"
+            >
+              <h2 className="text-xl text-sapin">{JOURS[jour.jour]}</h2>
+
+              <div className="mt-1 divide-y divide-trait">
+                {jour.repas.map((p) => {
+                  const rec = recettes[p.recipe_id];
+                  if (!rec) return null;
+                  return (
+                    <CarteRepas
+                      key={`${p.creneau}-${p.recipe_id}`}
+                      recette={rec}
+                      creneau={p.creneau}
+                      origine={p.origine}
+                      onChanger={() => changer(p.recipe_id)}
+                    />
+                  );
+                })}
+              </div>
+
+              {/* Le total de la journée : c'est ce chiffre qui rend le produit crédible sur la muscu.
+                  Volontairement pas de prix ici : le prix vit sur chaque plat et en tête d'écran.
+                  Un troisième total, calculé sur une autre base, ne ferait que semer le doute. */}
+              <div className="mt-1 flex items-center gap-4 border-t border-trait pt-3 text-[0.9375rem]">
+                <span className="text-texte-doux">
+                  <span className="chiffre text-texte">{jour.kcal}</span> kcal
+                </span>
+                <span className="text-texte-doux">
+                  <span className="chiffre text-texte">{jour.proteines} g</span> de protéines
+                </span>
+              </div>
+            </section>
+          ))}
+        </div>
+
+        <div className="mt-8">
+          <Link
+            href="/courses"
+            className="flex h-14 w-full items-center justify-center rounded-full bg-sapin font-semibold text-creme"
+          >
+            Voir la liste de courses
+          </Link>
+          <p className="mt-3 text-center text-sm text-texte-doux">
+            {courses.nbArticles} produits, triés par rayon
+            {magasin ? `, pour ${euros(courses.resteAAcheter)} chez ${magasin.nom}` : ""}.
+          </p>
+
+          {/* Troisième et dernier déclencheur du mur de paiement. */}
+          <Link
+            href="/paywall?de=semaine"
+            className="mt-4 flex h-13 w-full items-center justify-center rounded-full border border-trait bg-carte py-3.5 font-semibold text-sapin"
+          >
+            Générer la semaine suivante
+          </Link>
+        </div>
+      </main>
+
+      <BarreOnglets />
+    </>
+  );
+}
+
+function Squelette() {
+  return (
+    <main className="mx-auto w-full max-w-md animate-pulse px-5 pt-6">
+      <div className="h-6 w-20 rounded bg-creme-profond" />
+      <div className="mt-7 h-14 w-52 rounded bg-creme-profond" />
+      <div className="mt-3 h-4 w-64 rounded bg-creme-profond" />
+      <div className="mt-8 space-y-4">
+        {[0, 1, 2].map((i) => (
+          <div key={i} className="h-52 rounded-carte bg-carte shadow-carte" />
+        ))}
+      </div>
+    </main>
+  );
+}

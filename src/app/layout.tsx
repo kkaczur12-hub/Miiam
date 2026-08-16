@@ -1,0 +1,64 @@
+import type { Metadata, Viewport } from "next";
+import { Fraunces, Inter } from "next/font/google";
+import { ServiceWorker } from "@/components/ServiceWorker";
+import "./globals.css";
+
+// Fraunces : serif à fort contraste, chaude, reconnaissable en une image sur TikTok.
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
+  subsets: ["latin"],
+  axes: ["SOFT", "WONK", "opsz"],
+  display: "swap",
+});
+
+const inter = Inter({
+  variable: "--font-inter",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: "Miam — ton menu de la semaine en 30 secondes",
+  description:
+    "Ton menu de la semaine, le coût affiché en gros, les macros exactes et la liste de courses triée par rayon. Adapté à ton magasin.",
+  manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icons/icon-192.png", type: "image/png", sizes: "192x192" },
+      { url: "/icons/icon-512.png", type: "image/png", sizes: "512x512" },
+    ],
+    apple: "/icons/apple-touch-icon.png",
+  },
+  appleWebApp: {
+    capable: true,
+    title: "Miam",
+    statusBarStyle: "default",
+  },
+  openGraph: {
+    title: "Miam — je mange bien toute la semaine pour 12 €",
+    description: "Ton menu de la semaine en 30 secondes, avec le prix et la liste de courses.",
+    type: "website",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#faf5ec",
+  // Le produit est une suite d'écrans tactiles : le zoom pincé n'apporte rien
+  // et casse les boutons pleine largeur. On garde `maximumScale: 5` malgré tout
+  // pour ne pas bloquer l'accessibilité.
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+};
+
+export default function RootLayout({ children }: LayoutProps<"/">) {
+  return (
+    <html lang="fr" className={`${fraunces.variable} ${inter.variable} h-full`}>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <ServiceWorker />
+      </body>
+    </html>
+  );
+}

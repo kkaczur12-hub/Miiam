@@ -1,0 +1,555 @@
+[
+  {
+    "slug": "poulet-brocoli-sauce-skyr-citron",
+    "titre": "Poulet grillé, brocoli et sauce skyr au citron",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 340 },
+      { "slug": "brocoli", "quantite_g": 400 },
+      { "slug": "skyr", "quantite_g": 150 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le poulet en gros morceaux de la taille d'une noix : plus petit, ça sèche avant de dorer.",
+      "Détaille le brocoli en petits bouquets et rince-les, l'eau qui reste dessus suffira à les cuire à la vapeur dans la poêle.",
+      "Chauffe l'huile à feu vif, pose le poulet et laisse-le 4 minutes sans y toucher : c'est ce contact immobile avec la poêle qui crée la croûte dorée.",
+      "Retourne le poulet, ajoute le brocoli, couvre et laisse 7 minutes à feu moyen ; le brocoli est prêt quand la pointe d'un couteau entre sans forcer mais qu'il reste vert vif.",
+      "Mélange le skyr avec le jus du citron, du sel et du poivre, et sers cette sauce froide à côté du poulet chaud."
+    ],
+    "astuce": "Si la sauce skyr est trop épaisse, détends-la avec une cuillère d'eau plutôt qu'avec de l'huile."
+  },
+  {
+    "slug": "poulet-paprika-chou-fleur-poele",
+    "titre": "Poulet au paprika et chou-fleur poêlé",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 350 },
+      { "slug": "chou-fleur", "quantite_g": 450 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le chou-fleur en petits bouquets plats : une face plate contre la poêle, c'est ce qui le fait caraméliser au lieu de bouillir.",
+      "Tranche le poulet en lanières d'un centimètre et roule-les dans le paprika, le sel et le poivre.",
+      "Fais dorer le chou-fleur 8 minutes dans l'huile chaude sans remuer plus de deux fois, jusqu'à ce que les bords soient bruns.",
+      "Pousse le chou-fleur sur un côté, mets le poulet dans l'espace libre et laisse-le 4 minutes par face.",
+      "Ajoute l'ail écrasé sur la fin, mélange 1 minute hors du feu vif pour qu'il parfume sans brûler, et sers."
+    ],
+    "astuce": "Un chou-fleur qui reste blanc et mou signifie que la poêle était trop froide ou trop chargée : fais-le en deux fois."
+  },
+  {
+    "slug": "emince-poulet-poivrons-sauce-fromage-blanc",
+    "titre": "Émincé de poulet aux poivrons, sauce fromage blanc",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "emince-de-poulet-surgele", "quantite_g": 350 },
+      { "slug": "poivron-rouge", "quantite_g": 250 },
+      { "slug": "fromage-blanc", "quantite_g": 180 },
+      { "slug": "ail-en-poudre", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les poivrons en lanières et fais-les revenir 6 minutes à feu vif dans l'huile, jusqu'à ce que les bords noircissent un peu.",
+      "Réserve les poivrons dans une assiette et remets la poêle bien chaude sur le feu.",
+      "Jette le poulet encore surgelé dans la poêle sans le décongeler et laisse l'eau s'évaporer 5 minutes avant de commencer à remuer, sinon il bout au lieu de dorer.",
+      "Quand le poulet est doré, remets les poivrons, sale, poivre, ajoute l'ail en poudre et mélange 2 minutes.",
+      "Sers avec le fromage blanc fouetté à la fourchette avec une pincée de sel, en sauce froide sur le côté."
+    ],
+    "astuce": "Ne couvre jamais la poêle avec du poulet surgelé : la vapeur emprisonnée l'empêche de dorer."
+  },
+  {
+    "slug": "poulet-saute-chou-blanc-soja",
+    "titre": "Poulet sauté au chou blanc et sauce soja",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 350 },
+      { "slug": "chou-blanc", "quantite_g": 400 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "gingembre-frais", "quantite_g": 10 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Émince le chou blanc le plus finement possible : fin, il cuit en 5 minutes et reste croquant.",
+      "Coupe le poulet en lanières et râpe le gingembre.",
+      "Saisis le poulet 5 minutes à feu vif dans l'huile en le remuant peu, puis sors-le de la poêle.",
+      "Fais sauter le chou 5 minutes à feu vif avec le gingembre, il doit rester ferme sous la dent.",
+      "Remets le poulet, verse la sauce soja et laisse 1 minute le temps qu'elle nappe tout ; ne sale pas, le soja s'en charge."
+    ],
+    "astuce": "Verse toujours la sauce soja en fin de cuisson : sur une poêle très chaude trop tôt, elle brûle et devient amère."
+  },
+  {
+    "slug": "dinde-poelee-sauce-skyr-ciboulette",
+    "titre": "Dinde poêlée, sauce skyr à la ciboulette",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 350 },
+      { "slug": "courgette", "quantite_g": 400 },
+      { "slug": "skyr", "quantite_g": 150 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les courgettes en demi-rondelles épaisses : trop fines, elles rendent leur eau et s'affaissent.",
+      "Fais-les sauter 8 minutes à feu vif dans l'huile sans les toucher toutes les dix secondes, puis réserve.",
+      "Sale et poivre les escalopes, pose-les dans la poêle chaude et compte 3 minutes par face ; la dinde est cuite dès que le centre n'est plus rosé, au-delà elle devient sèche.",
+      "Cisèle la ciboulette et mélange-la au skyr avec du sel et du poivre.",
+      "Sers les escalopes sur les courgettes, avec la sauce skyr froide déposée en cuillerées par-dessus."
+    ],
+    "astuce": "Si les escalopes sont épaisses, aplatis-les avec le fond d'une casserole : elles cuiront vite et resteront moelleuses."
+  },
+  {
+    "slug": "dinde-curry-patate-douce-poelee",
+    "titre": "Dinde au curry et patate douce poêlée",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 350 },
+      { "slug": "patate-douce", "quantite_g": 350 },
+      { "slug": "lait-de-coco", "quantite_g": 80 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe la patate douce en cubes d'un centimètre et demi maximum : plus gros, elle ne sera pas cuite en 20 minutes à la poêle.",
+      "Fais-la revenir 3 minutes dans l'huile, ajoute un demi-verre d'eau, couvre et laisse 12 minutes à feu moyen.",
+      "Pendant ce temps, coupe la dinde en dés et mélange-la au curry.",
+      "Découvre, pousse la patate douce sur le côté et fais saisir la dinde 4 minutes en la retournant à mi-parcours.",
+      "Verse le lait de coco, sale, et laisse mijoter 2 minutes jusqu'à ce que la sauce nappe le dos de la cuillère."
+    ],
+    "astuce": "Si l'eau s'évapore avant que la patate douce soit tendre, rajoute deux cuillères d'eau et recouvre."
+  },
+  {
+    "slug": "dinde-grillee-epinards-a-l-ail",
+    "titre": "Dinde grillée et épinards à l'ail",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 360 },
+      { "slug": "epinard-frais", "quantite_g": 300 },
+      { "slug": "ail", "quantite_g": 12 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sale et poivre les escalopes sur les deux faces et laisse-les 5 minutes le temps de préparer le reste.",
+      "Fais chauffer la moitié de l'huile à feu vif et grille les escalopes 3 minutes par face, jusqu'à ce que des marques dorées apparaissent.",
+      "Sors la viande et pose-la sur une assiette, couverte d'une autre assiette, pour qu'elle finisse de cuire dans sa chaleur.",
+      "Dans la même poêle, mets le reste d'huile et l'ail émincé, puis jette les épinards par grosses poignées : ils réduisent des trois quarts en 2 minutes.",
+      "Sale les épinards seulement à la fin, sinon ils rendent toute leur eau, et sers-les sous la dinde."
+    ],
+    "astuce": "Égoutte les épinards cuits dans la poêle inclinée avant de servir, ça évite l'assiette pleine d'eau verte."
+  },
+  {
+    "slug": "steak-hache-5-ecrase-patate-douce",
+    "titre": "Steak haché 5% et écrasé de patate douce",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-5", "quantite_g": 360 },
+      { "slug": "patate-douce", "quantite_g": 400 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la patate douce en cubes d'un centimètre, mets-les dans la poêle avec un fond d'eau, couvre et laisse 15 minutes à feu moyen.",
+      "Vérifie avec une fourchette : les cubes doivent s'écraser tout seuls, sinon prolonge de 3 minutes.",
+      "Écrase-les à la fourchette avec le lait tiède, du sel et du poivre, puis garde l'écrasé dans une assiette couverte.",
+      "Essuie la poêle, monte le feu au maximum et fais cuire les steaks 2 minutes par face dans l'huile, sans les écraser avec la spatule pour ne pas chasser le jus.",
+      "Sale les steaks à la sortie de la poêle seulement, et sers-les sur l'écrasé."
+    ],
+    "astuce": "Un steak à 5 % de matière grasse sèche vite : compte 2 minutes par face et pas une de plus."
+  },
+  {
+    "slug": "steak-hache-champignons-moutarde",
+    "titre": "Steak haché aux champignons et moutarde",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-5", "quantite_g": 360 },
+      { "slug": "champignon-de-paris", "quantite_g": 350 },
+      { "slug": "creme-liquide-legere", "quantite_g": 70 },
+      { "slug": "moutarde", "quantite_g": 20 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les champignons en quatre et fais-les sauter à feu vif dans l'huile : ils vont d'abord rendre de l'eau, attends qu'elle s'évapore avant qu'ils dorent, environ 8 minutes.",
+      "Réserve les champignons et remets la poêle vide sur feu vif.",
+      "Cuis les steaks 2 minutes par face, puis pose-les sur une assiette.",
+      "Baisse le feu, remets les champignons, ajoute la crème et la moutarde et remue 2 minutes hors ébullition pour que la moutarde ne devienne pas amère.",
+      "Sale, poivre, et nappe les steaks de cette sauce."
+    ],
+    "astuce": "Ne sale les champignons qu'une fois dorés : salés trop tôt, ils rendent leur eau et ne colorent jamais."
+  },
+  {
+    "slug": "poelee-courgettes-thon-fromage-blanc",
+    "titre": "Poêlée de courgettes au thon et fromage blanc",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "thon-au-naturel", "quantite_g": 300 },
+      { "slug": "courgette", "quantite_g": 400 },
+      { "slug": "fromage-blanc", "quantite_g": 150 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte bien le thon en pressant avec le couvercle de la boîte : l'eau restante délaverait la poêlée.",
+      "Coupe les courgettes en cubes et fais-les sauter 10 minutes à feu vif dans l'huile, jusqu'à ce qu'elles soient dorées sur les arêtes.",
+      "Ajoute l'ail écrasé et remue 30 secondes, juste le temps qu'il sente bon sans colorer.",
+      "Émiette le thon dans la poêle, mélange 1 minute pour le réchauffer sans le transformer en purée, puis coupe le feu.",
+      "Ajoute le fromage blanc hors du feu, poivre généreusement et sers : la chaleur résiduelle suffit à faire une sauce crémeuse sans la faire trancher."
+    ],
+    "astuce": "Si tu remets la poêle sur le feu après le fromage blanc, il grainera : coupe vraiment le feu avant."
+  },
+  {
+    "slug": "cabillaud-tomates-cerises-olives",
+    "titre": "Cabillaud aux tomates cerises et olives",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "dos-de-cabillaud", "quantite_g": 400 },
+      { "slug": "tomate-cerise", "quantite_g": 300 },
+      { "slug": "olives-vertes", "quantite_g": 50 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sèche les dos de cabillaud avec du papier absorbant : un poisson humide colle à la poêle au lieu de dorer.",
+      "Fais éclater les tomates cerises entières 6 minutes à feu vif dans l'huile, avec l'ail écrasé et les olives.",
+      "Pousse les tomates sur les bords et pose le cabillaud au centre, sur la partie la plus chaude.",
+      "Laisse 4 minutes sans y toucher, retourne délicatement avec une spatule large et compte encore 3 minutes.",
+      "Le poisson est cuit quand la chair se sépare en gros feuillets sous la fourchette : sale, poivre et sers aussitôt."
+    ],
+    "astuce": "Si le cabillaud casse en le retournant, ce n'est pas grave : mélange-le aux tomates, ça devient une poêlée."
+  },
+  {
+    "slug": "colin-cumin-chou-fleur-dore",
+    "titre": "Colin au cumin et chou-fleur doré",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "filet-de-colin", "quantite_g": 420 },
+      { "slug": "chou-fleur", "quantite_g": 400 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Casse le chou-fleur en petits bouquets et fais-les dorer 10 minutes à feu moyen-vif dans l'huile avec le cumin, en remuant seulement toutes les 3 minutes.",
+      "Sale le chou-fleur, pousse-le sur un côté de la poêle et laisse le centre chauffer 30 secondes.",
+      "Pose les filets de colin au centre et laisse-les 4 minutes sans les bouger, le temps qu'une croûte se forme et qu'ils se décollent seuls.",
+      "Retourne-les avec une spatule fine et compte 3 minutes de plus : la chair doit être opaque de part en part.",
+      "Presse le citron sur l'ensemble, poivre et sers directement dans la poêle."
+    ],
+    "astuce": "Le cumin brûle vite : ajoute-le une fois le chou-fleur déjà chaud, jamais dans l'huile froide."
+  },
+  {
+    "slug": "saumon-moutarde-brocoli",
+    "titre": "Saumon à la moutarde et brocoli",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-saumon", "quantite_g": 380 },
+      { "slug": "brocoli", "quantite_g": 400 },
+      { "slug": "creme-liquide-legere", "quantite_g": 70 },
+      { "slug": "moutarde", "quantite_g": 20 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le brocoli en bouquets, mets-les dans la poêle avec trois cuillères d'eau, couvre et laisse 6 minutes : ils cuisent à la vapeur et gardent leur couleur.",
+      "Sors le brocoli, essuie la poêle et chauffe l'huile à feu moyen-vif.",
+      "Pose le saumon côté peau vers le bas et laisse 5 minutes sans y toucher, jusqu'à ce que la chair devienne pâle sur les trois quarts de l'épaisseur.",
+      "Retourne-le 2 minutes seulement : un saumon encore légèrement rosé au centre est moelleux, cuit à cœur il est sec.",
+      "Sors le poisson, mélange crème et moutarde dans la poêle à feu doux 1 minute, sale, poivre et nappe le saumon et le brocoli."
+    ],
+    "astuce": "Pas besoin d'huile si le saumon a sa peau : pose-le dans la poêle chaude à sec, sa graisse suffit."
+  },
+  {
+    "slug": "truite-poelee-fromage-blanc-ciboulette",
+    "titre": "Truite poêlée, fromage blanc et ciboulette",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-truite", "quantite_g": 400 },
+      { "slug": "haricot-vert-frais", "quantite_g": 400 },
+      { "slug": "fromage-blanc", "quantite_g": 150 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Équeute les haricots verts, mets-les dans la poêle avec un demi-verre d'eau et du sel, couvre et laisse 10 minutes à feu moyen.",
+      "Découvre et laisse l'eau s'évaporer complètement, puis fais-les sauter 2 minutes dans un peu d'huile pour qu'ils brillent.",
+      "Réserve les haricots, essuie la poêle et chauffe le reste d'huile à feu vif.",
+      "Pose les filets de truite côté peau et compte 4 minutes, puis 1 minute sur l'autre face : la truite est fine, elle cuit beaucoup plus vite qu'un pavé de saumon.",
+      "Mélange le fromage blanc avec la ciboulette ciselée, du sel et du poivre, et sers cette sauce froide sur la truite chaude."
+    ],
+    "astuce": "Si la peau colle, c'est que la poêle n'était pas assez chaude : attends qu'une goutte d'eau y grésille avant de poser le poisson."
+  },
+  {
+    "slug": "crevettes-paprika-courgettes-sautees",
+    "titre": "Crevettes au paprika et courgettes sautées",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "crevettes-surgelees", "quantite_g": 400 },
+      { "slug": "courgette", "quantite_g": 400 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sors les crevettes du congélateur et passe-les sous l'eau froide pour retirer le givre, puis sèche-les bien.",
+      "Coupe les courgettes en rondelles épaisses et fais-les sauter 8 minutes à feu vif dans l'huile, sans couvrir.",
+      "Ajoute l'ail écrasé et le paprika, remue 30 secondes.",
+      "Jette les crevettes dans la poêle très chaude et compte 3 minutes : elles sont cuites dès qu'elles sont roses et fermes, au-delà elles deviennent caoutchouteuses.",
+      "Sale, poivre et sers immédiatement."
+    ],
+    "astuce": "Des crevettes mal séchées font baisser la température de la poêle et cuisent à l'eau : essuie-les vraiment."
+  },
+  {
+    "slug": "crevettes-epinards-creme-legere",
+    "titre": "Crevettes et épinards à la crème légère",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "crevettes-cuites", "quantite_g": 400 },
+      { "slug": "epinards-surgeles", "quantite_g": 400 },
+      { "slug": "creme-liquide-legere", "quantite_g": 80 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les épinards surgelés dans la poêle à feu moyen avec un couvercle et laisse-les fondre 8 minutes.",
+      "Découvre et monte le feu 2 minutes pour évaporer l'eau : tant que ça bouillonne clair, la sauce sera liquide.",
+      "Ajoute l'huile et l'ail écrasé et remue 30 secondes.",
+      "Verse la crème, mélange, puis ajoute les crevettes déjà cuites et compte seulement 2 minutes pour les réchauffer.",
+      "Sale, poivre et sers tout de suite, avant que les crevettes durcissent."
+    ],
+    "astuce": "Les crevettes cuites n'ont besoin que d'être tièdes : les laisser mijoter les rend sèches et élastiques."
+  },
+  {
+    "slug": "grande-omelette-jambon-comte",
+    "titre": "Grande omelette au jambon et comté",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 480 },
+      { "slug": "jambon-blanc", "quantite_g": 120 },
+      { "slug": "comte", "quantite_g": 60 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Casse les huit œufs dans un saladier, sale, poivre et bats-les à la fourchette 20 secondes seulement : trop battus, ils rendent l'omelette caoutchouteuse.",
+      "Coupe le jambon en lanières et le comté en petits dés.",
+      "Chauffe l'huile à feu moyen, jette le jambon 1 minute, puis verse les œufs d'un coup.",
+      "Ramène les bords vers le centre avec une spatule pendant 3 minutes, en inclinant la poêle pour que l'œuf liquide reprenne la place.",
+      "Parsème le comté et la ciboulette, couvre 2 minutes hors du feu : la chaleur restante finit la cuisson et fond le fromage sans dessécher le dessus."
+    ],
+    "astuce": "Une omelette encore un peu brillante au centre au moment de servir sera parfaite dans l'assiette."
+  },
+  {
+    "slug": "oeufs-brouilles-skyr-epinards",
+    "titre": "Œufs brouillés au skyr et épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 480 },
+      { "slug": "skyr", "quantite_g": 150 },
+      { "slug": "epinard-frais", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais tomber les épinards 2 minutes à feu vif dans l'huile, puis sale-les et presse-les contre la paroi de la poêle pour chasser leur eau.",
+      "Bats les œufs avec la moitié du skyr, du sel et du poivre : le skyr apporte le crémeux sans crème.",
+      "Baisse le feu au minimum et verse les œufs sur les épinards.",
+      "Remue en continu avec une spatule pendant 4 à 5 minutes ; les œufs brouillés se font à feu doux, sinon ils grainent et rendent de l'eau.",
+      "Coupe le feu quand ils sont encore crémeux, ajoute le reste de skyr froid, mélange et sers."
+    ],
+    "astuce": "Si les œufs prennent trop vite, sors la poêle du feu 20 secondes et continue de remuer hors du feu."
+  },
+  {
+    "slug": "tofu-dore-soja-chou-blanc",
+    "titre": "Tofu doré au soja et chou blanc",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 300 },
+      { "slug": "tofu-fume", "quantite_g": 250 },
+      { "slug": "chou-blanc", "quantite_g": 350 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Presse le tofu nature entre deux feuilles de papier absorbant pendant 5 minutes : c'est l'eau qui l'empêche de dorer.",
+      "Coupe les deux tofus en cubes de deux centimètres et émince le chou blanc finement.",
+      "Fais dorer les cubes de tofu 8 minutes dans l'huile bien chaude, en ne les retournant que lorsqu'ils se détachent seuls de la poêle.",
+      "Réserve le tofu, jette le chou dans la poêle et fais-le sauter 5 minutes à feu vif pour qu'il reste croquant.",
+      "Remets le tofu, verse la sauce soja et mélange 1 minute, puis poivre et sers."
+    ],
+    "astuce": "Le tofu fumé dore plus vite que le nature parce qu'il est plus sec : surveille-le en premier."
+  },
+  {
+    "slug": "lentilles-corail-poelees-au-comte",
+    "titre": "Lentilles corail poêlées au comté",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 170 },
+      { "slug": "carotte", "quantite_g": 250 },
+      { "slug": "comte", "quantite_g": 100 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les carottes en petits dés et fais-les revenir 5 minutes dans l'huile à feu moyen.",
+      "Rince les lentilles corail à l'eau froide jusqu'à ce que l'eau soit claire, ça évite la mousse à la cuisson.",
+      "Ajoute-les dans la poêle avec le bouillon émietté et trois fois leur volume d'eau chaude.",
+      "Laisse mijoter 13 minutes à découvert en remuant de temps en temps ; les lentilles corail se défont et épaississent toutes seules, c'est normal.",
+      "Coupe le feu, râpe le comté par-dessus et mélange : il fond dans la chaleur des lentilles et lie l'ensemble."
+    ],
+    "astuce": "Si c'est trop épais, ajoute de l'eau chaude cuillère par cuillère ; ne sale qu'à la fin, le bouillon et le comté salent déjà."
+  }
+]

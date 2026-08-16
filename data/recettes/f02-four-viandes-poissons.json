@@ -1,0 +1,561 @@
+[
+  {
+    "slug": "cuisses-poulet-roties-pommes-de-terre-thym",
+    "titre": "Cuisses de poulet rôties aux pommes de terre et thym",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "cuisse-de-poulet", "quantite_g": 400 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 210 °C et sors un grand plat à four.",
+      "Coupe les pommes de terre en cubes de deux centimètres sans les éplucher et étale-les dans le plat avec les gousses d'ail écrasées en chemise.",
+      "Pose les cuisses de poulet peau vers le haut sur les pommes de terre, verse l'huile sur le tout et frotte la peau avec tes doigts pour qu'elle dore au lieu de rester molle.",
+      "Sale, poivre, saupoudre de thym et enfourne 35 minutes sans rien remuer : le jus qui coule du poulet est ce qui parfume et cuit les pommes de terre.",
+      "Pique la chair près de l'os avec la pointe d'un couteau, le jus qui sort doit être clair et non rosé."
+    ],
+    "astuce": "Si la peau reste pâle à la fin, monte le four à 240 °C pendant les cinq dernières minutes."
+  },
+  {
+    "slug": "cuisses-poulet-moutarde-navets-rotis",
+    "titre": "Cuisses de poulet à la moutarde et navets rôtis",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "cuisse-de-poulet", "quantite_g": 400 },
+      { "slug": "navet", "quantite_g": 250 },
+      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "moutarde", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 210 °C.",
+      "Épluche les navets et les carottes, coupe-les en morceaux d'un centimètre et demi et répartis-les au fond d'un plat à four avec l'huile, le thym et la moitié du sel.",
+      "Badigeonne les cuisses de poulet de moutarde sur toutes les faces, c'est elle qui va former une croûte dorée en séchant au four.",
+      "Pose les cuisses sur les légumes, sale et poivre, puis enfourne 35 minutes.",
+      "Les navets doivent s'écraser sans résistance sous une fourchette et le jus du poulet couler clair quand tu le piques."
+    ],
+    "astuce": "Coupe les navets un peu plus petits que les carottes, ils mettent plus longtemps à devenir fondants."
+  },
+  {
+    "slug": "blanc-de-poulet-four-pommes-de-terre-paprika",
+    "titre": "Blanc de poulet au four et pommes de terre au paprika",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Coupe les pommes de terre en rondelles de cinq millimètres, pas plus épaisses, sinon elles ne seront pas cuites en même temps que le poulet.",
+      "Étale les rondelles dans un plat à four, arrose de la moitié de l'huile, sale et mélange avec les mains pour que chaque rondelle brille.",
+      "Pose les blancs de poulet entiers par-dessus, verse le reste d'huile dessus, saupoudre de paprika et de poivre.",
+      "Enfourne 30 minutes : le poulet est cuit quand sa chair est blanche jusqu'au centre après une entaille au couteau."
+    ],
+    "astuce": "Ne coupe pas les blancs en morceaux, entiers ils gardent leur jus et ressortent moelleux."
+  },
+  {
+    "slug": "blanc-de-poulet-courgettes-tomates-cerises-four",
+    "titre": "Blanc de poulet, courgettes et tomates cerises au four",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Coupe les courgettes en demi-rondelles d'un centimètre et étale-les dans un plat à four avec les tomates cerises entières.",
+      "Pose les blancs de poulet au milieu, verse l'huile sur l'ensemble, sale, poivre et saupoudre d'origan.",
+      "Enfourne 25 minutes sans y toucher, les tomates vont éclater et rendre un jus qui empêche le poulet de sécher.",
+      "Entaille un blanc au centre pour vérifier qu'il est blanc à cœur avant de servir."
+    ],
+    "astuce": "Si tu veux un plat plus consistant, sers-le avec du pain, il ramasse très bien le jus des tomates."
+  },
+  {
+    "slug": "escalope-dinde-four-brocoli-parmesan",
+    "titre": "Escalope de dinde au four et brocoli au parmesan",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "brocoli", "quantite_g": 350 },
+      { "slug": "parmesan", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Détache le brocoli en petits bouquets de la taille d'une bouchée et étale-les dans un plat à four avec l'huile, le sel et le poivre.",
+      "Pose les escalopes de dinde sur les bouquets sans les superposer, pour qu'elles cuisent toutes en même temps.",
+      "Enfourne 22 minutes, les pointes du brocoli doivent être légèrement grillées et l'escalope ferme au toucher.",
+      "Râpe le parmesan sur le plat brûlant à la sortie du four, il fond tout seul et donne une sauce."
+    ],
+    "astuce": "Une escalope trop épaisse cuit mal au four, coupe-la en deux dans l'épaisseur avant d'enfourner."
+  },
+  {
+    "slug": "roules-de-dinde-jambon-comte-four",
+    "titre": "Roulés de dinde au jambon et comté",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "jambon-blanc", "quantite_g": 80 },
+      { "slug": "comte", "quantite_g": 60 },
+      { "slug": "haricots-verts-surgeles", "quantite_g": 300 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Pose sur chaque escalope une tranche de jambon puis des bâtonnets de comté, roule-la serrée et maintiens-la fermée avec un cure-dent ou en la posant sur la soudure.",
+      "Verse les haricots verts encore surgelés dans un plat à four, arrose-les d'huile, sale et poivre.",
+      "Pose les roulés sur les haricots, soudure vers le bas, et enfourne 25 minutes.",
+      "Le fromage qui commence à couler sur le côté est le signe que le cœur du roulé est chaud et la dinde cuite."
+    ],
+    "astuce": "Si tu n'as pas de cure-dent, serre bien le roulé et pose-le soudure en dessous, le poids suffit à le tenir."
+  },
+  {
+    "slug": "saucisses-toulouse-legumes-racines-four",
+    "titre": "Saucisses de Toulouse et légumes racines au four",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "saucisse-de-toulouse", "quantite_g": 300 },
+      { "slug": "carotte", "quantite_g": 250 },
+      { "slug": "navet", "quantite_g": 200 },
+      { "slug": "oignon", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Épluche carottes et navets, coupe-les en bâtonnets d'un centimètre et demi, émince l'oignon en gros quartiers.",
+      "Mets tous les légumes dans un plat à four, verse l'huile, sale, poivre, ajoute le thym et mélange à la main.",
+      "Pose les saucisses entières sur les légumes sans les piquer, la peau intacte garde le gras à l'intérieur et il coulera sur les légumes.",
+      "Enfourne 35 minutes, les saucisses doivent être brunes et les carottes se percer sans effort."
+    ],
+    "astuce": "Retourne les saucisses une seule fois à mi-cuisson si tu veux qu'elles dorent des deux côtés."
+  },
+  {
+    "slug": "chipolatas-four-courgettes-tomates-cerises",
+    "titre": "Chipolatas au four aux courgettes et tomates cerises",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "chipolata", "quantite_g": 300 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "herbes-de-provence", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Coupe les courgettes en rondelles d'un centimètre et mets-les dans un plat à four avec les tomates cerises entières, l'huile, les herbes, le sel et le poivre.",
+      "Pose les chipolatas par-dessus en les espaçant, elles doivent toucher l'air pour brunir et non baigner dans le jus.",
+      "Enfourne 25 minutes, c'est assez pour des saucisses fines et pour que les courgettes deviennent fondantes.",
+      "Sers dès la sortie du four, les tomates éclatées font office de sauce."
+    ],
+    "astuce": "Des chipolatas plus fines qu'un doigt seront cuites en 20 minutes, surveille leur couleur plutôt que l'horloge."
+  },
+  {
+    "slug": "boulettes-de-boeuf-four-poivrons-cumin",
+    "titre": "Boulettes de bœuf au four aux poivrons et au cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-5", "quantite_g": 300 },
+      { "slug": "chapelure", "quantite_g": 40 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "poivron-rouge", "quantite_g": 250 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 210 °C.",
+      "Mélange dans un saladier la viande hachée, la chapelure, l'œuf, la moitié du cumin, le sel et le poivre, puis malaxe une minute pour que la chapelure absorbe l'humidité et que les boulettes ne s'effritent pas.",
+      "Forme une douzaine de boulettes de la taille d'une noix en te mouillant les mains, la viande y colle beaucoup moins.",
+      "Coupe les poivrons en lanières, étale-les dans un plat à four avec l'huile et le reste du cumin, puis pose les boulettes dessus en les espaçant.",
+      "Enfourne 25 minutes : les boulettes doivent être brunes sur le dessus et les lanières de poivron molles et légèrement noircies aux pointes."
+    ],
+    "astuce": "Ne serre pas trop les boulettes en les roulant, une boulette tassée devient dure à la cuisson."
+  },
+  {
+    "slug": "merguez-roties-patates-douces",
+    "titre": "Merguez rôties aux patates douces",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "agneau",
+    "ingredients": [
+      { "slug": "merguez", "quantite_g": 300 },
+      { "slug": "patate-douce", "quantite_g": 400 },
+      { "slug": "oignon-rouge", "quantite_g": 120 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "cumin", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Épluche les patates douces et coupe-les en cubes d'un centimètre et demi, plus petits que des pommes de terre car elles doivent être prêtes en même temps que les merguez.",
+      "Étale les cubes et l'oignon rouge en quartiers dans un plat à four, verse l'huile, saupoudre de cumin, de sel et de poivre.",
+      "Pose les merguez dessus sans les piquer et enfourne 30 minutes.",
+      "Les patates douces sont cuites quand leurs bords sont caramélisés et qu'une fourchette s'y enfonce sans forcer."
+    ],
+    "astuce": "Le gras rouge des merguez colore les patates douces, mélange-les à la sortie du four pour en profiter partout."
+  },
+  {
+    "slug": "filet-mignon-porc-roti-pommes-de-terre-thym",
+    "titre": "Filet mignon de porc rôti aux pommes de terre et au thym",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "filet-mignon-de-porc", "quantite_g": 350 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "oignon", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Coupe les pommes de terre en rondelles de cinq millimètres et l'oignon en fines lamelles, puis étale le tout dans un plat à four avec l'huile, le sel et le poivre.",
+      "Pose le filet mignon entier au centre, frotte-le de thym et laisse-le tel quel : entier, il reste rosé et moelleux au lieu de sécher.",
+      "Enfourne 30 minutes sans ouvrir la porte, chaque ouverture fait chuter la température et rallonge la cuisson.",
+      "Coupe une tranche au milieu du filet, elle doit être légèrement rosée mais plus rouge, et laisse reposer cinq minutes avant de trancher le reste."
+    ],
+    "astuce": "Le repos de cinq minutes n'est pas décoratif, c'est lui qui empêche tout le jus de couler quand tu tranches."
+  },
+  {
+    "slug": "cotelettes-agneau-four-tomates-ail",
+    "titre": "Côtelettes d'agneau au four aux tomates et à l'ail",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "agneau",
+    "ingredients": [
+      { "slug": "cotelettes-d-agneau", "quantite_g": 350 },
+      { "slug": "tomate", "quantite_g": 300 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "herbes-de-provence", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 220 °C, une température haute est indispensable pour colorer l'agneau avant qu'il ne sèche.",
+      "Coupe les tomates en quartiers épais et répartis-les dans un plat à four avec l'ail émincé, la moitié de l'huile, le sel et le poivre.",
+      "Pose les côtelettes sur les tomates, arrose-les du reste d'huile et saupoudre d'herbes de Provence.",
+      "Enfourne 22 minutes pour une viande encore rosée au centre, un peu plus si tu la préfères bien cuite.",
+      "Sers avec le jus rouge du plat versé à la cuillère sur la viande."
+    ],
+    "astuce": "Des tomates bien mûres rendent plus de jus, ce sont elles qui font la sauce sans rien ajouter."
+  },
+  {
+    "slug": "papillote-saumon-citron-ciboulette",
+    "titre": "Papillote de saumon au citron et à la ciboulette",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-saumon", "quantite_g": 300 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C et découpe deux grandes feuilles de papier cuisson.",
+      "Pose un filet de saumon au centre de chaque feuille, sale, poivre et verse un filet d'huile dessus.",
+      "Ajoute deux rondelles de citron sur chaque filet et la ciboulette ciselée, puis referme la papillote en repliant les bords deux fois pour que la vapeur reste enfermée.",
+      "Pose les deux papillotes dans un plat à four et enfourne 18 minutes.",
+      "Ouvre une papillote avec précaution, la chair doit se séparer en gros flocons sous la fourchette et être rosée mais plus translucide."
+    ],
+    "astuce": "Une papillote trop lâche laisse fuir la vapeur et le saumon sèche, replie bien les bords sur eux-mêmes."
+  },
+  {
+    "slug": "papillote-saumon-courgettes-tomates-cerises",
+    "titre": "Papillote de saumon aux courgettes et tomates cerises",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-saumon", "quantite_g": 300 },
+      { "slug": "courgette", "quantite_g": 250 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C et prépare deux grandes feuilles de papier cuisson.",
+      "Coupe les courgettes en rondelles très fines de trois millimètres, sinon elles resteront croquantes alors que le saumon sera cuit.",
+      "Répartis les courgettes et les tomates cerises coupées en deux au centre de chaque feuille, pose le saumon dessus, sale, poivre, ajoute l'huile et l'origan.",
+      "Referme chaque papillote hermétiquement en roulant les bords, puis pose-les dans un plat à four.",
+      "Enfourne 20 minutes et ouvre-les à table : la vapeur parfumée qui s'échappe fait la moitié du plaisir."
+    ],
+    "astuce": "Si tes rondelles de courgette sont épaisses, ajoute trois minutes de cuisson plutôt que de servir un légume dur."
+  },
+  {
+    "slug": "cabillaud-four-lit-de-tomates-oignon-rouge",
+    "titre": "Cabillaud au four sur lit de tomates et oignon rouge",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "dos-de-cabillaud", "quantite_g": 300 },
+      { "slug": "tomate", "quantite_g": 300 },
+      { "slug": "oignon-rouge", "quantite_g": 120 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Coupe les tomates en rondelles et l'oignon rouge en lamelles fines, puis étale-les en une couche au fond d'un plat à four avec la moitié de l'huile, le sel et le poivre.",
+      "Pose les dos de cabillaud sur les tomates, arrose du reste d'huile et saupoudre d'origan.",
+      "Enfourne 20 minutes, le lit de tomates protège le poisson de la chaleur directe du plat et l'empêche d'attacher.",
+      "Le cabillaud est cuit quand sa chair est opaque et se détache en gros morceaux à la fourchette."
+    ],
+    "astuce": "Si tes dos de cabillaud sont très épais, compte 25 minutes plutôt que de servir un cœur translucide."
+  },
+  {
+    "slug": "cabillaud-four-poireaux-citron",
+    "titre": "Cabillaud au four aux poireaux et au citron",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "dos-de-cabillaud", "quantite_g": 300 },
+      { "slug": "poireau", "quantite_g": 350 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Coupe les poireaux en rondelles très fines de trois millimètres, rince-les pour enlever la terre coincée entre les couches et égoutte-les sans les sécher.",
+      "Étale les poireaux encore humides dans un plat à four avec l'huile, le sel et le poivre, puis pose les dos de cabillaud dessus avec deux rondelles de citron sur chacun.",
+      "Couvre le plat d'une feuille d'aluminium bien serrée sur les bords : l'eau des poireaux se transforme en vapeur et attendrit tout sans que rien ne sèche.",
+      "Enfourne 25 minutes, puis vérifie que la chair du poisson est blanche et s'effeuille sans résistance sous une fourchette."
+    ],
+    "astuce": "Ne jette pas le jus au fond du plat, verse-le sur les assiettes, c'est une sauce toute faite."
+  },
+  {
+    "slug": "papillote-colin-petits-legumes",
+    "titre": "Papillote de colin aux petits légumes",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "filet-de-colin", "quantite_g": 300 },
+      { "slug": "carotte", "quantite_g": 150 },
+      { "slug": "courgette", "quantite_g": 150 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C et découpe deux grandes feuilles de papier cuisson.",
+      "Râpe grossièrement la carotte et coupe la courgette en tout petits dés, car dans une papillote les légumes ne cuisent que par la vapeur et doivent être menus.",
+      "Répartis carotte, courgette et petits pois encore surgelés au centre des feuilles, pose un filet de colin dessus, sale, poivre et ajoute l'huile.",
+      "Referme les papillotes en repliant les bords deux fois et pose-les dans un plat à four.",
+      "Enfourne 22 minutes, la chair du colin doit être blanche et se détacher en lamelles à l'ouverture."
+    ],
+    "astuce": "Si le colin est surgelé, sors-le du congélateur la veille au frigo, sinon la papillote rendra trop d'eau."
+  },
+  {
+    "slug": "colin-four-lit-epinards-creme",
+    "titre": "Colin au four sur lit d'épinards à la crème",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 24,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "filet-de-colin", "quantite_g": 300 },
+      { "slug": "epinard-frais", "quantite_g": 250 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Tasse les épinards crus au fond d'un plat à four avec l'ail émincé, l'huile, le sel et le poivre : le tas paraît énorme mais il va réduire des trois quarts.",
+      "Verse la crème dessus, pose les filets de colin sur les épinards et sale-les légèrement.",
+      "Couvre le plat d'une feuille d'aluminium serrée sur les bords pour garder la vapeur, sinon les épinards du dessus grillent au lieu de fondre.",
+      "Enfourne 24 minutes, retire l'aluminium et vérifie que le colin est opaque à cœur avant de servir avec la crème du fond."
+    ],
+    "astuce": "Si les épinards rendent beaucoup d'eau, incline le plat et retire l'excédent à la cuillère avant de servir."
+  },
+  {
+    "slug": "plateau-crevettes-roties-ail-paprika",
+    "titre": "Plateau de crevettes rôties à l'ail et au paprika",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "crevettes-surgelees", "quantite_g": 350 },
+      { "slug": "ail", "quantite_g": 15 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 220 °C, il faut une chaleur forte et courte pour que les crevettes ne deviennent pas caoutchouteuses.",
+      "Étale les crevettes encore surgelées en une seule couche dans un plat à four, jamais en tas, sinon elles rendent leur eau et cuisent à la vapeur au lieu de rôtir.",
+      "Ajoute l'ail finement émincé, l'huile, le paprika, le sel et le poivre, puis mélange avec les mains pour tout enrober.",
+      "Enfourne 14 minutes, les crevettes sont prêtes dès qu'elles sont uniformément roses et repliées en virgule.",
+      "Presse le citron sur le plat brûlant à la sortie du four et sers immédiatement."
+    ],
+    "astuce": "Sers avec du pain pour saucer l'huile à l'ail du fond du plat, c'est le meilleur du plat."
+  },
+  {
+    "slug": "truite-four-herbes-tomates-cerises",
+    "titre": "Truite au four aux herbes et tomates cerises",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-truite", "quantite_g": 300 },
+      { "slug": "tomate-cerise", "quantite_g": 250 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Répartis les tomates cerises entières dans un plat à four avec la moitié de l'huile et une pincée de sel.",
+      "Pose les filets de truite peau vers le bas entre les tomates, arrose du reste d'huile, sale et poivre.",
+      "Enfourne 18 minutes : la peau dessous protège la chair fine de la truite de la chaleur du plat et l'empêche de sécher.",
+      "Presse le citron et parsème le persil ciselé à la sortie du four, jamais avant, sinon les herbes noircissent."
+    ],
+    "astuce": "La truite est cuite dès que sa chair passe du rose vif au rose pâle, mieux vaut la sortir un peu tôt que trop tard."
+  }
+]

@@ -1,0 +1,213 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { BarreOnglets } from "@/components/BarreOnglets";
+import { Choix } from "@/components/EcranQuestion";
+import { bascule, useReponses } from "@/lib/reponses";
+import {
+  LIBELLE_ALLERGENE,
+  LIBELLE_AMBIANCE,
+  LIBELLE_CRENEAU,
+  LIBELLE_MATERIEL,
+  LIBELLE_OBJECTIF,
+  LIBELLE_REGIME,
+  type Allergene,
+  type Ambiance,
+  type Creneau,
+  type Materiel,
+  type Objectif,
+  type Regime,
+} from "@/lib/types";
+
+/**
+ * Les préférences reprennent les mêmes réglages que le questionnaire, mais cette fois
+ * sur une seule page : la règle « une question par écran » sert à ne pas faire abandonner
+ * quelqu'un qui découvre le produit, elle n'a plus de raison d'être une fois qu'il est client.
+ *
+ * C'est aussi ici qu'on trouve les ingrédients détestés, volontairement repoussés
+ * après le résultat : c'est une contrainte molle qui aurait fait abandonner dans le tunnel.
+ */
+export default function Preferences() {
+  const { reponses, modifier, pret } = useReponses();
+  const router = useRouter();
+
+  if (!pret) return <main className="min-h-dvh bg-creme" />;
+
+  return (
+    <>
+      <main className="mx-auto w-full max-w-md px-5 pb-32 pt-6">
+        <h1 className="text-[2rem] leading-tight text-sapin">Préférences</h1>
+        <p className="mt-2 text-texte-doux">
+          Chaque changement est pris en compte au prochain menu.
+        </p>
+
+        <Section titre="Repas">
+          <div className="space-y-3">
+            {(["petit_dejeuner", "dejeuner", "diner"] as Creneau[]).map((c) => (
+              <Choix
+                key={c}
+                multiple
+                titre={LIBELLE_CRENEAU[c]}
+                actif={reponses.repas.includes(c)}
+                onClick={() => modifier({ repas: bascule(reponses.repas, c) })}
+              />
+            ))}
+          </div>
+        </Section>
+
+        <Section titre="Foyer">
+          <div className="flex items-center justify-between rounded-carte bg-carte px-6 py-5 shadow-carte">
+            <button
+              type="button"
+              onClick={() => modifier({ foyer: Math.max(1, reponses.foyer - 1) })}
+              aria-label="Une personne de moins"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-trait text-xl text-sapin"
+            >
+              −
+            </button>
+            <span className="chiffre text-3xl text-sapin">
+              {reponses.foyer} {reponses.foyer > 1 ? "personnes" : "personne"}
+            </span>
+            <button
+              type="button"
+              onClick={() => modifier({ foyer: Math.min(8, reponses.foyer + 1) })}
+              aria-label="Une personne de plus"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-trait text-xl text-sapin"
+            >
+              +
+            </button>
+          </div>
+        </Section>
+
+        <Section titre="Budget par semaine et par personne">
+          <div className="rounded-carte bg-carte px-5 py-6 shadow-carte">
+            <div className="chiffre text-center text-3xl text-sapin">{reponses.budget} €</div>
+            <input
+              type="range"
+              min={30}
+              max={150}
+              step={5}
+              value={reponses.budget}
+              onChange={(e) => modifier({ budget: Number(e.target.value) })}
+              aria-label="Budget par semaine et par personne"
+              className="mt-5 h-2 w-full appearance-none rounded-full bg-menthe accent-sapin
+                         [&::-webkit-slider-thumb]:h-7 [&::-webkit-slider-thumb]:w-7
+                         [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full
+                         [&::-webkit-slider-thumb]:border-4 [&::-webkit-slider-thumb]:border-carte
+                         [&::-webkit-slider-thumb]:bg-sapin"
+            />
+          </div>
+        </Section>
+
+        <Section titre="Équipement">
+          <div className="space-y-3">
+            {(["plaque", "four", "micro_ondes", "air_fryer", "mijoteuse"] as Materiel[]).map((m) => (
+              <Choix
+                key={m}
+                multiple
+                titre={LIBELLE_MATERIEL[m]}
+                actif={reponses.equipement.includes(m)}
+                onClick={() => modifier({ equipement: bascule(reponses.equipement, m) })}
+              />
+            ))}
+          </div>
+        </Section>
+
+        <Section titre="Objectif">
+          <div className="space-y-3">
+            {(["manger_mieux", "perdre_gras", "prendre_muscle", "petit_budget"] as Objectif[]).map((o) => (
+              <Choix
+                key={o}
+                titre={LIBELLE_OBJECTIF[o]}
+                actif={reponses.objectif === o}
+                onClick={() => modifier({ objectif: o })}
+              />
+            ))}
+          </div>
+        </Section>
+
+        <Section titre="Régime">
+          <div className="space-y-3">
+            {(["vegetarien", "pescetarien", "sans_gluten", "sans_lactose"] as Regime[]).map((r) => (
+              <Choix
+                key={r}
+                multiple
+                titre={LIBELLE_REGIME[r]}
+                actif={reponses.regime.includes(r)}
+                onClick={() => modifier({ regime: bascule(reponses.regime, r) })}
+              />
+            ))}
+          </div>
+        </Section>
+
+        <Section titre="Allergies">
+          <p className="-mt-2 mb-3 text-sm text-texte-doux">
+            Toute recette qui contient l&apos;un de ces allergènes est écartée, sans exception.
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {(
+              ["gluten", "lactose", "oeuf", "poisson", "crustaces", "mollusques", "arachide", "fruits_a_coque", "soja", "sesame", "moutarde", "celeri", "sulfites"] as Allergene[]
+            ).map((a) => {
+              const actif = reponses.allergies.includes(a);
+              return (
+                <button
+                  key={a}
+                  type="button"
+                  onClick={() => modifier({ allergies: bascule(reponses.allergies, a) })}
+                  aria-pressed={actif}
+                  className={`rounded-full border px-4 py-2 text-[0.9375rem] transition-colors ${
+                    actif ? "border-sapin bg-sapin text-creme" : "border-trait bg-carte text-texte"
+                  }`}
+                >
+                  {LIBELLE_ALLERGENE[a]}
+                </button>
+              );
+            })}
+          </div>
+        </Section>
+
+        <Section titre="Ambiances">
+          <div className="flex flex-wrap gap-2">
+            {(["healthy", "rapide", "proteines", "gourmand", "famille", "monde"] as Ambiance[]).map((a) => {
+              const actif = reponses.ambiances.includes(a);
+              return (
+                <button
+                  key={a}
+                  type="button"
+                  onClick={() => modifier({ ambiances: bascule(reponses.ambiances, a, 3) })}
+                  aria-pressed={actif}
+                  className={`rounded-full border px-4 py-2 text-[0.9375rem] transition-colors ${
+                    actif ? "border-sapin bg-sapin text-creme" : "border-trait bg-carte text-texte"
+                  }`}
+                >
+                  {LIBELLE_AMBIANCE[a]}
+                </button>
+              );
+            })}
+          </div>
+        </Section>
+
+        <button
+          type="button"
+          onClick={() => router.push("/menu")}
+          className="mt-9 flex h-14 w-full items-center justify-center rounded-full bg-sapin font-semibold text-creme"
+        >
+          Regénérer mon menu
+        </button>
+      </main>
+
+      <BarreOnglets />
+    </>
+  );
+}
+
+function Section({ titre, children }: { titre: string; children: React.ReactNode }) {
+  return (
+    <section className="mt-9">
+      <h2 className="mb-3 px-1 text-[0.75rem] font-bold uppercase tracking-wider text-texte-doux">
+        {titre}
+      </h2>
+      {children}
+    </section>
+  );
+}

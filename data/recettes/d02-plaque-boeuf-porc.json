@@ -1,0 +1,558 @@
+[
+  {
+    "slug": "steak-hache-pommes-de-terre-sautees",
+    "titre": "Steak haché et pommes de terre sautées",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "huile-de-tournesol", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes d'un centimètre et demi : plus petit que ça, elles se cassent, plus gros, elles restent crues au centre.",
+      "Fais chauffer l'huile dans une grande poêle et étale les cubes en une seule couche, sans les empiler, pendant 12 minutes à feu moyen.",
+      "Remue toutes les 3 minutes seulement, et ajoute l'oignon émincé les 5 dernières minutes pour qu'il dore sans brûler.",
+      "Pousse tout sur un côté de la poêle, monte le feu et pose les steaks : 3 minutes par face pour un cœur rosé, 4 pour bien cuit.",
+      "Sale, poivre, parsème le persil ciselé et sers directement dans la poêle chaude."
+    ],
+    "astuce": "Si les pommes de terre collent au fond, ne gratte pas tout de suite : elles se décollent seules quand la croûte est formée."
+  },
+  {
+    "slug": "steak-hache-haricots-verts-beurre-ail",
+    "titre": "Steak haché, haricots verts et beurre d'ail",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-5", "quantite_g": 300 },
+      { "slug": "haricot-vert-frais", "quantite_g": 400 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 25 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais bouillir une casserole d'eau bien salée et plonge les haricots verts 8 minutes : ils doivent plier sans casser quand tu en sors un.",
+      "Égoutte-les et laisse-les de côté, ils finiront de cuire dans le beurre.",
+      "Chauffe une poêle à feu vif, pose les steaks et attends 3 minutes sans y toucher pour former la croûte brune qui garde le jus dedans.",
+      "Retourne-les, compte 3 minutes de plus, sale et poivre, puis réserve-les sur une assiette.",
+      "Dans la même poêle, fais fondre le beurre avec l'ail écrasé 1 minute, jette les haricots dedans, roule-les et sers avec les steaks."
+    ],
+    "astuce": "Sale les steaks seulement après cuisson : le sel fait sortir l'eau et empêche la croûte de se former."
+  },
+  {
+    "slug": "spaghetti-bolognaise-maison",
+    "titre": "Spaghetti bolognaise maison",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-5", "quantite_g": 300 },
+      { "slug": "spaghetti", "quantite_g": 160 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Émince l'oignon finement et fais-le suer 3 minutes dans l'huile à feu moyen, jusqu'à ce qu'il devienne translucide et non doré.",
+      "Ajoute la viande et écrase-la à la fourchette pendant qu'elle cuit, pour obtenir des grains fins plutôt qu'un bloc compact.",
+      "Verse les tomates concassées, l'origan, sale et poivre, puis laisse mijoter 15 minutes à feu doux sans couvercle pour que la sauce épaississe.",
+      "Pendant ce temps, fais cuire les spaghetti dans une grande casserole d'eau bouillante salée, une minute de moins que le temps indiqué sur le paquet.",
+      "Égoutte les pâtes en gardant un demi-verre d'eau de cuisson, mélange-les à la sauce et ajoute cette eau si l'ensemble est trop sec."
+    ],
+    "astuce": "L'eau de cuisson des pâtes contient de l'amidon : c'est elle qui fait que la sauce s'accroche aux spaghetti au lieu de glisser."
+  },
+  {
+    "slug": "penne-boeuf-hache-poivron-rouge",
+    "titre": "Penne au bœuf haché et poivron rouge",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "sauce-tomate-cuisinee", "quantite_g": 300 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "paprika", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets l'eau des penne à chauffer tout de suite : c'est toujours elle qui prend le plus de temps.",
+      "Coupe le poivron en lanières fines et fais-les revenir 5 minutes dans l'huile à feu vif, jusqu'à ce que les bords noircissent légèrement.",
+      "Ajoute la viande, écrase-la à la spatule et laisse-la colorer 5 minutes sans remuer en permanence.",
+      "Verse la sauce tomate et le paprika, sale, poivre, et laisse réduire 5 minutes à feu doux.",
+      "Égoutte les penne cuits al dente, verse-les dans la poêle et mélange 1 minute à feu vif pour qu'ils s'imprègnent de sauce."
+    ],
+    "astuce": "Si la sauce est acide, une pincée de sucre en poudre suffit à l'arrondir."
+  },
+  {
+    "slug": "chili-con-carne-a-la-poele",
+    "titre": "Chili con carne à la poêle",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["monde", "proteines", "famille"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 250 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Fais revenir l'oignon émincé dans l'huile 3 minutes à feu moyen, puis ajoute le cumin et le piment et remue 30 secondes.",
+      "Chauffer les épices dans le gras avant d'ajouter le liquide libère leur parfum : c'est ce qui distingue un vrai chili d'un plat fade.",
+      "Ajoute la viande, écrase-la et fais-la colorer 5 minutes en la retournant deux fois seulement.",
+      "Verse les tomates concassées et les haricots rouges rincés et égouttés, sale, puis laisse mijoter 12 minutes à découvert.",
+      "C'est prêt quand la cuillère laisse une trace au fond de la poêle et que la sauce ne coule plus."
+    ],
+    "astuce": "Rince bien les haricots rouges sous l'eau froide : le jus de la conserve donne un goût métallique au plat."
+  },
+  {
+    "slug": "burger-de-boeuf-cheddar-a-la-poele",
+    "titre": "Burger de bœuf au cheddar à la poêle",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand", "proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "pain-de-mie", "quantite_g": 120 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 60 },
+      { "slug": "oignon-rouge", "quantite_g": 80 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais dorer les tranches de pain de mie à sec dans la poêle chaude, 1 minute par face, puis mets-les de côté.",
+      "Émince l'oignon rouge en rondelles fines et fais-le tomber 4 minutes dans l'huile jusqu'à ce qu'il devienne souple et brillant.",
+      "Pousse les oignons sur le côté, monte le feu et écrase les steaks dans la poêle pour qu'ils touchent bien le fond sur toute leur surface.",
+      "Après 3 minutes, retourne-les, pose le cheddar dessus et couvre 2 minutes : la vapeur fait fondre le fromage sans cuire la viande davantage.",
+      "Sale, poivre, empile viande et oignons entre deux tranches de pain et mange tout de suite, tant que le fromage file."
+    ],
+    "astuce": "Un couvercle improvisé avec une assiette retournée fait très bien fondre le fromage."
+  },
+  {
+    "slug": "boeuf-saute-wok-nouilles-chinoises",
+    "titre": "Bœuf sauté au wok et nouilles chinoises",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["monde", "proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "bavette-de-boeuf", "quantite_g": 300 },
+      { "slug": "nouilles-chinoises", "quantite_g": 160 },
+      { "slug": "melange-wok-surgele", "quantite_g": 400 },
+      { "slug": "sauce-soja", "quantite_g": 30 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la bavette en lanières fines en travers des fibres : c'est ce sens de coupe qui rend la viande tendre sous la dent.",
+      "Fais cuire les nouilles dans l'eau bouillante selon le paquet, égoutte-les et passe-les sous l'eau froide pour qu'elles ne collent pas.",
+      "Chauffe l'huile dans la plus grande poêle que tu as jusqu'à ce qu'elle fume légèrement, puis saisis la viande 2 minutes en remuant sans arrêt.",
+      "Sors la viande, jette le mélange wok encore surgelé dans la poêle et laisse-le 6 minutes à feu vif pour évaporer toute l'eau.",
+      "Remets la viande, ajoute les nouilles et la sauce soja, poivre et mélange 2 minutes à feu vif."
+    ],
+    "astuce": "Ne sale pas : la sauce soja apporte déjà tout le sel nécessaire."
+  },
+  {
+    "slug": "bavette-a-l-echalote",
+    "titre": "Bavette à l'échalote",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "bavette-de-boeuf", "quantite_g": 300 },
+      { "slug": "echalote", "quantite_g": 100 },
+      { "slug": "beurre", "quantite_g": 25 },
+      { "slug": "vinaigre-de-vin", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sors la bavette du frigo 10 minutes avant : une viande glacée au centre cuit mal et reste dure.",
+      "Émince les échalotes en fines rondelles et fais chauffer la poêle à feu vif, sans matière grasse, jusqu'à ce qu'elle soit brûlante.",
+      "Pose la bavette, compte 2 minutes par face pour une viande saignante, puis sors-la et laisse-la reposer sur une assiette.",
+      "Baisse le feu, mets le beurre et les échalotes dans la poêle et remue 4 minutes jusqu'à ce qu'elles fondent et brunissent.",
+      "Déglace au vinaigre en grattant le fond, sale, poivre, et verse cette sauce sur la viande tranchée en biais."
+    ],
+    "astuce": "Les 5 minutes de repos après cuisson sont indispensables : sans elles, tout le jus part sur la planche à découper."
+  },
+  {
+    "slug": "bavette-champignons-a-la-creme",
+    "titre": "Bavette et champignons à la crème",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "bavette-de-boeuf", "quantite_g": 300 },
+      { "slug": "champignon-de-paris", "quantite_g": 300 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Essuie les champignons avec un papier absorbant plutôt que de les laver : gorgés d'eau, ils bouillent au lieu de dorer.",
+      "Coupe-les en lamelles épaisses et fais-les sauter 8 minutes dans l'huile à feu vif, sans les toucher les 3 premières minutes.",
+      "Sors-les de la poêle, monte le feu et saisis la bavette 2 minutes par face.",
+      "Réserve la viande sur une assiette, remets les champignons, ajoute la crème et laisse-la frémir 2 minutes pour qu'elle nappe la cuillère.",
+      "Sale, poivre, ajoute le persil ciselé et nappe la bavette tranchée."
+    ],
+    "astuce": "Verse le jus rendu par la viande pendant le repos dans la sauce : c'est le meilleur du plat."
+  },
+  {
+    "slug": "boeuf-saute-brocolis-ail-riz",
+    "titre": "Bœuf sauté aux brocolis, ail et riz",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "bavette-de-boeuf", "quantite_g": 300 },
+      { "slug": "riz-basmati", "quantite_g": 160 },
+      { "slug": "brocoli-surgele", "quantite_g": 350 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Lance le riz dans deux fois son volume d'eau salée, couvercle fermé, feu très doux, 12 minutes sans jamais soulever le couvercle.",
+      "Coupe la bavette en lanières fines en travers des fibres pendant que le riz cuit.",
+      "Fais sauter les brocolis encore surgelés 8 minutes à feu vif dans l'huile, en remuant, jusqu'à ce qu'ils soient tendres et marqués.",
+      "Ajoute l'ail écrasé, remue 30 secondes, puis pousse tout sur le bord de la poêle.",
+      "Saisis la viande 2 minutes à feu très vif, sale, poivre, mélange et sers sur le riz."
+    ],
+    "astuce": "Ne décongèle jamais les brocolis avant : ils rendraient toute leur eau et deviendraient mous."
+  },
+  {
+    "slug": "spaghetti-carbonara-aux-lardons",
+    "titre": "Spaghetti carbonara aux lardons",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "spaghetti", "quantite_g": 160 },
+      { "slug": "lardons", "quantite_g": 150 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "parmesan", "quantite_g": 50 },
+      { "slug": "poivre-noir", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Bats les œufs entiers avec le parmesan râpé et beaucoup de poivre dans un grand bol : ce mélange est la sauce, il ne cuira jamais sur le feu.",
+      "Fais cuire les spaghetti dans une grande casserole d'eau salée selon le temps du paquet.",
+      "Pendant ce temps, fais rissoler les lardons à sec dans une poêle 5 minutes, jusqu'à ce qu'ils soient dorés et croustillants.",
+      "Égoutte les pâtes en gardant une louche d'eau de cuisson, verse-les dans la poêle hors du feu et mélange aux lardons.",
+      "Attends 30 secondes que ça tiédisse, verse le mélange œufs-parmesan et remue vite en ajoutant l'eau réservée jusqu'à obtenir une crème lisse."
+    ],
+    "astuce": "Si tu verses les œufs sur une poêle encore sur le feu, tu obtiens des pâtes aux œufs brouillés : hors du feu, toujours."
+  },
+  {
+    "slug": "poelee-pommes-de-terre-lardons",
+    "titre": "Poêlée de pommes de terre aux lardons",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "lardons", "quantite_g": 150 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre non épluchées en rondelles de 5 millimètres : plus fines, elles cuisent en 15 minutes au lieu de 30.",
+      "Fais-les dorer dans l'huile à feu moyen, à couvert, 12 minutes, en secouant la poêle de temps en temps plutôt qu'en remuant.",
+      "Ajoute les lardons et l'oignon émincé, retire le couvercle et monte le feu pour 6 minutes.",
+      "Laisse les lardons rendre leur gras et colorer : c'est ce gras qui parfume les pommes de terre, ne le jette pas.",
+      "Sale peu, poivre, ajoute le persil ciselé et sers brûlant."
+    ],
+    "astuce": "Un couvercle au début piège la vapeur et cuit l'intérieur ; sans lui, tu obtiens des rondelles brûlées et crues."
+  },
+  {
+    "slug": "quiche-aux-lardons-a-la-poele",
+    "titre": "Quiche aux lardons à la poêle",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pate-brisee", "quantite_g": 230 },
+      { "slug": "lardons", "quantite_g": 150 },
+      { "slug": "oeufs", "quantite_g": 180 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais rissoler les lardons 4 minutes à sec dans une poêle antiadhésive, puis sors-les et essuie l'excédent de gras.",
+      "Déroule la pâte brisée directement dans la poêle froide, remonte les bords contre les parois et pique le fond à la fourchette.",
+      "Bats les œufs avec la crème, sale peu, poivre, ajoute les lardons et verse dans la pâte.",
+      "Couvre et laisse cuire 18 minutes à feu doux : la vapeur piégée cuit le dessus pendant que le fond dore.",
+      "C'est prêt quand le centre ne tremble plus quand tu secoues la poêle ; laisse tiédir 5 minutes avant de découper."
+    ],
+    "astuce": "Feu doux impératif : à feu moyen, la pâte noircit avant que l'appareil aux œufs ait pris."
+  },
+  {
+    "slug": "saucisses-toulouse-puree-maison",
+    "titre": "Saucisses de Toulouse et purée maison",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["famille", "gourmand", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "saucisse-de-toulouse", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 100 },
+      { "slug": "beurre", "quantite_g": 25 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Épluche les pommes de terre, coupe-les en morceaux réguliers de la taille d'une noix et mets-les dans l'eau froide salée avant d'allumer le feu.",
+      "Compte 18 minutes à partir de l'ébullition : la pointe d'un couteau doit entrer sans résistance.",
+      "Pendant ce temps, pique les saucisses une fois, pose-les dans une poêle froide et allume à feu moyen-doux pour 15 minutes.",
+      "Retourne-les toutes les 4 minutes ; à feu trop vif la peau éclate et le gras s'échappe au lieu de cuire la chair.",
+      "Écrase les pommes de terre égouttées à la fourchette avec le beurre puis le lait chaud, sale, poivre et sers avec les saucisses."
+    ],
+    "astuce": "N'utilise jamais de mixeur pour la purée : les lames libèrent l'amidon et la rendent élastique comme de la colle."
+  },
+  {
+    "slug": "chipolatas-oignons-fondus-balsamique",
+    "titre": "Chipolatas aux oignons fondus et balsamique",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "chipolata", "quantite_g": 300 },
+      { "slug": "oignon", "quantite_g": 300 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 20 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Émince les oignons en demi-rondelles et mets-les à fondre dans l'huile à feu doux avec le thym, 12 minutes, en remuant de temps en temps.",
+      "Ils doivent devenir dorés et sucrés, jamais bruns : si ça colore trop vite, ajoute une cuillère d'eau.",
+      "Pousse les oignons sur le côté et pose les chipolatas dans la poêle, feu moyen, 12 minutes en les retournant régulièrement.",
+      "Verse le vinaigre balsamique sur les oignons et laisse-le réduire 2 minutes jusqu'à ce qu'il devienne sirupeux.",
+      "Sale, poivre, mélange et sers les chipolatas recouvertes d'oignons."
+    ],
+    "astuce": "Les chipolatas sont cuites quand le jus qui sort d'une piqûre est clair et non rosé."
+  },
+  {
+    "slug": "saute-de-porc-curry-lait-de-coco",
+    "titre": "Sauté de porc au curry et lait de coco",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["monde", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "saute-de-porc", "quantite_g": 300 },
+      { "slug": "riz-basmati", "quantite_g": 160 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "curry", "quantite_g": 6 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Mets le riz à cuire dans deux fois son volume d'eau salée, à couvert et à feu très doux, pendant 12 minutes.",
+      "Fais colorer les morceaux de porc 5 minutes à feu vif dans l'huile, en une seule couche, pour qu'ils dorent au lieu de bouillir.",
+      "Ajoute l'oignon émincé et le curry, remue 1 minute : les épices doivent grésiller dans le gras pour libérer leur parfum.",
+      "Verse le lait de coco, sale, baisse le feu et laisse mijoter 12 minutes à petits bouillons.",
+      "La sauce est prête quand elle a réduit d'un tiers et qu'elle nappe le dos d'une cuillère ; sers sur le riz."
+    ],
+    "astuce": "Si le lait de coco tranche et fait des grumeaux de gras, baisse le feu et fouette : il ne doit jamais bouillir fort."
+  },
+  {
+    "slug": "filet-mignon-porc-moutarde-petits-pois",
+    "titre": "Filet mignon de porc à la moutarde et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "filet-mignon-de-porc", "quantite_g": 300 },
+      { "slug": "moutarde", "quantite_g": 25 },
+      { "slug": "creme-liquide-legere", "quantite_g": 150 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 300 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le filet mignon en tranches de deux centimètres d'épaisseur : plus fines, elles sèchent, plus épaisses, elles restent crues.",
+      "Saisis-les 2 minutes par face dans l'huile bien chaude, jusqu'à ce qu'elles soient dorées, puis réserve-les.",
+      "Jette les petits pois encore surgelés dans la poêle avec un fond d'eau et laisse-les 6 minutes à couvert.",
+      "Ajoute la crème et la moutarde, mélange bien et laisse frémir 3 minutes sans faire bouillir pour que la moutarde ne devienne pas amère.",
+      "Remets les tranches de porc et leur jus, sale, poivre, réchauffe 2 minutes et sers."
+    ],
+    "astuce": "Le porc est cuit quand il est encore légèrement rosé au centre : trop cuit, il devient sec et filandreux."
+  },
+  {
+    "slug": "cote-de-porc-aux-pommes",
+    "titre": "Côte de porc aux pommes",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "cote-de-porc", "quantite_g": 320 },
+      { "slug": "pomme", "quantite_g": 250 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Entaille la bande de gras sur le bord des côtes en trois endroits : sans ça, elles se recroquevillent en cuisant et touchent mal la poêle.",
+      "Fais-les dorer 4 minutes par face dans la moitié du beurre à feu moyen-vif, puis réserve-les sur une assiette.",
+      "Coupe les pommes non épluchées en quartiers et fais-les caraméliser 6 minutes dans le reste du beurre avec le thym.",
+      "Remets les côtes sur les pommes, couvre et laisse 4 minutes à feu doux pour finir la cuisson en douceur.",
+      "Sale, poivre et arrose la viande du beurre parfumé au fond de la poêle avant de servir."
+    ],
+    "astuce": "Si tu n'as que des pommes très juteuses, monte le feu à la fin pour évaporer l'eau et retrouver la caramélisation."
+  },
+  {
+    "slug": "merguez-poivrons-semoule",
+    "titre": "Merguez, poivrons et semoule",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["monde", "proteines"],
+    "famille_proteine": "agneau",
+    "ingredients": [
+      { "slug": "merguez", "quantite_g": 300 },
+      { "slug": "semoule-de-couscous", "quantite_g": 160 },
+      { "slug": "poivron-rouge", "quantite_g": 200 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les poivrons en lanières et l'oignon en demi-rondelles, puis fais-les revenir 8 minutes dans l'huile avec le cumin.",
+      "Pose les merguez par-dessus sans les piquer et laisse-les 10 minutes à feu moyen, en les retournant à mi-cuisson.",
+      "Piquer une merguez la vide de son gras parfumé et la rend sèche : laisse-la entière.",
+      "Verse la semoule dans un saladier, ajoute un volume égal d'eau bouillante salée, couvre avec une assiette et attends 5 minutes.",
+      "Égrène la semoule à la fourchette et sers-la avec les merguez et les poivrons fondants."
+    ],
+    "astuce": "Si la semoule reste en blocs, ajoute une cuillère d'huile d'olive et frotte-la entre tes doigts."
+  },
+  {
+    "slug": "cotelettes-agneau-thym-haricots-verts",
+    "titre": "Côtelettes d'agneau au thym et haricots verts",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "agneau",
+    "ingredients": [
+      { "slug": "cotelettes-d-agneau", "quantite_g": 350 },
+      { "slug": "haricot-vert-frais", "quantite_g": 400 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "thym", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire les haricots verts 8 minutes dans une grande casserole d'eau bouillante salée, puis égoutte-les.",
+      "Chauffe une poêle à feu vif avec l'huile jusqu'à ce qu'elle soit très chaude : l'agneau a besoin d'un choc de chaleur pour croûter.",
+      "Pose les côtelettes avec le thym et l'ail écrasé, et compte 3 minutes par face pour une viande rosée à cœur.",
+      "Sors-les et laisse-les reposer 4 minutes sur une assiette, le temps que le jus se répartisse dans la chair.",
+      "Fais sauter les haricots 2 minutes dans le gras parfumé de la poêle, sale, poivre et sers avec les côtelettes."
+    ],
+    "astuce": "Tiens les côtelettes debout sur leur bord de gras 1 minute en début de cuisson : ce gras fondu devient la matière grasse du plat."
+  }
+]

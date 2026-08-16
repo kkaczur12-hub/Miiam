@@ -1,0 +1,572 @@
+[
+  {
+    "slug": "gratin-pommes-de-terre-comte",
+    "titre": "Gratin de pommes de terre au comté",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "creme-liquide-legere", "quantite_g": 200 },
+      { "slug": "comte", "quantite_g": 80 },
+      { "slug": "ail", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C, coupe la gousse d'ail en deux et frotte tout l'intérieur du plat avec : le parfum se dépose sans laisser de morceaux qui brûlent.",
+      "Épluche les pommes de terre et coupe-les en rondelles de 2 mm au maximum, aussi fines que possible : c'est la finesse qui permet de cuire en 30 minutes au lieu d'une heure.",
+      "Range les rondelles à plat dans le plat en couches serrées qui se chevauchent, en salant et poivrant chaque couche au passage.",
+      "Verse la crème doucement jusqu'à ce qu'elle affleure la dernière couche, puis râpe le comté sur toute la surface.",
+      "Enfourne 33 minutes : c'est cuit quand la pointe d'un couteau traverse le centre sans aucune résistance et que le dessus est doré et bouillonnant.",
+      "Laisse reposer 5 minutes hors du four avant de servir, le temps que la crème épaississe et que les parts se tiennent."
+    ],
+    "astuce": "Si le dessus dore avant que le cœur soit cuit, pose une feuille de papier cuisson par-dessus et poursuis la cuisson."
+  },
+  {
+    "slug": "gratin-pommes-de-terre-lardons-thym",
+    "titre": "Gratin de pommes de terre aux lardons et au thym",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 550 },
+      { "slug": "lardons", "quantite_g": 150 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 150 },
+      { "slug": "emmental-rape", "quantite_g": 60 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C et détends la crème épaisse dans un bol avec le thym, le sel et le poivre pour qu'elle s'étale facilement.",
+      "Épluche les pommes de terre et taille-les en rondelles très fines, 2 mm : au-delà, elles resteront croquantes au bout de 33 minutes.",
+      "Étale une couche de rondelles dans le plat, parsème un tiers des lardons crus, nappe d'un peu de crème, puis recommence jusqu'à épuisement.",
+      "Termine par une couche de pommes de terre bien à plat, la crème restante étalée dessus, et couvre d'emmental râpé.",
+      "Enfourne 33 minutes : le gratin est prêt quand le couteau s'enfonce sans effort au centre et que les lardons ont coloré en surface.",
+      "Attends 5 minutes avant de couper, sinon les couches glissent et la part se défait dans l'assiette."
+    ],
+    "astuce": "Les lardons sont déjà salés : goûte la crème avant d'ajouter du sel, tu risques d'en mettre trop."
+  },
+  {
+    "slug": "gratin-chou-fleur-creme-emmental",
+    "titre": "Gratin de chou-fleur à la crème et à l'emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "chou-fleur", "quantite_g": 600 },
+      { "slug": "creme-liquide-legere", "quantite_g": 200 },
+      { "slug": "emmental-rape", "quantite_g": 70 },
+      { "slug": "chapelure", "quantite_g": 20 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C et détache le chou-fleur en petits bouquets de 3 cm maximum : plus gros, ils resteront durs au centre.",
+      "Verse les bouquets dans le plat huilé, sale, poivre et mélange à la main pour que l'huile touche partout.",
+      "Verse la crème dessus, puis couvre le plat d'une feuille d'aluminium bien plaquée sur les bords : la vapeur emprisonnée est ce qui attendrit les bouquets jusqu'au cœur.",
+      "Enfourne 25 minutes couvert, puis retire l'aluminium, parsème l'emmental et la chapelure mélangés.",
+      "Remets 10 minutes à découvert, jusqu'à ce que la croûte soit dorée et que la lame du couteau traverse un bouquet sans résistance."
+    ],
+    "astuce": "S'il reste beaucoup de liquide à la fin, prolonge 5 minutes à découvert : la crème réduit et enrobe au lieu de noyer."
+  },
+  {
+    "slug": "gratin-chou-fleur-pois-chiches-curry",
+    "titre": "Gratin de chou-fleur aux pois chiches et au curry",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "chou-fleur", "quantite_g": 500 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "coriandre-fraiche", "quantite_g": 10 },
+      { "slug": "curry", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C, détache le chou-fleur en bouquets de 3 cm et égoutte puis rince les pois chiches pour enlever le jus de conserve.",
+      "Mets tout dans le plat, verse l'huile, le curry, le sel et le poivre, et mélange à la main jusqu'à ce que les bouquets soient jaunes de partout.",
+      "Verse le lait de coco, il doit arriver à mi-hauteur des légumes, puis couvre d'une feuille d'aluminium bien serrée.",
+      "Enfourne 22 minutes couvert, retire l'aluminium et poursuis 11 minutes : le dessus doit colorer et la sauce épaissir en nappant les bouquets.",
+      "Vérifie avec un couteau qu'un bouquet cède sans résistance, puis parsème la coriandre ciselée juste avant de servir pour garder son parfum."
+    ],
+    "astuce": "Remplace la coriandre par du persil si tu n'aimes pas son goût savonneux, le plat marche aussi bien."
+  },
+  {
+    "slug": "gratin-courgettes-ricotta",
+    "titre": "Gratin de courgettes à la ricotta",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "courgette", "quantite_g": 500 },
+      { "slug": "ricotta", "quantite_g": 200 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "parmesan", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C, coupe les courgettes en rondelles de 5 mm, sale-les dans une passoire et laisse-les dégorger pendant que tu prépares le reste.",
+      "Écrase la ricotta à la fourchette avec les œufs et le poivre jusqu'à obtenir un appareil lisse et coulant, sans grumeaux blancs.",
+      "Presse les rondelles de courgette entre tes mains pour chasser l'eau : c'est cette étape qui évite un gratin qui baigne.",
+      "Range les rondelles dans le plat huilé, verse l'appareil à la ricotta dessus et fais-le descendre entre les couches avec le dos d'une cuillère.",
+      "Parsème le parmesan et enfourne 30 minutes : c'est prêt quand le centre ne tremble plus et que la surface est dorée par plaques."
+    ],
+    "astuce": "Une pincée d'herbes de Provence dans l'appareil réveille la ricotta, qui reste sinon très douce."
+  },
+  {
+    "slug": "courgettes-farcies-chair-a-saucisse",
+    "titre": "Courgettes farcies à la chair à saucisse",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "courgette", "quantite_g": 500 },
+      { "slug": "chair-a-saucisse", "quantite_g": 250 },
+      { "slug": "tomates-concassees", "quantite_g": 150 },
+      { "slug": "emmental-rape", "quantite_g": 40 },
+      { "slug": "herbes-de-provence", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C, coupe les courgettes en deux dans la longueur et creuse-les à la petite cuillère en laissant 1 cm de paroi pour qu'elles tiennent debout.",
+      "Hache grossièrement la chair retirée au couteau et mélange-la crue avec la chair à saucisse, les tomates concassées, les herbes, le sel et le poivre.",
+      "Huile le plat, pose les demi-courgettes côte à côte et tasse la farce dedans en formant un dôme, elle va se rétracter en cuisant.",
+      "Enfourne 25 minutes, puis parsème l'emmental et remets 8 minutes pour gratiner.",
+      "C'est cuit quand la farce est brune en surface et qu'un couteau planté dans la courgette s'enfonce sans forcer."
+    ],
+    "astuce": "Si les courgettes basculent, coupe une fine lamelle sous chaque moitié pour leur faire un pied plat."
+  },
+  {
+    "slug": "gratin-patates-douces-lait-de-coco",
+    "titre": "Gratin de patates douces au lait de coco",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "patate-douce", "quantite_g": 600 },
+      { "slug": "lait-de-coco", "quantite_g": 250 },
+      { "slug": "oignon-rouge", "quantite_g": 80 },
+      { "slug": "curcuma", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C, épluche les patates douces et coupe-les en rondelles de 3 mm, plus épaisses que ça elles n'auront pas le temps de fondre.",
+      "Émince l'oignon rouge en fines lamelles et mélange-le aux rondelles avec l'huile, le curcuma, le sel et le poivre.",
+      "Range le tout en couches serrées dans le plat, puis verse le lait de coco jusqu'à ce qu'il affleure la surface.",
+      "Couvre d'une feuille d'aluminium et enfourne 22 minutes : la vapeur piégée attendrit les rondelles à cœur.",
+      "Retire l'aluminium et poursuis 11 minutes pour que le dessus caramélise en taches brunes et que le lait de coco réduise en sauce nappante."
+    ],
+    "astuce": "Le lait de coco peut se séparer en cuisant : donne un coup de cuillère au moment de servir, il redevient homogène."
+  },
+  {
+    "slug": "gratin-patates-douces-chevre-thym",
+    "titre": "Gratin de patates douces au chèvre et au thym",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "patate-douce", "quantite_g": 550 },
+      { "slug": "chevre-buche", "quantite_g": 120 },
+      { "slug": "creme-liquide-legere", "quantite_g": 150 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C et coupe les patates douces épluchées en rondelles de 3 mm, régulières pour qu'elles cuisent toutes en même temps.",
+      "Huile le plat, range la moitié des rondelles, sale, poivre, puis pose la moitié du chèvre coupé en tranches épaisses.",
+      "Recouvre avec le reste des rondelles, verse la crème et parsème le thym en frottant les brins entre tes doigts pour libérer le parfum.",
+      "Couvre d'aluminium et enfourne 22 minutes, le temps que les rondelles s'attendrissent dans la vapeur.",
+      "Retire l'aluminium, dispose le reste du chèvre en tranches sur le dessus et remets 11 minutes jusqu'à ce qu'il soit doré et fondu."
+    ],
+    "astuce": "Garde la croûte du chèvre, c'est elle qui tient les tranches et empêche le fromage de couler au fond."
+  },
+  {
+    "slug": "endives-jambon-gratinees",
+    "titre": "Endives au jambon gratinées",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "endive", "quantite_g": 500 },
+      { "slug": "jambon-blanc", "quantite_g": 200 },
+      { "slug": "creme-liquide-legere", "quantite_g": 150 },
+      { "slug": "emmental-rape", "quantite_g": 60 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C, coupe les endives en deux dans la longueur et retire le petit cône dur à la base, c'est lui qui donne l'amertume.",
+      "Enroule chaque demi-endive dans une tranche de jambon et pose les rouleaux serrés côte à côte dans le plat, soudure vers le bas.",
+      "Sale légèrement, poivre, puis verse la crème par-dessus et couvre le plat d'une feuille d'aluminium.",
+      "Enfourne 25 minutes couvert : coupées en deux, les endives cuisent à la vapeur de leur propre jus sous l'aluminium.",
+      "Retire l'aluminium, parsème l'emmental et remets 10 minutes jusqu'à ce que le fromage soit doré et que les endives cèdent sous le couteau."
+    ],
+    "astuce": "Les endives rendent beaucoup d'eau : incline le plat et retire une partie du jus avant de mettre le fromage, la sauce sera bien plus crémeuse."
+  },
+  {
+    "slug": "endives-roquefort-noix",
+    "titre": "Endives au roquefort et aux noix",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "endive", "quantite_g": 500 },
+      { "slug": "roquefort", "quantite_g": 100 },
+      { "slug": "creme-liquide-legere", "quantite_g": 150 },
+      { "slug": "noix", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C, coupe les endives en deux dans la longueur et creuse la base dure en pointe au couteau pour enlever l'amertume.",
+      "Range les demi-endives face coupée vers le haut dans le plat, poivre et sale très peu car le roquefort est déjà salé.",
+      "Verse la crème dans le fond du plat et couvre d'une feuille d'aluminium bien plaquée sur les bords.",
+      "Enfourne 25 minutes couvert, jusqu'à ce que les endives soient souples quand tu appuies dessus avec une cuillère.",
+      "Retire l'aluminium, émiette le roquefort et les noix sur le dessus, puis remets 10 minutes pour que le fromage fonde et que les noix grillent."
+    ],
+    "astuce": "Mets les noix seulement à la fin : dès 15 minutes de four elles deviennent amères et sèches."
+  },
+  {
+    "slug": "hachis-parmentier-au-four",
+    "titre": "Hachis parmentier au four",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "concentre-de-tomate", "quantite_g": 30 },
+      { "slug": "emmental-rape", "quantite_g": 50 },
+      { "slug": "ail-en-poudre", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C et écrase directement dans le plat la viande hachée crue avec le concentré de tomate, l'ail en poudre, le sel et le poivre.",
+      "Tasse ce mélange en une couche plate et régulière au fond du plat : le jus qu'il va rendre en cuisant remontera cuire les pommes de terre.",
+      "Épluche les pommes de terre et coupe-les en rondelles de 2 mm, le plus fin possible, sinon elles ne cuiront pas en 33 minutes.",
+      "Recouvre entièrement la viande de rondelles qui se chevauchent comme des tuiles, badigeonne d'huile au pinceau ou à la main et sale légèrement.",
+      "Enfourne 25 minutes, parsème l'emmental et remets 8 minutes : c'est prêt quand le couteau traverse les pommes de terre sans résistance et que le dessus est doré."
+    ],
+    "astuce": "Si le dessus reste pâle, monte le four à 220°C les 5 dernières minutes plutôt que d'allonger la cuisson."
+  },
+  {
+    "slug": "parmentier-lentilles-corail-four",
+    "titre": "Parmentier de lentilles corail au four",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 140 },
+      { "slug": "tomates-concassees", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 450 },
+      { "slug": "emmental-rape", "quantite_g": 50 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C, rince les lentilles corail à l'eau froide et verse-les directement dans le plat avec les tomates concassées, le cumin, le sel et le poivre.",
+      "Ajoute 300 ml d'eau froide et mélange : les lentilles doivent être bien immergées, c'est ce liquide qu'elles vont boire au four pour devenir fondantes.",
+      "Coupe les pommes de terre épluchées en rondelles de 2 mm et dispose-les en tuiles sur toute la surface, en appuyant pour qu'elles touchent le liquide.",
+      "Badigeonne d'huile, couvre d'aluminium et enfourne 22 minutes : la vapeur cuit les lentilles dessous et les pommes de terre dessus en même temps.",
+      "Retire l'aluminium, parsème l'emmental et poursuis 11 minutes jusqu'à ce que les rondelles soient tendres au couteau et le dessus gratiné."
+    ],
+    "astuce": "S'il reste du liquide sous les pommes de terre, laisse 5 minutes de plus à découvert : les lentilles corail l'absorbent en épaississant."
+  },
+  {
+    "slug": "penne-au-four-tomate-mozzarella",
+    "titre": "Penne au four à la tomate et à la mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 38,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "coulis-de-tomate", "quantite_g": 400 },
+      { "slug": "mozzarella", "quantite_g": 125 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "ail-en-poudre", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C et verse les penne crus dans le plat avec le coulis, l'huile, l'ail en poudre, l'origan, le sel et le poivre.",
+      "Ajoute 250 ml d'eau et mélange : les pâtes doivent être complètement recouvertes de liquide, c'est lui qu'elles vont boire pour cuire.",
+      "Couvre le plat d'une feuille d'aluminium bien plaquée sur les bords, sans trou, sinon la vapeur s'échappe et les pâtes restent dures.",
+      "Enfourne 30 minutes couvert, puis retire l'aluminium et goûte une pâte : elle doit être tendre, sinon remets 5 minutes couvert.",
+      "Déchire la mozzarella en morceaux sur le dessus et remets 8 minutes à découvert, le temps qu'elle fonde et fasse des taches dorées."
+    ],
+    "astuce": "Si les pâtes ont bu tout le liquide avant d'être cuites, ajoute un demi-verre d'eau chaude du robinet et recouvre d'aluminium."
+  },
+  {
+    "slug": "gratin-coquillettes-thon-tomate",
+    "titre": "Gratin de coquillettes au thon et à la tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "coquillettes", "quantite_g": 160 },
+      { "slug": "thon-au-naturel", "quantite_g": 200 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "emmental-rape", "quantite_g": 60 },
+      { "slug": "herbes-de-provence", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C, égoutte le thon et émiette-le à la fourchette directement dans le plat.",
+      "Ajoute les coquillettes crues, les tomates concassées, 300 ml d'eau, l'huile, les herbes, le sel et le poivre, puis mélange bien.",
+      "Vérifie que toutes les pâtes sont sous le liquide, tasse celles qui dépassent : une coquillette à l'air libre sèche et reste dure.",
+      "Couvre d'une feuille d'aluminium serrée et enfourne 25 minutes.",
+      "Retire l'aluminium, goûte une coquillette pour vérifier qu'elle est tendre, parsème l'emmental et remets 8 minutes pour gratiner."
+    ],
+    "astuce": "Le thon au naturel est déjà salé : ajoute le sel en fin de cuisson, après avoir goûté la sauce."
+  },
+  {
+    "slug": "gratin-penne-poulet-creme",
+    "titre": "Gratin de penne au poulet et à la crème",
+    "type_repas": "diner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 38,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "creme-liquide-legere", "quantite_g": 200 },
+      { "slug": "emmental-rape", "quantite_g": 60 },
+      { "slug": "ail-en-poudre", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C et coupe le poulet cru en cubes de 2 cm : à cette taille ils cuiront exactement dans le temps des pâtes.",
+      "Verse dans le plat les penne crus, les cubes de poulet, la crème, l'huile, l'ail en poudre, le sel, le poivre et 350 ml d'eau.",
+      "Mélange et enfonce toutes les pâtes sous le liquide, puis couvre d'une feuille d'aluminium bien plaquée pour piéger la vapeur.",
+      "Enfourne 30 minutes couvert : les pâtes boivent le liquide crémeux pendant que le poulet cuit dedans et le parfume.",
+      "Retire l'aluminium, coupe un cube de poulet pour vérifier qu'il est blanc à cœur, parsème l'emmental et remets 8 minutes à découvert."
+    ],
+    "astuce": "Si la surface sèche avant la fin, remue une fois à mi-cuisson pour ramener les pâtes du fond, plus humides, vers le dessus."
+  },
+  {
+    "slug": "moussaka-simplifiee-boeuf-aubergine",
+    "titre": "Moussaka simplifiée au bœuf et aux aubergines",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde", "proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "aubergine", "quantite_g": 400 },
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "coulis-de-tomate", "quantite_g": 250 },
+      { "slug": "ricotta", "quantite_g": 150 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C et coupe les aubergines en rondelles de 5 mm, sans les éplucher : la peau tient la rondelle qui sinon s'effondre.",
+      "Badigeonne les rondelles d'huile des deux côtés à la main, elles doivent briller partout, c'est l'huile qui les fait rôtir et fondre au four.",
+      "Mélange la viande hachée crue avec le coulis, le cumin, le sel et le poivre, puis monte le plat : une couche d'aubergines, la viande, le reste des aubergines.",
+      "Étale la ricotta sur le dessus en couche fine et lisse avec le dos d'une cuillère.",
+      "Enfourne 33 minutes : c'est prêt quand la ricotta est prise et tachée de brun, et qu'un couteau traverse les aubergines sans forcer."
+    ],
+    "astuce": "Des aubergines coupées plus épaisses que 5 mm resteront caoutchouteuses : c'est l'erreur numéro un de cette recette."
+  },
+  {
+    "slug": "tian-courgettes-tomates-oignon",
+    "titre": "Tian de courgettes, tomates et oignon",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "courgette", "quantite_g": 350 },
+      { "slug": "tomate", "quantite_g": 350 },
+      { "slug": "oignon-rouge", "quantite_g": 100 },
+      { "slug": "ail", "quantite_g": 5 },
+      { "slug": "herbes-de-provence", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C, frotte le plat avec la gousse d'ail coupée en deux puis huile-le légèrement.",
+      "Coupe courgettes, tomates et oignon rouge en rondelles de la même épaisseur, 4 mm : c'est la régularité qui fait que tout cuit ensemble.",
+      "Range les rondelles debout et bien serrées en alternant courgette, tomate, oignon, en rangées qui remplissent le plat.",
+      "Arrose du reste d'huile, sale, poivre et parsème les herbes de Provence sur toute la surface.",
+      "Enfourne 33 minutes : les bords des rondelles doivent être colorés et le fond du plat contenir un jus court et parfumé."
+    ],
+    "astuce": "Sale les tomates seulement au moment d'enfourner, sinon elles rendent leur eau et le tian baigne."
+  },
+  {
+    "slug": "aubergines-farcies-poulet-tomate",
+    "titre": "Aubergines farcies au poulet et à la tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "aubergine", "quantite_g": 500 },
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "tomates-concassees", "quantite_g": 200 },
+      { "slug": "emmental-rape", "quantite_g": 50 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C, coupe les aubergines en deux dans la longueur et quadrille la chair au couteau sans percer la peau, pour qu'elle cuise plus vite.",
+      "Creuse la chair à la cuillère en gardant 1 cm de paroi, puis hache cette chair au couteau en petits morceaux.",
+      "Coupe le poulet cru en cubes de 1 cm, mélange-le avec la chair d'aubergine, les tomates concassées, le paprika, l'huile, le sel et le poivre.",
+      "Huile les demi-aubergines, pose-les dans le plat et garnis-les de farce en tassant bien jusqu'au bord.",
+      "Enfourne 25 minutes, parsème l'emmental et remets 8 minutes : le poulet doit être blanc à cœur et l'aubergine céder sous la cuillère."
+    ],
+    "astuce": "Des cubes de poulet de 1 cm maximum sont indispensables : plus gros, ils seront encore roses quand l'aubergine sera cuite."
+  },
+  {
+    "slug": "gratin-brocolis-oeuf-cheddar",
+    "titre": "Gratin de brocolis à l'œuf et au cheddar",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 32,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "brocoli-surgele", "quantite_g": 400 },
+      { "slug": "oeufs", "quantite_g": 180 },
+      { "slug": "creme-liquide-legere", "quantite_g": 150 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 190°C et étale les brocolis encore surgelés dans le plat huilé, en une seule couche pour qu'ils dégèlent vite.",
+      "Bats les œufs avec la crème, le sel et le poivre jusqu'à ce que le mélange soit homogène et sans filet de blanc.",
+      "Verse cet appareil sur les brocolis, il doit arriver aux deux tiers de leur hauteur et pas les noyer.",
+      "Coupe les tranches de cheddar en lanières et répartis-les sur le dessus.",
+      "Enfourne 32 minutes : c'est cuit quand le centre ne tremble plus si tu secoues le plat et que le cheddar a formé une croûte dorée."
+    ],
+    "astuce": "Les brocolis surgelés rendent de l'eau : si le fond est liquide en fin de cuisson, prolonge 5 minutes, l'appareil finira de prendre."
+  },
+  {
+    "slug": "gratin-gnocchis-tomate-mozzarella",
+    "titre": "Gratin de gnocchis à la tomate et à la mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 27,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "gnocchis", "quantite_g": 400 },
+      { "slug": "sauce-tomate-cuisinee", "quantite_g": 350 },
+      { "slug": "mozzarella", "quantite_g": 125 },
+      { "slug": "basilic-frais", "quantite_g": 10 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200°C et verse les gnocchis crus directement dans le plat huilé, sans les cuire avant : ils gonfleront dans la sauce.",
+      "Ajoute la sauce tomate, 100 ml d'eau, l'origan, le sel et le poivre, puis mélange pour que chaque gnocchi soit enrobé.",
+      "Étale en couche régulière et couvre d'une feuille d'aluminium bien plaquée sur les bords.",
+      "Enfourne 20 minutes couvert : les gnocchis doivent être moelleux quand tu en écrases un contre la paroi du plat.",
+      "Retire l'aluminium, déchire la mozzarella dessus et remets 7 minutes, puis parsème le basilic ciselé hors du four pour qu'il reste vert."
+    ],
+    "astuce": "Sans les 100 ml d'eau, les gnocchis pompent toute la sauce et le gratin devient sec : ne les saute pas."
+  }
+]

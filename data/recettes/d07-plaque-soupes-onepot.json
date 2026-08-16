@@ -1,0 +1,598 @@
+[
+  {
+    "slug": "minestrone-haricots-rouges-coquillettes",
+    "titre": "Minestrone aux haricots rouges et coquillettes",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
+      { "slug": "coquillettes", "quantite_g": 100 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "carotte", "quantite_g": 150 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les carottes en petits dés d'un demi-centimètre : plus ils sont petits, plus vite ils cuisent, et ici tu n'as que vingt minutes.",
+      "Fais chauffer l'huile dans une grande casserole et fais revenir les carottes 3 minutes en remuant, juste pour qu'elles brillent et sentent bon.",
+      "Verse les tomates concassées, le bouillon cube émietté et 700 ml d'eau, puis porte à ébullition franche.",
+      "Ajoute les coquillettes et laisse bouillir à découvert 10 minutes en remuant de temps en temps pour qu'elles ne collent pas au fond.",
+      "Égoutte et rince les haricots rouges, ajoute-les et laisse 3 minutes de plus : ils doivent juste être chauds, pas éclatés.",
+      "Sale, poivre et sers : la soupe doit être épaisse, la cuillère doit tenir presque debout."
+    ],
+    "astuce": "Si elle épaissit trop en attendant, rallonge avec un verre d'eau chaude et rectifie le sel."
+  },
+  {
+    "slug": "potage-pois-chiches-paprika-feta",
+    "titre": "Potage de pois chiches au paprika et feta",
+    "type_repas": "diner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "epinards-surgeles", "quantite_g": 200 },
+      { "slug": "feta", "quantite_g": 80 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Émince l'oignon et fais-le fondre 4 minutes dans l'huile à feu moyen, sans le colorer : tu veux qu'il devienne translucide, pas brun.",
+      "Ajoute le paprika et remue 20 secondes seulement, le temps qu'il parfume l'huile — au-delà il devient amer.",
+      "Égoutte et rince les pois chiches, verse-les avec le bouillon cube émietté et 600 ml d'eau, puis laisse frémir 8 minutes.",
+      "Écrase la moitié des pois chiches contre la paroi de la casserole avec une fourchette : c'est ce qui épaissit le potage sans aucun autre ustensile.",
+      "Ajoute les épinards surgelés et laisse 5 minutes, le temps qu'ils se détachent complètement en bloc puis en feuilles.",
+      "Sale, émiette la feta par-dessus au moment de servir pour qu'elle reste en morceaux fondants."
+    ],
+    "astuce": "Ne sale qu'à la fin : la feta et le bouillon cube sont déjà très salés."
+  },
+  {
+    "slug": "veloute-lentilles-corail-patate-douce",
+    "titre": "Velouté de lentilles corail à la patate douce",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 150 },
+      { "slug": "patate-douce", "quantite_g": 300 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Épluche la patate douce et coupe-la en cubes de deux centimètres ; émince l'oignon.",
+      "Fais revenir l'oignon et le cumin 3 minutes dans l'huile à feu moyen, jusqu'à ce que la cuisine sente les épices grillées.",
+      "Rince les lentilles corail à l'eau froide jusqu'à ce que l'eau soit claire, ça évite la mousse à la cuisson.",
+      "Ajoute lentilles, patate douce, bouillon cube émietté et 800 ml d'eau, puis laisse frémir 15 minutes à couvert.",
+      "Écrase le tout au presse-purée directement dans la casserole : les lentilles corail se délitent seules, la patate douce donne le velouté.",
+      "Verse la crème hors du feu, sale et sers bien chaud."
+    ],
+    "astuce": "Si le fond attache, c'est que le feu est trop fort : baisse et gratte immédiatement avec une cuillère en bois."
+  },
+  {
+    "slug": "one-pot-riz-haricots-rouges-poivron",
+    "titre": "One-pot riz aux haricots rouges et poivron",
+    "type_repas": "diner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
+      { "slug": "riz-blanc", "quantite_g": 140 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "coulis-de-tomate", "quantite_g": 200 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "paprika", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe le poivron en lanières fines et fais-le revenir 4 minutes dans l'huile à feu vif, jusqu'à ce que les bords marquent.",
+      "Ajoute le cumin et le paprika, remue 30 secondes pour les réveiller dans le gras.",
+      "Verse le riz sec et remue une minute : les grains doivent devenir nacrés, c'est le signe qu'ils sont prêts à absorber le liquide.",
+      "Ajoute le coulis de tomate et 350 ml d'eau, sale, porte à ébullition puis couvre et baisse au minimum pendant 14 minutes.",
+      "Égoutte les haricots rouges, incorpore-les délicatement et laisse 2 minutes hors du feu, couvercle fermé.",
+      "Remue une dernière fois : il ne doit plus rester de liquide au fond, seulement un riz brillant."
+    ],
+    "astuce": "Ne soulève pas le couvercle pendant les 14 minutes, la vapeur qui s'échappe est exactement ce qui cuit le riz."
+  },
+  {
+    "slug": "soupe-poulet-nouilles-gingembre",
+    "titre": "Soupe de poulet aux nouilles et gingembre",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "nouilles-chinoises", "quantite_g": 100 },
+      { "slug": "carotte", "quantite_g": 150 },
+      { "slug": "gingembre-frais", "quantite_g": 10 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 12 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le poulet en lamelles fines et les carottes en rondelles très minces, elles cuiront en même temps.",
+      "Râpe le gingembre et fais-le grésiller 30 secondes dans l'huile chaude : il doit parfumer sans brunir.",
+      "Ajoute 900 ml d'eau et le bouillon cube émietté, porte à ébullition puis mets les carottes pour 5 minutes.",
+      "Plonge le poulet et laisse frémir 6 minutes à petits bouillons : à feu trop fort il durcit, à feu doux il reste tendre.",
+      "Ajoute les nouilles et compte 3 minutes, elles finiront de gonfler dans le bol.",
+      "Poivre généreusement, sale si besoin, et sers immédiatement avant que les nouilles ne boivent tout le bouillon."
+    ],
+    "astuce": "Vérifie la cuisson du poulet en coupant un morceau : plus de rose au centre, c'est prêt."
+  },
+  {
+    "slug": "soupe-thai-poulet-champignons-citron-vert",
+    "titre": "Soupe thaï au poulet, champignons et citron vert",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "champignon-de-paris", "quantite_g": 150 },
+      { "slug": "citron-vert", "quantite_g": 60 },
+      { "slug": "curry", "quantite_g": 4 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 10 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Coupe le poulet en cubes de deux centimètres et les champignons en lamelles épaisses.",
+      "Fais chauffer l'huile et le curry 30 secondes dans la casserole, jusqu'à ce que l'odeur monte franchement.",
+      "Ajoute les champignons et laisse-les 4 minutes sans remuer sans arrêt : ils doivent rendre leur eau puis la reprendre.",
+      "Verse 500 ml d'eau et le bouillon cube, porte à frémissement, puis ajoute le poulet pour 7 minutes.",
+      "Baisse le feu au minimum, verse le lait de coco et réchauffe 2 minutes sans faire bouillir, sinon il tranche.",
+      "Presse le citron vert dedans hors du feu, sale et goûte : l'acidité doit se sentir nettement."
+    ],
+    "astuce": "Le jus de citron vert se met toujours à la fin, la chaleur prolongée lui enlève tout son parfum."
+  },
+  {
+    "slug": "potee-poulet-poireaux-pommes-de-terre",
+    "titre": "Potée de poulet aux poireaux et pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "poireau", "quantite_g": 200 },
+      { "slug": "pomme-de-terre", "quantite_g": 300 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 60 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 10 },
+      { "slug": "thym", "quantite_g": 1 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes d'un centimètre et demi, sans les éplucher, et lave bien les poireaux émincés qui gardent toujours du sable.",
+      "Mets pommes de terre, poireaux, thym, bouillon cube et 700 ml d'eau dans la casserole et porte à ébullition.",
+      "Laisse cuire 12 minutes à couvert : la pointe d'un couteau doit entrer dans une pomme de terre sans forcer.",
+      "Coupe le poulet en gros cubes, plonge-les dans le bouillon et laisse 7 minutes à petits frémissements.",
+      "Ajoute la crème hors du feu, sale et poivre, puis remue doucement pour ne pas casser les pommes de terre."
+    ],
+    "astuce": "Si le bouillon est trop liquide, écrase deux ou trois pommes de terre dedans, elles l'épaissiront toutes seules."
+  },
+  {
+    "slug": "potee-express-saucisses-chou",
+    "titre": "Potée express aux saucisses de Toulouse et chou",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "saucisse-de-toulouse", "quantite_g": 300 },
+      { "slug": "chou-blanc", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 250 },
+      { "slug": "carotte", "quantite_g": 150 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "thym", "quantite_g": 1 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la saucisse en tronçons de quatre centimètres et fais-les colorer 5 minutes dans la casserole à sec, sur toutes les faces : le gras qui sort suffit à les saisir.",
+      "Émince le chou finement et coupe carottes et pommes de terre en petits cubes.",
+      "Ajoute les légumes sur la saucisse, remue une minute pour qu'ils s'enrobent du gras parfumé.",
+      "Verse 600 ml d'eau, le bouillon cube et le thym, couvre et laisse cuire 16 minutes à feu moyen.",
+      "Goûte une pomme de terre : si elle est fondante, sale, poivre et sers avec un peu de bouillon dans chaque assiette."
+    ],
+    "astuce": "Ne sale pas au début : la saucisse relâche beaucoup de sel dans le bouillon."
+  },
+  {
+    "slug": "potage-poireaux-lardons-croustillants",
+    "titre": "Potage de poireaux aux lardons croustillants",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "lardons", "quantite_g": 200 },
+      { "slug": "poireau", "quantite_g": 250 },
+      { "slug": "pomme-de-terre", "quantite_g": 450 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-de-tournesol", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais rissoler les lardons 5 minutes à feu moyen dans la casserole avec très peu d'huile, jusqu'à ce qu'ils soient dorés et croustillants.",
+      "Sors-en la moitié sur une assiette : ils serviront à garnir les bols et resteront croquants.",
+      "Ajoute les poireaux émincés et lavés dans le gras restant, laisse-les fondre 4 minutes en remuant.",
+      "Ajoute les pommes de terre en cubes, le bouillon cube et 800 ml d'eau, puis cuis 12 minutes à couvert.",
+      "Écrase grossièrement au presse-purée, verse la crème hors du feu et poivre largement.",
+      "Répartis les lardons croustillants sur les bols juste avant de servir."
+    ],
+    "astuce": "Garde quelques cubes de pomme de terre entiers avant d'écraser, ça donne du mordant à la soupe."
+  },
+  {
+    "slug": "one-pot-penne-chair-a-saucisse-tomate",
+    "titre": "One-pot penne à la chair à saucisse et tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "chair-a-saucisse", "quantite_g": 250 },
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "coulis-de-tomate", "quantite_g": 300 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 8 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Fais chauffer l'huile et émiette la chair à saucisse dedans en petits morceaux, laisse-la dorer 5 minutes sans trop remuer.",
+      "Ajoute l'oignon émincé et l'origan, poursuis 3 minutes jusqu'à ce que l'oignon soit translucide.",
+      "Verse le coulis de tomate, le bouillon cube et 400 ml d'eau, porte à ébullition.",
+      "Jette les penne crues directement dedans et laisse cuire 10 minutes à découvert en remuant toutes les deux minutes pour éviter qu'elles collent.",
+      "Goûte une pâte : si elle est encore ferme au centre, ajoute un fond d'eau chaude et prolonge de 2 minutes.",
+      "Sale, coupe le feu et laisse reposer 2 minutes : la sauce finit d'accrocher aux pâtes."
+    ],
+    "astuce": "L'amidon des pâtes remplace la crème ici, ne rince surtout rien et ne rajoute pas trop d'eau."
+  },
+  {
+    "slug": "veloute-chou-fleur-jambon",
+    "titre": "Velouté de chou-fleur au jambon",
+    "type_repas": "diner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "chou-fleur", "quantite_g": 500 },
+      { "slug": "jambon-blanc", "quantite_g": 200 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 250 },
+      { "slug": "oignon", "quantite_g": 80 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Détaille le chou-fleur en petits bouquets de la taille d'une noix, ils cuiront deux fois plus vite qu'en gros morceaux.",
+      "Fais fondre l'oignon émincé 3 minutes dans l'huile sans le colorer.",
+      "Ajoute le chou-fleur, le bouillon cube et 400 ml d'eau, couvre et cuis 12 minutes : un bouquet doit s'écraser sous la fourchette.",
+      "Verse le lait et écrase le tout au presse-purée directement dans la casserole jusqu'à obtenir une texture épaisse et grumeleuse.",
+      "Coupe le jambon en lanières, jette-les dans le velouté et laisse 2 minutes à feu doux, juste pour les chauffer.",
+      "Sale prudemment, poivre et sers dans des bols bien chauds."
+    ],
+    "astuce": "Le chou-fleur mousse en cuisant : garde le couvercle entrouvert pour que ça ne déborde pas."
+  },
+  {
+    "slug": "goulash-express-boeuf-hache-paprika",
+    "titre": "Goulash express au bœuf haché et paprika",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-5", "quantite_g": 300 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "pomme-de-terre", "quantite_g": 300 },
+      { "slug": "concentre-de-tomate", "quantite_g": 40 },
+      { "slug": "paprika", "quantite_g": 5 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Fais chauffer l'huile et émiette le bœuf haché dedans, laisse-le brunir 4 minutes sans remuer : cette croûte brune est tout le goût du plat.",
+      "Ajoute le poivron en dés et laisse 3 minutes de plus.",
+      "Coupe le feu 20 secondes, ajoute le paprika et le concentré de tomate et remue : hors du feu vif, le paprika ne brûle pas.",
+      "Verse 500 ml d'eau et le bouillon cube, ajoute les pommes de terre en cubes d'un centimètre et demi.",
+      "Couvre et laisse mijoter 13 minutes, jusqu'à ce que les pommes de terre soient tendres et la sauce épaisse.",
+      "Sale et sers : c'est entre la soupe et le ragoût, ça doit napper la cuillère."
+    ],
+    "astuce": "Trop liquide ? Écrase quelques pommes de terre contre la paroi et laisse réduire 3 minutes à découvert."
+  },
+  {
+    "slug": "bouillon-boeuf-nouilles-coriandre",
+    "titre": "Bouillon de bœuf aux nouilles et coriandre",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "bavette-de-boeuf", "quantite_g": 250 },
+      { "slug": "nouilles-chinoises", "quantite_g": 100 },
+      { "slug": "gingembre-frais", "quantite_g": 10 },
+      { "slug": "coriandre-fraiche", "quantite_g": 10 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 12 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets la bavette 10 minutes au congélateur si tu peux : raffermie, elle se tranche beaucoup plus finement.",
+      "Coupe-la en lamelles les plus fines possible en travers des fibres, c'est ce qui la rend tendre sans cuisson longue.",
+      "Fais revenir le gingembre râpé 30 secondes dans l'huile chaude, puis verse 900 ml d'eau et le bouillon cube.",
+      "Porte à ébullition, ajoute les nouilles et compte 3 minutes.",
+      "Coupe le feu, plonge les lamelles de bœuf dans le bouillon brûlant et attends 2 minutes : elles cuisent par la seule chaleur du liquide et restent rosées.",
+      "Poivre, sale si besoin et parsème de coriandre ciselée juste avant de servir."
+    ],
+    "astuce": "Si tu préfères le bœuf bien cuit, laisse-le une minute sur le feu, pas plus, sinon il devient élastique."
+  },
+  {
+    "slug": "soupe-oeufs-battus-epinards-parmesan",
+    "titre": "Soupe aux œufs battus, épinards et parmesan",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "epinards-surgeles", "quantite_g": 200 },
+      { "slug": "coquillettes", "quantite_g": 80 },
+      { "slug": "parmesan", "quantite_g": 40 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 12 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Porte 900 ml d'eau à ébullition avec le bouillon cube émietté et l'huile d'olive.",
+      "Ajoute les épinards surgelés et les coquillettes, laisse bouillir 9 minutes en remuant au début pour décoller le bloc d'épinards.",
+      "Bats les œufs à la fourchette avec le parmesan râpé jusqu'à obtenir un mélange homogène et un peu mousseux.",
+      "Baisse le feu pour que ça frémisse à peine, puis verse les œufs en filet fin tout en tournant lentement avec une fourchette.",
+      "Attends 30 secondes sans remuer : les œufs prennent en fils soyeux, c'est exactement ce qu'il faut.",
+      "Poivre, sale si nécessaire et sers tout de suite."
+    ],
+    "astuce": "Si tu verses les œufs dans un bouillon en pleine ébullition, tu obtiens des grumeaux : il faut que ça frémisse à peine."
+  },
+  {
+    "slug": "soupe-pommes-de-terre-oeufs-poches",
+    "titre": "Soupe de pommes de terre aux œufs pochés",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "poireau", "quantite_g": 150 },
+      { "slug": "emmental-rape", "quantite_g": 60 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais fondre le poireau émincé et lavé 4 minutes dans l'huile, à feu moyen et à couvert.",
+      "Ajoute les pommes de terre en cubes d'un centimètre, le bouillon cube et 800 ml d'eau, puis cuis 12 minutes à couvert.",
+      "Écrase la moitié des pommes de terre au presse-purée pour épaissir, garde l'autre moitié en morceaux.",
+      "Baisse le feu jusqu'à un frémissement tranquille, casse les quatre œufs un par un directement dans la soupe et ne touche plus à rien pendant 4 minutes.",
+      "Parsème l'emmental râpé, couvre 1 minute pour qu'il fonde en nappe sur le dessus.",
+      "Sale, poivre et sers en glissant deux œufs par bol avec la louche."
+    ],
+    "astuce": "Casse chaque œuf d'abord dans une tasse : tu le fais glisser sans le crever et sans risque de coquille."
+  },
+  {
+    "slug": "soupe-oignon-gratinee-comte",
+    "titre": "Soupe à l'oignon gratinée au comté",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "oignon", "quantite_g": 400 },
+      { "slug": "comte", "quantite_g": 120 },
+      { "slug": "pain-de-mie", "quantite_g": 80 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "farine", "quantite_g": 10 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 12 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Émince les oignons le plus finement possible et fais-les cuire 10 minutes dans le beurre à feu moyen, en remuant souvent : ils doivent devenir blonds et sucrés, pas noirs.",
+      "Saupoudre la farine, remue une minute pour la cuire, c'est elle qui donnera du corps au bouillon.",
+      "Verse 600 ml d'eau avec le bouillon cube et laisse frémir 7 minutes.",
+      "Pendant ce temps, fais griller les tranches de pain de mie à sec dans une poêle, une minute par face jusqu'à ce qu'elles soient dorées et cassantes.",
+      "Pose le pain grillé sur la soupe dans la casserole, couvre-le de comté râpé, mets le couvercle et coupe le feu pour 3 minutes.",
+      "Sers dès que le fromage est fondu et file en nappe quand tu tires la cuillère."
+    ],
+    "astuce": "Sans four, c'est le couvercle qui fait le gratin : la vapeur emprisonnée fait fondre le comté en trois minutes."
+  },
+  {
+    "slug": "bouillon-tofu-fume-nouilles-epinards",
+    "titre": "Bouillon de tofu fumé aux nouilles et épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-fume", "quantite_g": 300 },
+      { "slug": "nouilles-chinoises", "quantite_g": 100 },
+      { "slug": "epinards-surgeles", "quantite_g": 200 },
+      { "slug": "sauce-soja", "quantite_g": 30 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "piment-en-poudre", "quantite_g": 1 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Éponge le tofu fumé dans du papier absorbant et coupe-le en cubes de deux centimètres : sec, il dore au lieu de coller.",
+      "Fais-le saisir 5 minutes dans l'huile chaude sans y toucher, puis retourne les cubes pour dorer une deuxième face.",
+      "Verse 800 ml d'eau, le bouillon cube et les épinards surgelés, porte à ébullition et laisse 4 minutes.",
+      "Ajoute les nouilles et laisse 3 minutes, elles doivent rester souples mais pas molles.",
+      "Assaisonne avec la sauce soja et le piment hors du feu, goûte avant de saler : la sauce soja apporte déjà beaucoup."
+    ],
+    "astuce": "Le tofu doré au départ garde sa tenue dans le bouillon ; jeté cru dedans, il s'effrite."
+  },
+  {
+    "slug": "chaudree-colin-pommes-de-terre",
+    "titre": "Chaudrée de colin aux pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "filet-de-colin", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 350 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 250 },
+      { "slug": "poireau", "quantite_g": 150 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais suer le poireau émincé 4 minutes dans l'huile à feu doux, sans coloration.",
+      "Ajoute les pommes de terre en cubes d'un centimètre, le bouillon cube et 400 ml d'eau, puis cuis 12 minutes à couvert.",
+      "Verse le lait et baisse le feu : à partir de maintenant ça ne doit plus jamais bouillir, sinon le lait tranche.",
+      "Coupe le colin en gros morceaux et pose-les à la surface, couvre et laisse 4 minutes sans remuer.",
+      "Vérifie le poisson : il est cuit dès qu'il se sépare en lamelles nacrées sous la fourchette.",
+      "Sale, poivre et remue une seule fois, tout doucement, pour garder des morceaux entiers."
+    ],
+    "astuce": "Du colin surgelé fonctionne aussi : ajoute-le encore congelé et compte 3 minutes de plus."
+  },
+  {
+    "slug": "soupe-crevettes-vermicelles-citron-vert",
+    "titre": "Soupe de crevettes aux vermicelles et citron vert",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "crevettes-cuites", "quantite_g": 250 },
+      { "slug": "vermicelles-de-riz", "quantite_g": 100 },
+      { "slug": "citron-vert", "quantite_g": 60 },
+      { "slug": "coriandre-fraiche", "quantite_g": 10 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 12 },
+      { "slug": "piment-en-poudre", "quantite_g": 1 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Porte 900 ml d'eau à ébullition avec le bouillon cube, l'huile et le piment.",
+      "Jette les vermicelles de riz dans l'eau bouillante, coupe le feu et laisse-les gonfler 4 minutes : cuits à gros bouillons, ils partent en bouillie.",
+      "Rallume à feu doux, ajoute les crevettes et compte 2 minutes seulement, juste pour les réchauffer.",
+      "Presse le citron vert hors du feu et goûte : le bouillon doit être franchement acidulé et piquant.",
+      "Sale si besoin, parsème de coriandre ciselée et sers immédiatement."
+    ],
+    "astuce": "Les crevettes sont déjà cuites : au-delà de deux minutes elles deviennent caoutchouteuses."
+  },
+  {
+    "slug": "chorba-merguez-pois-chiches",
+    "titre": "Chorba aux merguez et pois chiches",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "agneau",
+    "ingredients": [
+      { "slug": "merguez", "quantite_g": 250 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 200 },
+      { "slug": "tomates-concassees", "quantite_g": 300 },
+      { "slug": "coquillettes", "quantite_g": 60 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Coupe les merguez en rondelles épaisses et fais-les dorer 5 minutes à sec dans la casserole, elles rendent assez de gras rouge pour parfumer toute la soupe.",
+      "Retire l'excédent de gras à la cuillère s'il y en a plus de deux cuillères à soupe, puis ajoute le cumin et remue 20 secondes.",
+      "Verse les tomates concassées, le bouillon cube, l'huile d'olive et 700 ml d'eau, porte à ébullition.",
+      "Ajoute les coquillettes et laisse cuire 9 minutes à découvert en remuant régulièrement.",
+      "Égoutte les pois chiches, ajoute-les pour les 4 dernières minutes le temps qu'ils s'imprègnent du bouillon épicé.",
+      "Sale prudemment en fin de cuisson et sers très chaud."
+    ],
+    "astuce": "Trop relevé pour toi ? Une cuillère de yaourt nature dans le bol calme tout de suite le piquant."
+  }
+]

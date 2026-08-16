@@ -1,0 +1,262 @@
+// Types partagés — miroir exact des enums SQL de db/migrations/0001_init.sql.
+// Si tu ajoutes une valeur ici, ajoute-la aussi en base, et l'inverse.
+
+export type Rayon =
+  | "fruits_legumes"
+  | "boucherie"
+  | "poissonnerie"
+  | "cremerie"
+  | "epicerie_salee"
+  | "epicerie_sucree"
+  | "surgeles"
+  | "boissons";
+
+/** Ordre de circulation d'un supermarché. La liste de courses suit cet ordre, pas un autre. */
+export const ORDRE_RAYONS: Rayon[] = [
+  "fruits_legumes",
+  "boucherie",
+  "poissonnerie",
+  "cremerie",
+  "epicerie_salee",
+  "epicerie_sucree",
+  "surgeles",
+  "boissons",
+];
+
+export const LIBELLE_RAYON: Record<Rayon, string> = {
+  fruits_legumes: "Fruits et légumes",
+  boucherie: "Boucherie",
+  poissonnerie: "Poissonnerie",
+  cremerie: "Crèmerie",
+  epicerie_salee: "Épicerie salée",
+  epicerie_sucree: "Épicerie sucrée",
+  surgeles: "Surgelés",
+  boissons: "Boissons",
+};
+
+export type Materiel = "plaque" | "four" | "micro_ondes" | "air_fryer" | "mijoteuse";
+
+export const LIBELLE_MATERIEL: Record<Materiel, string> = {
+  plaque: "Plaque",
+  four: "Four",
+  micro_ondes: "Micro-ondes",
+  air_fryer: "Air fryer",
+  mijoteuse: "Mijoteuse",
+};
+
+export type Regime = "vegetarien" | "pescetarien" | "sans_gluten" | "sans_lactose";
+
+export const LIBELLE_REGIME: Record<Regime, string> = {
+  vegetarien: "Végétarien",
+  pescetarien: "Pescétarien",
+  sans_gluten: "Sans gluten",
+  sans_lactose: "Sans lactose",
+};
+
+export type Allergene =
+  | "gluten"
+  | "lactose"
+  | "oeuf"
+  | "poisson"
+  | "crustaces"
+  | "mollusques"
+  | "arachide"
+  | "fruits_a_coque"
+  | "soja"
+  | "sesame"
+  | "moutarde"
+  | "celeri"
+  | "sulfites"
+  | "lupin";
+
+export const LIBELLE_ALLERGENE: Record<Allergene, string> = {
+  gluten: "Gluten",
+  lactose: "Lactose",
+  oeuf: "Œuf",
+  poisson: "Poisson",
+  crustaces: "Crustacés",
+  mollusques: "Mollusques",
+  arachide: "Arachide",
+  fruits_a_coque: "Fruits à coque",
+  soja: "Soja",
+  sesame: "Sésame",
+  moutarde: "Moutarde",
+  celeri: "Céleri",
+  sulfites: "Sulfites",
+  lupin: "Lupin",
+};
+
+export type TypeRepas = "petit_dejeuner" | "boite_froide" | "diner";
+
+/** Les trois créneaux affichés à l'utilisateur — distincts du type de recette. */
+export type Creneau = "petit_dejeuner" | "dejeuner" | "diner";
+
+export const LIBELLE_CRENEAU: Record<Creneau, string> = {
+  petit_dejeuner: "Petit-déjeuner",
+  dejeuner: "Déjeuner",
+  diner: "Dîner",
+};
+
+export type Objectif = "manger_mieux" | "perdre_gras" | "prendre_muscle" | "petit_budget";
+
+export const LIBELLE_OBJECTIF: Record<Objectif, string> = {
+  manger_mieux: "Manger mieux",
+  perdre_gras: "Perdre du gras",
+  prendre_muscle: "Prendre du muscle",
+  petit_budget: "Petit budget",
+};
+
+export type Ambiance = "healthy" | "rapide" | "proteines" | "gourmand" | "famille" | "monde";
+
+export const LIBELLE_AMBIANCE: Record<Ambiance, string> = {
+  healthy: "Healthy",
+  rapide: "Rapide",
+  proteines: "Riche en protéines",
+  gourmand: "Gourmand",
+  famille: "En famille",
+  monde: "Saveurs du monde",
+};
+
+export type FamilleProteine =
+  | "poulet"
+  | "dinde"
+  | "boeuf"
+  | "porc"
+  | "agneau"
+  | "poisson_blanc"
+  | "poisson_gras"
+  | "fruits_de_mer"
+  | "oeuf"
+  | "legumineuse"
+  | "fromage"
+  | "tofu";
+
+export interface Magasin {
+  id: string;
+  nom: string;
+  couleur: string;
+  couleur_texte: string;
+  coef_prix: number;
+  ordre: number;
+}
+
+export interface Ingredient {
+  id: string;
+  slug: string;
+  nom: string;
+  nom_pluriel: string;
+  emoji: string;
+  rayon: Rayon;
+  unite_achat: "g" | "piece" | "ml";
+  pas_achat_g: number;
+  poids_piece_g: number | null;
+  prix_kg: number;
+  ciqual_code: string | null;
+  kcal_100g: number;
+  proteines_100g: number;
+  glucides_100g: number;
+  lipides_100g: number;
+  allergenes: Allergene[];
+  regimes_exclus: Regime[];
+  famille_proteine: FamilleProteine | null;
+  placard: boolean;
+}
+
+export interface Etape {
+  n: number;
+  texte: string;
+}
+
+export interface Recipe {
+  id: string;
+  slug: string;
+  titre: string;
+  type_repas: TypeRepas;
+  temps_prep_min: number;
+  temps_cuisson_min: number;
+  portions_base: number;
+  materiel: Materiel[];
+  tags: Ambiance[];
+  regime: Regime[];
+  allergenes: Allergene[];
+  famille_proteine: FamilleProteine | null;
+  kcal_portion: number;
+  proteines_portion: number;
+  glucides_portion: number;
+  lipides_portion: number;
+  cout_portion: number;
+  image_url: string | null;
+  etapes: Etape[];
+  astuce: string | null;
+}
+
+export interface RecipeIngredient {
+  ingredient: Ingredient;
+  quantite_g: number;
+  mention_libre: string | null;
+}
+
+/** Ce que le questionnaire produit. Vit dans le localStorage tant qu'il n'y a pas de compte. */
+export interface Reponses {
+  magasin: string;
+  repas: Creneau[];
+  foyer: number;
+  budget: number;
+  equipement: Materiel[];
+  objectif: Objectif;
+  regime: Regime[];
+  allergies: Allergene[];
+  ambiances: Ambiance[];
+  ingredients_bannis: string[];
+}
+
+export const REPONSES_DEFAUT: Reponses = {
+  magasin: "",
+  repas: ["petit_dejeuner", "dejeuner", "diner"],
+  foyer: 2,
+  budget: 60,
+  equipement: ["plaque", "four"],
+  objectif: "manger_mieux",
+  regime: [],
+  allergies: [],
+  ambiances: [],
+  ingredients_bannis: [],
+};
+
+/** Un repas placé dans la semaine. `origine` explique d'où il vient (reste de la veille ou non). */
+export interface RepasPlanifie {
+  recipe_id: string;
+  creneau: Creneau;
+  portions: number;
+  origine: "cuisine" | "reste";
+}
+
+export interface JourPlanifie {
+  jour: number; // 0 = lundi
+  repas: RepasPlanifie[];
+  kcal: number;
+  proteines: number;
+  cout: number;
+}
+
+export interface Menu {
+  jours: JourPlanifie[];
+  cout_total: number;
+  nb_recettes: number;
+  nb_sessions_cuisine: number;
+  magasin: string;
+  nb_articles: number;
+}
+
+export interface LigneCourses {
+  ingredient_id: string;
+  nom: string;
+  emoji: string;
+  rayon: Rayon;
+  quantite_g: number;
+  quantite_affichee: string;
+  prix: number;
+  recettes: string[];
+  placard: boolean;
+  coche: boolean;
+}

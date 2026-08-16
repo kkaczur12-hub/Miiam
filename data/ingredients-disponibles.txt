@@ -1,0 +1,219 @@
+# Ingrédients disponibles — n'utilise AUCUN autre slug.
+# format : slug | nom | rayon | unité | famille_proteine | placard
+
+
+## fruits_legumes
+ail | Ail | fruits_legumes | piece | - | -
+aubergine | Aubergine | fruits_legumes | piece | - | -
+avocat | Avocat | fruits_legumes | piece | - | -
+banane | Banane | fruits_legumes | piece | - | -
+basilic-frais | Basilic frais | fruits_legumes | g | - | -
+betterave-cuite | Betterave cuite | fruits_legumes | g | - | -
+brocoli | Brocoli | fruits_legumes | g | - | -
+carotte | Carotte | fruits_legumes | g | - | -
+champignon-de-paris | Champignon de Paris | fruits_legumes | g | - | -
+chou-blanc | Chou blanc | fruits_legumes | piece | - | -
+chou-fleur | Chou-fleur | fruits_legumes | piece | - | -
+ciboulette-fraiche | Ciboulette fraîche | fruits_legumes | g | - | -
+citron | Citron | fruits_legumes | piece | - | -
+citron-vert | Citron vert | fruits_legumes | piece | - | -
+clementine | Clémentine | fruits_legumes | piece | - | -
+concombre | Concombre | fruits_legumes | piece | - | -
+coriandre-fraiche | Coriandre fraîche | fruits_legumes | g | - | -
+courge-butternut | Courge butternut | fruits_legumes | piece | - | -
+courgette | Courgette | fruits_legumes | piece | - | -
+celeri-branche | Céleri branche | fruits_legumes | g | - | -
+endive | Endive | fruits_legumes | g | - | -
+fraise | Fraise | fruits_legumes | g | - | -
+gingembre-frais | Gingembre frais | fruits_legumes | g | - | -
+haricot-vert-frais | Haricots verts frais | fruits_legumes | g | - | -
+kiwi | Kiwi | fruits_legumes | piece | - | -
+mangue | Mangue | fruits_legumes | piece | - | -
+mache | Mâche | fruits_legumes | g | - | -
+navet | Navet | fruits_legumes | g | - | -
+oignon | Oignon | fruits_legumes | piece | - | -
+oignon-rouge | Oignon rouge | fruits_legumes | piece | - | -
+orange | Orange | fruits_legumes | piece | - | -
+patate-douce | Patate douce | fruits_legumes | g | - | -
+persil-frais | Persil frais | fruits_legumes | g | - | -
+poire | Poire | fruits_legumes | piece | - | -
+poireau | Poireau | fruits_legumes | piece | - | -
+poivron-rouge | Poivron rouge | fruits_legumes | piece | - | -
+poivron-vert | Poivron vert | fruits_legumes | piece | - | -
+pomme | Pomme | fruits_legumes | piece | - | -
+pomme-de-terre | Pomme de terre | fruits_legumes | g | - | -
+radis | Radis | fruits_legumes | g | - | -
+salade-verte | Salade verte | fruits_legumes | piece | - | -
+tomate | Tomate | fruits_legumes | piece | - | -
+tomate-cerise | Tomate cerise | fruits_legumes | g | - | -
+echalote | Échalote | fruits_legumes | g | - | -
+epinard-frais | Épinards frais | fruits_legumes | g | - | -
+
+## boucherie
+bavette-de-boeuf | Bavette de boeuf | boucherie | g | boeuf | -
+blanc-de-poulet | Blanc de poulet | boucherie | g | poulet | -
+boeuf-a-bourguignon | Boeuf à bourguignon | boucherie | g | boeuf | -
+chair-a-saucisse | Chair à saucisse | boucherie | g | porc | -
+chipolata | Chipolata | boucherie | g | porc | -
+cuisse-de-poulet | Cuisse de poulet | boucherie | g | poulet | -
+cote-de-porc | Côte de porc | boucherie | g | porc | -
+cotelettes-d-agneau | Côtelettes d'agneau | boucherie | g | agneau | -
+escalope-de-dinde | Escalope de dinde | boucherie | g | dinde | -
+filet-mignon-de-porc | Filet mignon de porc | boucherie | g | porc | -
+jambon-blanc | Jambon blanc | boucherie | g | porc | -
+lardons | Lardons | boucherie | g | porc | -
+merguez | Merguez | boucherie | g | agneau | -
+poulet-entier | Poulet entier | boucherie | g | poulet | -
+saucisse-de-toulouse | Saucisse de Toulouse | boucherie | g | porc | -
+saute-de-porc | Sauté de porc | boucherie | g | porc | -
+steak-hache-15 | Steak haché 15% MG | boucherie | g | boeuf | -
+steak-hache-5 | Steak haché 5% MG | boucherie | g | boeuf | -
+
+## poissonnerie
+crevettes-cuites | Crevette cuite | poissonnerie | g | fruits_de_mer | -
+dos-de-cabillaud | Dos de cabillaud | poissonnerie | g | poisson_blanc | -
+filet-de-colin | Filet de colin | poissonnerie | g | poisson_blanc | -
+filet-de-saumon | Filet de saumon | poissonnerie | g | poisson_gras | -
+filet-de-truite | Filet de truite | poissonnerie | g | poisson_gras | -
+moules | Moule | poissonnerie | g | fruits_de_mer | -
+sardines-fraiches | Sardine fraîche | poissonnerie | g | poisson_gras | -
+saumon-fume | Saumon fumé | poissonnerie | g | poisson_gras | -
+
+## cremerie
+beurre | Beurre | cremerie | g | - | -
+boisson-avoine | Boisson à l'avoine | cremerie | ml | - | -
+chevre-buche | Bûche de chèvre | cremerie | g | fromage | -
+camembert | Camembert | cremerie | g | fromage | -
+cheddar-en-tranches | Cheddar en tranches | cremerie | g | - | -
+comte | Comté | cremerie | g | - | -
+creme-fraiche-epaisse | Crème fraîche épaisse | cremerie | g | - | -
+creme-liquide-legere | Crème liquide légère | cremerie | ml | - | -
+emmental-rape | Emmental râpé | cremerie | g | - | -
+feta | Feta | cremerie | g | fromage | -
+fromage-ail-et-fines-herbes | Fromage ail et fines herbes | cremerie | g | - | -
+fromage-blanc | Fromage blanc | cremerie | g | - | -
+fromage-a-raclette | Fromage à raclette | cremerie | g | fromage | -
+lait-demi-ecreme | Lait demi-écrémé | cremerie | ml | - | -
+mascarpone | Mascarpone | cremerie | g | - | -
+mozzarella | Mozzarella | cremerie | g | fromage | -
+oeufs | Oeuf | cremerie | piece | oeuf | -
+parmesan | Parmesan | cremerie | g | - | -
+petit-suisse | Petit-suisse | cremerie | piece | - | -
+pate-brisee | Pâte brisée | cremerie | g | - | -
+pate-feuilletee | Pâte feuilletée | cremerie | g | - | -
+pate-a-pizza | Pâte à pizza | cremerie | g | - | -
+ricotta | Ricotta | cremerie | g | fromage | -
+roquefort | Roquefort | cremerie | g | - | -
+skyr | Skyr | cremerie | g | - | -
+tofu-fume | Tofu fumé | cremerie | g | tofu | -
+tofu-nature | Tofu nature | cremerie | g | tofu | -
+yaourt-nature | Yaourt nature | cremerie | piece | - | -
+yaourt-grec | Yaourt à la grecque | cremerie | g | - | -
+
+## epicerie_salee
+ail-en-poudre | Ail en poudre | epicerie_salee | g | - | placard
+bouillon-cube-legumes | Bouillon cube légumes | epicerie_salee | g | - | placard
+bouillon-cube-volaille | Bouillon cube volaille | epicerie_salee | g | - | placard
+boulgour | Boulgour | epicerie_salee | g | - | -
+champignons-en-conserve | Champignons en conserve | epicerie_salee | g | - | -
+chapelure | Chapelure | epicerie_salee | g | - | -
+concentre-de-tomate | Concentré de tomate | epicerie_salee | g | - | -
+coquillettes | Coquillettes | epicerie_salee | g | - | -
+cornichons | Cornichons | epicerie_salee | g | - | -
+coulis-de-tomate | Coulis de tomate | epicerie_salee | g | - | -
+cumin | Cumin | epicerie_salee | g | - | placard
+curcuma | Curcuma | epicerie_salee | g | - | placard
+curry | Curry | epicerie_salee | g | - | placard
+farine | Farine de blé | epicerie_salee | g | - | placard
+gnocchis | Gnocchis | epicerie_salee | g | - | -
+haricots-rouges-en-conserve | Haricots rouges en conserve | epicerie_salee | g | legumineuse | -
+haricots-rouges-secs | Haricots rouges secs | epicerie_salee | g | legumineuse | -
+herbes-de-provence | Herbes de Provence | epicerie_salee | g | - | placard
+huile-d-olive | Huile d'olive | epicerie_salee | ml | - | placard
+huile-de-tournesol | Huile de tournesol | epicerie_salee | ml | - | placard
+ketchup | Ketchup | epicerie_salee | g | - | -
+lait-de-coco | Lait de coco | epicerie_salee | ml | - | -
+lentilles-corail | Lentilles corail | epicerie_salee | g | legumineuse | -
+lentilles-vertes | Lentilles vertes | epicerie_salee | g | legumineuse | -
+mayonnaise | Mayonnaise | epicerie_salee | g | - | -
+mais-en-conserve | Maïs en conserve | epicerie_salee | g | - | -
+moutarde | Moutarde | epicerie_salee | g | - | -
+nouilles-chinoises | Nouilles chinoises | epicerie_salee | g | - | -
+olives-vertes | Olives vertes | epicerie_salee | g | - | -
+origan | Origan séché | epicerie_salee | g | - | placard
+pain-de-mie | Pain de mie | epicerie_salee | g | - | -
+paprika | Paprika | epicerie_salee | g | - | placard
+penne | Penne | epicerie_salee | g | - | -
+pesto | Pesto | epicerie_salee | g | - | -
+piment-en-poudre | Piment en poudre | epicerie_salee | g | - | placard
+pois-chiches-en-conserve | Pois chiches en conserve | epicerie_salee | g | legumineuse | -
+pois-chiches-secs | Pois chiches secs | epicerie_salee | g | legumineuse | -
+poivre-noir | Poivre noir | epicerie_salee | g | - | placard
+polenta | Polenta | epicerie_salee | g | - | -
+quinoa | Quinoa | epicerie_salee | g | - | -
+riz-basmati | Riz basmati | epicerie_salee | g | - | -
+riz-blanc | Riz blanc | epicerie_salee | g | - | -
+sardines-a-l-huile | Sardines à l'huile | epicerie_salee | g | poisson_gras | -
+sauce-soja | Sauce soja | epicerie_salee | ml | - | -
+sauce-tomate-cuisinee | Sauce tomate cuisinée | epicerie_salee | g | - | -
+sel | Sel | epicerie_salee | g | - | placard
+semoule-de-couscous | Semoule de couscous | epicerie_salee | g | - | -
+spaghetti | Spaghetti | epicerie_salee | g | - | -
+thon-au-naturel | Thon au naturel | epicerie_salee | g | poisson_blanc | -
+thym | Thym séché | epicerie_salee | g | - | placard
+tomates-concassees | Tomates concassées | epicerie_salee | g | - | -
+tortillas-de-ble | Tortillas de blé | epicerie_salee | g | - | -
+vermicelles-de-riz | Vermicelles de riz | epicerie_salee | g | - | -
+vinaigre-balsamique | Vinaigre balsamique | epicerie_salee | ml | - | placard
+vinaigre-de-vin | Vinaigre de vin | epicerie_salee | ml | - | placard
+
+## epicerie_sucree
+abricots-secs | Abricot sec | epicerie_sucree | g | - | -
+amandes | Amande | epicerie_sucree | g | - | -
+beurre-de-cacahuete | Beurre de cacahuète | epicerie_sucree | g | - | -
+biscuits-petit-beurre | Biscuits petit-beurre | epicerie_sucree | g | - | -
+cacao-en-poudre-non-sucre | Cacao en poudre non sucré | epicerie_sucree | g | - | placard
+noix | Cerneaux de noix | epicerie_sucree | g | - | -
+chocolat-au-lait | Chocolat au lait | epicerie_sucree | g | - | -
+chocolat-noir | Chocolat noir | epicerie_sucree | g | - | -
+compote-de-pomme-sans-sucre | Compote de pomme sans sucre ajouté | epicerie_sucree | g | - | -
+confiture-de-fraise | Confiture de fraise | epicerie_sucree | g | - | -
+corn-flakes | Corn flakes | epicerie_sucree | g | - | -
+dattes | Datte | epicerie_sucree | g | - | -
+flocons-avoine | Flocons d'avoine | epicerie_sucree | g | - | -
+graines-de-chia | Graines de chia | epicerie_sucree | g | - | -
+graines-de-courge | Graines de courge | epicerie_sucree | g | - | -
+graines-de-tournesol | Graines de tournesol | epicerie_sucree | g | - | -
+levure-chimique | Levure chimique | epicerie_sucree | g | - | placard
+miel | Miel | epicerie_sucree | g | - | -
+muesli | Muesli | epicerie_sucree | g | - | -
+noisettes | Noisette | epicerie_sucree | g | - | -
+pate-a-tartiner-chocolat-noisette | Pâte à tartiner chocolat-noisette | epicerie_sucree | g | - | -
+raisins-secs | Raisins secs | epicerie_sucree | g | - | -
+sucre-en-poudre | Sucre en poudre | epicerie_sucree | g | - | placard
+sucre-vanille | Sucre vanillé | epicerie_sucree | g | - | placard
+vanille-liquide | Vanille liquide | epicerie_sucree | ml | - | placard
+
+## surgeles
+brocoli-surgele | Brocoli surgelé | surgeles | g | - | -
+crevettes-surgelees | Crevettes surgelées | surgeles | g | fruits_de_mer | -
+filet-de-colin-surgele | Filet de colin surgelé | surgeles | g | poisson_blanc | -
+filet-de-saumon-surgele | Filet de saumon surgelé | surgeles | g | poisson_gras | -
+frites-surgelees | Frites surgelées | surgeles | g | - | -
+fruits-rouges-surgeles | Fruits rouges surgelés | surgeles | g | - | -
+haricots-verts-surgeles | Haricots verts surgelés | surgeles | g | - | -
+melange-wok-surgele | Mélange wok surgelé | surgeles | g | - | -
+oignons-eminces-surgeles | Oignons émincés surgelés | surgeles | g | - | -
+petits-pois-surgeles | Petits pois surgelés | surgeles | g | - | -
+poelee-de-legumes-surgelee | Poêlée de légumes surgelée | surgeles | g | - | -
+ratatouille-surgelee | Ratatouille surgelée | surgeles | g | - | -
+steak-hache-surgele | Steak haché surgelé | surgeles | g | boeuf | -
+emince-de-poulet-surgele | Émincé de poulet surgelé | surgeles | g | poulet | -
+epinards-surgeles | Épinards surgelés | surgeles | g | - | -
+
+## boissons
+cafe-moulu | Café moulu | boissons | g | - | placard
+chicoree-soluble | Chicorée soluble | boissons | g | - | placard
+jus-orange | Jus d'orange | boissons | ml | - | -
+jus-de-pomme | Jus de pomme | boissons | ml | - | -
+the-noir | Thé noir | boissons | g | - | placard

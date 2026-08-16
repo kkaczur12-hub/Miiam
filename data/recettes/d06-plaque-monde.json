@@ -1,0 +1,1102 @@
+[
+  {
+    "slug": "wok-poulet-soja-gingembre",
+    "titre": "Wok de poulet au soja et gingembre",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines"
+    ],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      {
+        "slug": "blanc-de-poulet",
+        "quantite_g": 300
+      },
+      {
+        "slug": "melange-wok-surgele",
+        "quantite_g": 400
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 30
+      },
+      {
+        "slug": "gingembre-frais",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe le poulet en lanières fines dans le sens de la largeur : plus c'est fin, plus ça cuit vite et plus ça reste tendre.",
+      "Râpe le gingembre pelé avec une cuillère ou coupe-le en tout petits dés, sinon tu tomberas sur des morceaux fibreux.",
+      "Fais chauffer l'huile dans une grande poêle jusqu'à ce qu'elle soit brillante et fluide, puis jette le poulet et laisse-le 3 minutes sans remuer pour qu'il colore au lieu de rendre son eau.",
+      "Remue, ajoute le mélange wok encore congelé et fais sauter 6 minutes à feu vif : les légumes doivent rester croquants sous la dent.",
+      "Verse la sauce soja et le gingembre, remue 1 minute pour que la sauce enrobe tout et poivre avant de servir."
+    ],
+    "astuce": "Si beaucoup d'eau sort des légumes surgelés, monte le feu au maximum et ne couvre surtout pas : elle doit s'évaporer pour que ça saute et non que ça bouille."
+  },
+  {
+    "slug": "wok-crevettes-brocoli-gingembre",
+    "titre": "Wok de crevettes au brocoli et gingembre",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "rapide",
+      "healthy"
+    ],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      {
+        "slug": "crevettes-surgelees",
+        "quantite_g": 250
+      },
+      {
+        "slug": "brocoli",
+        "quantite_g": 350
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 25
+      },
+      {
+        "slug": "gingembre-frais",
+        "quantite_g": 10
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Sors les crevettes du congélateur et pose-les dans un saladier d'eau froide le temps de préparer le reste, puis égoutte-les et sèche-les bien avec du papier absorbant.",
+      "Détaille le brocoli en petits bouquets de la taille d'une bouchée pour qu'ils cuisent en quelques minutes seulement.",
+      "Fais chauffer l'huile à feu vif, jette le brocoli avec deux cuillères à soupe d'eau et couvre 4 minutes : la vapeur le cuit sans qu'il grille.",
+      "Découvre, ajoute l'ail écrasé et le gingembre râpé, remue 30 secondes, juste assez pour que ça sente sans brûler.",
+      "Ajoute les crevettes sèches et la sauce soja, fais sauter 3 minutes : elles sont prêtes dès qu'elles sont roses et fermes, au-delà elles deviennent caoutchouteuses.",
+      "Poivre et sers immédiatement."
+    ],
+    "astuce": "Des crevettes mal séchées font retomber la température de la poêle et rendent de l'eau : le papier absorbant change tout."
+  },
+  {
+    "slug": "nouilles-sautees-boeuf-poivron",
+    "titre": "Nouilles sautées au boeuf et poivron",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines",
+      "gourmand"
+    ],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      {
+        "slug": "bavette-de-boeuf",
+        "quantite_g": 250
+      },
+      {
+        "slug": "nouilles-chinoises",
+        "quantite_g": 160
+      },
+      {
+        "slug": "poivron-rouge",
+        "quantite_g": 150
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 30
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      }
+    ],
+    "etapes": [
+      "Fais bouillir une casserole d'eau et cuis les nouilles 3 minutes, égoutte-les puis passe-les sous l'eau froide pour stopper la cuisson et éviter qu'elles collent en paquet.",
+      "Coupe la bavette en fines lanières perpendiculaires aux fibres visibles à la surface : coupée dans le bon sens, elle est tendre, dans l'autre elle est élastique.",
+      "Chauffe l'huile à feu vif et saisis le boeuf 2 minutes en une seule couche, sans le remuer, jusqu'à ce qu'il soit brun sur une face, puis réserve-le dans une assiette.",
+      "Dans la même poêle, fais sauter le poivron en lanières 4 minutes avec l'ail écrasé, il doit rester légèrement croquant.",
+      "Remets le boeuf, ajoute les nouilles et la sauce soja, et remue 2 minutes pour tout enrober et réchauffer."
+    ],
+    "astuce": "Le boeuf sorti puis remis en fin de cuisson reste rosé ; si tu le laisses tout du long dans la poêle, il durcit."
+  },
+  {
+    "slug": "nouilles-sautees-tofu-chou",
+    "titre": "Nouilles sautées au tofu et chou blanc",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "healthy"
+    ],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      {
+        "slug": "tofu-fume",
+        "quantite_g": 250
+      },
+      {
+        "slug": "nouilles-chinoises",
+        "quantite_g": 160
+      },
+      {
+        "slug": "chou-blanc",
+        "quantite_g": 250
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 30
+      },
+      {
+        "slug": "gingembre-frais",
+        "quantite_g": 8
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      }
+    ],
+    "etapes": [
+      "Cuis les nouilles 3 minutes dans l'eau bouillante, égoutte et rince à l'eau froide pour qu'elles restent séparées.",
+      "Éponge le tofu dans du papier absorbant en appuyant fermement, puis coupe-le en cubes de deux centimètres : sec, il dore, humide, il se délite.",
+      "Émince le chou en lanières fines d'un demi-centimètre, comme pour une salade de chou.",
+      "Chauffe l'huile à feu vif et fais dorer les cubes de tofu 4 minutes en les retournant seulement quand ils se décollent tout seuls de la poêle.",
+      "Ajoute le chou et le gingembre râpé, fais sauter 4 minutes jusqu'à ce que le chou soit souple mais encore vif.",
+      "Verse les nouilles et la sauce soja, remue 2 minutes et sers bien chaud."
+    ],
+    "astuce": "Si le tofu accroche, c'est que tu l'as retourné trop tôt : attends qu'une croûte se forme, elle sert de décollement naturel."
+  },
+  {
+    "slug": "riz-cantonais-jambon-petits-pois",
+    "titre": "Riz cantonais au jambon et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "famille"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 160
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 120
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 150
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 120
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 20
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      }
+    ],
+    "etapes": [
+      "Cuis le riz 11 minutes dans une grande casserole d'eau bouillante salée, égoutte-le et étale-le dans une assiette pour qu'il refroidisse et sèche un peu.",
+      "Coupe le jambon en petits dés d'un centimètre pendant que le riz cuit.",
+      "Bats les oeufs à la fourchette, verse-les dans la poêle huilée à feu moyen et remue sans arrêt 1 minute pour obtenir de petits morceaux d'omelette, puis réserve-les.",
+      "Monte le feu, jette les petits pois encore surgelés et le jambon, fais sauter 3 minutes.",
+      "Ajoute le riz refroidi, écrase les grumeaux avec le dos de la spatule et fais sauter 4 minutes pour que les grains se détachent.",
+      "Remets l'omelette, verse la sauce soja, mélange et sers."
+    ],
+    "astuce": "Un riz encore brûlant et humide se transforme en purée à la poêle : les cinq minutes d'attente à l'air libre sont ce qui fait le vrai riz cantonais."
+  },
+  {
+    "slug": "curry-poulet-lait-de-coco",
+    "titre": "Curry de poulet au lait de coco",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines"
+    ],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      {
+        "slug": "blanc-de-poulet",
+        "quantite_g": 300
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 200
+      },
+      {
+        "slug": "poivron-rouge",
+        "quantite_g": 150
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 100
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 8
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Coupe le poulet en cubes de trois centimètres, l'oignon en fines lamelles et le poivron en lanières.",
+      "Fais revenir l'oignon dans l'huile à feu moyen 4 minutes, jusqu'à ce qu'il devienne translucide et non coloré.",
+      "Ajoute le curry en poudre et remue 30 secondes dans l'huile chaude : c'est ce passage dans le gras qui réveille les épices et enlève leur goût de poussière.",
+      "Mets le poulet et le poivron, fais-les blanchir 3 minutes en remuant.",
+      "Verse le lait de coco, sale, et laisse frémir 10 minutes à découvert : la sauce doit napper le dos d'une cuillère et le poulet ne plus être rosé au centre."
+    ],
+    "astuce": "Si la sauce reste trop liquide, laisse-la réduire deux minutes de plus à feu vif plutôt que d'ajouter de la farine."
+  },
+  {
+    "slug": "poulet-tikka-yaourt-riz",
+    "titre": "Poulet tikka au yaourt et riz basmati",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines"
+    ],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      {
+        "slug": "blanc-de-poulet",
+        "quantite_g": 300
+      },
+      {
+        "slug": "yaourt-nature",
+        "quantite_g": 125
+      },
+      {
+        "slug": "riz-basmati",
+        "quantite_g": 160
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 6
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 6
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 8
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Coupe le poulet en gros cubes, mélange-les dans un bol avec le yaourt, le paprika, le curry, l ail écrasé et le sel.",
+      "Laisse mariner pendant que le riz cuit : c est le yaourt qui attendrit la viande, cinq minutes suffisent déjà.",
+      "Fais cuire le riz basmati dans une casserole d eau bouillante salée, 11 minutes, puis égoutte-le.",
+      "Chauffe l huile dans une poêle à feu vif et pose les cubes de poulet sans les serrer, en laissant le surplus de yaourt dans le bol.",
+      "Ne les touche pas pendant 4 minutes : le yaourt doit accrocher et noircir par endroits, c est ce qui donne le goût de tikka.",
+      "Retourne les morceaux, baisse le feu et finis 5 minutes, puis sers sur le riz."
+    ],
+    "astuce": "Si la poêle fume trop, baisse le feu et ajoute une cuillère d eau : les points noirs sont voulus, pas le brûlé uniforme."
+  },
+  {
+    "slug": "dahl-lentilles-corail-curcuma",
+    "titre": "Dahl de lentilles corail au curcuma",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "healthy"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "lentilles-corail",
+        "quantite_g": 160
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 150
+      },
+      {
+        "slug": "tomate",
+        "quantite_g": 150
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "curcuma",
+        "quantite_g": 4
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 3
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Rince les lentilles corail dans une passoire jusqu'à ce que l'eau ne soit plus trouble, sinon le dahl reste collant.",
+      "Chauffe l'huile à feu moyen, ajoute l'ail écrasé, le cumin et le curcuma et remue 30 secondes : dès que ça embaume, c'est prêt, dix secondes de plus et ça devient amer.",
+      "Ajoute les tomates coupées en dés et écrase-les à la spatule pendant 2 minutes.",
+      "Verse les lentilles, le lait de coco et 350 millilitres d'eau, sale et laisse mijoter 18 minutes à feu doux en remuant de temps en temps.",
+      "Le dahl est prêt quand les lentilles ont totalement fondu et que la texture est celle d'une soupe épaisse ; sinon prolonge de 3 minutes."
+    ],
+    "astuce": "Ça attache très vite au fond : racle le fond de la poêle avec une spatule plate toutes les trois minutes."
+  },
+  {
+    "slug": "fajitas-poulet-poivrons",
+    "titre": "Fajitas de poulet aux poivrons",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "famille",
+      "proteines"
+    ],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      {
+        "slug": "blanc-de-poulet",
+        "quantite_g": 300
+      },
+      {
+        "slug": "poivron-rouge",
+        "quantite_g": 150
+      },
+      {
+        "slug": "poivron-vert",
+        "quantite_g": 150
+      },
+      {
+        "slug": "tortillas-de-ble",
+        "quantite_g": 160
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 5
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 3
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Coupe le poulet en lanières d'un centimètre et mélange-les dans un bol avec le paprika, le cumin, le sel et la moitié de l'huile.",
+      "Émince les deux poivrons en bandes fines.",
+      "Chauffe le reste d'huile à feu vif et étale le poulet en une seule couche, sans le remuer pendant 4 minutes : c'est ce contact immobile qui donne les bords grillés typiques des fajitas.",
+      "Retourne, ajoute les poivrons et poursuis 6 minutes à feu vif ; ils doivent être marqués par endroits mais rester fermes.",
+      "Passe les tortillas 20 secondes par face dans une poêle sèche pour les assouplir, puis garnis-les à table."
+    ],
+    "astuce": "Une poêle trop chargée fait bouillir au lieu de griller : si tu doubles les quantités, cuis le poulet en deux fois."
+  },
+  {
+    "slug": "tacos-boeuf-hache-cumin",
+    "titre": "Tacos de boeuf haché au cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "rapide",
+      "famille"
+    ],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      {
+        "slug": "steak-hache-15",
+        "quantite_g": 250
+      },
+      {
+        "slug": "tortillas-de-ble",
+        "quantite_g": 160
+      },
+      {
+        "slug": "oignon-rouge",
+        "quantite_g": 80
+      },
+      {
+        "slug": "mais-en-conserve",
+        "quantite_g": 120
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 3
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Émince l'oignon rouge très fin et égoutte le maïs.",
+      "Chauffe l'huile à feu vif et écrase le boeuf haché dans la poêle en une galette large : laisse-le 3 minutes sans y toucher pour qu'il croûte au lieu de griser.",
+      "Casse la viande à la spatule en petits morceaux, ajoute le cumin, le paprika et le sel et poursuis 4 minutes.",
+      "Ajoute le maïs et l'oignon, remue 2 minutes seulement pour que l'oignon garde du croquant.",
+      "Réchauffe les tortillas 20 secondes par face dans une poêle sèche, garnis-les et roule-les serrées."
+    ],
+    "astuce": "Si le haché rend beaucoup de jus, incline la poêle et retire l'excès à la cuillère avant d'ajouter les épices, sinon elles se diluent."
+  },
+  {
+    "slug": "chili-boeuf-haricots-rouges",
+    "titre": "Chili de boeuf aux haricots rouges",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      {
+        "slug": "steak-hache-15",
+        "quantite_g": 250
+      },
+      {
+        "slug": "haricots-rouges-en-conserve",
+        "quantite_g": 250
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 200
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 100
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "piment-en-poudre",
+        "quantite_g": 2
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Fais revenir l'oignon haché dans l'huile 4 minutes à feu moyen jusqu'à ce qu'il soit tendre.",
+      "Monte le feu, ajoute le boeuf haché et laisse-le colorer 3 minutes avant de le casser à la spatule.",
+      "Ajoute le cumin et le piment et remue 30 secondes dans le gras chaud pour libérer leur parfum.",
+      "Verse les tomates concassées et les haricots rouges rincés, sale, puis laisse mijoter 12 minutes à feu doux en remuant régulièrement.",
+      "C'est prêt quand la sauce a épaissi et qu'un sillon tracé à la spatule au fond de la poêle met une seconde à se refermer."
+    ],
+    "astuce": "Trop fort en piment ? Une cuillère de lait de coco ou un yaourt à côté calme le feu sans casser le goût."
+  },
+  {
+    "slug": "poelee-pois-chiches-olives-feta",
+    "titre": "Poêlée de pois chiches, olives et feta",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "rapide",
+      "healthy"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 250
+      },
+      {
+        "slug": "courgette",
+        "quantite_g": 250
+      },
+      {
+        "slug": "olives-vertes",
+        "quantite_g": 60
+      },
+      {
+        "slug": "feta",
+        "quantite_g": 80
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 2
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe la courgette en demi-rondelles d'un demi-centimètre et égoutte les pois chiches en les rinçant.",
+      "Chauffe l'huile d'olive à feu vif et fais sauter la courgette 6 minutes sans la remuer trop souvent, pour qu'elle dore au lieu de rendre son eau.",
+      "Ajoute les pois chiches bien secs et l'origan, poursuis 4 minutes : les pois chiches doivent grésiller et devenir légèrement croustillants.",
+      "Ajoute les olives, poivre, et coupe le feu.",
+      "Émiette la feta par-dessus au dernier moment : hors du feu, elle reste crémeuse au lieu de fondre en filaments."
+    ],
+    "astuce": "Ne sale pas : entre les olives et la feta, il y a déjà tout le sel qu'il faut."
+  },
+  {
+    "slug": "couscous-express-pois-chiches-raisins",
+    "titre": "Couscous express aux pois chiches et raisins secs",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "rapide",
+      "famille"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "semoule-de-couscous",
+        "quantite_g": 160
+      },
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 250
+      },
+      {
+        "slug": "carotte",
+        "quantite_g": 200
+      },
+      {
+        "slug": "raisins-secs",
+        "quantite_g": 40
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "bouillon-cube-legumes",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      }
+    ],
+    "etapes": [
+      "Râpe grossièrement les carottes ou coupe-les en petits dés : plus les morceaux sont fins, plus vite ils cuisent à la poêle.",
+      "Fais revenir les carottes dans l'huile 5 minutes à feu moyen avec le cumin.",
+      "Ajoute les pois chiches rincés, les raisins secs, le bouillon cube émietté et 350 millilitres d'eau, puis porte à ébullition.",
+      "Verse la semoule en pluie, remue une fois, coupe le feu et couvre 5 minutes sans y toucher : c'est la vapeur emprisonnée qui la gonfle.",
+      "Découvre, sale et égrène la semoule à la fourchette pour séparer les grains avant de servir."
+    ],
+    "astuce": "Si la semoule reste dure au centre, ajoute deux cuillères d'eau bouillante et recouvre trois minutes de plus."
+  },
+  {
+    "slug": "pad-thai-crevettes-vermicelles",
+    "titre": "Pad thaï de crevettes aux vermicelles",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      {
+        "slug": "crevettes-surgelees",
+        "quantite_g": 250
+      },
+      {
+        "slug": "vermicelles-de-riz",
+        "quantite_g": 150
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 120
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 30
+      },
+      {
+        "slug": "citron-vert",
+        "quantite_g": 60
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      }
+    ],
+    "etapes": [
+      "Plonge les vermicelles de riz dans un saladier d'eau très chaude 5 minutes, jusqu'à ce qu'ils soient souples mais encore un peu fermes, puis égoutte-les : ils finiront de cuire dans la poêle.",
+      "Décongèle les crevettes dans l'eau froide, égoutte-les et sèche-les soigneusement.",
+      "Chauffe l'huile à feu vif, verse les oeufs battus d'un côté de la poêle et brouille-les 30 secondes avant de les pousser sur le bord.",
+      "Ajoute les crevettes et fais-les sauter 2 minutes, jusqu'à ce qu'elles soient roses et fermes.",
+      "Jette les vermicelles égouttés et la sauce soja, remue vivement 2 minutes avec deux spatules pour tout mélanger sans casser les nouilles.",
+      "Coupe le feu et presse le citron vert par-dessus : c'est l'acidité ajoutée à froid qui donne le goût de pad thaï."
+    ],
+    "astuce": "Ne fais jamais bouillir les vermicelles de riz dans une casserole : ils se transforment en bouillie, l'eau chaude hors du feu suffit."
+  },
+  {
+    "slug": "vermicelles-tofu-cacahuete",
+    "titre": "Vermicelles sautés au tofu et cacahuète",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      {
+        "slug": "tofu-nature",
+        "quantite_g": 250
+      },
+      {
+        "slug": "vermicelles-de-riz",
+        "quantite_g": 150
+      },
+      {
+        "slug": "carotte",
+        "quantite_g": 150
+      },
+      {
+        "slug": "beurre-de-cacahuete",
+        "quantite_g": 40
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 25
+      },
+      {
+        "slug": "citron-vert",
+        "quantite_g": 40
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      }
+    ],
+    "etapes": [
+      "Fais tremper les vermicelles 5 minutes dans un saladier d'eau très chaude, puis égoutte-les.",
+      "Presse le tofu entre deux feuilles de papier absorbant pour en chasser l'eau, puis coupe-le en cubes de deux centimètres.",
+      "Mélange dans un bol le beurre de cacahuète, la sauce soja, le jus du citron vert et trois cuillères à soupe d'eau chaude jusqu'à obtenir une sauce lisse et coulante.",
+      "Chauffe l'huile à feu vif et fais dorer le tofu 5 minutes sans le remuer trop souvent, jusqu'à ce que plusieurs faces soient bien colorées.",
+      "Ajoute la carotte râpée, fais sauter 2 minutes, puis les vermicelles et la sauce cacahuète ; remue 1 minute hors du feu pour que la sauce nappe sans figer."
+    ],
+    "astuce": "La sauce cacahuète épaissit en refroidissant : si elle devient pâteuse, détends-la avec une cuillère d'eau chaude."
+  },
+  {
+    "slug": "riz-japonais-oeuf-ciboulette",
+    "titre": "Riz à la japonaise, oeuf et ciboulette",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 160
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 25
+      },
+      {
+        "slug": "ciboulette-fraiche",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      }
+    ],
+    "etapes": [
+      "Rince le riz sous l'eau froide jusqu'à ce qu'elle sorte claire, puis cuis-le 12 minutes dans deux fois son volume d'eau salée, à couvert et à feu doux.",
+      "Coupe le feu et laisse le riz gonfler 5 minutes sous le couvercle, sans soulever : c'est ce repos qui rend les grains moelleux et brillants.",
+      "Cisèle la ciboulette finement avec des ciseaux.",
+      "Chauffe l'huile à feu moyen et casse les oeufs dans la poêle ; laisse-les 3 minutes, le blanc doit être pris et opaque et le jaune encore liquide.",
+      "Répartis le riz dans deux bols, pose un oeuf par bol, arrose de sauce soja et parsème de ciboulette.",
+      "Casse le jaune à table et mélange-le au riz chaud : il devient une sauce crémeuse."
+    ],
+    "astuce": "Si tu préfères le jaune cuit, couvre la poêle une minute de plus, la vapeur le voilera sans le durcir."
+  },
+  {
+    "slug": "nouilles-sautees-oeuf-legumes",
+    "titre": "Nouilles sautées à l'oeuf et aux légumes",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "rapide",
+      "famille"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "nouilles-chinoises",
+        "quantite_g": 160
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "melange-wok-surgele",
+        "quantite_g": 350
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 25
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Cuis les nouilles 3 minutes à l'eau bouillante, égoutte-les et rince-les à l'eau froide pour qu'elles ne collent pas.",
+      "Chauffe l'huile à feu vif et jette le mélange wok encore surgelé, fais-le sauter 6 minutes en remuant : attends que toute l'eau se soit évaporée avant de continuer.",
+      "Pousse les légumes sur un côté de la poêle et verse les oeufs battus dans l'espace libre.",
+      "Brouille les oeufs 1 minute avec la pointe de la spatule jusqu'à ce qu'ils forment des morceaux fermes, puis mélange-les aux légumes.",
+      "Ajoute les nouilles et la sauce soja, fais sauter 2 minutes, poivre et sers."
+    ],
+    "astuce": "Une poêle vraiment chaude avant d'ajouter les surgelés évite l'effet vapeur : attends de voir l'huile onduler."
+  },
+  {
+    "slug": "poelee-coreenne-porc-pimente",
+    "titre": "Poêlée coréenne de porc pimenté",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines",
+      "gourmand"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "saute-de-porc",
+        "quantite_g": 300
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 100
+      },
+      {
+        "slug": "carotte",
+        "quantite_g": 120
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 30
+      },
+      {
+        "slug": "piment-en-poudre",
+        "quantite_g": 3
+      },
+      {
+        "slug": "miel",
+        "quantite_g": 15
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      }
+    ],
+    "etapes": [
+      "Coupe le porc en lanières fines et mélange-les dans un bol avec la sauce soja, le miel, le piment et l'ail écrasé ; laisse reposer le temps de tailler les légumes.",
+      "Émince l'oignon en lamelles et la carotte en fins bâtonnets.",
+      "Chauffe l'huile à feu vif et étale le porc égoutté en une seule couche, sans le remuer 3 minutes, pour qu'il caramélise sur une face.",
+      "Retourne, ajoute l'oignon et la carotte et fais sauter 5 minutes à feu vif.",
+      "Verse le reste de marinade et laisse réduire 3 minutes jusqu'à ce que la sauce devienne sirupeuse et laque la viande.",
+      "Coupe le feu dès que la sauce nappe : au-delà, le miel brûle et devient amer."
+    ],
+    "astuce": "Le miel colore vite : si ça fonce trop, retire la poêle du feu trente secondes et remue, la chaleur résiduelle finit le travail."
+  },
+  {
+    "slug": "tortillas-poulet-mais",
+    "titre": "Tortillas garnies au poulet et maïs",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "famille",
+      "proteines"
+    ],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      {
+        "slug": "blanc-de-poulet",
+        "quantite_g": 300
+      },
+      {
+        "slug": "tortillas-de-ble",
+        "quantite_g": 160
+      },
+      {
+        "slug": "mais-en-conserve",
+        "quantite_g": 120
+      },
+      {
+        "slug": "tomate",
+        "quantite_g": 150
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 4
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Coupe le poulet en petits dés de deux centimètres et mélange-les avec le paprika et le sel.",
+      "Coupe la tomate en dés, retire le jus et les pépins avec une cuillère pour que la garniture ne détrempe pas les tortillas.",
+      "Chauffe l'huile à feu vif et fais sauter le poulet 8 minutes en le remuant peu ; il est cuit quand un dé coupé en deux est blanc jusqu'au centre.",
+      "Ajoute le maïs égoutté et les dés de tomate, remue 2 minutes juste pour les réchauffer.",
+      "Passe chaque tortilla 20 secondes par face dans la poêle essuyée, garnis au centre et replie les côtés avant de rouler."
+    ],
+    "astuce": "Une tortilla froide craque quand on la roule : les vingt secondes à la poêle la rendent souple."
+  },
+  {
+    "slug": "riz-saute-crevettes-coriandre",
+    "titre": "Riz sauté aux crevettes et coriandre",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines"
+    ],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      {
+        "slug": "riz-basmati",
+        "quantite_g": 160
+      },
+      {
+        "slug": "crevettes-surgelees",
+        "quantite_g": 200
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 120
+      },
+      {
+        "slug": "gingembre-frais",
+        "quantite_g": 8
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 25
+      },
+      {
+        "slug": "coriandre-fraiche",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      }
+    ],
+    "etapes": [
+      "Cuis le riz basmati 10 minutes à l'eau bouillante salée, égoutte-le et étale-le sur une assiette pour le laisser tiédir et sécher.",
+      "Décongèle les crevettes dans l'eau froide, égoutte-les et sèche-les au papier absorbant.",
+      "Chauffe l'huile à feu vif, verse les oeufs battus et brouille-les 45 secondes en petits morceaux, puis réserve-les.",
+      "Fais sauter les crevettes et le gingembre râpé 2 minutes, jusqu'à ce que les crevettes soient roses et fermes.",
+      "Ajoute le riz tiède, écrase les paquets à la spatule et fais sauter 4 minutes pour que les grains se détachent et grillent légèrement.",
+      "Remets les oeufs, verse la sauce soja, coupe le feu et parsème de coriandre ciselée."
+    ],
+    "astuce": "Le riz sauté réussit mieux avec du riz de la veille sorti du frigo : si tu y penses, cuis-le à l'avance."
+  }
+]

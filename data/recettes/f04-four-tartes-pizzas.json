@@ -1,0 +1,549 @@
+[
+  {
+    "slug": "quiche-lorraine-express-four",
+    "titre": "Quiche lorraine express",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pate-brisee", "quantite_g": 230 },
+      { "slug": "lardons", "quantite_g": 150 },
+      { "slug": "oeufs", "quantite_g": 180 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 150 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200°C et déroule la pâte brisée dans un moule en gardant son papier cuisson dessous : il t'évite de beurrer et la tarte se démoule toute seule.",
+      "Pique le fond de pâte une dizaine de fois avec une fourchette, sinon il gonfle en cloque et l'appareil déborde sur les côtés.",
+      "Casse les oeufs dans un bol, ajoute la crème et le poivre, et bats à la fourchette jusqu'à ce qu'il n'y ait plus aucune traînée blanche.",
+      "Répartis les lardons crus sur le fond de tarte puis verse l'appareil par-dessus : ils cuisent dans la crème et la parfument en même temps.",
+      "Enfourne 35 minutes : c'est prêt quand le dessus est doré et que le centre ne tremble plus quand tu secoues doucement le moule."
+    ],
+    "astuce": "Si le dessus dore trop vite, pose simplement une feuille de papier cuisson dessus pour les dix dernières minutes."
+  },
+  {
+    "slug": "quiche-courgettes-rapees",
+    "titre": "Quiche aux courgettes râpées",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "pate-brisee", "quantite_g": 230 },
+      { "slug": "courgette", "quantite_g": 250 },
+      { "slug": "oeufs", "quantite_g": 180 },
+      { "slug": "creme-liquide-legere", "quantite_g": 150 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200°C et déroule la pâte brisée dans un moule avec son papier cuisson, puis pique le fond à la fourchette.",
+      "Râpe la courgette avec la grosse grille sans l'éplucher, puis presse-la fort entre tes mains au-dessus de l'évier : cette eau retirée est ce qui empêche la quiche d'être détrempée.",
+      "Bats les oeufs avec la crème, le sel et le poivre jusqu'à obtenir un liquide jaune uniforme.",
+      "Étale la courgette râpée sur le fond de tarte, verse l'appareil dessus et lisse le tout du dos de la fourchette.",
+      "Enfourne 33 minutes : la surface doit être prise et légèrement bronzée, et la pointe d'un couteau doit ressortir propre au centre."
+    ],
+    "astuce": "Une grosse courgette rend beaucoup d'eau : si tu n'en presses qu'un peu, monte le four à 210°C pour compenser."
+  },
+  {
+    "slug": "quiche-saumon-fume-ciboulette",
+    "titre": "Quiche au saumon fumé et ciboulette",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "pate-brisee", "quantite_g": 230 },
+      { "slug": "saumon-fume", "quantite_g": 120 },
+      { "slug": "oeufs", "quantite_g": 180 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 150 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 190°C, déroule la pâte brisée dans un moule avec son papier cuisson et pique le fond à la fourchette.",
+      "Coupe le saumon fumé en lanières d'un centimètre avec des ciseaux, c'est plus net qu'au couteau parce que la chair colle à la lame.",
+      "Bats les oeufs avec la crème et le poivre ; ne sale pas, le saumon fumé apporte déjà tout le sel nécessaire.",
+      "Répartis les lanières de saumon sur la pâte, verse l'appareil dessus et parsème la ciboulette ciselée.",
+      "Enfourne 35 minutes : le centre doit être ferme au toucher et les bords de la pâte bien dorés."
+    ],
+    "astuce": "Garde deux lanières de saumon crues pour les poser sur la quiche tiède au moment de servir : le contraste est net."
+  },
+  {
+    "slug": "tortilla-fine-jambon-emmental",
+    "titre": "Tortilla fine au jambon et emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 120 },
+      { "slug": "jambon-blanc", "quantite_g": 100 },
+      { "slug": "emmental-rape", "quantite_g": 70 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 60 },
+      { "slug": "origan", "quantite_g": 1 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 220°C et pose les tortillas côte à côte sur la plaque du four recouverte de papier cuisson.",
+      "Étale la crème fraîche sur chaque tortilla en laissant un centimètre de bord nu, sinon la garniture coule et brûle sur la plaque.",
+      "Découpe le jambon en lanières, répartis-les sur la crème, puis couvre d'emmental râpé, d'origan et de poivre.",
+      "Enfourne 10 minutes : la tortilla est prête quand le fromage bulle et que les bords sont dorés et cassants.",
+      "Sors la plaque, laisse une minute pour que le fromage fige un peu, puis coupe chaque tortilla en quatre parts."
+    ],
+    "astuce": "Pose les tortillas directement sur la grille les trois dernières minutes si tu veux un fond vraiment croustillant."
+  },
+  {
+    "slug": "tarte-tomate-moutarde-emmental",
+    "titre": "Tarte à la tomate et à la moutarde",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pate-feuilletee", "quantite_g": 230 },
+      { "slug": "moutarde", "quantite_g": 30 },
+      { "slug": "tomate", "quantite_g": 400 },
+      { "slug": "emmental-rape", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "herbes-de-provence", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200°C, déroule la pâte feuilletée sur la plaque avec son papier cuisson et pique-la partout à la fourchette.",
+      "Étale la moutarde en couche fine sur toute la pâte : elle sert de barrière contre le jus des tomates autant que d'assaisonnement.",
+      "Coupe les tomates en rondelles de cinq millimètres, pose-les à plat en les faisant se chevaucher légèrement, puis sale-les.",
+      "Parsème l'emmental râpé et les herbes de Provence, et arrose d'un filet d'huile d'olive.",
+      "Enfourne 30 minutes : la tarte est cuite quand les bords sont bien gonflés et bruns et que les tomates ont perdu leur brillant."
+    ],
+    "astuce": "Si tes tomates sont très juteuses, sale-les dans une assiette cinq minutes et jette l'eau rendue avant de les poser."
+  },
+  {
+    "slug": "tarte-chevre-miel-noix",
+    "titre": "Tarte au chèvre, miel et noix",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pate-feuilletee", "quantite_g": 230 },
+      { "slug": "chevre-buche", "quantite_g": 150 },
+      { "slug": "miel", "quantite_g": 25 },
+      { "slug": "noix", "quantite_g": 30 },
+      { "slug": "thym", "quantite_g": 1 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200°C et déroule la pâte feuilletée sur la plaque avec son papier cuisson.",
+      "Trace un cadre à un centimètre du bord avec la pointe d'un couteau sans traverser la pâte, puis pique tout l'intérieur du cadre : le bord montera, le centre restera plat.",
+      "Coupe la bûche de chèvre en rondelles d'un centimètre et dispose-les à l'intérieur du cadre en les espaçant, elles s'étalent en fondant.",
+      "Concasse grossièrement les noix entre tes doigts, répartis-les avec le thym et le poivre, puis fais couler le miel en filet sur le fromage.",
+      "Enfourne 22 minutes : c'est prêt quand le chèvre est doré par endroits et que le contour de la pâte est feuilleté et brun."
+    ],
+    "astuce": "Ajoute la moitié du miel seulement à la sortie du four : cru, il garde son parfum floral que la cuisson efface."
+  },
+  {
+    "slug": "tarte-fine-courgettes-ricotta",
+    "titre": "Tarte fine aux courgettes et ricotta",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pate-feuilletee", "quantite_g": 230 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "ricotta", "quantite_g": 120 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 },
+      { "slug": "thym", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200°C, déroule la pâte feuilletée sur la plaque avec son papier cuisson et pique le centre à la fourchette.",
+      "Étale la ricotta sur la pâte en laissant deux centimètres de bord libre, puis sale et poivre cette couche.",
+      "Coupe la courgette en rondelles très fines, deux à trois millimètres, avec un économe si ton couteau ne suit pas : trop épaisses, elles resteraient crues en 25 minutes.",
+      "Dispose les rondelles en rangées qui se chevauchent sur la ricotta, badigeonne d'huile d'olive au pinceau ou à la main et parsème de thym.",
+      "Enfourne 25 minutes : les bords de courgette doivent commencer à brunir et la pâte être dorée dessous, vérifie en soulevant un coin."
+    ],
+    "astuce": "Un tour de moulin à poivre et un filet d'huile d'olive à la sortie du four réveillent la tarte, qui s'assèche vite en refroidissant."
+  },
+  {
+    "slug": "tarte-oignon-creme-thym",
+    "titre": "Tarte à l'oignon",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 37,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "pate-brisee", "quantite_g": 230 },
+      { "slug": "oignons-eminces-surgeles", "quantite_g": 300 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 120 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 },
+      { "slug": "thym", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200°C, déroule la pâte brisée dans un moule avec son papier cuisson et pique le fond à la fourchette.",
+      "Bats les oeufs avec la crème, le sel, le poivre et le thym jusqu'à obtenir un mélange lisse et un peu épais.",
+      "Verse les oignons émincés encore surgelés dans ce mélange et remue : ils vont dégeler et cuire directement dans la crème au four.",
+      "Étale le tout sur la pâte en répartissant bien les oignons jusqu'aux bords, sans dépasser le niveau du moule.",
+      "Enfourne 37 minutes : la tarte est prête quand la surface est prise, dorée par plaques, et que les oignons sont translucides."
+    ],
+    "astuce": "Les oignons surgelés rendent de l'eau : si la surface est encore liquide à 37 minutes, prolonge de 5 minutes plutôt que de sortir la tarte."
+  },
+  {
+    "slug": "tarte-poireau-comte",
+    "titre": "Tarte au poireau et au comté",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pate-brisee", "quantite_g": 230 },
+      { "slug": "poireau", "quantite_g": 300 },
+      { "slug": "comte", "quantite_g": 100 },
+      { "slug": "creme-liquide-legere", "quantite_g": 150 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 190°C, déroule la pâte brisée dans un moule avec son papier cuisson et pique le fond à la fourchette.",
+      "Fends les poireaux en deux dans la longueur et rince-les sous l'eau en écartant les feuilles : c'est là que se cache la terre.",
+      "Émince-les en demi-rondelles de trois millimètres maximum, blanc et vert clair compris ; plus c'est fin, plus ils fondent directement au four sans cuisson préalable.",
+      "Mélange les poireaux crus avec la crème, le sel, le poivre et le comté coupé en petits dés, puis étale le tout sur la pâte.",
+      "Enfourne 35 minutes : c'est cuit quand la crème a pris, que le comté a formé des taches dorées et qu'un poireau se coupe sans résistance."
+    ],
+    "astuce": "Le comté en dés fond en poches fondantes ; râpé, il donne au contraire une croûte uniforme, choisis selon ton envie."
+  },
+  {
+    "slug": "tarte-champignons-creme-persil",
+    "titre": "Tarte aux champignons à la crème",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pate-feuilletee", "quantite_g": 230 },
+      { "slug": "champignons-en-conserve", "quantite_g": 250 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 120 },
+      { "slug": "ail", "quantite_g": 5 },
+      { "slug": "persil-frais", "quantite_g": 8 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 210°C et déroule la pâte feuilletée sur la plaque avec son papier cuisson.",
+      "Égoutte les champignons en conserve dans une passoire et presse-les avec le dos d'une cuillère : ils sont gorgés d'eau et détremperaient le feuilletage.",
+      "Mélange-les dans un bol avec la crème, l'ail écrasé, le sel et le poivre jusqu'à ce qu'ils soient tous enrobés.",
+      "Étale ce mélange sur la pâte en laissant deux centimètres de bord nu, que tu rabats grossièrement par-dessus pour former un rebord.",
+      "Enfourne 25 minutes, puis parsème le persil ciselé à la sortie du four : cru, il garde son goût vif que la cuisson détruit."
+    ],
+    "astuce": "Une pointe de poivre en plus juste avant de servir suffit à réveiller les champignons en conserve, plus doux que les frais."
+  },
+  {
+    "slug": "pizza-margherita-four",
+    "titre": "Pizza margherita",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pate-a-pizza", "quantite_g": 260 },
+      { "slug": "coulis-de-tomate", "quantite_g": 120 },
+      { "slug": "mozzarella", "quantite_g": 125 },
+      { "slug": "basilic-frais", "quantite_g": 8 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "origan", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 240°C, chaleur classique, et déroule la pâte à pizza sur la plaque avec son papier cuisson.",
+      "Sale le coulis de tomate et étale-le en spirale depuis le centre avec le dos d'une cuillère, en t'arrêtant à un centimètre du bord.",
+      "Égoutte la mozzarella et déchire-la à la main en morceaux : elle rend moins d'eau qu'en tranches et fond en plaques régulières.",
+      "Répartis la mozzarella, saupoudre l'origan et arrose d'un filet d'huile d'olive.",
+      "Enfourne 14 minutes : la pizza est prête quand le bord est brun clair et que le fromage bulle, puis ajoute le basilic frais à la sortie."
+    ],
+    "astuce": "Le basilic ne se met jamais avant cuisson : à 240°C il noircit et devient amer en moins de deux minutes."
+  },
+  {
+    "slug": "pizza-poivrons-mozzarella",
+    "titre": "Pizza aux poivrons et à la mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pate-a-pizza", "quantite_g": 260 },
+      { "slug": "sauce-tomate-cuisinee", "quantite_g": 120 },
+      { "slug": "poivron-rouge", "quantite_g": 180 },
+      { "slug": "mozzarella", "quantite_g": 110 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "origan", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 240°C et déroule la pâte à pizza sur la plaque en gardant son papier cuisson dessous.",
+      "Étale la sauce tomate cuisinée jusqu'à un centimètre du bord, en couche fine : trop de sauce et le centre reste mou.",
+      "Coupe le poivron en lanières de trois à quatre millimètres, plus épaisses elles resteraient croquantes et crues au bout de 14 minutes.",
+      "Dispose les lanières à plat sur la sauce, ajoute la mozzarella déchirée à la main, l'origan et un filet d'huile d'olive.",
+      "Enfourne 14 minutes : les pointes des poivrons doivent commencer à noircir et le bord de la pâte être gonflé et doré."
+    ],
+    "astuce": "Un poivron coupé la veille et gardé au frais rend un peu d'eau : sèche les lanières dans un torchon avant de les poser."
+  },
+  {
+    "slug": "pizza-jambon-emmental",
+    "titre": "Pizza au jambon et emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pate-a-pizza", "quantite_g": 260 },
+      { "slug": "coulis-de-tomate", "quantite_g": 120 },
+      { "slug": "jambon-blanc", "quantite_g": 120 },
+      { "slug": "emmental-rape", "quantite_g": 90 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "origan", "quantite_g": 1 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 240°C et déroule la pâte à pizza sur la plaque avec son papier cuisson.",
+      "Sale légèrement le coulis de tomate et étale-le en couche fine jusqu'à un centimètre du bord.",
+      "Déchire le jambon blanc en morceaux irréguliers plutôt que de le couper au couteau : les bords libres grillent et deviennent croustillants.",
+      "Répartis le jambon, couvre d'emmental râpé, saupoudre l'origan et arrose d'un filet d'huile d'olive.",
+      "Enfourne 14 minutes : le fromage doit être fondu avec des taches brunes et le dessous de la pâte sec quand tu soulèves un coin."
+    ],
+    "astuce": "Pose le jambon sous le fromage, jamais dessus : à découvert il se dessèche et durcit en quelques minutes."
+  },
+  {
+    "slug": "pizza-thon-olives-vertes",
+    "titre": "Pizza au thon et aux olives",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "pate-a-pizza", "quantite_g": 260 },
+      { "slug": "sauce-tomate-cuisinee", "quantite_g": 120 },
+      { "slug": "thon-au-naturel", "quantite_g": 140 },
+      { "slug": "olives-vertes", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "origan", "quantite_g": 1 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 240°C et déroule la pâte à pizza sur la plaque avec son papier cuisson.",
+      "Égoutte le thon à fond en pressant dans le couvercle de la boîte : l'eau restante ferait une flaque au centre de la pizza.",
+      "Étale la sauce tomate cuisinée jusqu'à un centimètre du bord, puis émiette le thon dessus à la fourchette.",
+      "Répartis les olives vertes coupées en rondelles, poivre, saupoudre l'origan et arrose d'un filet d'huile d'olive.",
+      "Enfourne 14 minutes : le bord doit être doré et boursouflé, et la surface du thon légèrement grillée."
+    ],
+    "astuce": "Sans fromage, cette pizza sèche vite : ajoute un filet d'huile d'olive à la sortie du four juste avant de couper."
+  },
+  {
+    "slug": "pizza-blanche-creme-lardons",
+    "titre": "Pizza blanche à la crème et aux lardons",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pate-a-pizza", "quantite_g": 260 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 130 },
+      { "slug": "lardons", "quantite_g": 130 },
+      { "slug": "oignons-eminces-surgeles", "quantite_g": 90 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 240°C et déroule la pâte à pizza sur la plaque avec son papier cuisson.",
+      "Étale la crème fraîche épaisse à la cuillère sur toute la pâte sauf un centimètre de bord ; elle remplace la sauce tomate et reste blanche à la cuisson.",
+      "Répartis les lardons crus un par un, bien espacés : collés en tas, ils cuisent à la vapeur au lieu de griller.",
+      "Ajoute les oignons émincés encore surgelés en les éparpillant, puis poivre généreusement.",
+      "Enfourne 15 minutes : les lardons doivent être brillants et brunis sur les bords et la crème avoir formé des taches dorées."
+    ],
+    "astuce": "Ne sale pas : entre les lardons et la crème, la pizza est déjà à son point d'équilibre."
+  },
+  {
+    "slug": "calzone-jambon-mozzarella",
+    "titre": "Calzone au jambon et à la mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pate-a-pizza", "quantite_g": 260 },
+      { "slug": "jambon-blanc", "quantite_g": 120 },
+      { "slug": "mozzarella", "quantite_g": 110 },
+      { "slug": "coulis-de-tomate", "quantite_g": 90 },
+      { "slug": "huile-d-olive", "quantite_g": 8 },
+      { "slug": "origan", "quantite_g": 1 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 220°C, déroule la pâte à pizza sur la plaque avec son papier cuisson et coupe-la en deux rectangles.",
+      "Garnis une seule moitié de chaque rectangle avec le coulis, le jambon déchiré et la mozzarella égouttée en morceaux, en laissant deux centimètres de marge tout autour.",
+      "Poivre, saupoudre d'origan, puis rabats la pâte nue par-dessus la garniture et soude le bord en pressant fort avec les dents d'une fourchette.",
+      "Perce deux petites entailles au couteau sur le dessus de chaque chausson : sans elles la vapeur fait éclater la pâte au four.",
+      "Badigeonne d'huile d'olive et enfourne 18 minutes, jusqu'à ce que les calzones soient bien dorés et fermes au toucher."
+    ],
+    "astuce": "Laisse reposer trois minutes avant de couper : la mozzarella fondue est brûlante et coule dès l'ouverture."
+  },
+  {
+    "slug": "pissaladiere-simplifiee",
+    "titre": "Pissaladière simplifiée",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["monde"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "pate-a-pizza", "quantite_g": 260 },
+      { "slug": "oignons-eminces-surgeles", "quantite_g": 350 },
+      { "slug": "sardines-a-l-huile", "quantite_g": 80 },
+      { "slug": "olives-vertes", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "thym", "quantite_g": 1 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 210°C et déroule la pâte à pizza sur la plaque avec son papier cuisson.",
+      "Mélange dans un bol les oignons émincés encore surgelés avec l'huile d'olive, le thym et le poivre, pour qu'ils soient tous enrobés de gras et confisent au four.",
+      "Étale-les sur toute la pâte en couche épaisse et régulière jusqu'à un centimètre du bord.",
+      "Égoutte les sardines, coupe-les en tronçons et enfonce-les légèrement dans les oignons avec les olives entières.",
+      "Enfourne 25 minutes : la pissaladière est prête quand les oignons du dessus sont dorés et que le bord de la pâte est croustillant."
+    ],
+    "astuce": "Elle se mange aussi bien tiède que chaude, et le goût des oignons ressort même mieux après dix minutes de repos."
+  },
+  {
+    "slug": "feuillete-saumon-fume-fromage-herbes",
+    "titre": "Feuilleté au saumon fumé",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "pate-feuilletee", "quantite_g": 230 },
+      { "slug": "saumon-fume", "quantite_g": 120 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 100 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200°C, déroule la pâte feuilletée sur la plaque avec son papier cuisson et coupe-la en deux rectangles égaux.",
+      "Étale le fromage ail et fines herbes sur un seul rectangle en laissant deux centimètres de marge tout autour, puis pose le saumon fumé dessus et poivre.",
+      "Bats l'oeuf à la fourchette et badigeonne la marge nue : c'est cette colle qui empêche le feuilleté de s'ouvrir en cuisant.",
+      "Pose le second rectangle par-dessus, presse tout le tour avec une fourchette, puis dore la surface au reste d'oeuf battu.",
+      "Entaille le dessus trois fois au couteau et enfourne 22 minutes, jusqu'à ce que le feuilleté soit gonflé et brun brillant."
+    ],
+    "astuce": "Parsème la ciboulette ciselée à la sortie du four, sur la dorure encore chaude : elle colle et reste verte."
+  },
+  {
+    "slug": "tarte-brocoli-creme-oeufs",
+    "titre": "Tarte au brocoli",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 37,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "pate-brisee", "quantite_g": 230 },
+      { "slug": "brocoli-surgele", "quantite_g": 250 },
+      { "slug": "oeufs", "quantite_g": 180 },
+      { "slug": "creme-liquide-legere", "quantite_g": 140 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 190°C, déroule la pâte brisée dans un moule avec son papier cuisson et pique le fond à la fourchette.",
+      "Coupe les fleurettes de brocoli encore surgelées en deux ou en trois : petites, elles cuisent à coeur dans l'appareil sans passage à l'eau.",
+      "Bats les oeufs avec la crème, le sel et le poivre jusqu'à ce que le mélange soit uniforme.",
+      "Range les fleurettes sur la pâte, tête vers le haut, puis verse l'appareil dessus pour qu'il vienne à mi-hauteur des brocolis.",
+      "Enfourne 37 minutes : c'est cuit quand l'appareil est pris et doré et qu'une fleurette se transperce sans effort à la pointe du couteau."
+    ],
+    "astuce": "Le brocoli surgelé rend de l'eau : si l'appareil est encore tremblotant, laisse cinq minutes de plus plutôt que de servir coulant."
+  },
+  {
+    "slug": "tortilla-croustillante-thon-mais",
+    "titre": "Tortilla croustillante au thon et au maïs",
+    "type_repas": "diner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 120 },
+      { "slug": "thon-au-naturel", "quantite_g": 120 },
+      { "slug": "mais-en-conserve", "quantite_g": 90 },
+      { "slug": "emmental-rape", "quantite_g": 70 },
+      { "slug": "huile-d-olive", "quantite_g": 8 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 220°C et pose les tortillas côte à côte sur la plaque recouverte de papier cuisson.",
+      "Égoutte le thon et le maïs à fond, puis mélange-les dans un bol avec l'huile d'olive et le poivre : sans cette huile la garniture reste sèche.",
+      "Répartis le mélange sur les tortillas en laissant un centimètre de bord nu, qui deviendra le rebord croustillant.",
+      "Couvre d'emmental râpé, qui sert ici de liant et retient le thon et le maïs au moment de couper.",
+      "Enfourne 10 minutes : c'est prêt quand le fromage est fondu et doré et que les bords de la tortilla sont rigides."
+    ],
+    "astuce": "Si tu aimes le piquant, ajoute quelques rondelles de cornichon à la sortie du four plutôt qu'avant cuisson."
+  }
+]

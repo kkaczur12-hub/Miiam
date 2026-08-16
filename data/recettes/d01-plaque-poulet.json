@@ -1,0 +1,565 @@
+[
+  {
+    "slug": "poulet-citron-pommes-de-terre-sautees",
+    "titre": "Poulet au citron et pommes de terre sautées",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres sans les éplucher, et le poulet en gros morceaux.",
+      "Fais chauffer l'huile dans une grande poêle à feu moyen-vif, puis verse les pommes de terre en une seule couche.",
+      "Laisse-les dorer 10 minutes en ne remuant que toutes les 3 minutes : les bouger sans arrêt les empêche de croûter.",
+      "Pousse-les sur un côté, pose le poulet et attends 4 minutes sans y toucher, jusqu'à ce qu'il se décolle tout seul.",
+      "Mélange, couvre et laisse 5 minutes de plus : le poulet est cuit quand il est blanc jusqu'au centre.",
+      "Presse le citron par-dessus, sale, poivre, parsème le persil ciselé et sers tout de suite."
+    ],
+    "astuce": "Si les pommes de terre accrochent, verse deux cuillères à soupe d'eau et couvre : la vapeur les décolle."
+  },
+  {
+    "slug": "dinde-creme-champignons",
+    "titre": "Dinde à la crème et aux champignons",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "champignon-de-paris", "quantite_g": 250 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
+      { "slug": "echalote", "quantite_g": 40 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les escalopes en lanières d'un centimètre et les champignons en lamelles.",
+      "Fais fondre le beurre à feu vif et jette les champignons : attends qu'ils rendent leur eau puis qu'elle s'évapore, environ 6 minutes.",
+      "Ajoute l'échalote hachée, laisse 1 minute, puis réserve le tout dans une assiette.",
+      "Saisis la dinde 4 minutes à feu vif, sans remuer au début, le temps qu'elle prenne couleur.",
+      "Remets les champignons, verse la crème, sale, poivre et laisse épaissir 3 minutes à feu doux sans faire bouillir."
+    ],
+    "astuce": "Si la sauce reste liquide, monte le feu une minute en remuant : elle doit napper le dos de la cuillère."
+  },
+  {
+    "slug": "poulet-curry-lait-de-coco",
+    "titre": "Poulet au curry et lait de coco",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "riz-basmati", "quantite_g": 160 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "curry", "quantite_g": 6 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 4 }
+    ],
+    "etapes": [
+      "Rince le riz sous l'eau froide jusqu'à ce qu'elle sorte claire, puis fais-le cuire dans une casserole d'eau salée pendant 11 minutes.",
+      "Coupe le poulet en cubes de trois centimètres, tous de la même taille pour qu'ils cuisent en même temps.",
+      "Fais chauffer l'huile dans une poêle et saisis le poulet 4 minutes sans le remuer, jusqu'à ce qu'il dore.",
+      "Saupoudre le curry et remue 30 secondes : chauffer l'épice dans le gras réveille son parfum.",
+      "Verse le lait de coco, sale et laisse mijoter 8 minutes à feu doux, jusqu'à ce que la sauce nappe.",
+      "Égoutte le riz et sers le poulet dessus avec toute la sauce."
+    ],
+    "astuce": "Sale bien l'eau du riz : un riz fade gâche même une bonne sauce."
+  },
+  {
+    "slug": "wok-poulet-nouilles-soja",
+    "titre": "Wok de poulet aux nouilles et sauce soja",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["monde", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "emince-de-poulet-surgele", "quantite_g": 300 },
+      { "slug": "nouilles-chinoises", "quantite_g": 160 },
+      { "slug": "melange-wok-surgele", "quantite_g": 400 },
+      { "slug": "sauce-soja", "quantite_g": 30 },
+      { "slug": "huile-de-tournesol", "quantite_g": 20 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Plonge les nouilles 3 minutes dans une casserole d'eau bouillante, égoutte-les et passe-les sous l'eau froide pour qu'elles ne collent pas.",
+      "Fais chauffer l'huile très fort dans la plus grande poêle que tu as : un wok réussi, c'est du feu vif et de la place.",
+      "Jette l'émincé de poulet encore surgelé et remue 6 minutes, le temps que l'eau rendue s'évapore et que la viande colore.",
+      "Ajoute le mélange wok et fais sauter 5 minutes : les légumes doivent rester croquants sous la dent.",
+      "Verse les nouilles et la sauce soja, mélange 1 minute, poivre et sers brûlant."
+    ],
+    "astuce": "Si tout rend trop d'eau et se met à bouillir, sors les légumes une minute et remets-les à la fin."
+  },
+  {
+    "slug": "dinde-moutarde-haricots-verts",
+    "titre": "Dinde à la moutarde et haricots verts",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "haricots-verts-surgeles", "quantite_g": 400 },
+      { "slug": "moutarde", "quantite_g": 30 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les escalopes en deux dans l'épaisseur : fines, elles cuisent vite et restent moelleuses.",
+      "Fais chauffer l'huile à feu vif et pose la dinde 3 minutes de chaque côté, pas plus, sinon elle devient sèche.",
+      "Sors la viande, verse les haricots verts encore surgelés avec deux cuillères d'eau, couvre et laisse 8 minutes.",
+      "Baisse le feu, ajoute la moutarde et la crème et remue pour décoller les sucs collés au fond : c'est là qu'est le goût.",
+      "Remets la dinde 2 minutes dans la sauce, sale, poivre et sers."
+    ],
+    "astuce": "Ne fais jamais bouillir une sauce à la moutarde, elle tourne à l'amer : feu doux uniquement."
+  },
+  {
+    "slug": "poulet-paprika-poivrons-semoule",
+    "titre": "Poulet au paprika, poivrons et semoule",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "poivron-rouge", "quantite_g": 300 },
+      { "slug": "semoule-de-couscous", "quantite_g": 160 },
+      { "slug": "paprika", "quantite_g": 6 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le poulet en lanières et les poivrons en bandes de la même largeur.",
+      "Fais chauffer l'huile à feu vif et saisis le poulet 4 minutes sans le remuer, pour qu'il dore d'un côté.",
+      "Ajoute les poivrons et le paprika, sale et laisse 8 minutes en remuant de temps en temps.",
+      "Pendant ce temps, verse la semoule dans un bol, couvre-la d'un volume égal d'eau bouillante salée et laisse gonfler 5 minutes.",
+      "Égrène la semoule à la fourchette, poivre la poêlée et sers l'une sur l'autre."
+    ],
+    "astuce": "Un filet d'huile dans la semoule avant de l'égrener empêche les grumeaux de se former."
+  },
+  {
+    "slug": "poulet-basquaise-express",
+    "titre": "Poulet basquaise express",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "cuisse-de-poulet", "quantite_g": 350 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "poivron-vert", "quantite_g": 200 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Détache la chair des cuisses au couteau et coupe-la en gros morceaux : ainsi elle cuit en 15 minutes au lieu de 40.",
+      "Fais dorer les morceaux 5 minutes à feu vif dans l'huile, côté peau en premier, sans les bouger.",
+      "Ajoute l'oignon et le poivron émincés et laisse-les fondre 4 minutes.",
+      "Verse les tomates concassées et le thym, sale, poivre, puis laisse mijoter 11 minutes à couvert.",
+      "Goûte la sauce : si elle est acide, une pincée de sel supplémentaire l'arrondit, puis sers."
+    ],
+    "astuce": "Sans couvercle, une assiette retournée posée sur la poêle fait exactement le même travail."
+  },
+  {
+    "slug": "boulgour-poulet-courgette",
+    "titre": "Boulgour au poulet et courgette",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "boulgour", "quantite_g": 160 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le poulet en cubes et la courgette en demi-rondelles épaisses.",
+      "Fais dorer le poulet 5 minutes dans l'huile à feu vif, puis ajoute la courgette pour 3 minutes.",
+      "Verse le boulgour et remue 30 secondes pour l'enrober de gras : il gonflera sans coller.",
+      "Ajoute 400 g d'eau et le bouillon cube émietté, porte à ébullition puis baisse à feu doux.",
+      "Couvre et laisse 10 minutes, jusqu'à ce que le boulgour ait bu toute l'eau, puis sale peu, poivre et sers."
+    ],
+    "astuce": "S'il reste de l'eau au fond, finis 2 minutes à découvert à feu vif pour l'évaporer."
+  },
+  {
+    "slug": "penne-poulet-pesto",
+    "titre": "Penne au poulet et pesto",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "pesto", "quantite_g": 60 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 4 }
+    ],
+    "etapes": [
+      "Mets une grande casserole d'eau bien salée à bouillir et fais cuire les penne le temps indiqué sur le paquet.",
+      "Pendant ce temps, coupe le poulet en morceaux et fais-le dorer 6 minutes dans l'huile à feu vif.",
+      "Ajoute les tomates cerises coupées en deux et laisse-les 2 minutes, juste le temps qu'elles s'affaissent.",
+      "Garde une petite louche d'eau de cuisson avant d'égoutter les pâtes : c'est elle qui liera la sauce.",
+      "Hors du feu, mélange pâtes, poulet, pesto et un peu d'eau de cuisson jusqu'à ce que tout brille."
+    ],
+    "astuce": "Ne fais jamais cuire le pesto : à la chaleur, le basilic noircit et perd son parfum."
+  },
+  {
+    "slug": "escalope-de-dinde-panee-salade",
+    "titre": "Escalope de dinde panée et salade",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "chapelure", "quantite_g": 80 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "salade-verte", "quantite_g": 150 },
+      { "slug": "huile-de-tournesol", "quantite_g": 30 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Aplatis les escalopes avec le fond d'une casserole pour qu'elles fassent un demi-centimètre partout.",
+      "Bats les œufs dans une assiette creuse avec le sel et le poivre, et verse la chapelure dans une autre assiette.",
+      "Trempe chaque escalope dans l'œuf puis presse-la fermement dans la chapelure des deux côtés.",
+      "Fais chauffer l'huile à feu moyen : jette une miette de chapelure dedans, elle doit grésiller aussitôt.",
+      "Cuis les escalopes 4 minutes de chaque côté, jusqu'à ce que la panure soit dorée, puis pose-les sur du papier absorbant.",
+      "Sers aussitôt avec la salade verte et un filet d'huile."
+    ],
+    "astuce": "À feu trop fort, la panure brûle avant que la dinde soit cuite : reste à feu moyen tout du long."
+  },
+  {
+    "slug": "poulet-miel-soja-riz-blanc",
+    "titre": "Poulet miel et soja, riz blanc",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "riz-blanc", "quantite_g": 160 },
+      { "slug": "sauce-soja", "quantite_g": 40 },
+      { "slug": "miel", "quantite_g": 30 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire le riz dans une casserole d'eau bouillante salée, le temps indiqué sur le paquet.",
+      "Coupe le poulet en cubes de trois centimètres et mélange le miel avec la sauce soja dans un bol.",
+      "Saisis le poulet 5 minutes à feu vif dans l'huile, en le laissant colorer avant de le remuer.",
+      "Baisse le feu, verse le mélange miel-soja et remue 3 minutes : la sauce doit napper la viande sans brûler.",
+      "Poivre, égoutte le riz et sers le poulet dessus avec toute la sauce caramélisée."
+    ],
+    "astuce": "Si la sauce fume ou noircit, retire la poêle du feu 30 secondes : le miel brûle en un instant."
+  },
+  {
+    "slug": "poulet-petits-pois-carottes",
+    "titre": "Poulet aux petits pois et carottes",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["famille", "healthy"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 300 },
+      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les carottes en rondelles fines : plus elles sont fines, plus elles cuisent vite.",
+      "Fais fondre le beurre à feu moyen et fais dorer le poulet coupé en morceaux pendant 5 minutes.",
+      "Ajoute les carottes, 200 g d'eau et le bouillon cube émietté, puis couvre 8 minutes.",
+      "Verse les petits pois encore surgelés et laisse 5 minutes à découvert pour que le jus réduise.",
+      "Sale peu, poivre et sers avec le jus de cuisson par-dessus."
+    ],
+    "astuce": "Une noisette de beurre ajoutée hors du feu à la fin rend le jus brillant et plus rond."
+  },
+  {
+    "slug": "dinde-citron-vert-vermicelles",
+    "titre": "Dinde au citron vert et vermicelles de riz",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["monde", "healthy"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "vermicelles-de-riz", "quantite_g": 150 },
+      { "slug": "citron-vert", "quantite_g": 60 },
+      { "slug": "coriandre-fraiche", "quantite_g": 15 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais bouillir de l'eau, couvres-en les vermicelles dans un saladier et laisse-les gonfler 4 minutes avant d'égoutter.",
+      "Coupe la dinde en fines lanières, en travers des fibres, pour qu'elle reste tendre.",
+      "Chauffe l'huile très fort et saisis la dinde 4 minutes en deux fournées : trop de viande d'un coup et elle bout au lieu de dorer.",
+      "Verse la sauce soja et le jus du citron vert, puis remue 1 minute hors du feu.",
+      "Mélange les vermicelles à la poêlée, poivre, ajoute la coriandre ciselée et sers tiède."
+    ],
+    "astuce": "Râpe un peu de zeste du citron vert avant de le presser : tout le parfum est dans la peau."
+  },
+  {
+    "slug": "poulet-epinards-feta",
+    "titre": "Poulet aux épinards et feta",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "epinards-surgeles", "quantite_g": 400 },
+      { "slug": "feta", "quantite_g": 100 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le poulet en morceaux et écrase les gousses d'ail avec le plat d'un couteau.",
+      "Fais chauffer l'huile à feu vif et laisse le poulet dorer 4 minutes sans y toucher.",
+      "Ajoute l'ail 30 secondes, juste le temps qu'il sente : au-delà il brunit et devient amer.",
+      "Verse les épinards encore surgelés, couvre et laisse 8 minutes en remuant une fois à mi-parcours.",
+      "Découvre et laisse l'eau s'évaporer 3 minutes, sale peu, poivre, puis émiette la feta par-dessus hors du feu."
+    ],
+    "astuce": "La feta est déjà très salée : goûte le plat avant d'ajouter le moindre grain de sel."
+  },
+  {
+    "slug": "gnocchis-poeles-poulet-tomates-cerises",
+    "titre": "Gnocchis poêlés au poulet et tomates cerises",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "gnocchis", "quantite_g": 400 },
+      { "slug": "tomate-cerise", "quantite_g": 250 },
+      { "slug": "basilic-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais chauffer l'huile à feu moyen-vif et verse les gnocchis crus directement dans la poêle, sans les cuire à l'eau.",
+      "Laisse-les dorer 5 minutes sans remuer : ils doivent devenir croustillants dessous et rester moelleux dedans.",
+      "Pousse-les sur le côté, ajoute le poulet coupé en morceaux et saisis-le 5 minutes.",
+      "Ajoute les tomates cerises coupées en deux, sale, poivre et laisse 4 minutes qu'elles éclatent et rendent leur jus.",
+      "Mélange le tout, ajoute le basilic déchiré à la main hors du feu et sers."
+    ],
+    "astuce": "Si les gnocchis collent entre eux, sépare-les à la spatule au bout d'une minute, jamais avant."
+  },
+  {
+    "slug": "fajitas-de-poulet-a-la-poele",
+    "titre": "Fajitas de poulet à la poêle",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["monde", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "tortillas-de-ble", "quantite_g": 180 },
+      { "slug": "poivron-rouge", "quantite_g": 200 },
+      { "slug": "oignon-rouge", "quantite_g": 100 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "huile-de-tournesol", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe le poulet, le poivron et l'oignon en lanières de la même largeur pour qu'ils cuisent ensemble.",
+      "Mélange le poulet avec le cumin, le paprika, le sel et la moitié de l'huile.",
+      "Fais chauffer le reste d'huile à feu vif et saisis le poulet 5 minutes en le laissant bien marquer.",
+      "Ajoute le poivron et l'oignon et fais-les sauter 6 minutes : ils doivent rester un peu fermes.",
+      "Réchauffe les tortillas 20 secondes de chaque côté dans une poêle sèche, puis garnis-les à table."
+    ],
+    "astuce": "Empile les tortillas chaudes sous un torchon propre : elles resteront souples jusqu'au service."
+  },
+  {
+    "slug": "dinde-pois-chiches-cumin",
+    "titre": "Dinde aux pois chiches et cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "cumin", "quantite_g": 5 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte et rince les pois chiches sous l'eau froide : l'eau de la conserve a un goût de métal.",
+      "Coupe la dinde en cubes et l'oignon en fines lamelles.",
+      "Fais dorer la dinde 5 minutes à feu vif dans l'huile, puis réserve-la dans une assiette.",
+      "Fais revenir l'oignon 3 minutes, ajoute le cumin et les pois chiches, et laisse-les croustiller 5 minutes sans remuer.",
+      "Remets la dinde, sale, poivre, presse le citron par-dessus et sers."
+    ],
+    "astuce": "Écrase quelques pois chiches à la fourchette : ils épaississent le fond de poêle et font une sauce."
+  },
+  {
+    "slug": "poulet-balsamique-polenta",
+    "titre": "Poulet au balsamique et polenta crémeuse",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "polenta", "quantite_g": 120 },
+      { "slug": "courgette", "quantite_g": 250 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Porte 500 g d'eau salée à ébullition dans une casserole et verse la polenta en pluie tout en fouettant, pour éviter les grumeaux.",
+      "Remue 5 minutes à feu doux jusqu'à ce qu'elle épaississe comme une purée souple, puis couvre et mets de côté.",
+      "Fais chauffer l'huile à feu vif dans une poêle et saisis le poulet coupé en morceaux 5 minutes sans le remuer.",
+      "Ajoute la courgette en rondelles et laisse 5 minutes le temps qu'elle prenne couleur.",
+      "Verse le balsamique, poivre et laisse-le réduire 2 minutes jusqu'à ce qu'il devienne sirupeux.",
+      "Sers le poulet et son jus sur la polenta bien chaude."
+    ],
+    "astuce": "Si la polenta durcit en attendant, détends-la avec un peu d'eau chaude et un coup de fouet."
+  },
+  {
+    "slug": "coquillettes-poulet-emmental",
+    "titre": "Coquillettes au poulet et emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 300 },
+      { "slug": "coquillettes", "quantite_g": 160 },
+      { "slug": "emmental-rape", "quantite_g": 80 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 100 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire les coquillettes dans une grande casserole d'eau bien salée, le temps indiqué sur le paquet.",
+      "Pendant ce temps, coupe le poulet en petits dés et fais-le dorer 6 minutes dans le beurre.",
+      "Égoutte les pâtes et remets-les dans la casserole, hors du feu.",
+      "Verse le lait et l'emmental et remue jusqu'à ce que le fromage fonde en une sauce lisse.",
+      "Ajoute le poulet, poivre, goûte et resale seulement si nécessaire avant de servir."
+    ],
+    "astuce": "Ajoute le fromage hors du feu : chauffé trop fort, il file et devient élastique."
+  },
+  {
+    "slug": "poelee-dinde-haricots-rouges-mais",
+    "titre": "Poêlée de dinde aux haricots rouges et maïs",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["monde", "proteines"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 250 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "coulis-de-tomate", "quantite_g": 200 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte et rince les haricots rouges et le maïs sous l'eau froide.",
+      "Coupe la dinde en cubes et fais-la dorer 5 minutes à feu vif dans l'huile, sans y toucher les deux premières minutes.",
+      "Saupoudre le piment et remue 30 secondes pour qu'il parfume l'huile.",
+      "Verse le coulis de tomate, les haricots et le maïs, sale et laisse mijoter 8 minutes à feu doux.",
+      "Goûte : la sauce doit napper la cuillère, sinon prolonge 2 minutes à découvert avant de servir."
+    ],
+    "astuce": "Si la poêlée attache, ajoute deux cuillères d'eau : le coulis de tomate réduit très vite."
+  }
+]

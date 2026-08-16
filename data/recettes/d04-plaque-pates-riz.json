@@ -1,0 +1,564 @@
+[
+  {
+    "slug": "spaghetti-lardons-poireaux",
+    "titre": "Spaghetti aux lardons et poireaux",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "spaghetti", "quantite_g": 160 },
+      { "slug": "lardons", "quantite_g": 150 },
+      { "slug": "poireau", "quantite_g": 250 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 60 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Fends les poireaux en deux dans la longueur et rince-les sous l'eau en écartant les feuilles, c'est là que la terre se cache, puis émince-les.",
+      "Porte une grande casserole d'eau salée à ébullition et fais cuire les spaghetti selon le temps du paquet.",
+      "Fais dorer les lardons cinq minutes dans une poêle à feu moyen sans matière grasse : ils rendent assez de gras pour ne pas accrocher.",
+      "Ajoute les poireaux et laisse-les fondre dix minutes à feu doux, en remuant de temps en temps, jusqu'à ce qu'ils soient tendres et sans croquant.",
+      "Verse la crème, poivre, puis ajoute les spaghetti égouttés avec deux cuillères d'eau de cuisson et mélange une minute avant de servir."
+    ],
+    "astuce": "Garde le vert tendre du poireau, il colore le plat et cuit aussi vite que le blanc."
+  },
+  {
+    "slug": "penne-tomate-basilic",
+    "titre": "Penne tomate et basilic",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "coulis-de-tomate", "quantite_g": 400 },
+      { "slug": "basilic-frais", "quantite_g": 15 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais bouillir une grande casserole d'eau salée et lance la cuisson des penne selon le temps du paquet.",
+      "Dans une poêle, fais chauffer l'huile à feu doux et laisse blondir l'ail écrasé une minute : s'il brunit il devient amer, alors garde le feu bas.",
+      "Verse le coulis de tomate, sale, poivre et laisse réduire dix minutes à feu moyen jusqu'à ce que la sauce accroche à la cuillère.",
+      "Égoutte les pâtes et fais-les revenir deux minutes dans la sauce pour qu'elles s'en imprègnent au lieu de la porter en surface.",
+      "Coupe le feu, déchire le basilic à la main par-dessus et sers aussitôt, tant que les feuilles sont encore vertes."
+    ],
+    "astuce": "Ajoute une pincée de sucre si le coulis est acide, elle suffit à arrondir la sauce."
+  },
+  {
+    "slug": "spaghetti-thon-citron",
+    "titre": "Spaghetti au thon et citron",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "spaghetti", "quantite_g": 160 },
+      { "slug": "thon-au-naturel", "quantite_g": 200 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets une grande casserole d'eau salée à bouillir et fais cuire les spaghetti le temps indiqué sur le paquet.",
+      "Égoutte le thon en pressant bien la boîte, puis émiette-le grossièrement à la fourchette dans un bol.",
+      "Mélange le thon avec l'huile, le jus du citron, le persil ciselé et le poivre : cette sauce ne cuit pas, elle se réchauffe seulement au contact des pâtes.",
+      "Égoutte les spaghetti en gardant un fond d'eau de cuisson, remets-les dans la casserole hors du feu et verse le mélange au thon.",
+      "Remue trente secondes en ajoutant un peu d'eau de cuisson jusqu'à ce que les pâtes brillent, puis sers tout de suite."
+    ],
+    "astuce": "Râpe un peu de zeste avant de presser le citron, c'est là que se trouve le parfum."
+  },
+  {
+    "slug": "penne-pesto-mozzarella",
+    "titre": "Penne au pesto et mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "pesto", "quantite_g": 60 },
+      { "slug": "mozzarella", "quantite_g": 125 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire les penne dans une grande casserole d'eau salée en suivant le temps du paquet.",
+      "Coupe les tomates cerises en deux et la mozzarella égouttée en petits dés pendant que les pâtes cuisent.",
+      "Égoutte les penne en réservant deux cuillères d'eau de cuisson, puis remets-les dans la casserole hors du feu.",
+      "Ajoute le pesto et l'eau réservée et mélange : hors du feu, le pesto garde sa couleur verte au lieu de virer au brun.",
+      "Ajoute les tomates et la mozzarella, poivre, remue une fois et sers avant que le fromage ne fonde complètement."
+    ],
+    "astuce": "Si tu préfères la mozzarella fondante, mélange-la aux pâtes brûlantes et attends une minute avant de servir."
+  },
+  {
+    "slug": "one-pot-coquillettes-poulet-creme",
+    "titre": "One-pot coquillettes au poulet et à la crème",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "coquillettes", "quantite_g": 160 },
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le poulet en cubes de deux centimètres et fais-le dorer cinq minutes dans l'huile chaude, en une seule couche pour qu'il colore au lieu de bouillir.",
+      "Ajoute les coquillettes crues, le bouillon cube émietté et 500 ml d'eau, juste assez pour couvrir les pâtes.",
+      "Porte à ébullition puis baisse à feu moyen et laisse cuire dix minutes à découvert en remuant souvent, l'amidon des pâtes va épaissir le liquide.",
+      "Quand il ne reste qu'un fond de sauce crémeuse, verse la crème et mélange une minute de plus.",
+      "Goûte, poivre, ajuste le sel seulement maintenant car le bouillon en apporte déjà beaucoup."
+    ],
+    "astuce": "Si les pâtes boivent tout le liquide avant d'être cuites, rajoute 100 ml d'eau chaude et continue."
+  },
+  {
+    "slug": "coquillettes-jambon-emmental",
+    "titre": "Coquillettes au jambon et emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "coquillettes", "quantite_g": 160 },
+      { "slug": "jambon-blanc", "quantite_g": 150 },
+      { "slug": "emmental-rape", "quantite_g": 60 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 60 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire les coquillettes dans une grande casserole d'eau salée, une minute de moins que le temps du paquet.",
+      "Coupe le jambon en lanières d'un centimètre pendant que les pâtes cuisent.",
+      "Égoutte les coquillettes et remets-les dans la casserole encore chaude, hors du feu.",
+      "Ajoute la crème, le jambon et l'emmental et remue trente secondes : la chaleur des pâtes suffit à faire fondre le fromage en fils.",
+      "Poivre généreusement et sers immédiatement, avant que la sauce ne fige."
+    ],
+    "astuce": "Un jaune d'oeuf ajouté hors du feu rend le plat encore plus onctueux sans crème supplémentaire."
+  },
+  {
+    "slug": "penne-courgette-chevre",
+    "titre": "Penne à la courgette et au chèvre",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "chevre-buche", "quantite_g": 100 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Lance la cuisson des penne dans une grande casserole d'eau salée.",
+      "Coupe les courgettes en rondelles fines de trois millimètres : plus elles sont fines, plus elles dorent vite sans rendre d'eau.",
+      "Fais-les sauter huit minutes dans l'huile chaude avec l'ail écrasé, à feu vif, en remuant peu pour qu'elles prennent des marques dorées.",
+      "Égoutte les pâtes en gardant un demi-verre d'eau de cuisson et verse-les dans la poêle.",
+      "Émiette le chèvre par-dessus avec un peu d'eau de cuisson et remue jusqu'à ce qu'il fonde en sauce crémeuse, puis poivre."
+    ],
+    "astuce": "Sale les courgettes seulement en fin de cuisson, sinon elles rendent leur eau et bouillent au lieu de dorer."
+  },
+  {
+    "slug": "spaghetti-ail-huile-persil",
+    "titre": "Spaghetti à l'ail, huile d'olive et persil",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "spaghetti", "quantite_g": 160 },
+      { "slug": "ail", "quantite_g": 20 },
+      { "slug": "persil-frais", "quantite_g": 20 },
+      { "slug": "huile-d-olive", "quantite_g": 40 },
+      { "slug": "piment-en-poudre", "quantite_g": 1 },
+      { "slug": "sel", "quantite_g": 5 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais bouillir une grande casserole d'eau bien salée et plonge les spaghetti.",
+      "Émince l'ail en lamelles très fines et fais-le chauffer doucement dans l'huile, à feu doux, pendant trois minutes.",
+      "Coupe le feu dès que l'ail devient blond pâle : au-delà il brunit et donne un goût amer à toute la poêlée.",
+      "Égoutte les pâtes en réservant un verre d'eau de cuisson, verse-les dans la poêle avec le piment et deux cuillères d'eau.",
+      "Remue vivement une minute à feu moyen jusqu'à ce que l'huile et l'eau forment une sauce brillante, ajoute le persil ciselé et sers."
+    ],
+    "astuce": "L'eau de cuisson est indispensable ici : c'est son amidon qui lie l'huile au lieu de la laisser glisser au fond de l'assiette."
+  },
+  {
+    "slug": "penne-pois-chiches-tomate",
+    "titre": "Penne aux pois chiches et à la tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "cumin", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire les penne dans une grande casserole d'eau salée selon le temps du paquet.",
+      "Émince l'oignon et fais-le fondre cinq minutes dans l'huile à feu moyen, jusqu'à ce qu'il devienne translucide et non coloré.",
+      "Ajoute les pois chiches égouttés et rincés, le cumin, et laisse-les revenir deux minutes pour qu'ils s'imprègnent des épices.",
+      "Verse les tomates concassées, sale, poivre et laisse mijoter dix minutes à feu doux jusqu'à ce que la sauce épaississe.",
+      "Égoutte les pâtes, mélange-les à la sauce dans la poêle et sers bien chaud."
+    ],
+    "astuce": "Écrase une dizaine de pois chiches à la fourchette dans la sauce, ils l'épaississent naturellement."
+  },
+  {
+    "slug": "spaghetti-poivrons-poeles-oeuf",
+    "titre": "Spaghetti aux poivrons poêlés et oeuf",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "spaghetti", "quantite_g": 160 },
+      { "slug": "poivron-rouge", "quantite_g": 250 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "oignon", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "paprika", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les poivrons en lanières et l'oignon en demi-rondelles, puis mets une casserole d'eau salée à bouillir pour les spaghetti.",
+      "Fais revenir poivrons et oignon dix minutes dans la moitié de l'huile à feu vif, sans remuer toutes les secondes : ce sont les bords un peu noircis qui donnent le goût rôti.",
+      "Saupoudre de paprika, sale, poivre et réserve la poêlée dans un bol.",
+      "Casse les oeufs dans la poêle avec le reste d'huile et laisse-les cuire trois minutes à feu moyen, jusqu'à ce que le blanc soit pris et le jaune encore coulant.",
+      "Égoutte les spaghetti, mélange-les aux poivrons dans les assiettes et pose un oeuf sur chaque portion, à percer au moment de manger."
+    ],
+    "astuce": "Le jaune coulant fait la sauce : mélange-le aux pâtes dès l'assiette servie."
+  },
+  {
+    "slug": "riz-poele-epinards-oeuf-mollet",
+    "titre": "Riz poêlé aux épinards et oeuf mollet",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 160 },
+      { "slug": "epinards-surgeles", "quantite_g": 250 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 4 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire le riz dans une casserole d'eau salée le temps indiqué sur le paquet, puis égoutte-le.",
+      "Plonge les oeufs entiers six minutes dans une petite casserole d'eau frémissante, puis passe-les sous l'eau froide : six minutes donnent un blanc pris et un jaune encore coulant.",
+      "Fais chauffer l'huile dans une poêle, ajoute l'ail écrasé et les épinards surgelés, puis couvre trois minutes le temps qu'ils décongèlent.",
+      "Découvre et monte le feu deux minutes pour évaporer l'eau rendue, sinon le riz deviendra détrempé.",
+      "Ajoute le riz, sale, poivre, mélange deux minutes, puis écale les oeufs, coupe-les en deux et pose-les sur le riz."
+    ],
+    "astuce": "Écale les oeufs sous un filet d'eau froide, la coquille se détache bien plus facilement."
+  },
+  {
+    "slug": "risotto-de-placard-champignons",
+    "titre": "Risotto de placard aux champignons",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 160 },
+      { "slug": "champignons-en-conserve", "quantite_g": 250 },
+      { "slug": "parmesan", "quantite_g": 50 },
+      { "slug": "oignon", "quantite_g": 80 },
+      { "slug": "bouillon-cube-volaille", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais dissoudre le bouillon cube dans 700 ml d'eau très chaude et garde-le à côté de la plaque.",
+      "Fais fondre la moitié du beurre dans une casserole, ajoute l'oignon émincé et laisse-le devenir translucide cinq minutes à feu doux.",
+      "Verse le riz et remue une minute jusqu'à ce que les grains deviennent brillants : cette étape les enrobe de gras et les empêche de se déliter.",
+      "Ajoute les champignons égouttés puis le bouillon louche par louche, en attendant à chaque fois que le liquide soit presque absorbé avant d'en remettre, pendant dix-huit minutes.",
+      "Hors du feu, ajoute le reste de beurre et le parmesan râpé, remue vigoureusement et poivre : le risotto doit couler doucement dans l'assiette."
+    ],
+    "astuce": "Si le riz reste ferme après tout le bouillon, ajoute de l'eau chaude par petites louches, jamais froide, sinon la cuisson s'arrête."
+  },
+  {
+    "slug": "riz-au-curry-et-lait-de-coco",
+    "titre": "Riz au curry et lait de coco",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["monde", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "riz-basmati", "quantite_g": 160 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "poelee-de-legumes-surgelee", "quantite_g": 300 },
+      { "slug": "oignon", "quantite_g": 80 },
+      { "slug": "curry", "quantite_g": 6 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Fais cuire le riz basmati dans une casserole d'eau salée pendant onze minutes, puis égoutte-le.",
+      "Dans une poêle, fais revenir l'oignon émincé deux minutes dans l'huile, ajoute le curry et remue trente secondes : chauffer l'épice dans le gras libère son parfum.",
+      "Ajoute les légumes encore surgelés et fais-les sauter huit minutes à feu vif pour que l'eau qu'ils rendent s'évapore.",
+      "Verse le lait de coco, sale et laisse frémir cinq minutes jusqu'à ce que la sauce nappe le dos d'une cuillère.",
+      "Sers les légumes au curry sur le riz chaud, en versant la sauce en dernier."
+    ],
+    "astuce": "Une pointe de jus de citron en fin de cuisson réveille le lait de coco s'il te semble trop doux."
+  },
+  {
+    "slug": "riz-saute-poulet-legumes-wok",
+    "titre": "Riz sauté au poulet et légumes",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["monde", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 160 },
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "melange-wok-surgele", "quantite_g": 300 },
+      { "slug": "gingembre-frais", "quantite_g": 8 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets le riz à cuire dans une casserole d'eau salée, égoutte-le et laisse-le tiédir à découvert.",
+      "Coupe le poulet en lanières fines et fais-les saisir quatre minutes à feu vif dans l'huile, sans y toucher au début pour qu'elles dorent au lieu de rendre leur jus.",
+      "Ajoute le gingembre râpé et le mélange wok encore surgelé, puis fais sauter huit minutes en remuant : le feu vif évacue l'eau des légumes.",
+      "Verse le riz tiède, remue trois minutes pour que chaque grain soit chaud et enrobé.",
+      "Ajoute la sauce soja et le poivre, mélange une minute et sers directement de la poêle."
+    ],
+    "astuce": "Ne sale pas ce plat : la sauce soja apporte déjà tout le sel nécessaire."
+  },
+  {
+    "slug": "riz-tomate-thon",
+    "titre": "Riz à la tomate et au thon",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 160 },
+      { "slug": "thon-au-naturel", "quantite_g": 200 },
+      { "slug": "coulis-de-tomate", "quantite_g": 300 },
+      { "slug": "oignon", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "herbes-de-provence", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais revenir l'oignon émincé quatre minutes dans l'huile chaude, à feu moyen, jusqu'à ce qu'il devienne translucide.",
+      "Ajoute le riz cru et remue une minute pour que les grains s'enrobent d'huile et restent détachés à la fin.",
+      "Verse le coulis de tomate et 350 ml d'eau, sale, ajoute les herbes et porte à petits bouillons.",
+      "Couvre et laisse cuire quinze minutes à feu doux sans soulever le couvercle, la vapeur emprisonnée finit la cuisson du riz.",
+      "Ajoute le thon égoutté et émietté, poivre, mélange délicatement et laisse reposer deux minutes avant de servir."
+    ],
+    "astuce": "Si le riz colle au fond, décolle-le avec une cuillère en bois et ajoute deux cuillères d'eau chaude."
+  },
+  {
+    "slug": "riz-lentilles-corail-curcuma",
+    "titre": "Riz aux lentilles corail et curcuma",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "riz-basmati", "quantite_g": 120 },
+      { "slug": "lentilles-corail", "quantite_g": 120 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "curcuma", "quantite_g": 3 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 4 }
+    ],
+    "etapes": [
+      "Fais revenir l'oignon émincé six minutes dans l'huile à feu moyen, jusqu'à ce qu'il soit bien doré sur les bords.",
+      "Ajoute le curcuma et le cumin et remue trente secondes dans l'huile chaude pour réveiller les épices.",
+      "Verse le riz rincé, les lentilles corail et 600 ml d'eau, puis sale et porte à ébullition.",
+      "Baisse le feu, couvre et laisse cuire quinze minutes : les lentilles vont se défaire et lier le riz en une texture crémeuse.",
+      "Coupe le feu, laisse reposer cinq minutes à couvert puis mélange à la fourchette avant de servir."
+    ],
+    "astuce": "Rince le riz jusqu'à ce que l'eau soit claire, c'est ce qui évite un résultat pâteux."
+  },
+  {
+    "slug": "taboule-chaud-semoule-pois-chiches",
+    "titre": "Taboulé chaud à la semoule et aux pois chiches",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "semoule-de-couscous", "quantite_g": 160 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "tomate", "quantite_g": 250 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "persil-frais", "quantite_g": 15 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Fais bouillir 200 ml d'eau salée dans une casserole, coupe le feu et verse la semoule d'un coup.",
+      "Couvre et laisse gonfler cinq minutes sans remuer : la vapeur enfermée cuit les grains sans les coller.",
+      "Pendant ce temps, coupe les tomates en petits dés et rince les pois chiches à l'eau froide.",
+      "Égrène la semoule à la fourchette avec l'huile d'olive, en cassant les paquets un par un.",
+      "Ajoute les pois chiches, les tomates, le persil ciselé et le jus du citron, mélange et sers tiède."
+    ],
+    "astuce": "Réchauffe les pois chiches deux minutes dans la casserole avant d'ajouter la semoule, le plat reste chaud plus longtemps."
+  },
+  {
+    "slug": "boulgour-poele-courgette-feta",
+    "titre": "Boulgour poêlé à la courgette et à la feta",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "boulgour", "quantite_g": 160 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "feta", "quantite_g": 100 },
+      { "slug": "oignon-rouge", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire le boulgour dix minutes dans deux fois son volume d'eau salée, puis égoutte-le s'il reste du liquide.",
+      "Coupe les courgettes en demi-rondelles et l'oignon rouge en lamelles.",
+      "Fais-les sauter huit minutes à feu vif dans l'huile, en les étalant bien : une poêle trop chargée fait bouillir les légumes au lieu de les dorer.",
+      "Ajoute le boulgour cuit, sale, poivre et mélange deux minutes pour qu'il prenne le goût des légumes.",
+      "Coupe le feu, émiette la feta par-dessus et sers sans plus remuer pour garder des morceaux entiers."
+    ],
+    "astuce": "Sale peu : la feta est déjà très salée et le plat peut vite basculer."
+  },
+  {
+    "slug": "quinoa-poele-crevettes-citron",
+    "titre": "Quinoa poêlé aux crevettes et citron",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 160 },
+      { "slug": "crevettes-surgelees", "quantite_g": 250 },
+      { "slug": "courgette", "quantite_g": 200 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire le quinoa quinze minutes dans une casserole d'eau salée, il est prêt quand un petit germe blanc se détache de chaque grain.",
+      "Pendant ce temps, coupe la courgette en petits dés et fais-la sauter six minutes dans l'huile chaude avec l'ail écrasé.",
+      "Ajoute les crevettes encore surgelées et fais-les revenir quatre minutes à feu vif, jusqu'à ce qu'elles soient bien roses et fermes.",
+      "Verse le quinoa égoutté dans la poêle, sale, poivre et mélange une minute.",
+      "Coupe le feu, presse le citron par-dessus et sers aussitôt pour garder les crevettes tendres."
+    ],
+    "astuce": "Ne prolonge pas la cuisson des crevettes au-delà de cinq minutes, elles deviennent caoutchouteuses."
+  },
+  {
+    "slug": "gnocchis-poeles-lardons-epinards",
+    "titre": "Gnocchis poêlés aux lardons et épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "gnocchis", "quantite_g": 400 },
+      { "slug": "lardons", "quantite_g": 150 },
+      { "slug": "epinards-surgeles", "quantite_g": 200 },
+      { "slug": "creme-liquide-legere", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais dorer les lardons cinq minutes dans une grande poêle à feu moyen, sans matière grasse, puis réserve-les dans un bol.",
+      "Verse l'huile dans la poêle et jette les gnocchis crus directement dedans : cuits à la poêle, ils prennent une croûte dorée que l'eau bouillante ne donne jamais.",
+      "Laisse-les cinq minutes sans les remuer, puis retourne-les et poursuis trois minutes de l'autre côté.",
+      "Ajoute les épinards surgelés, couvre deux minutes le temps qu'ils décongèlent, puis laisse l'eau s'évaporer à feu vif.",
+      "Remets les lardons, verse la crème, poivre et mélange une minute avant de servir."
+    ],
+    "astuce": "Si les gnocchis collent entre eux, sépare-les à la spatule dès qu'ils ont formé leur croûte, pas avant."
+  }
+]

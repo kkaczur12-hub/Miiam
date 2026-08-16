@@ -1,0 +1,117 @@
+"use client";
+
+import { useCallback, useEffect, useState } from "react";
+import { lireReponses } from "./reponses";
+import type { LigneCourses, Magasin, Menu, Recipe } from "./types";
+
+export interface ReponseMenu {
+  menu: Menu;
+  recettes: Record<string, Recipe>;
+  courses: { lignes: LigneCourses[]; total: number; resteAAcheter: number; nbArticles: number };
+  magasin: Magasin | null;
+  alerte?: string;
+}
+
+const CLE_REMPLACEMENTS = "miam.remplacements";
+const CLE_ABONNE = "miam.abonne";
+const CLE_COCHES = "miam.coches";
+
+/** Les remplacements demandés via le bouton « Changer », par recette. */
+export function lireRemplacements(): Record<string, number> {
+  if (typeof window === "undefined") return {};
+  try {
+    return JSON.parse(window.localStorage.getItem(CLE_REMPLACEMENTS) ?? "{}");
+  } catch {
+    return {};
+  }
+}
+
+export function ajouterRemplacement(recipeId: string) {
+  const actuels = lireRemplacements();
+  actuels[recipeId] = (actuels[recipeId] ?? 0) + 1;
+  window.localStorage.setItem(CLE_REMPLACEMENTS, JSON.stringify(actuels));
+}
+
+/**
+ * L'abonnement, côté navigateur. En attendant Stripe, c'est un simple drapeau :
+ * il déverrouille exactement ce que le vrai paiement déverrouillera, ni plus ni moins,
+ * pour qu'on puisse brancher Stripe sans toucher au reste du produit.
+ */
+export function estAbonne(): boolean {
+  if (typeof window === "undefined") return false;
+  return window.localStorage.getItem(CLE_ABONNE) === "1";
+}
+
+export function activerAbonnement(formule: string) {
+  window.localStorage.setItem(CLE_ABONNE, "1");
+  window.localStorage.setItem("miam.formule", formule);
+}
+
+export function resilier() {
+  window.localStorage.removeItem(CLE_ABONNE);
+  window.localStorage.removeItem("miam.formule");
+}
+
+export function useAbonne() {
+  const [abonne, setAbonne] = useState(false);
+  useEffect(() => setAbonne(estAbonne()), []);
+  return abonne;
+}
+
+/** Cases cochées de la liste de courses — c'est la fonction qu'on utilise au magasin. */
+export function lireCoches(): Record<string, boolean> {
+  if (typeof window === "undefined") return {};
+  try {
+    return JSON.parse(window.localStorage.getItem(CLE_COCHES) ?? "{}");
+  } catch {
+    return {};
+  }
+}
+
+export function ecrireCoches(c: Record<string, boolean>) {
+  window.localStorage.setItem(CLE_COCHES, JSON.stringify(c));
+}
+
+export function useMenu() {
+  const [data, setData] = useState<ReponseMenu | null>(null);
+  const [erreur, setErreur] = useState<string | null>(null);
+  const [chargement, setChargement] = useState(true);
+
+  const charger = useCallback(async () => {
+    setChargement(true);
+    try {
+      const r = await fetch("/api/menu", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          reponses: lireReponses(),
+          remplacements: lireRemplacements(),
+        }),
+      });
+      const json = await r.json();
+      if (!r.ok) throw new Error(json.erreur ?? "Génération impossible");
+      setData(json as ReponseMenu);
+      setErreur(null);
+    } catch (e) {
+      setErreur((e as Error).message);
+    } finally {
+      setChargement(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    charger();
+  }, [charger]);
+
+  return { data, erreur, chargement, recharger: charger };
+}
+
+export const JOURS = [
+  "Lundi",
+  "Mardi",
+  "Mercredi",
+  "Jeudi",
+  "Vendredi",
+  "Samedi",
+  "Dimanche",
+];

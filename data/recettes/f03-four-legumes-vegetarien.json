@@ -1,0 +1,574 @@
+[
+  {
+    "slug": "courge-butternut-rotie-chevre-miel",
+    "titre": "Courge butternut rôtie au chèvre et au miel",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "courge-butternut", "quantite_g": 600 },
+      { "slug": "chevre-buche", "quantite_g": 100 },
+      { "slug": "miel", "quantite_g": 15 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 210 °C : il doit être chaud avant que la courge entre, sinon elle rend son eau au lieu de dorer.",
+      "Coupe la courge en deux dans la longueur, retire les graines à la cuillère, puis débite la chair en cubes de deux centimètres sans éplucher.",
+      "Dans un plat, mélange les cubes avec l'huile, le thym, le sel et le poivre jusqu'à ce que chaque morceau brille, puis étale-les en une seule couche.",
+      "Enfourne 30 minutes : c'est prêt quand les bords sont bruns et qu'un couteau traverse un cube sans forcer.",
+      "Sors le plat, émiette le chèvre sur la courge brûlante pour qu'il ramollisse tout seul, verse le miel en filet et sers."
+    ],
+    "astuce": "Si les cubes se touchent trop, ils cuisent à la vapeur : prends un plat plus grand plutôt que d'en empiler."
+  },
+  {
+    "slug": "aubergines-roties-feta-origan",
+    "titre": "Aubergines rôties à la feta et à l'origan",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "aubergine", "quantite_g": 500 },
+      { "slug": "feta", "quantite_g": 120 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 220 °C et coupe les aubergines en cubes de trois centimètres, peau comprise.",
+      "Mets les cubes dans un plat avec l'ail écrasé, l'huile, l'origan, le sel et le poivre, et remue longuement : l'aubergine boit l'huile, il faut insister pour qu'elle soit répartie.",
+      "Ajoute les tomates cerises entières, étale le tout sans superposer et enfourne 25 minutes.",
+      "Sors le plat quand les aubergines sont dorées et molles au centre, puis émiette la feta par-dessus.",
+      "Remets 5 minutes au four, juste le temps que la feta tiédisse et colle aux légumes, et sers directement dans le plat."
+    ],
+    "astuce": "Ne sale pas les aubergines à l'avance : elles rendraient leur eau et fondraient au lieu de rôtir."
+  },
+  {
+    "slug": "courgettes-roties-mozzarella",
+    "titre": "Courgettes rôties à la mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 28,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "courgette", "quantite_g": 500 },
+      { "slug": "mozzarella", "quantite_g": 125 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 220 °C et coupe les courgettes en rondelles épaisses d'un centimètre : plus fines, elles se dessèchent.",
+      "Étale les rondelles et les tomates cerises dans un plat, arrose d'huile, sale, poivre et saupoudre d'origan.",
+      "Enfourne 20 minutes, jusqu'à ce que les bords des courgettes soient dorés et que les tomates aient éclaté.",
+      "Égoutte la mozzarella, déchire-la en gros morceaux et répartis-la sur les légumes chauds.",
+      "Remets 8 minutes au four : le fromage doit être fondu et légèrement doré, sers aussitôt."
+    ],
+    "astuce": "Presse la mozzarella entre tes mains avant de la poser, sinon son eau détrempe les courgettes."
+  },
+  {
+    "slug": "pommes-de-terre-four-raclette",
+    "titre": "Pommes de terre au four à la raclette",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 32,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "fromage-a-raclette", "quantite_g": 120 },
+      { "slug": "oignon", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 220 °C, lave les pommes de terre et coupe-les en quartiers d'un centimètre et demi d'épaisseur sans les éplucher.",
+      "Émince l'oignon en fines lamelles et mélange-le aux pommes de terre dans un plat avec l'huile, le thym, le sel et le poivre.",
+      "Étale en une seule couche, face coupée contre le fond du plat : c'est ce contact qui donne la croûte dorée.",
+      "Enfourne 25 minutes sans remuer, puis vérifie avec la pointe d'un couteau qu'elles sont tendres à cœur.",
+      "Recouvre de tranches de raclette et remets 7 minutes, jusqu'à ce que le fromage bulle et brunisse par endroits."
+    ],
+    "astuce": "Si les pommes de terre restent fermes au bout de 25 minutes, prolonge de 5 minutes avant de mettre le fromage, jamais après."
+  },
+  {
+    "slug": "gratin-pommes-de-terre-camembert",
+    "titre": "Gratin de pommes de terre au camembert",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "camembert", "quantite_g": 120 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 100 },
+      { "slug": "ail", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200 °C et frotte le fond d'un plat avec la gousse d'ail coupée en deux pour parfumer sans morceaux.",
+      "Épluche les pommes de terre et coupe-les en rondelles très fines, deux à trois millimètres : c'est la finesse qui leur permet de cuire directement au four.",
+      "Range les rondelles en couches serrées dans le plat, sale et poivre entre chaque couche, puis verse la crème et le lait jusqu'à les recouvrir presque entièrement.",
+      "Couvre le plat de papier aluminium et enfourne 30 minutes : la vapeur emprisonnée cuit les pommes de terre à cœur.",
+      "Retire l'aluminium, dispose le camembert coupé en tranches sur le dessus et remets 5 minutes pour qu'il fonde et dore.",
+      "Laisse reposer 3 minutes avant de servir, le temps que la crème épaississe et arrête de couler."
+    ],
+    "astuce": "Ne rince pas les rondelles après les avoir coupées : leur amidon est ce qui lie la crème."
+  },
+  {
+    "slug": "tomates-roties-ricotta-basilic",
+    "titre": "Tomates rôties à la ricotta et au basilic",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "tomate", "quantite_g": 500 },
+      { "slug": "ricotta", "quantite_g": 150 },
+      { "slug": "basilic-frais", "quantite_g": 10 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200 °C et coupe les tomates en deux dans le sens de la largeur.",
+      "Pose-les face coupée vers le haut dans un plat, arrose d'huile et de vinaigre balsamique, sale et poivre généreusement.",
+      "Enfourne 20 minutes : les tomates doivent s'affaisser et leurs bords commencer à caraméliser, c'est là que le goût se concentre.",
+      "Dépose des cuillerées de ricotta entre les tomates et remets 5 minutes pour la réchauffer sans la dessécher.",
+      "Parsème de feuilles de basilic déchirées à la main juste avant de servir, hors du four."
+    ],
+    "astuce": "Récupère le jus rouge du fond du plat à la cuillère et verse-le sur la ricotta : c'est la meilleure sauce du plat."
+  },
+  {
+    "slug": "frittata-four-courgettes-comte",
+    "titre": "Frittata au four aux courgettes et au comté",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "courgette", "quantite_g": 250 },
+      { "slug": "comte", "quantite_g": 60 },
+      { "slug": "creme-liquide-legere", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 180 °C et huile généreusement un plat, coins compris, sinon les œufs colleront.",
+      "Râpe la courgette avec une râpe à gros trous et presse-la fort entre tes mains au-dessus de l'évier pour en chasser l'eau.",
+      "Bats les œufs avec la crème, le sel et le poivre jusqu'à ce que le mélange soit uniformément jaune, sans traînée de blanc.",
+      "Ajoute la courgette râpée et le comté râpé, mélange et verse dans le plat sur une épaisseur de deux centimètres environ.",
+      "Enfourne 30 minutes : la frittata est cuite quand le centre ne tremble plus et qu'elle se décolle des bords.",
+      "Laisse tiédir 5 minutes avant de couper, elle se tiendra beaucoup mieux."
+    ],
+    "astuce": "Si le dessus dore trop vite, pose une feuille d'aluminium dessus sans serrer pour finir la cuisson."
+  },
+  {
+    "slug": "frittata-four-epinards-tomates-cerises",
+    "titre": "Frittata au four aux épinards et tomates cerises",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 28,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "epinard-frais", "quantite_g": 100 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 180 °C et badigeonne un plat d'huile jusqu'aux bords.",
+      "Bats les œufs avec le lait, le sel et le poivre pendant une bonne minute : c'est l'air incorporé qui rend la frittata moelleuse.",
+      "Hache grossièrement les épinards crus au couteau et incorpore-les aux œufs, ils vont fondre et réduire de moitié au four.",
+      "Verse dans le plat et enfonce les tomates cerises coupées en deux, face coupée vers le haut, à la surface.",
+      "Enfourne 28 minutes, jusqu'à ce que le centre soit ferme sous le doigt et que la surface soit légèrement gonflée.",
+      "Laisse reposer 5 minutes hors du four, puis coupe en parts et sers."
+    ],
+    "astuce": "Les épinards rendent de l'eau : si le fond est humide, remets 5 minutes, le liquide s'évapore vite."
+  },
+  {
+    "slug": "oeufs-cocotte-creme-epinards",
+    "titre": "Œufs cocotte à la crème et aux épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "epinard-frais", "quantite_g": 120 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 80 },
+      { "slug": "emmental-rape", "quantite_g": 30 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200 °C et hache les épinards crus au couteau.",
+      "Répartis les épinards au fond de quatre petits ramequins, tasse-les un peu et pose une cuillère de crème par-dessus.",
+      "Casse un œuf dans chaque ramequin en visant le centre, sale et poivre le blanc mais pas le jaune, qui se tacherait.",
+      "Parsème d'emmental râpé et enfourne 16 minutes : le blanc doit être opaque et tremblotant, le jaune encore coulant.",
+      "Sors les ramequins dès que le blanc a pris, ils continuent de cuire quelques secondes avec leur propre chaleur."
+    ],
+    "astuce": "Pour un jaune bien coulant, vise 13 minutes ; pour un jaune pris, va jusqu'à 20."
+  },
+  {
+    "slug": "oeufs-au-four-poivrons-oignons",
+    "titre": "Œufs au four sur poivrons et oignons",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 33,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "poivron-rouge", "quantite_g": 250 },
+      { "slug": "poivron-vert", "quantite_g": 200 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200 °C, épépine les poivrons et coupe-les en lanières d'un centimètre, émince l'oignon.",
+      "Mélange les légumes dans un plat avec l'huile, le paprika, le sel et le poivre, étale-les et enfourne 25 minutes.",
+      "Remue une fois à mi-cuisson : les lanières doivent être molles et marquées de brun, pas croquantes.",
+      "Creuse quatre puits dans les légumes avec le dos d'une cuillère et casse un œuf dans chacun.",
+      "Remets 8 minutes au four, jusqu'à ce que les blancs soient entièrement blancs et les jaunes encore brillants, puis sers dans le plat."
+    ],
+    "astuce": "Sale les œufs seulement à la sortie du four : le sel posé sur un blanc cru le rend caoutchouteux."
+  },
+  {
+    "slug": "plateau-legumes-rotis-pois-chiches",
+    "titre": "Plateau de légumes rôtis aux pois chiches",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "carotte", "quantite_g": 250 },
+      { "slug": "courgette", "quantite_g": 250 },
+      { "slug": "oignon-rouge", "quantite_g": 100 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 220 °C et coupe les carottes en bâtonnets fins, la courgette en demi-rondelles épaisses et l'oignon en quartiers.",
+      "Rince les pois chiches, égoutte-les et sèche-les dans un torchon : mouillés, ils ne dorent pas, ils ramollissent.",
+      "Réunis tout dans un grand plat avec l'huile, le cumin, le sel et le poivre, et mélange à la main pour bien enrober.",
+      "Étale en une seule couche, quitte à utiliser deux plats, et enfourne 30 minutes.",
+      "Remue une fois à mi-cuisson et sers quand les carottes se percent facilement et que les pois chiches sont craquants."
+    ],
+    "astuce": "Un filet de jus de citron à la sortie du four réveille tout le plateau."
+  },
+  {
+    "slug": "patates-douces-roties-haricots-rouges",
+    "titre": "Patates douces rôties aux haricots rouges et paprika",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 32,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "patate-douce", "quantite_g": 500 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 250 },
+      { "slug": "oignon-rouge", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 210 °C et coupe les patates douces en cubes de deux centimètres, la peau bien lavée peut rester.",
+      "Mélange les cubes et l'oignon émincé dans un plat avec la moitié de l'huile, le paprika, le sel et le poivre, puis enfourne 20 minutes.",
+      "Pendant ce temps, rince et égoutte les haricots rouges et sèche-les rapidement avec du papier absorbant.",
+      "Sors le plat, ajoute les haricots et le reste d'huile, mélange et remets 12 minutes.",
+      "Sers quand les patates douces sont fondantes au centre et que les bords sont bien caramélisés."
+    ],
+    "astuce": "Ajoute les haricots seulement en fin de cuisson : mis dès le départ, ils éclatent et se dessèchent."
+  },
+  {
+    "slug": "chou-fleur-roti-pois-chiches-curry",
+    "titre": "Chou-fleur rôti aux pois chiches et au curry",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "chou-fleur", "quantite_g": 500 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "yaourt-grec", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 220 °C et détache le chou-fleur en petits bouquets de la taille d'une noix, les grosses têtes resteraient crues au centre.",
+      "Rince et égoutte les pois chiches, puis sèche-les bien pour qu'ils rôtissent au lieu de cuire à la vapeur.",
+      "Mélange bouquets et pois chiches dans un plat avec l'huile, le curry, le sel et le poivre, jusqu'à ce que tout soit jaune uniformément.",
+      "Étale sans superposer et enfourne 30 minutes, en remuant une fois : les pointes du chou-fleur doivent être brunes, presque brûlées, c'est là qu'il devient sucré.",
+      "Sers avec le yaourt grec froid à côté, salé et poivré, qui rafraîchit les épices."
+    ],
+    "astuce": "Garde les feuilles vertes du chou-fleur et rôtis-les avec : elles deviennent croustillantes comme des chips."
+  },
+  {
+    "slug": "butternut-haricots-rouges-au-four",
+    "titre": "Courge butternut et haricots rouges au four",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "courge-butternut", "quantite_g": 500 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 250 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 210 °C, coupe la courge en deux, ôte les graines et taille la chair en cubes de deux centimètres.",
+      "Mets les cubes et l'oignon en lamelles dans un plat avec l'huile, le cumin, le sel et le poivre, mélange bien et étale.",
+      "Enfourne 20 minutes, le temps que la courge commence à colorer sur les arêtes.",
+      "Rince et égoutte les haricots rouges, verse-les dans le plat, mélange délicatement pour ne pas les écraser.",
+      "Remets 10 minutes et sers quand la courge est fondante et que les haricots sont chauds et légèrement croûtés."
+    ],
+    "astuce": "Une pincée de piment en poudre avec le cumin transforme le plat sans rien changer au temps de cuisson."
+  },
+  {
+    "slug": "tomates-farcies-pois-chiches-persil",
+    "titre": "Tomates farcies aux pois chiches et au persil",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "tomate", "quantite_g": 600 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "chapelure", "quantite_g": 30 },
+      { "slug": "persil-frais", "quantite_g": 15 },
+      { "slug": "ail", "quantite_g": 8 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200 °C, coupe un chapeau sur chaque tomate et creuse l'intérieur à la petite cuillère en gardant la chair.",
+      "Écrase grossièrement les pois chiches rincés à la fourchette : il doit rester des morceaux, sinon la farce devient une purée collante.",
+      "Mélange-les avec la chair de tomate hachée, le persil ciselé, l'ail écrasé, la moitié de l'huile, le sel et le poivre.",
+      "Garnis les tomates à ras bord, saupoudre de chapelure et arrose du reste d'huile pour que la surface dore.",
+      "Range-les serrées dans un plat, remets les chapeaux à côté et enfourne 30 minutes jusqu'à ce que la peau se ride et que le dessus soit doré."
+    ],
+    "astuce": "Sale l'intérieur des tomates creusées et retourne-les 5 minutes : elles rendront moins d'eau dans le plat."
+  },
+  {
+    "slug": "poivrons-farcis-pois-chiches-feta",
+    "titre": "Poivrons farcis aux pois chiches et à la feta",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 32,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "poivron-rouge", "quantite_g": 400 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "feta", "quantite_g": 100 },
+      { "slug": "coulis-de-tomate", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200 °C, coupe les poivrons en deux dans la longueur et retire graines et cloisons blanches, qui sont amères.",
+      "Écrase la moitié des pois chiches à la fourchette et laisse l'autre moitié entière, puis mélange-les au coulis, à l'origan, au sel et au poivre.",
+      "Ajoute la feta émiettée à la farce en gardant une poignée pour le dessus.",
+      "Remplis les demi-poivrons, tasse un peu, arrose d'huile et pose-les côte à côte dans un plat.",
+      "Enfourne 32 minutes : les poivrons doivent s'affaisser et noircir sur les bords, sinon ils restent croquants et fades.",
+      "Parsème du reste de feta à la sortie du four et sers tiède."
+    ],
+    "astuce": "Si les poivrons basculent, cale-les les uns contre les autres ou pose une boule de papier aluminium entre eux."
+  },
+  {
+    "slug": "pommes-de-terre-boulangeres-four",
+    "titre": "Pommes de terre boulangères",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 35,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "oignon", "quantite_g": 200 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200 °C et coupe les pommes de terre épluchées en rondelles de trois millimètres, fines comme des pièces.",
+      "Émince les oignons finement et alterne dans un plat une couche de pommes de terre, une couche d'oignons, en salant et poivrant au passage.",
+      "Émiette le cube de bouillon sur le dessus, saupoudre de thym et verse 25 centilitres d'eau chaude du robinet jusqu'à mi-hauteur des rondelles.",
+      "Répartis le beurre en petits morceaux à la surface : en fondant, il forme la croûte dorée du dessus.",
+      "Enfourne 35 minutes sans couvrir, jusqu'à ce que le liquide soit presque entièrement absorbé et que le dessus soit doré.",
+      "Laisse reposer 3 minutes avant de servir, le temps que le fond finisse de s'imbiber."
+    ],
+    "astuce": "Si le dessus dore avant que le liquide soit absorbé, pose une feuille d'aluminium et poursuis la cuisson."
+  },
+  {
+    "slug": "frites-patate-douce-four-paprika",
+    "titre": "Frites de patate douce au paprika",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 28,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "patate-douce", "quantite_g": 600 },
+      { "slug": "yaourt-grec", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "ail-en-poudre", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 220 °C et coupe les patates douces lavées en bâtonnets d'un centimètre de côté, tous de la même taille pour qu'ils cuisent ensemble.",
+      "Mélange-les dans un plat avec l'huile, le paprika, l'ail en poudre et le poivre, mais pas encore le sel.",
+      "Étale les bâtonnets bien espacés en une seule couche : entassés, ils cuisent à la vapeur et restent mous.",
+      "Enfourne 28 minutes en les retournant à mi-cuisson, jusqu'à ce que les arêtes soient brunes et fermes.",
+      "Sale à la sortie du four et sers avec le yaourt grec assaisonné de sel et de poivre."
+    ],
+    "astuce": "Salées avant cuisson, les patates douces rendent leur eau et ne croustillent jamais : garde le sel pour la fin."
+  },
+  {
+    "slug": "legumes-racines-rotis-thym",
+    "titre": "Légumes racines rôtis au thym",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 32,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "carotte", "quantite_g": 300 },
+      { "slug": "navet", "quantite_g": 200 },
+      { "slug": "pomme-de-terre", "quantite_g": 300 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "thym", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 220 °C et coupe carottes, navets et pommes de terre en morceaux de deux centimètres, l'oignon en quartiers.",
+      "Fais des morceaux de taille identique : c'est la seule façon d'avoir tout cuit en même temps sans surveiller.",
+      "Mélange le tout dans un grand plat avec l'huile, le thym, le sel et le poivre, en frottant à la main pour enrober chaque face.",
+      "Étale en une seule couche et enfourne 32 minutes, en remuant une fois vers la vingtième minute.",
+      "Sers quand les légumes sont dorés et qu'un couteau traverse un morceau de navet sans résistance."
+    ],
+    "astuce": "Le navet peut être amer : choisis-en de petits, à la peau lisse, et rôtis-les bien pour qu'ils deviennent sucrés."
+  },
+  {
+    "slug": "tian-courgettes-tomates-four",
+    "titre": "Tian de courgettes et tomates",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 32,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "courgette", "quantite_g": 350 },
+      { "slug": "tomate", "quantite_g": 350 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "ail", "quantite_g": 8 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "herbes-de-provence", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Allume le four à 200 °C et coupe courgettes et tomates en rondelles de trois millimètres : plus épaisses, elles ne cuiraient pas en 30 minutes.",
+      "Émince l'oignon et l'ail très finement et étale-les au fond du plat avec la moitié de l'huile, ils serviront de lit parfumé.",
+      "Range les rondelles debout, serrées et alternées, une courgette une tomate, en les inclinant comme des dominos.",
+      "Arrose du reste d'huile, sale, poivre et saupoudre d'herbes de Provence sur toute la surface.",
+      "Enfourne 32 minutes : le tian est prêt quand les tranches ont réduit, que les bords sont grillés et qu'il ne reste presque plus de jus.",
+      "Laisse reposer 5 minutes avant de servir, les saveurs se mélangent en refroidissant un peu."
+    ],
+    "astuce": "Si les tomates rendent beaucoup d'eau, poursuis 5 minutes de plus : c'est l'évaporation qui concentre le goût."
+  }
+]

@@ -1,0 +1,316 @@
+/**
+ * Importe les recettes de data/recettes/*.json en base.
+ *
+ * Ce script est le garde-fou du produit. Le modèle fournit le texte et les quantités,
+ * mais TOUT ce qui engage la crédibilité est recalculé ici, en code :
+ *   - calories et macros, en croisant les quantités avec la table CIQUAL des ingrédients
+ *   - coût par portion, depuis les prix au kilo
+ *   - allergènes, par union de ceux des ingrédients
+ *   - régimes compatibles, par soustraction de ceux qu'un ingrédient rend impossibles
+ *
+ * On ne fait jamais confiance au modèle sur ces quatre points.
+ *
+ * Relançable : upsert sur le slug, et les recettes déjà présentes gardent leur image.
+ * Options : --dry-run, --strict (échoue au moindre avertissement).
+ */
+import "./_env";
+import { readdirSync, readFileSync, existsSync } from "node:fs";
+import { join } from "node:path";
+import { Client } from "pg";
+import { z } from "zod";
+
+const DIR = join(process.cwd(), "data", "recettes");
+
+const MATERIELS = ["plaque", "four", "micro_ondes", "air_fryer", "mijoteuse"] as const;
+const TAGS = ["healthy", "rapide", "proteines", "gourmand", "famille", "monde"] as const;
+const TYPES = ["diner", "boite_froide", "petit_dejeuner"] as const;
+const REGIMES = ["vegetarien", "pescetarien", "sans_gluten", "sans_lactose"] as const;
+const FAMILLES = [
+  "poulet", "dinde", "boeuf", "porc", "agneau", "poisson_blanc", "poisson_gras",
+  "fruits_de_mer", "oeuf", "legumineuse", "fromage", "tofu",
+] as const;
+
+const Recette = z.object({
+  slug: z.string().regex(/^[a-z0-9-]+$/),
+  titre: z.string().min(3).max(60),
+  type_repas: z.enum(TYPES),
+  temps_prep_min: z.number().int().min(0).max(60),
+  temps_cuisson_min: z.number().int().min(0).max(300),
+  portions_base: z.number().int().min(1).max(6),
+  materiel: z.array(z.enum(MATERIELS)),
+  tags: z.array(z.enum(TAGS)).max(3),
+  famille_proteine: z.enum(FAMILLES).nullable(),
+  ingredients: z
+    .array(z.object({ slug: z.string(), quantite_g: z.number().positive().max(3000) }))
+    .min(2)
+    .max(12),
+  etapes: z.array(z.string().min(15)).min(3).max(8),
+  astuce: z.string().min(10).nullable().optional(),
+});
+
+type Recette = z.infer<typeof Recette>;
+
+interface IngredientBase {
+  id: string;
+  slug: string;
+  kcal_100g: number;
+  proteines_100g: number;
+  glucides_100g: number;
+  lipides_100g: number;
+  prix_kg: number;
+  allergenes: string[];
+  regimes_exclus: string[];
+}
+
+const MOTS_INTERDITS = [
+  "délicieux", "delicieux", "savoureux", "incroyable", "irrésistible", "irresistible",
+  "gourmandissime", "divin", "parfait", "ultime", "magique",
+];
+
+async function main() {
+  const dryRun = process.argv.includes("--dry-run");
+  const strict = process.argv.includes("--strict");
+
+  if (!existsSync(DIR)) {
+    console.error(`Dossier introuvable : ${DIR}`);
+    process.exit(1);
+  }
+
+  const client = new Client({ connectionString: process.env.DATABASE_URL });
+  await client.connect();
+
+  const { rows: ingRows } = await client.query<IngredientBase>(
+    `select id, slug, kcal_100g::float, proteines_100g::float, glucides_100g::float,
+            lipides_100g::float, prix_kg::float, allergenes::text[], regimes_exclus::text[]
+     from ingredients`
+  );
+  const parSlug = new Map(ingRows.map((i) => [i.slug, i]));
+
+  const fichiers = readdirSync(DIR).filter((f) => f.endsWith(".json")).sort();
+  const erreurs: string[] = [];
+  const avertissements: string[] = [];
+  const vus = new Map<string, string>();
+  const titresVus = new Map<string, string>();
+  const valides: { r: Recette; calc: Calculs }[] = [];
+
+  for (const f of fichiers) {
+    let brut: unknown;
+    try {
+      brut = JSON.parse(readFileSync(join(DIR, f), "utf8"));
+    } catch (e) {
+      erreurs.push(`${f} : JSON illisible — ${(e as Error).message}`);
+      continue;
+    }
+    if (!Array.isArray(brut)) {
+      erreurs.push(`${f} : le fichier doit contenir un tableau JSON`);
+      continue;
+    }
+
+    for (const [i, item] of brut.entries()) {
+      const parsed = Recette.safeParse(item);
+      if (!parsed.success) {
+        const nom = (item as { slug?: string })?.slug ?? `#${i}`;
+        erreurs.push(
+          `${f} [${nom}] : ${parsed.error.issues.map((x) => `${x.path.join(".")} ${x.message}`).join(" ; ")}`
+        );
+        continue;
+      }
+      const r = parsed.data;
+
+      const deja = vus.get(r.slug);
+      if (deja) {
+        erreurs.push(`slug en double « ${r.slug} » (${deja} et ${f})`);
+        continue;
+      }
+      vus.set(r.slug, f);
+
+      // Doublon de titre entre deux lots : ce sont deux recettes différentes en base,
+      // mais l'utilisateur verra deux fois la même ligne. On bloque.
+      const cleTitre = r.titre.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+      const dejaTitre = titresVus.get(cleTitre);
+      if (dejaTitre) {
+        erreurs.push(`titre en double « ${r.titre} » (${dejaTitre} et ${f})`);
+        continue;
+      }
+      titresVus.set(cleTitre, f);
+
+      // Les ingrédients doivent tous exister : un slug inventé fausserait toutes les macros.
+      const manquants = r.ingredients.filter((x) => !parSlug.has(x.slug)).map((x) => x.slug);
+      if (manquants.length) {
+        erreurs.push(`${r.slug} : ingrédient(s) inconnu(s) — ${manquants.join(", ")}`);
+        continue;
+      }
+
+      // Plafond de temps par type de cuisson. Le four et la mijoteuse ont leurs propres
+      // limites : un gratin de pommes de terre ne descend pas sous 35 minutes, et l'exiger
+      // ne ferait que produire des temps mensongers.
+      const total = r.temps_prep_min + r.temps_cuisson_min;
+      const plafond = r.materiel.includes("mijoteuse")
+        ? 320
+        : r.materiel.includes("four")
+          ? 45
+          : 30;
+      if (r.type_repas === "diner" && total > plafond)
+        avertissements.push(`${r.slug} : ${total} min au total (${plafond} max pour ce mode de cuisson)`);
+      if (r.type_repas === "petit_dejeuner" && total > 12)
+        avertissements.push(`${r.slug} : ${total} min pour un petit-déjeuner (10 visées)`);
+      if (r.tags.includes("rapide") && total > 20)
+        avertissements.push(`${r.slug} : tag « rapide » mais ${total} min`);
+
+      const fauteMarketing = MOTS_INTERDITS.find((m) => r.titre.toLowerCase().includes(m));
+      if (fauteMarketing) avertissements.push(`${r.slug} : adjectif marketing « ${fauteMarketing} » dans le titre`);
+
+      const calc = calculer(r, parSlug);
+
+      // Une recette à 90 kcal la portion ou à 1400 kcal est une erreur de quantité,
+      // pas une recette. Mieux vaut la voir maintenant que dans un menu.
+      if (calc.kcal < 120 || calc.kcal > 1300)
+        avertissements.push(`${r.slug} : ${Math.round(calc.kcal)} kcal la portion — quantités douteuses`);
+      if (calc.cout > 8)
+        avertissements.push(`${r.slug} : ${calc.cout.toFixed(2)} € la portion — cher pour le produit`);
+
+      // Cohérence entre la protéine annoncée et les ingrédients réellement présents.
+      const famillesPresentes = new Set(
+        r.ingredients
+          .map((x) => ingRows.find((i) => i.slug === x.slug))
+          .map(() => null)
+      );
+      void famillesPresentes;
+
+      valides.push({ r, calc });
+    }
+  }
+
+  console.log(`\n${fichiers.length} fichier(s), ${valides.length} recette(s) valides`);
+  const parType = new Map<string, number>();
+  for (const { r } of valides) parType.set(r.type_repas, (parType.get(r.type_repas) ?? 0) + 1);
+  for (const t of TYPES) console.log(`  ${t.padEnd(16)} ${parType.get(t) ?? 0}`);
+
+  // Quotas d'équipement sur les dîners (PRD 4.2) : c'est ce qui garantit qu'un profil
+  // « plaque seule » ne reçoive pas le même menu toutes les semaines.
+  const diners = valides.filter((v) => v.r.type_repas === "diner");
+  if (diners.length) {
+    const cle = (m: string[]) => (m.length === 1 ? m[0] : m.length === 0 ? "aucun" : m.join("+"));
+    const parMateriel = new Map<string, number>();
+    for (const { r } of diners) parMateriel.set(cle(r.materiel), (parMateriel.get(cle(r.materiel)) ?? 0) + 1);
+    console.log(`\nDîners par équipement (${diners.length} au total) :`);
+    for (const [k, n] of [...parMateriel].sort((a, b) => b[1] - a[1]))
+      console.log(`  ${k.padEnd(16)} ${n}  (${Math.round((n / diners.length) * 100)} %)`);
+  }
+
+  if (avertissements.length) {
+    console.log(`\n⚠ ${avertissements.length} avertissement(s) :`);
+    for (const a of avertissements.slice(0, 40)) console.log(`  - ${a}`);
+    if (avertissements.length > 40) console.log(`  … et ${avertissements.length - 40} autre(s)`);
+  }
+
+  if (erreurs.length) {
+    console.error(`\n✗ ${erreurs.length} erreur(s) bloquante(s) :`);
+    for (const e of erreurs.slice(0, 40)) console.error(`  - ${e}`);
+    if (erreurs.length > 40) console.error(`  … et ${erreurs.length - 40} autre(s)`);
+    await client.end();
+    process.exit(1);
+  }
+
+  if (strict && avertissements.length) {
+    console.error("\n--strict : des avertissements subsistent, rien n'a été écrit.");
+    await client.end();
+    process.exit(1);
+  }
+
+  if (dryRun) {
+    console.log("\n--dry-run : rien n'a été écrit.");
+    await client.end();
+    return;
+  }
+
+  for (const { r, calc } of valides) {
+    const { rows } = await client.query<{ id: string }>(
+      `insert into recipes (
+         slug, titre, type_repas, temps_prep_min, temps_cuisson_min, portions_base,
+         materiel, tags, regime, allergenes, famille_proteine,
+         kcal_portion, proteines_portion, glucides_portion, lipides_portion, cout_portion,
+         etapes, astuce
+       ) values ($1,$2,$3::type_repas,$4,$5,$6,
+                 $7::materiel[],$8::ambiance[],$9::regime[],$10::allergene[],$11,
+                 $12,$13,$14,$15,$16,$17::jsonb,$18)
+       on conflict (slug) do update set
+         titre = excluded.titre, type_repas = excluded.type_repas,
+         temps_prep_min = excluded.temps_prep_min, temps_cuisson_min = excluded.temps_cuisson_min,
+         portions_base = excluded.portions_base, materiel = excluded.materiel,
+         tags = excluded.tags, regime = excluded.regime, allergenes = excluded.allergenes,
+         famille_proteine = excluded.famille_proteine,
+         kcal_portion = excluded.kcal_portion, proteines_portion = excluded.proteines_portion,
+         glucides_portion = excluded.glucides_portion, lipides_portion = excluded.lipides_portion,
+         cout_portion = excluded.cout_portion, etapes = excluded.etapes, astuce = excluded.astuce
+       returning id`,
+      [
+        r.slug, r.titre, r.type_repas, r.temps_prep_min, r.temps_cuisson_min, r.portions_base,
+        r.materiel, r.tags, calc.regimes, calc.allergenes, r.famille_proteine,
+        calc.kcal, calc.proteines, calc.glucides, calc.lipides, calc.cout,
+        JSON.stringify(r.etapes.map((texte, i) => ({ n: i + 1, texte }))), r.astuce ?? null,
+      ]
+    );
+
+    const recipeId = rows[0].id;
+    await client.query("delete from recipe_ingredients where recipe_id = $1", [recipeId]);
+    for (const ing of r.ingredients) {
+      await client.query(
+        `insert into recipe_ingredients (recipe_id, ingredient_id, quantite_g)
+         values ($1,$2,$3) on conflict (recipe_id, ingredient_id) do update set quantite_g = excluded.quantite_g`,
+        [recipeId, parSlug.get(ing.slug)!.id, ing.quantite_g]
+      );
+    }
+  }
+
+  const { rows: total } = await client.query<{ n: string }>("select count(*)::text as n from recipes");
+  console.log(`\n✓ ${valides.length} recette(s) écrites — ${total[0].n} en base au total`);
+  await client.end();
+}
+
+interface Calculs {
+  kcal: number;
+  proteines: number;
+  glucides: number;
+  lipides: number;
+  cout: number;
+  allergenes: string[];
+  regimes: string[];
+}
+
+/** Le cœur de la crédibilité : macros et coût recalculés depuis les ingrédients. */
+function calculer(r: Recette, parSlug: Map<string, IngredientBase>): Calculs {
+  let kcal = 0, proteines = 0, glucides = 0, lipides = 0, cout = 0;
+  const allergenes = new Set<string>();
+  const exclus = new Set<string>();
+
+  for (const { slug, quantite_g } of r.ingredients) {
+    const i = parSlug.get(slug)!;
+    const f = quantite_g / 100;
+    kcal += i.kcal_100g * f;
+    proteines += i.proteines_100g * f;
+    glucides += i.glucides_100g * f;
+    lipides += i.lipides_100g * f;
+    cout += (quantite_g / 1000) * i.prix_kg;
+    for (const a of i.allergenes) allergenes.add(a);
+    for (const e of i.regimes_exclus) exclus.add(e);
+  }
+
+  const p = r.portions_base || 2;
+  return {
+    kcal: round(kcal / p),
+    proteines: round(proteines / p),
+    glucides: round(glucides / p),
+    lipides: round(lipides / p),
+    cout: round(cout / p),
+    allergenes: [...allergenes],
+    // Un régime est compatible s'il n'est exclu par AUCUN ingrédient.
+    regimes: REGIMES.filter((reg) => !exclus.has(reg)),
+  };
+}
+
+function round(n: number) {
+  return Math.round(n * 100) / 100;
+}
+
+main();

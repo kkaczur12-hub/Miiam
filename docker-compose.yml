@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: miam-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: miam
+      POSTGRES_PASSWORD: miam
+      POSTGRES_DB: miam
+    ports:
+      - "54329:5432"
+    volumes:
+      - miam-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U miam -d miam"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  miam-pgdata:

@@ -1,0 +1,121 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { BoutonFavori } from "@/components/BoutonFavori";
+import { EtapesRecette } from "@/components/EtapesRecette";
+import { euros, formaterQuantite } from "@/lib/courses";
+import { recetteParSlug } from "@/lib/requetes";
+import { LIBELLE_ALLERGENE, LIBELLE_AMBIANCE, type Etape } from "@/lib/types";
+
+export const dynamic = "force-dynamic";
+
+/**
+ * Écran 11 — la fiche recette.
+ * Photo, titre, étiquettes, puis six chiffres qui se lisent d'un coup d'œil.
+ */
+export default async function FicheRecette({ params }: PageProps<"/recette/[slug]">) {
+  const { slug } = await params;
+  const r = await recetteParSlug(slug);
+  if (!r) notFound();
+
+  const temps = r.temps_prep_min + r.temps_cuisson_min;
+  const etapes = (r.etapes ?? []) as Etape[];
+
+  return (
+    <main className="lecture mx-auto w-full max-w-md pb-24">
+      <div className="relative">
+        {r.image_url ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={r.image_url}
+            alt={r.titre}
+            className="aspect-[3/4] w-full object-cover"
+          />
+        ) : (
+          <div className="flex aspect-[3/4] w-full items-center justify-center bg-creme-profond text-6xl">
+            🍽️
+          </div>
+        )}
+
+        <Link
+          href="/menu"
+          aria-label="Revenir au menu"
+          className="absolute left-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-creme/90 text-sapin backdrop-blur"
+        >
+          <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </Link>
+
+        <div className="absolute right-4 top-4">
+          <BoutonFavori slug={r.slug} titre={r.titre} />
+        </div>
+      </div>
+
+      <div className="-mt-8 rounded-t-carte bg-creme px-5 pt-7">
+        <h1 className="text-[1.875rem] leading-tight text-sapin">{r.titre}</h1>
+
+        {r.tags.length > 0 && (
+          <div className="mt-3 flex flex-wrap gap-2">
+            {r.tags.map((t) => (
+              <span key={t} className="rounded-full bg-menthe px-3 py-1 text-sm text-sapin">
+                {LIBELLE_AMBIANCE[t]}
+              </span>
+            ))}
+          </div>
+        )}
+
+        {/* Les six chiffres. Ce bloc est la raison pour laquelle on est crédible sur les macros. */}
+        <div className="mt-6 grid grid-cols-3 overflow-hidden rounded-carte bg-carte shadow-carte">
+          <Chiffre valeur={`${arrondi(r.proteines_portion)} g`} libelle="Protéines" />
+          <Chiffre valeur={`${arrondi(r.glucides_portion)} g`} libelle="Glucides" />
+          <Chiffre valeur={`${arrondi(r.lipides_portion)} g`} libelle="Lipides" />
+          <Chiffre valeur={String(Math.round(r.kcal_portion))} libelle="Calories" fort />
+          <Chiffre valeur={euros(r.cout_portion)} libelle="€ / pers." fort />
+          <Chiffre valeur={`${temps} min`} libelle="Temps" fort />
+        </div>
+
+        {r.allergenes.length > 0 && (
+          <p className="mt-4 text-sm text-texte-doux">
+            <span className="font-semibold text-texte">Allergènes :</span>{" "}
+            {r.allergenes.map((a) => LIBELLE_ALLERGENE[a]).join(", ")}
+          </p>
+        )}
+
+        <h2 className="mt-9 text-xl text-sapin">
+          Ingrédients{" "}
+          <span className="text-base font-normal text-texte-doux">
+            pour {r.portions_base} personnes
+          </span>
+        </h2>
+        <ul className="mt-3 divide-y divide-trait rounded-carte bg-carte px-4 shadow-carte">
+          {r.ingredients.map(({ ingredient, quantite_g }) => (
+            <li key={ingredient.id} className="flex items-center gap-3 py-3">
+              <span className="text-xl leading-none">{ingredient.emoji}</span>
+              <span className="flex-1 text-texte">{ingredient.nom}</span>
+              <span className="chiffre text-texte-doux">
+                {formaterQuantite(ingredient, quantite_g)}
+              </span>
+            </li>
+          ))}
+        </ul>
+
+        <EtapesRecette etapes={etapes} astuce={r.astuce} titre={r.titre} />
+      </div>
+    </main>
+  );
+}
+
+function Chiffre({ valeur, libelle, fort }: { valeur: string; libelle: string; fort?: boolean }) {
+  return (
+    <div className="border-b border-r border-trait px-2 py-4 text-center last:border-r-0 [&:nth-child(3n)]:border-r-0 [&:nth-child(n+4)]:border-b-0">
+      <div className={`chiffre ${fort ? "text-[1.375rem] text-sapin" : "text-[1.125rem] text-texte"}`}>
+        {valeur}
+      </div>
+      <div className="mt-0.5 text-[0.75rem] text-texte-doux">{libelle}</div>
+    </div>
+  );
+}
+
+function arrondi(n: number) {
+  return Math.round(n);
+}

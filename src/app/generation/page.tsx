@@ -1,0 +1,77 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
+import { Logo } from "@/components/Logo";
+
+const ETAPES = [
+  "Analyse de ton budget",
+  "Création de ton plan de repas",
+  "Génération de ta liste de courses",
+];
+
+/**
+ * Écran 9. La requête prend quelques millisecondes ; l'attente affichée dure
+ * quatre secondes. Ce n'est pas de la décoration : voir le travail se faire
+ * augmente fortement la valeur perçue du résultat. Ne pas supprimer cette étape.
+ */
+export default function Generation() {
+  const router = useRouter();
+  const [etape, setEtape] = useState(0);
+
+  useEffect(() => {
+    const minuteries = [
+      setTimeout(() => setEtape(1), 1300),
+      setTimeout(() => setEtape(2), 2600),
+      setTimeout(() => setEtape(3), 3900),
+      setTimeout(() => router.replace("/menu"), 4400),
+    ];
+    return () => minuteries.forEach(clearTimeout);
+  }, [router]);
+
+  return (
+    <main className="flex min-h-dvh flex-col items-center justify-center px-8">
+      <Logo className="h-6 w-auto text-sapin opacity-60" />
+
+      <div className="mt-12 w-full max-w-xs space-y-5">
+        {ETAPES.map((texte, i) => {
+          const faite = i < etape;
+          const enCours = i === etape;
+          return (
+            <div
+              key={texte}
+              className={`flex items-center gap-3.5 transition-opacity duration-500 ${
+                faite || enCours ? "opacity-100" : "opacity-35"
+              }`}
+            >
+              <Pastille faite={faite} enCours={enCours} />
+              <span className={`text-[1.0625rem] ${faite || enCours ? "text-sapin" : "text-texte-doux"}`}>
+                {texte}
+              </span>
+            </div>
+          );
+        })}
+      </div>
+    </main>
+  );
+}
+
+function Pastille({ faite, enCours }: { faite: boolean; enCours: boolean }) {
+  if (faite)
+    return (
+      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-sapin text-creme">
+        <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M20 6L9 17l-5-5" />
+        </svg>
+      </span>
+    );
+
+  if (enCours)
+    return (
+      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-2 border-menthe-trait">
+        <span className="h-3 w-3 animate-spin rounded-full border-2 border-sapin border-t-transparent" />
+      </span>
+    );
+
+  return <span className="h-7 w-7 shrink-0 rounded-full border-2 border-trait" />;
+}
