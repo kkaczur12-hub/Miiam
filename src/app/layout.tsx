@@ -1,13 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Inter } from "next/font/google";
+import { Inter, Manrope } from "next/font/google";
 import { ServiceWorker } from "@/components/ServiceWorker";
 import "./globals.css";
 
-// Fraunces : serif à fort contraste, chaude, reconnaissable en une image sur TikTok.
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
+// Manrope porte les titres et les chiffres : géométrique, terminaisons légèrement
+// adoucies, très lisible en gros sur du crème. Sans empattement, comme demandé.
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
-  axes: ["SOFT", "WONK", "opsz"],
   display: "swap",
 });
 
@@ -54,7 +54,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="fr" className={`${fraunces.variable} ${inter.variable} h-full`}>
+    <html lang="fr" className={`${manrope.variable} ${inter.variable} h-full`}>
       <body className="min-h-full flex flex-col">
         {children}
         <ServiceWorker />

@@ -22,7 +22,7 @@
   --color-trait: #e8e0d2;
   --color-corail: #d9552f;
 
-  --font-titre: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-titre: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   --font-texte: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
   --radius-carte: 1.5rem;
@@ -73,21 +73,31 @@ body {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* Sans empattement partout. Le contraste vient du poids et de l'approche,
+   pas d'une opposition serif / sans-serif : Manrope en 800 très resserré pour
+   les titres, Inter en 400 largement interligné pour la lecture. */
 h1,
 h2,
 h3 {
   font-family: var(--font-titre);
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
 }
 
-/* Le chiffre qui porte tout le produit : le prix. */
+h2,
+h3 {
+  letter-spacing: -0.025em;
+}
+
+/* Le chiffre qui porte tout le produit : le prix.
+   Chasse fixe sur les nombres, sinon le total tressaute quand on coche la liste. */
 .chiffre {
   font-family: var(--font-titre);
-  font-weight: 600;
+  font-weight: 800;
   font-variant-numeric: tabular-nums;
-  letter-spacing: -0.03em;
+  font-feature-settings: "tnum" 1;
+  letter-spacing: -0.04em;
 }
 
 /* Zone de lecture (fiche recette, étapes) : on rend la sélection au texte. */
