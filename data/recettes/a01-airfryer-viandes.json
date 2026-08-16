@@ -116,7 +116,7 @@
     "temps_cuisson_min": 14,
     "portions_base": 2,
     "materiel": ["air_fryer"],
-    "tags": ["proteines", "rapide"],
+    "tags": ["proteines", "famille"],
     "famille_proteine": "dinde",
     "ingredients": [
       { "slug": "escalope-de-dinde", "quantite_g": 300 },
@@ -306,7 +306,7 @@
     "temps_cuisson_min": 14,
     "portions_base": 2,
     "materiel": ["air_fryer"],
-    "tags": ["proteines", "rapide"],
+    "tags": ["proteines", "gourmand"],
     "famille_proteine": "boeuf",
     "ingredients": [
       { "slug": "steak-hache-5", "quantite_g": 300 },
@@ -441,7 +441,7 @@
     "temps_cuisson_min": 12,
     "portions_base": 2,
     "materiel": ["air_fryer"],
-    "tags": ["proteines", "rapide"],
+    "tags": ["proteines", "famille"],
     "famille_proteine": "poisson_blanc",
     "ingredients": [
       { "slug": "dos-de-cabillaud", "quantite_g": 300 },
@@ -468,7 +468,7 @@
     "temps_cuisson_min": 14,
     "portions_base": 2,
     "materiel": ["air_fryer"],
-    "tags": ["healthy", "rapide"],
+    "tags": ["healthy", "proteines"],
     "famille_proteine": "poisson_blanc",
     "ingredients": [
       { "slug": "filet-de-colin", "quantite_g": 300 },

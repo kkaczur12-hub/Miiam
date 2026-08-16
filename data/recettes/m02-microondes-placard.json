@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "pomme-de-terre-garnie-au-thon-et-mais",
+    "titre": "Pomme de terre garnie au thon et maïs",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 11,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 520 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "mais-en-conserve", "quantite_g": 120 },
+      { "slug": "mayonnaise", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Lave deux grosses pommes de terre et pique-les six fois avec une fourchette : sans ces trous la vapeur s'accumule et la peau éclate.",
+      "Pose-les sur une assiette et cuis 10 minutes à pleine puissance, en les retournant à 5 minutes.",
+      "Vérifie avec la pointe d'un couteau, elle doit s'enfoncer sans résistance jusqu'au centre ; sinon remets 2 minutes.",
+      "Pendant ce temps, égoutte le thon et le maïs et mélange-les avec la mayonnaise, le sel et le poivre.",
+      "Fends les pommes de terre en croix, écrase un peu la chair à la fourchette et garnis-les du mélange."
+    ],
+    "astuce": "Laisse les pommes de terre reposer 2 minutes avant de les ouvrir, la chaleur finit d'attendrir le centre."
+  },
+  {
+    "slug": "pomme-de-terre-garnie-au-jambon-et-fromage",
+    "titre": "Pomme de terre garnie au jambon et fromage",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 13,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 520 },
+      { "slug": "jambon-blanc", "quantite_g": 150 },
+      { "slug": "emmental-rape", "quantite_g": 60 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Pique chaque pomme de terre six fois à la fourchette, c'est ce qui l'empêche d'exploser sous la pression de la vapeur.",
+      "Pose-les sur une assiette et cuis 10 minutes à pleine puissance, en les retournant à mi-cuisson pour qu'elles chauffent partout.",
+      "Coupe le jambon en petits dés et mélange-le à la crème, au sel et au poivre.",
+      "Fends les pommes de terre en deux, creuse légèrement la chair à la cuillère et remplis-les du jambon à la crème.",
+      "Couvre d'emmental et remets 2 minutes à mi-puissance, le temps que le fromage fonde sans se séparer."
+    ],
+    "astuce": "Prends deux pommes de terre de taille identique, sinon la petite est sèche quand la grosse est encore crue."
+  },
+  {
+    "slug": "patate-douce-garnie-aux-pois-chiches",
+    "titre": "Patate douce garnie aux pois chiches et cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "patate-douce", "quantite_g": 520 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "yaourt-grec", "quantite_g": 80 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Pique les patates douces sur toute leur surface avec une fourchette et pose-les sur une assiette.",
+      "Cuis 9 minutes à pleine puissance en les retournant à 5 minutes ; elles sont prêtes quand le couteau les traverse sans effort.",
+      "Égoutte et rince les pois chiches, puis mélange-les dans un bol avec le cumin, le sel et l'huile.",
+      "Chauffe ce bol couvert d'une assiette 3 minutes à pleine puissance, en remuant à mi-parcours.",
+      "Ouvre les patates douces en deux, écrase la chair à la fourchette, garnis de pois chiches et couronne d'une cuillère de yaourt grec."
+    ],
+    "astuce": "La patate douce cuit plus vite que la pomme de terre : commence à vérifier dès 8 minutes."
+  },
+  {
+    "slug": "patate-douce-garnie-feta-et-epinards",
+    "titre": "Patate douce garnie à la feta et aux épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 13,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "patate-douce", "quantite_g": 520 },
+      { "slug": "feta", "quantite_g": 200 },
+      { "slug": "epinards-surgeles", "quantite_g": 200 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Pique les patates douces partout à la fourchette et cuis-les 9 minutes à pleine puissance sur une assiette, retournées à mi-cuisson.",
+      "Mets les épinards encore surgelés dans un bol couvert d'une assiette et chauffe-les 4 minutes à pleine puissance.",
+      "Presse-les fort au-dessus de l'évier pour chasser l'eau, sinon la garniture sera fade et détrempée.",
+      "Mélange les épinards avec l'origan, l'huile et le poivre, puis émiette la feta dedans.",
+      "Fends les patates douces, écrase la chair et remplis-les généreusement du mélange encore chaud."
+    ],
+    "astuce": "La feta est déjà très salée : goûte avant d'ajouter du sel, il n'en faut souvent pas du tout."
+  },
+  {
+    "slug": "bol-de-haricots-rouges-mais-et-cheddar",
+    "titre": "Bol de haricots rouges, maïs et cheddar fondu",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 480 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 80 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Égoutte et rince les haricots rouges et le maïs sous l'eau froide.",
+      "Mélange-les dans un plat creux avec le paprika, le sel et l'huile.",
+      "Couvre d'une assiette et chauffe 6 minutes à pleine puissance, en remuant à 3 minutes pour que le centre chauffe autant que les bords.",
+      "Pose les tranches de cheddar sur le dessus et remets 1 minute à mi-puissance, sans couvrir.",
+      "Le cheddar doit être juste fondu et brillant ; chauffé plus longtemps il se sépare et devient huileux."
+    ],
+    "astuce": "Écrase une cuillère de haricots contre la paroi du plat : ça épaissit le jus et ça tient mieux à la cuillère."
+  },
+  {
+    "slug": "pois-chiches-a-la-tomate-et-feta",
+    "titre": "Pois chiches à la tomate et feta",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "tomates-concassees", "quantite_g": 250 },
+      { "slug": "feta", "quantite_g": 120 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Égoutte et rince les pois chiches sous l'eau froide, l'eau de conserve a un goût de métal.",
+      "Verse-les dans un plat creux avec les tomates concassées, l'origan, le sel et l'huile.",
+      "Couvre d'une assiette et chauffe 6 minutes à pleine puissance, en remuant à 3 minutes.",
+      "La sauce doit avoir réduit et enrober les pois chiches ; si elle est encore liquide, remets 2 minutes sans couvrir.",
+      "Émiette la feta par-dessus hors du micro-ondes : elle doit rester en morceaux et à peine ramollir."
+    ],
+    "astuce": "Une pincée de sucre en poudre corrige l'acidité des tomates concassées si la sauce pique trop."
+  },
+  {
+    "slug": "coquillettes-au-thon-et-tomate-au-bol",
+    "titre": "Coquillettes au thon et à la tomate au bol",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "coquillettes", "quantite_g": 160 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "sauce-tomate-cuisinee", "quantite_g": 200 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Mets les coquillettes dans un très grand bol, couvre-les de 600 ml d'eau froide et ajoute le sel.",
+      "Prends un bol au moins deux fois plus haut que le niveau d'eau, car l'eau des pâtes mousse et déborde en un instant.",
+      "Cuis 12 minutes à pleine puissance sans couvrir, en remuant toutes les 4 minutes pour que les pâtes ne collent pas entre elles.",
+      "Égoutte, remets les pâtes dans le bol avec la sauce tomate, le thon égoutté et émietté et l'origan.",
+      "Remets 2 minutes à mi-puissance pour réchauffer l'ensemble, puis arrose d'huile d'olive et mélange."
+    ],
+    "astuce": "Goûte une coquillette à 10 minutes : selon la puissance de ton appareil, il faut parfois 2 minutes de plus."
+  },
+  {
+    "slug": "gratin-de-thon-et-brocoli-au-bol",
+    "titre": "Gratin de thon et brocoli au bol",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 11,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "brocoli-surgele", "quantite_g": 350 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "emmental-rape", "quantite_g": 70 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets le brocoli encore surgelé dans un plat avec trois cuillères d'eau, couvre d'une assiette et chauffe 7 minutes à pleine puissance.",
+      "Égoutte soigneusement l'eau rendue, sinon le gratin sera aqueux et sans goût.",
+      "Ajoute le thon égoutté et émietté, la crème, le sel et le poivre, et mélange délicatement pour ne pas écraser les bouquets.",
+      "Parsème d'emmental et remets 3 minutes à mi-puissance, sans couvrir.",
+      "Le fromage ne dorera pas au micro-ondes, mais il doit être totalement fondu et le mélange bouillonner sur les bords."
+    ],
+    "astuce": "Pour un dessus plus croustillant, mélange une cuillère de chapelure à l'emmental avant de le parsemer."
+  },
+  {
+    "slug": "epinards-surgeles-et-oeufs-au-bol",
+    "titre": "Épinards surgelés et œufs au bol",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 9,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "epinards-surgeles", "quantite_g": 300 },
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "emmental-rape", "quantite_g": 40 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 50 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les épinards encore surgelés dans un plat, couvre d'une assiette et chauffe 6 minutes à pleine puissance en remuant à mi-cuisson.",
+      "Égoutte l'eau, ajoute la crème, le sel et le poivre, puis répartis les épinards dans deux bols.",
+      "Casse deux œufs dans chaque bol et pique les jaunes avec la pointe d'un couteau pour qu'ils n'éclatent pas.",
+      "Parsème d'emmental et cuis 3 minutes à mi-puissance, sans jamais couvrir hermétiquement.",
+      "Arrête quand les blancs sont opaques et les jaunes encore souples sous le doigt."
+    ],
+    "astuce": "Les œufs continuent de cuire hors du micro-ondes : sors-les 20 secondes avant ce qui te semble parfait."
+  },
+  {
+    "slug": "mug-sale-au-jambon-et-oeuf",
+    "titre": "Mug salé au jambon, œuf et pain de mie",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 3,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 100 },
+      { "slug": "oeufs", "quantite_g": 180 },
+      { "slug": "jambon-blanc", "quantite_g": 120 },
+      { "slug": "emmental-rape", "quantite_g": 40 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 50 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le pain de mie en cubes d'un centimètre et le jambon en lanières.",
+      "Bats les trois œufs avec le lait et le poivre dans un bol, puis ajoute le pain, le jambon et l'emmental.",
+      "Laisse le pain s'imbiber une minute : il gonfle et donne une texture de gratin au lieu d'une omelette caoutchouteuse.",
+      "Répartis dans deux grands mugs remplis aux deux tiers seulement, car le mélange monte beaucoup à la cuisson.",
+      "Cuis 2 minutes 30 à mi-puissance sans couvrir, jusqu'à ce que le dessus soit gonflé et ne colle plus au doigt."
+    ],
+    "astuce": "Si le centre est encore liquide, remets par tranches de 20 secondes, jamais une minute d'un coup."
+  },
+  {
+    "slug": "soupe-de-tomate-enrichie-aux-pois-chiches",
+    "titre": "Soupe de tomate enrichie aux pois chiches",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 9,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "tomates-concassees", "quantite_g": 300 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "emmental-rape", "quantite_g": 60 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "Verse les tomates concassées dans un grand bol avec 250 ml d'eau et le bouillon cube émietté.",
+      "Ajoute les pois chiches égouttés et rincés ainsi que le cumin.",
+      "Couvre d'une assiette et chauffe 7 minutes à pleine puissance, en remuant à 3 minutes.",
+      "Écrase un tiers des pois chiches à la fourchette directement dans le bol : c'est ce qui épaissit la soupe sans mixeur.",
+      "Répartis dans deux bols, parsème d'emmental et remets 1 minute à mi-puissance pour qu'il fonde, puis arrose d'huile."
+    ],
+    "astuce": "Une soupe de placard devient un vrai dîner dès qu'on y met une conserve de légumineuses et du fromage."
+  },
+  {
+    "slug": "soupe-de-lentilles-corail-au-cumin",
+    "titre": "Soupe de lentilles corail au cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 170 },
+      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Rince les lentilles corail et mets-les dans un très grand bol avec 600 ml d'eau et le bouillon cube émietté.",
+      "Ajoute les carottes coupées en rondelles fines et le cumin.",
+      "Cuis 14 minutes à pleine puissance sans couvrir : les lentilles moussent, et un bol trop petit déborde à coup sûr.",
+      "Remue toutes les 4 minutes et surveille le niveau ; si ça épaissit trop vite, rajoute un peu d'eau.",
+      "Écrase à la fourchette pour une texture veloutée, sale hors du micro-ondes et ajoute l'huile."
+    ],
+    "astuce": "Sale seulement à la fin : le sel en début de cuisson ralentit l'éclatement des lentilles."
+  },
+  {
+    "slug": "melange-wok-aux-crevettes-et-soja",
+    "titre": "Mélange wok aux crevettes et sauce soja",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "melange-wok-surgele", "quantite_g": 400 },
+      { "slug": "crevettes-surgelees", "quantite_g": 250 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "ail-en-poudre", "quantite_g": 3 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets le mélange de légumes encore surgelé dans un grand plat, couvre d'une assiette et chauffe 7 minutes à pleine puissance.",
+      "Remue à 4 minutes pour casser les blocs de glace et répartir la chaleur.",
+      "Égoutte l'eau rendue par les légumes, sinon la sauce sera diluée et fade.",
+      "Ajoute les crevettes encore surgelées, la sauce soja, l'ail en poudre et l'huile, recouvre et remets 4 minutes à mi-puissance.",
+      "Les crevettes sont prêtes dès qu'elles sont roses et fermes ; au-delà elles deviennent caoutchouteuses."
+    ],
+    "astuce": "Ajoute la sauce soja seulement à la fin : chauffée trop longtemps, elle devient amère et trop salée."
+  },
+  {
+    "slug": "emince-de-poulet-et-legumes-surgeles-au-curry",
+    "titre": "Émincé de poulet et légumes surgelés au curry",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "emince-de-poulet-surgele", "quantite_g": 300 },
+      { "slug": "poelee-de-legumes-surgelee", "quantite_g": 400 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Mets l'émincé de poulet encore surgelé dans un plat creux avec trois cuillères d'eau, couvre d'une assiette et chauffe 6 minutes à pleine puissance.",
+      "Sépare les morceaux à la fourchette dès qu'ils se détachent, ils cuiront alors de façon régulière.",
+      "Ajoute les légumes encore surgelés, le curry et le sel, recouvre et remets 6 minutes à pleine puissance.",
+      "Remue à mi-cuisson et coupe un morceau de poulet en deux : il ne doit plus être rosé au centre.",
+      "Verse la crème et l'huile, mélange et remets 2 minutes à mi-puissance pour lier la sauce."
+    ],
+    "astuce": "Jette l'eau rendue par la décongélation avant d'ajouter la crème, sinon la sauce ne prendra jamais."
+  },
+  {
+    "slug": "ratatouille-surgelee-aux-oeufs-au-bol",
+    "titre": "Ratatouille surgelée aux œufs au bol",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "ratatouille-surgelee", "quantite_g": 400 },
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "emmental-rape", "quantite_g": 40 },
+      { "slug": "herbes-de-provence", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Verse la ratatouille encore surgelée dans un plat creux, couvre d'une assiette et chauffe 8 minutes à pleine puissance.",
+      "Remue à 4 minutes pour casser le bloc, sinon le centre reste glacé pendant que les bords bouillonnent.",
+      "Ajoute les herbes de Provence, le sel et l'huile, puis creuse quatre petits nids dans la ratatouille avec le dos d'une cuillère.",
+      "Casse un œuf dans chaque nid et pique les jaunes avec la pointe d'un couteau, sans quoi ils éclatent.",
+      "Parsème d'emmental et cuis 3 minutes à mi-puissance sans couvrir hermétiquement, jusqu'à ce que les blancs soient pris."
+    ],
+    "astuce": "Si la ratatouille rend beaucoup d'eau, retire-la à la cuillère avant de casser les œufs."
+  },
+  {
+    "slug": "saumon-surgele-et-haricots-verts-au-citron",
+    "titre": "Saumon surgelé et haricots verts au citron",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "filet-de-saumon-surgele", "quantite_g": 280 },
+      { "slug": "haricots-verts-surgeles", "quantite_g": 350 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Pose les filets de saumon encore surgelés dans un plat, couvre d'une assiette et décongèle 5 minutes à mi-puissance.",
+      "Dispose les haricots verts surgelés tout autour du poisson, ajoute quatre cuillères d'eau et le sel.",
+      "Recouvre et cuis 8 minutes à mi-puissance : la cuisson douce évite que le saumon rende cette albumine blanche peu appétissante.",
+      "Retourne les filets à mi-cuisson et vérifie au centre que la chair se sépare en lamelles.",
+      "Arrose d'huile d'olive et de jus de citron, poivre et sers avec le jus de cuisson."
+    ],
+    "astuce": "Un filet épais peut demander 2 minutes de plus : ajoute-les toujours à mi-puissance, jamais à pleine puissance."
+  },
+  {
+    "slug": "bol-de-boeuf-hache-et-haricots-rouges-au-cumin",
+    "titre": "Bol de bœuf haché et haricots rouges au cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-surgele", "quantite_g": 250 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 300 },
+      { "slug": "coulis-de-tomate", "quantite_g": 150 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Pose les steaks hachés encore surgelés dans un plat creux, couvre d'une assiette et chauffe 6 minutes à pleine puissance.",
+      "Écrase-les à la fourchette dès qu'ils sont souples pour obtenir de la viande émiettée, puis jette l'eau rendue.",
+      "Ajoute les haricots rouges égouttés et rincés, le coulis de tomate, le cumin et le sel.",
+      "Recouvre et cuis 6 minutes à pleine puissance en remuant à mi-cuisson : la viande ne doit plus être rosée nulle part.",
+      "Ajoute l'huile, mélange et laisse reposer 2 minutes couvert, le temps que la sauce épaississe."
+    ],
+    "astuce": "Émiette la viande le plus finement possible : au micro-ondes, un gros morceau reste cru au cœur."
+  },
+  {
+    "slug": "pommes-de-terre-fondantes-au-fromage-a-raclette",
+    "titre": "Pommes de terre fondantes au fromage à raclette",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 13,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 520 },
+      { "slug": "fromage-a-raclette", "quantite_g": 200 },
+      { "slug": "creme-liquide-legere", "quantite_g": 80 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en rondelles de quatre millimètres sans les éplucher : plus elles sont fines, plus la cuisson est régulière.",
+      "Étale-les en couches dans un plat creux, sale, poivre, ajoute le thym et verse la crème dessus.",
+      "Couvre d'une assiette et cuis 11 minutes à pleine puissance, en remuant délicatement à 6 minutes.",
+      "Pique une rondelle prise au centre : si le couteau la traverse sans résistance, c'est cuit, sinon remets 2 minutes.",
+      "Pose les tranches de raclette sur le dessus et remets 2 minutes à mi-puissance, jusqu'à ce que le fromage soit complètement fondu."
+    ],
+    "astuce": "Le dessus reste pâle et fondant plutôt que doré : un tour de poivre au moment de servir lui donne du relief."
+  },
+  {
+    "slug": "pommes-de-terre-ecrasees-aux-sardines",
+    "titre": "Pommes de terre écrasées aux sardines et citron",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 520 },
+      { "slug": "sardines-a-l-huile", "quantite_g": 200 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de trois centimètres et mets-les dans un plat avec quatre cuillères d'eau et le sel.",
+      "Couvre d'une assiette et cuis 11 minutes à pleine puissance, en remuant à 6 minutes.",
+      "Un cube doit s'écraser sans effort contre la paroi du plat : c'est le signe qu'ils sont cuits.",
+      "Égoutte, écrase grossièrement à la fourchette et verse l'huile des sardines dessus, elle remplace le beurre et parfume tout.",
+      "Ajoute les sardines en gros morceaux, le jus de citron, le persil ciselé et le poivre, puis mélange sans réduire en purée."
+    ],
+    "astuce": "Retire l'arête centrale des sardines si la texture te gêne, mais elle est molle et se mange sans problème."
+  },
+  {
+    "slug": "nouilles-au-tofu-fume-et-mais",
+    "titre": "Nouilles au tofu fumé et maïs",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "nouilles-chinoises", "quantite_g": 140 },
+      { "slug": "tofu-fume", "quantite_g": 250 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "ail-en-poudre", "quantite_g": 3 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 }
+    ],
+    "etapes": [
+      "Chauffe 600 ml d'eau dans un grand bol pendant 5 minutes à pleine puissance, jusqu'à ce qu'elle fume franchement.",
+      "Plonge les nouilles dedans, couvre d'une assiette et laisse-les gonfler 4 minutes hors du micro-ondes.",
+      "Pendant ce temps, coupe le tofu fumé en bâtonnets et égoutte le maïs.",
+      "Mets le tofu et le maïs dans un plat avec la sauce soja, l'ail en poudre et l'huile, puis chauffe 3 minutes à pleine puissance.",
+      "Égoutte les nouilles, mélange-les au tofu et au maïs et sers immédiatement, tant que c'est brûlant."
+    ],
+    "astuce": "Sors l'eau brûlante avec un torchon et remue-la avant d'y plonger les nouilles : elle peut bouillir d'un coup."
+  }
+]

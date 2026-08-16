@@ -1,17 +1,17 @@
 [
   {
-    "slug": "tajine-de-poulet-au-four-abricots-secs",
-    "titre": "Tajine de poulet au four aux abricots secs",
+    "slug": "tajine-de-dinde-abricots-secs-carottes",
+    "titre": "Tajine de dinde aux abricots secs et carottes",
     "type_repas": "diner",
     "temps_prep_min": 12,
-    "temps_cuisson_min": 33,
+    "temps_cuisson_min": 28,
     "portions_base": 2,
     "materiel": ["four"],
     "tags": ["monde", "famille"],
-    "famille_proteine": "poulet",
+    "famille_proteine": "dinde",
     "ingredients": [
-      { "slug": "cuisse-de-poulet", "quantite_g": 400 },
-      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "escalope-de-dinde", "quantite_g": 300 },
+      { "slug": "carotte", "quantite_g": 250 },
       { "slug": "abricots-secs", "quantite_g": 60 },
       { "slug": "oignon", "quantite_g": 100 },
       { "slug": "cumin", "quantite_g": 3 },
@@ -20,13 +20,13 @@
       { "slug": "sel", "quantite_g": 3 }
     ],
     "etapes": [
-      "Coupe les carottes en rondelles épaisses et l'oignon en gros quartiers, puis étale-les au fond d'un plat à four.",
-      "Pose les cuisses de poulet peau vers le haut sur les légumes et glisse les abricots secs entre les morceaux.",
-      "Arrose d'huile d'olive, saupoudre le cumin, le curcuma et le sel, et frotte le poulet avec les doigts pour que les épices tiennent sur la peau.",
-      "Verse 15 cl d'eau du robinet dans le fond du plat : c'est cette eau qui va faire un jus sirupeux et empêcher les abricots de brûler.",
-      "Enfourne à 200 °C pendant 33 minutes ; le poulet est cuit quand le jus qui perle près de l'os est clair et plus du tout rosé."
+      "Coupe les carottes en rondelles fines et l'oignon en lamelles, puis étale-les au fond d'un plat à four avec les abricots secs coupés en deux.",
+      "Arrose d'huile d'olive, ajoute le cumin, le curcuma et le sel, verse 15 cl d'eau du robinet et mélange : cette eau devient le jus sirupeux du tajine.",
+      "Coupe les escalopes de dinde en gros morceaux et enfonce-les dans les légumes pour qu'elles cuisent dans le liquide au lieu de sécher.",
+      "Couvre d'aluminium bien pincé sur les bords et enfourne à 200 °C pour 20 minutes.",
+      "Retire l'aluminium et poursuis 8 minutes : les carottes doivent se percer sans résistance et le jus napper le fond du plat."
     ],
-    "astuce": "Si le plat sèche avant la fin, rajoute une demi-tasse d'eau chaude du robinet et poursuis la cuisson."
+    "astuce": "Coupe la dinde en morceaux d'au moins trois centimètres : plus petits, ils deviennent secs et filandreux avant la fin."
   },
   {
     "slug": "poulet-tandoori-au-yaourt-four",
@@ -434,8 +434,8 @@
     "astuce": "Rince le riz jusqu'à ce que l'eau soit claire : c'est ce qui donne des grains détachés au lieu d'un bloc collant."
   },
   {
-    "slug": "poulet-lait-de-coco-curry-au-four",
-    "titre": "Poulet au lait de coco et curry au four",
+    "slug": "poulet-roti-coco-patate-douce",
+    "titre": "Poulet rôti à la coco et patate douce",
     "type_repas": "diner",
     "temps_prep_min": 10,
     "temps_cuisson_min": 33,
@@ -450,7 +450,7 @@
       { "slug": "poivron-rouge", "quantite_g": 150 },
       { "slug": "curry", "quantite_g": 5 },
       { "slug": "curcuma", "quantite_g": 2 },
-      { "slug": "citron-vert", "quantite_g": 40 },
+      { "slug": "citron-vert", "quantite_g": 30 },
       { "slug": "sel", "quantite_g": 3 }
     ],
     "etapes": [

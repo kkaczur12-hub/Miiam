@@ -6,16 +6,39 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["famille", "gourmand"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "famille",
+      "gourmand"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "pomme-de-terre", "quantite_g": 600 },
-      { "slug": "yaourt-grec", "quantite_g": 120 },
-      { "slug": "huile-de-tournesol", "quantite_g": 15 },
-      { "slug": "ail-en-poudre", "quantite_g": 2 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 600
+      },
+      {
+        "slug": "yaourt-grec",
+        "quantite_g": 120
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "ail-en-poudre",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe les pommes de terre en bâtonnets d'un centimètre d'épaisseur, tous de la même taille pour qu'ils cuisent ensemble.",
@@ -33,16 +56,39 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 22,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["famille", "gourmand"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "famille",
+      "gourmand"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "pomme-de-terre", "quantite_g": 600 },
-      { "slug": "emmental-rape", "quantite_g": 70 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "herbes-de-provence", "quantite_g": 3 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 600
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 70
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "herbes-de-provence",
+        "quantite_g": 3
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe les pommes de terre en cubes de deux centimètres sans les éplucher, la peau devient croustillante à l'air chaud.",
@@ -60,16 +106,39 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["healthy", "monde"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "healthy",
+      "monde"
+    ],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "patate-douce", "quantite_g": 500 },
-      { "slug": "feta", "quantite_g": 100 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "cumin", "quantite_g": 3 },
-      { "slug": "sel", "quantite_g": 2 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "patate-douce",
+        "quantite_g": 500
+      },
+      {
+        "slug": "feta",
+        "quantite_g": 100
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 3
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Épluche les patates douces et coupe-les en cubes de deux centimètres : plus petits, ils se transforment en purée à l'intérieur du panier.",
@@ -87,16 +156,39 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["healthy", "monde"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "healthy",
+      "monde"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "chou-fleur", "quantite_g": 400 },
-      { "slug": "pois-chiches-en-conserve", "quantite_g": 240 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "curcuma", "quantite_g": 3 },
-      { "slug": "cumin", "quantite_g": 2 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "chou-fleur",
+        "quantite_g": 400
+      },
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 240
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "curcuma",
+        "quantite_g": 3
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Détaille le chou-fleur en petits bouquets réguliers et égoutte les pois chiches, puis sèche-les dans un torchon.",
@@ -114,17 +206,43 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 12,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["healthy", "rapide"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "healthy",
+      "rapide"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "brocoli", "quantite_g": 450 },
-      { "slug": "parmesan", "quantite_g": 40 },
-      { "slug": "amandes", "quantite_g": 40 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 2 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "brocoli",
+        "quantite_g": 450
+      },
+      {
+        "slug": "parmesan",
+        "quantite_g": 40
+      },
+      {
+        "slug": "amandes",
+        "quantite_g": 40
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Détaille le brocoli en bouquets pas plus gros qu'une noix et mélange-les avec l'huile, le sel et le poivre.",
@@ -142,16 +260,39 @@
     "temps_prep_min": 12,
     "temps_cuisson_min": 14,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["gourmand", "famille"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "gourmand",
+      "famille"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "courgette", "quantite_g": 500 },
-      { "slug": "chapelure", "quantite_g": 70 },
-      { "slug": "oeufs", "quantite_g": 60 },
-      { "slug": "parmesan", "quantite_g": 30 },
-      { "slug": "huile-de-tournesol", "quantite_g": 10 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "courgette",
+        "quantite_g": 500
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 70
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 60
+      },
+      {
+        "slug": "parmesan",
+        "quantite_g": 30
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Coupe les courgettes en bâtonnets épais et sèche-les dans un torchon : leur eau est l'ennemie de la panure.",
@@ -169,16 +310,39 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 18,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["healthy", "monde"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "healthy",
+      "monde"
+    ],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "aubergine", "quantite_g": 500 },
-      { "slug": "feta", "quantite_g": 100 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "origan", "quantite_g": 2 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "aubergine",
+        "quantite_g": 500
+      },
+      {
+        "slug": "feta",
+        "quantite_g": 100
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe les aubergines en cubes de trois centimètres : plus petits, ils absorberaient toute l'huile et s'effondreraient.",
@@ -196,16 +360,39 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 16,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["healthy", "gourmand"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "healthy",
+      "gourmand"
+    ],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "poivron-rouge", "quantite_g": 250 },
-      { "slug": "poivron-vert", "quantite_g": 250 },
-      { "slug": "mozzarella", "quantite_g": 125 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "origan", "quantite_g": 2 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "poivron-rouge",
+        "quantite_g": 250
+      },
+      {
+        "slug": "poivron-vert",
+        "quantite_g": 250
+      },
+      {
+        "slug": "mozzarella",
+        "quantite_g": 125
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Coupe les poivrons en larges lanières et retire soigneusement toutes les graines et les parties blanches, qui sont amères.",
@@ -223,16 +410,39 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 18,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["healthy", "proteines"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "healthy",
+      "proteines"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
-      { "slug": "yaourt-grec", "quantite_g": 120 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "paprika", "quantite_g": 4 },
-      { "slug": "cumin", "quantite_g": 2 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 400
+      },
+      {
+        "slug": "yaourt-grec",
+        "quantite_g": 120
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 4
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Égoutte les pois chiches, rince-les et roule-les longuement dans un torchon jusqu'à ce qu'ils soient parfaitement secs.",
@@ -250,16 +460,39 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 18,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["proteines", "monde"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": "tofu",
     "ingredients": [
-      { "slug": "tofu-nature", "quantite_g": 300 },
-      { "slug": "poivron-rouge", "quantite_g": 200 },
-      { "slug": "farine", "quantite_g": 30 },
-      { "slug": "sauce-soja", "quantite_g": 20 },
-      { "slug": "huile-de-tournesol", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 1 }
+      {
+        "slug": "tofu-nature",
+        "quantite_g": 300
+      },
+      {
+        "slug": "poivron-rouge",
+        "quantite_g": 200
+      },
+      {
+        "slug": "farine",
+        "quantite_g": 30
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 20
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Presse le tofu entre deux assiettes avec du papier absorbant pendant cinq minutes : moins il contient d'eau, plus il croustille.",
@@ -277,16 +510,39 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 16,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["healthy", "proteines"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "healthy",
+      "proteines"
+    ],
     "famille_proteine": "tofu",
     "ingredients": [
-      { "slug": "tofu-fume", "quantite_g": 250 },
-      { "slug": "brocoli", "quantite_g": 400 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "ail-en-poudre", "quantite_g": 2 },
-      { "slug": "sel", "quantite_g": 2 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "tofu-fume",
+        "quantite_g": 250
+      },
+      {
+        "slug": "brocoli",
+        "quantite_g": 400
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "ail-en-poudre",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe le tofu fumé en bâtonnets épais et détaille le brocoli en petits bouquets.",
@@ -304,16 +560,39 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 10,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["rapide", "gourmand"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "chevre-buche", "quantite_g": 200 },
-      { "slug": "chapelure", "quantite_g": 60 },
-      { "slug": "oeufs", "quantite_g": 60 },
-      { "slug": "miel", "quantite_g": 15 },
-      { "slug": "huile-d-olive", "quantite_g": 10 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "chevre-buche",
+        "quantite_g": 200
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 60
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 60
+      },
+      {
+        "slug": "miel",
+        "quantite_g": 15
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 10
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe la bûche de chèvre en tronçons épais de trois centimètres, en essuyant le couteau entre chaque coupe.",
@@ -331,16 +610,39 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["rapide", "gourmand"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "gnocchis", "quantite_g": 400 },
-      { "slug": "tomate-cerise", "quantite_g": 200 },
-      { "slug": "pesto", "quantite_g": 50 },
-      { "slug": "huile-d-olive", "quantite_g": 10 },
-      { "slug": "sel", "quantite_g": 2 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "gnocchis",
+        "quantite_g": 400
+      },
+      {
+        "slug": "tomate-cerise",
+        "quantite_g": 200
+      },
+      {
+        "slug": "pesto",
+        "quantite_g": 50
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Sors les gnocchis du paquet et mélange-les crus avec l'huile, le sel et le poivre : ne les passe pas à l'eau, l'air fryer les cuit directement.",
@@ -353,22 +655,48 @@
   },
   {
     "slug": "airfryer-tortillas-haricots-rouges-cheddar",
-    "titre": "Tortillas croustillantes aux haricots rouges et cheddar à l'air fryer",
+    "titre": "Tortillas croustillantes aux haricots rouges",
     "type_repas": "diner",
     "temps_prep_min": 10,
     "temps_cuisson_min": 10,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["rapide", "monde"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "rapide",
+      "monde"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "tortillas-de-ble", "quantite_g": 160 },
-      { "slug": "haricots-rouges-en-conserve", "quantite_g": 240 },
-      { "slug": "cheddar-en-tranches", "quantite_g": 80 },
-      { "slug": "mais-en-conserve", "quantite_g": 100 },
-      { "slug": "huile-d-olive", "quantite_g": 10 },
-      { "slug": "cumin", "quantite_g": 2 },
-      { "slug": "sel", "quantite_g": 2 }
+      {
+        "slug": "tortillas-de-ble",
+        "quantite_g": 160
+      },
+      {
+        "slug": "haricots-rouges-en-conserve",
+        "quantite_g": 240
+      },
+      {
+        "slug": "cheddar-en-tranches",
+        "quantite_g": 80
+      },
+      {
+        "slug": "mais-en-conserve",
+        "quantite_g": 100
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 10
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      }
     ],
     "etapes": [
       "Égoutte les haricots rouges et le maïs, puis écrase grossièrement la moitié des haricots à la fourchette avec le cumin et le sel.",
@@ -386,16 +714,39 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["healthy", "famille"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "healthy",
+      "famille"
+    ],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "poelee-de-legumes-surgelee", "quantite_g": 500 },
-      { "slug": "feta", "quantite_g": 100 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "herbes-de-provence", "quantite_g": 3 },
-      { "slug": "sel", "quantite_g": 2 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "poelee-de-legumes-surgelee",
+        "quantite_g": 500
+      },
+      {
+        "slug": "feta",
+        "quantite_g": 100
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "herbes-de-provence",
+        "quantite_g": 3
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Verse les légumes encore surgelés dans un saladier et mélange-les avec l'huile, les herbes et le poivre, sans les décongeler.",
@@ -413,16 +764,39 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["healthy", "rapide"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "healthy",
+      "rapide"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "haricots-verts-surgeles", "quantite_g": 450 },
-      { "slug": "amandes", "quantite_g": 40 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "haricots-verts-surgeles",
+        "quantite_g": 450
+      },
+      {
+        "slug": "amandes",
+        "quantite_g": 40
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Mélange les haricots verts encore surgelés avec l'huile, le sel et le poivre, sans attendre qu'ils décongèlent.",
@@ -440,16 +814,39 @@
     "temps_prep_min": 12,
     "temps_cuisson_min": 18,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["healthy", "gourmand"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "healthy",
+      "gourmand"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "courge-butternut", "quantite_g": 500 },
-      { "slug": "noix", "quantite_g": 40 },
-      { "slug": "miel", "quantite_g": 20 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "thym", "quantite_g": 2 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "courge-butternut",
+        "quantite_g": 500
+      },
+      {
+        "slug": "noix",
+        "quantite_g": 40
+      },
+      {
+        "slug": "miel",
+        "quantite_g": 20
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "thym",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Épluche la butternut, retire les graines et coupe la chair en cubes de trois centimètres.",
@@ -467,16 +864,39 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["healthy", "monde"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "healthy",
+      "monde"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "carotte", "quantite_g": 500 },
-      { "slug": "yaourt-grec", "quantite_g": 120 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "cumin", "quantite_g": 3 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "carotte",
+        "quantite_g": 500
+      },
+      {
+        "slug": "yaourt-grec",
+        "quantite_g": 120
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 3
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe les carottes en bâtonnets épais comme un doigt : trop fins, ils sécheraient avant de caraméliser.",
@@ -489,21 +909,44 @@
   },
   {
     "slug": "airfryer-champignons-farcis-fromage-herbes",
-    "titre": "Champignons farcis au fromage ail et fines herbes à l'air fryer",
+    "titre": "Champignons farcis au fromage ail et fines herbes",
     "type_repas": "diner",
     "temps_prep_min": 10,
     "temps_cuisson_min": 12,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["gourmand", "rapide"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "gourmand",
+      "famille"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "champignon-de-paris", "quantite_g": 400 },
-      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 120 },
-      { "slug": "chapelure", "quantite_g": 40 },
-      { "slug": "huile-d-olive", "quantite_g": 10 },
-      { "slug": "sel", "quantite_g": 2 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "champignon-de-paris",
+        "quantite_g": 400
+      },
+      {
+        "slug": "fromage-ail-et-fines-herbes",
+        "quantite_g": 120
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 40
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Retire les pieds des champignons en les faisant pivoter et essuie les chapeaux avec un papier, sans les laver à l'eau.",
@@ -521,17 +964,43 @@
     "temps_prep_min": 12,
     "temps_cuisson_min": 16,
     "portions_base": 2,
-    "materiel": ["air_fryer"],
-    "tags": ["proteines", "healthy"],
+    "materiel": [
+      "air_fryer"
+    ],
+    "tags": [
+      "proteines",
+      "healthy"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
-      { "slug": "oeufs", "quantite_g": 60 },
-      { "slug": "chapelure", "quantite_g": 50 },
-      { "slug": "oignon", "quantite_g": 80 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "cumin", "quantite_g": 3 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 400
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 60
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 50
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 80
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 3
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Égoutte et sèche les pois chiches, puis écrase-les à la fourchette en laissant des morceaux : une purée trop lisse donne des galettes pâteuses.",

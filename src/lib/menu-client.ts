@@ -46,11 +46,17 @@ export function estAbonne(): boolean {
 export function activerAbonnement(formule: string) {
   window.localStorage.setItem(CLE_ABONNE, "1");
   window.localStorage.setItem("miam.formule", formule);
+  // Doublé en cookie pour que le serveur puisse verrouiller le contenu payant
+  // AVANT de l'envoyer. Aujourd'hui ce cookie est falsifiable ; quand Stripe sera
+  // branché il deviendra une session signée, et la barrière sera réelle sans qu'une
+  // seule ligne d'interface ne bouge.
+  document.cookie = "miam_abonne=1; path=/; max-age=31536000; samesite=lax";
 }
 
 export function resilier() {
   window.localStorage.removeItem(CLE_ABONNE);
   window.localStorage.removeItem("miam.formule");
+  document.cookie = "miam_abonne=; path=/; max-age=0; samesite=lax";
 }
 
 export function useAbonne() {

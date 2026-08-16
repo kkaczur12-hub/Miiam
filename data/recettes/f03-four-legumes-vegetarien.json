@@ -428,8 +428,8 @@
     "astuce": "Sale l'intérieur des tomates creusées et retourne-les 5 minutes : elles rendront moins d'eau dans le plat."
   },
   {
-    "slug": "poivrons-farcis-pois-chiches-feta",
-    "titre": "Poivrons farcis aux pois chiches et à la feta",
+    "slug": "poivrons-farcis-pois-chiches-cumin",
+    "titre": "Poivrons farcis aux pois chiches et au cumin",
     "type_repas": "diner",
     "temps_prep_min": 12,
     "temps_cuisson_min": 32,
@@ -439,21 +439,21 @@
     "famille_proteine": "legumineuse",
     "ingredients": [
       { "slug": "poivron-rouge", "quantite_g": 400 },
-      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
-      { "slug": "feta", "quantite_g": 100 },
-      { "slug": "coulis-de-tomate", "quantite_g": 100 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 300 },
+      { "slug": "coulis-de-tomate", "quantite_g": 120 },
+      { "slug": "chapelure", "quantite_g": 25 },
       { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "cumin", "quantite_g": 3 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
       "Allume le four à 200 °C, coupe les poivrons en deux dans la longueur et retire graines et cloisons blanches, qui sont amères.",
-      "Écrase la moitié des pois chiches à la fourchette et laisse l'autre moitié entière, puis mélange-les au coulis, à l'origan, au sel et au poivre.",
-      "Ajoute la feta émiettée à la farce en gardant une poignée pour le dessus.",
-      "Remplis les demi-poivrons, tasse un peu, arrose d'huile et pose-les côte à côte dans un plat.",
-      "Enfourne 32 minutes : les poivrons doivent s'affaisser et noircir sur les bords, sinon ils restent croquants et fades.",
-      "Parsème du reste de feta à la sortie du four et sers tiède."
+      "Écrase la moitié des pois chiches rincés à la fourchette et laisse l'autre moitié entière, pour avoir à la fois du liant et du mordant.",
+      "Mélange-les au coulis de tomate, au cumin, au sel et au poivre jusqu'à obtenir une farce épaisse qui tient sur la cuillère.",
+      "Remplis les demi-poivrons, tasse un peu, saupoudre de chapelure et arrose d'huile pour que le dessus croustille.",
+      "Range-les côte à côte dans un plat et enfourne 32 minutes : les poivrons doivent s'affaisser et noircir sur les bords, sinon ils restent croquants et fades.",
+      "Laisse tiédir 5 minutes avant de servir, la farce se tiendra au lieu de s'effondrer."
     ],
     "astuce": "Si les poivrons basculent, cale-les les uns contre les autres ou pose une boule de papier aluminium entre eux."
   },

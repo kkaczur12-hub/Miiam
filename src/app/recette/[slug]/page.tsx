@@ -24,7 +24,13 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
   const prixPortion = coutPortion(r, magasin?.coef_prix ?? 1);
 
   const temps = r.temps_prep_min + r.temps_cuisson_min;
-  const etapes = (r.etapes ?? []) as Etape[];
+  const toutesEtapes = (r.etapes ?? []) as Etape[];
+
+  // Les étapes payantes ne quittent pas le serveur pour un visiteur non abonné :
+  // les envoyer floutées en CSS laisserait la barrière tomber d'un clic droit.
+  // On ne transmet que la première, celle qu'on montre volontairement.
+  const abonne = (await cookies()).get("miam_abonne")?.value === "1";
+  const etapes = abonne ? toutesEtapes : toutesEtapes.slice(0, 1);
 
   return (
     <main className="lecture mx-auto w-full max-w-md pb-24">
@@ -105,7 +111,12 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
           ))}
         </ul>
 
-        <EtapesRecette etapes={etapes} astuce={r.astuce} titre={r.titre} />
+        <EtapesRecette
+          etapes={etapes}
+          nbEtapes={toutesEtapes.length}
+          astuce={abonne ? r.astuce : null}
+          titre={r.titre}
+        />
       </div>
     </main>
   );

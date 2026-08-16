@@ -1,0 +1,570 @@
+[
+  {
+    "slug": "bowl-de-riz-au-saumon-fume-et-avocat",
+    "titre": "Bowl de riz au saumon fumé et avocat",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 160 },
+      { "slug": "saumon-fume", "quantite_g": 160 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "citron-vert", "quantite_g": 30 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Cuis le riz 10 minutes dans l'eau salée, égoutte-le et étale-le sur une assiette pour qu'il refroidisse vite et reste en grains séparés.",
+      "Coupe le saumon fumé en larges lanières aux ciseaux et l'avocat en cubes que tu arroses aussitôt du jus de citron vert.",
+      "Range le riz froid au fond de la boîte et tasse-le légèrement pour faire une base plate.",
+      "Pose le saumon et l'avocat côte à côte sur le riz sans mélanger, chacun garde ainsi sa texture.",
+      "Emporte la sauce soja et le poivre dans un petit pot et verse-les au moment de manger : versés le matin, ils rendraient le riz gris et salé."
+    ],
+    "astuce": "Un riz cuit la veille et gardé au frigo se tient encore mieux qu'un riz refroidi à la va-vite le matin."
+  },
+  {
+    "slug": "bowl-de-quinoa-aux-pois-chiches-et-feta",
+    "titre": "Bowl de quinoa aux pois chiches et feta",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 150 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "feta", "quantite_g": 100 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "cumin", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Cuis le quinoa 10 minutes dans deux fois son volume d'eau salée, jusqu'à ce que les petits germes blancs se détachent.",
+      "Égoutte-le et étale-le pour le refroidir : enfermé chaud, il devient une masse compacte.",
+      "Rince les pois chiches, sèche-les et mélange-les avec l'huile, le cumin, le sel et le poivre.",
+      "Mets le quinoa au fond de la boîte, les pois chiches par-dessus, puis les tomates cerises coupées en deux et la feta écrasée.",
+      "Ferme et garde au frais ; en couches séparées, chaque élément garde sa texture et rien ne détrempe le quinoa."
+    ],
+    "astuce": "Si le quinoa a un goût amer, c'est qu'il n'a pas été rincé avant cuisson : passe-le trente secondes sous l'eau froide la prochaine fois."
+  },
+  {
+    "slug": "bowl-de-boulgour-au-poulet-et-citron",
+    "titre": "Bowl de boulgour au poulet et citron",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "boulgour", "quantite_g": 150 },
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "courgette", "quantite_g": 150 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets le boulgour dans une casserole avec une fois et demie son volume d'eau salée, porte à ébullition, coupe le feu et couvre 8 minutes.",
+      "Pendant ce temps, coupe le poulet en lanières et cuis-les 8 minutes dans une poêle chaude avec la moitié de l'huile, sans les remuer les quatre premières minutes pour qu'elles dorent.",
+      "Râpe la courgette crue en gros fils : crue elle reste croquante là où une courgette cuite deviendrait molle dans la boîte.",
+      "Laisse le boulgour et le poulet refroidir séparément dix minutes, puis mélange-les avec la courgette, le jus du citron, le reste d'huile et le poivre.",
+      "Mets en boîte une fois complètement froid et garde au frais jusqu'au départ."
+    ],
+    "astuce": "Vérifie que le poulet est cuit en coupant la plus grosse lanière en deux : la chair doit être blanche jusqu'au cœur, sans zone translucide."
+  },
+  {
+    "slug": "bowl-de-semoule-au-jambon-et-raisins-secs",
+    "titre": "Bowl de semoule au jambon et raisins secs",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "semoule-de-couscous", "quantite_g": 150 },
+      { "slug": "jambon-blanc", "quantite_g": 180 },
+      { "slug": "raisins-secs", "quantite_g": 50 },
+      { "slug": "carotte", "quantite_g": 120 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "cumin", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Porte à ébullition un volume d'eau salée égal à celui de la semoule, verse-le dessus, couvre et laisse gonfler 5 minutes.",
+      "Égraine la semoule à la fourchette en ajoutant l'huile : c'est l'huile qui empêche les grains de se souder en bloc en refroidissant.",
+      "Ajoute les raisins secs pendant que la semoule est encore tiède, ils gonflent et deviennent moelleux.",
+      "Râpe les carottes, coupe le jambon en lanières et mélange le tout avec le cumin et le poivre une fois la semoule froide.",
+      "Mets en boîte et garde au frais ; la semoule sèche est parfaite pour l'emport, elle ne rend jamais d'eau."
+    ],
+    "astuce": "Si la semoule reste dure, c'est qu'il manquait d'eau : ajoute deux cuillères d'eau chaude et recouvre trois minutes."
+  },
+  {
+    "slug": "bowl-de-riz-basmati-au-tofu-fume",
+    "titre": "Bowl de riz basmati au tofu fumé",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "riz-basmati", "quantite_g": 160 },
+      { "slug": "tofu-fume", "quantite_g": 200 },
+      { "slug": "carotte", "quantite_g": 150 },
+      { "slug": "gingembre-frais", "quantite_g": 10 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Cuis le riz basmati 10 minutes dans l'eau bouillante salée, égoutte-le et étale-le pour qu'il refroidisse sans coller.",
+      "Coupe le tofu fumé en cubes : il se mange froid tel quel, sa fermeté ne bouge pas de la journée.",
+      "Râpe les carottes et le gingembre frais, puis mélange-les avec l'huile et le poivre.",
+      "Tasse le riz froid au fond de la boîte, pose le tofu et les carottes au gingembre par-dessus.",
+      "Emporte la sauce soja dans un petit pot à verser au moment de manger : sur le riz depuis le matin, elle serait entièrement absorbée et trop salée."
+    ],
+    "astuce": "Le gingembre frais râpé se conserve mal une fois mélangé au riz humide : garde-le avec les carottes, plus sèches."
+  },
+  {
+    "slug": "bowl-de-pois-chiches-au-thon-et-mais",
+    "titre": "Bowl de pois chiches au thon et maïs",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 300 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "mais-en-conserve", "quantite_g": 120 },
+      { "slug": "poivron-rouge", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les pois chiches et le maïs à l'eau froide, puis laisse-les cinq minutes dans la passoire pour qu'ils finissent de s'égoutter.",
+      "Presse fort le couvercle de la boîte de thon pour en chasser toute l'eau avant de l'émietter.",
+      "Coupe le poivron en petits dés : cru, il apporte le croquant que ce bowl de conserves n'aurait pas sinon.",
+      "Mélange tout avec l'huile, le sel et le poivre, puis tasse dans la boîte.",
+      "Garde au frais ; ce bowl est entièrement fait d'ingrédients secs ou égouttés, il tient deux jours sans changer de texture."
+    ],
+    "astuce": "Ajoute une pointe de paprika si tu veux le sortir de sa routine sans rien acheter de plus."
+  },
+  {
+    "slug": "bowl-mexicain-aux-haricots-rouges-et-cheddar",
+    "titre": "Bowl mexicain aux haricots rouges et cheddar",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 350 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 100 },
+      { "slug": "mais-en-conserve", "quantite_g": 120 },
+      { "slug": "avocat", "quantite_g": 120 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince et égoutte les haricots rouges et le maïs, puis mélange-les avec l'huile, le piment, le sel et le poivre.",
+      "Coupe le cheddar en petits carrés et l'avocat en cubes au dernier moment.",
+      "Verse la base haricots-maïs dans la boîte et tasse-la pour faire un fond plat.",
+      "Range le cheddar d'un côté et l'avocat de l'autre, en surface : l'avocat posé sur le dessus s'oxyde beaucoup moins qu'enfoui dans la salade.",
+      "Ferme et garde au frais, puis mélange d'un coup de fourchette juste avant de manger."
+    ],
+    "astuce": "Pas d'avocat mûr sous la main ? Double la dose de cheddar, le bowl reste équilibré et tout aussi rassasiant."
+  },
+  {
+    "slug": "bowl-de-pois-chiches-au-cumin-et-yaourt-grec",
+    "titre": "Bowl de pois chiches au cumin et yaourt grec",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 450 },
+      { "slug": "yaourt-grec", "quantite_g": 150 },
+      { "slug": "concombre", "quantite_g": 150 },
+      { "slug": "coriandre-fraiche", "quantite_g": 10 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les pois chiches, sèche-les dans un torchon et mélange-les avec l'huile, le cumin, le sel et le poivre.",
+      "Coupe le concombre en deux, retire le cœur plein de graines à la cuillère et taille le reste en dés.",
+      "Mélange le yaourt grec avec la coriandre ciselée dans un petit pot fermé, séparément.",
+      "Mets les pois chiches au fond de la boîte et les dés de concombre par-dessus.",
+      "Verse le yaourt au moment de manger : mélangé le matin, il se délaye dans l'eau du concombre et devient liquide."
+    ],
+    "astuce": "Écrase une poignée de pois chiches avant de les assaisonner, ils accrocheront mieux le yaourt une fois mélangés."
+  },
+  {
+    "slug": "bowl-mediterraneen-a-la-feta-et-aux-olives",
+    "titre": "Bowl méditerranéen à la feta et aux olives",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "feta", "quantite_g": 200 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "concombre", "quantite_g": 150 },
+      { "slug": "olives-vertes", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince et sèche les pois chiches, puis mélange-les avec l'huile, l'origan et le poivre.",
+      "Épépine le concombre et coupe-le en dés épais, sale-les et laisse-les égoutter cinq minutes dans une passoire.",
+      "Éponge les dés de concombre et coupe la feta en gros cubes.",
+      "Range en secteurs dans la boîte : pois chiches, concombre, olives et feta chacun de leur côté.",
+      "Ferme et garde au frais ; en secteurs, la feta ne s'imbibe pas et le concombre ne noie pas les pois chiches."
+    ],
+    "astuce": "Goûte avant de saler : entre la feta et les olives, ce bowl est souvent déjà assez salé comme ça."
+  },
+  {
+    "slug": "poke-bowl-au-saumon-fume-et-boulgour",
+    "titre": "Poke bowl au saumon fumé et boulgour",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "boulgour", "quantite_g": 120 },
+      { "slug": "saumon-fume", "quantite_g": 160 },
+      { "slug": "concombre", "quantite_g": 150 },
+      { "slug": "avocat", "quantite_g": 120 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "citron-vert", "quantite_g": 20 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Couvre le boulgour fin d'eau froide dans un saladier et laisse-le gonfler 15 minutes : il devient tendre sans la moindre cuisson.",
+      "Presse-le entre tes mains pour retirer l'excédent d'eau, il doit être souple et pas détrempé.",
+      "Coupe le concombre épépiné en dés, l'avocat en cubes arrosés du jus de citron vert, et le saumon en lanières.",
+      "Tasse le boulgour au fond de la boîte et range les trois garnitures en secteurs bien séparés sur le dessus.",
+      "Emporte la sauce soja et le poivre à part et verse-les au moment de manger, sinon le boulgour boit tout et devient trop salé."
+    ],
+    "astuce": "Si ton boulgour est gros et reste ferme après 15 minutes, ajoute deux cuillères d'eau chaude du robinet et attends cinq minutes."
+  },
+  {
+    "slug": "bowl-au-tofu-fume-et-chou-blanc",
+    "titre": "Bowl au tofu fumé et chou blanc",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-fume", "quantite_g": 250 },
+      { "slug": "chou-blanc", "quantite_g": 250 },
+      { "slug": "carotte", "quantite_g": 120 },
+      { "slug": "graines-de-tournesol", "quantite_g": 30 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Émince le chou blanc en fils les plus fins possible : c'est la finesse qui le rend agréable à manger cru et froid.",
+      "Masse-le une minute entre tes mains avec l'huile pour l'assouplir sans le faire dégorger.",
+      "Râpe les carottes et coupe le tofu fumé en cubes, il se mange froid sans cuisson.",
+      "Mélange le chou, les carottes et le tofu avec la sauce soja et le poivre, puis tasse dans la boîte.",
+      "Garde les graines de tournesol dans un petit sachet à verser au dernier moment, sinon elles ramollissent au contact du chou."
+    ],
+    "astuce": "Ce chou-là ne s'affaisse pas : la boîte est encore croquante le lendemain, ce qui en fait un bon plat du dimanche soir pour la semaine."
+  },
+  {
+    "slug": "bowl-aux-crevettes-et-concombre-au-soja",
+    "titre": "Bowl aux crevettes et concombre au soja",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "crevettes-cuites", "quantite_g": 220 },
+      { "slug": "concombre", "quantite_g": 200 },
+      { "slug": "mais-en-conserve", "quantite_g": 100 },
+      { "slug": "citron-vert", "quantite_g": 25 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le concombre en deux, gratte les graines à la cuillère et taille-le en demi-lunes épaisses.",
+      "Sale-les légèrement, laisse-les dégorger cinq minutes puis éponge-les dans un torchon.",
+      "Égoutte le maïs et mélange-le au concombre avec l'huile et le poivre.",
+      "Pose les crevettes entières sur le dessus dans la boîte, sans mélanger, pour qu'elles restent fermes.",
+      "Emporte la sauce soja et le jus de citron vert dans un petit pot et verse-les au moment de manger."
+    ],
+    "astuce": "Transporte cette boîte avec un pack de froid : les crevettes cuites sont l'ingrédient le plus fragile de tout le répertoire de boîtes froides."
+  },
+  {
+    "slug": "bowl-au-tofu-poivron-et-cacahuete",
+    "titre": "Bowl au tofu, poivron et beurre de cacahuète",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "rapide", "monde"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 300 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 40 },
+      { "slug": "citron-vert", "quantite_g": 20 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "piment-en-poudre", "quantite_g": 1 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Presse le bloc de tofu dix minutes entre deux feuilles de papier absorbant sous une assiette lestée : sans cette étape il reste spongieux et fade.",
+      "Coupe-le en cubes de deux centimètres et le poivron en lanières fines.",
+      "Fouette le beurre de cacahuète avec la sauce soja, le jus de citron vert, le piment et trois cuillères d'eau jusqu'à obtenir une sauce nappante.",
+      "Verse la moitié de la sauce sur le tofu et mélange délicatement pour ne pas casser les cubes.",
+      "Mets le tofu et le poivron en boîte, le reste de sauce dans un petit pot à verser sur place."
+    ],
+    "astuce": "Si la sauce cacahuète fige au frigo, remue-la avec une cuillère d'eau tiède, elle redevient nappante en dix secondes."
+  },
+  {
+    "slug": "bowl-au-jambon-betterave-et-fromage-blanc",
+    "titre": "Bowl au jambon, betterave et fromage blanc",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "jambon-blanc", "quantite_g": 200 },
+      { "slug": "betterave-cuite", "quantite_g": 250 },
+      { "slug": "fromage-blanc", "quantite_g": 150 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "moutarde", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Éponge soigneusement les betteraves cuites avant de les couper en cubes : elles arrivent gorgées de jus qui colorerait tout le bowl.",
+      "Coupe le jambon en lanières épaisses et range-le d'un côté de la boîte, les betteraves de l'autre.",
+      "Mélange le fromage blanc avec la moutarde, la ciboulette ciselée, le sel et le poivre.",
+      "Verse cette sauce dans un petit pot fermé plutôt que sur les betteraves, sinon elle vire au rose et se délaye.",
+      "Garde la boîte et le pot au frais, et nappe au moment de manger."
+    ],
+    "astuce": "Un fromage blanc à 0 % rend beaucoup d'eau : préfère un 20 % ou égoutte-le dix minutes dans une passoire fine."
+  },
+  {
+    "slug": "bowl-aux-sardines-tomate-et-pois-chiches",
+    "titre": "Bowl aux sardines, tomate et pois chiches",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "sardines-a-l-huile", "quantite_g": 180 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 300 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "persil-frais", "quantite_g": 15 },
+      { "slug": "citron", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les pois chiches, sèche-les et mélange-les avec le jus du citron, l'huile, le persil haché et le poivre.",
+      "Coupe les tomates cerises en deux et retire les graines à la pointe du couteau pour qu'elles ne rendent pas de jus.",
+      "Tasse les pois chiches au fond de la boîte, puis dispose les tomates sur une moitié de la surface.",
+      "Pose les filets de sardines entiers sur l'autre moitié : mélangés, ils se défont en bouillie pendant le transport.",
+      "Ferme la boîte et garde au frais ; tu écraseras les sardines à la fourchette au moment de manger si tu veux tout mélanger."
+    ],
+    "astuce": "Garde une cuillère de l'huile de la boîte de sardines pour la verser sur les pois chiches, elle vaut mieux que l'huile d'olive ici."
+  },
+  {
+    "slug": "bowl-mozzarella-tomate-cerise-et-basilic",
+    "titre": "Bowl mozzarella, tomate cerise et basilic",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "mozzarella", "quantite_g": 220 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "basilic-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte la mozzarella, coupe-la en cubes et laisse-la dix minutes sur du papier absorbant, elle est pleine de saumure.",
+      "Rince et sèche les pois chiches, puis mélange-les avec l'huile, le vinaigre, le sel et le poivre.",
+      "Coupe les tomates cerises en deux et déchire le basilic à la main plutôt qu'au couteau, il noircit moins.",
+      "Mets les pois chiches assaisonnés au fond de la boîte, puis la mozzarella épongée et les tomates par-dessus.",
+      "Ajoute le basilic tout en surface juste avant de fermer : au contact de la vinaigrette il se ternit en une heure."
+    ],
+    "astuce": "Pas de basilic frais ? Une pincée d'origan séché fait très bien le travail et ne craint pas le transport."
+  },
+  {
+    "slug": "bowl-au-thon-betterave-et-skyr",
+    "titre": "Bowl au thon, betterave et skyr",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "betterave-cuite", "quantite_g": 250 },
+      { "slug": "skyr", "quantite_g": 150 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "citron", "quantite_g": 25 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Éponge les betteraves cuites dans du papier absorbant puis coupe-les en cubes de deux centimètres.",
+      "Égoutte le thon en pressant la boîte et émiette-le en gros morceaux pour qu'il ne se transforme pas en pâte.",
+      "Mélange le skyr avec le jus du citron, la ciboulette ciselée, le sel et le poivre jusqu'à obtenir une sauce épaisse.",
+      "Range les betteraves d'un côté de la boîte et le thon de l'autre, sans les mélanger.",
+      "Transporte la sauce au skyr dans un petit pot et verse-la au moment de manger : mélangée aux betteraves, elle devient rose et liquide."
+    ],
+    "astuce": "Deux cuillères de skyr mélangées directement au thon avant de partir en font une rillette qui tient très bien, si tu n'as pas de petit pot."
+  },
+  {
+    "slug": "bowl-aux-haricots-rouges-avocat-et-graines-de-courge",
+    "titre": "Bowl aux haricots rouges, avocat et graines de courge",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "graines-de-courge", "quantite_g": 40 },
+      { "slug": "poivron-vert", "quantite_g": 120 },
+      { "slug": "citron-vert", "quantite_g": 25 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les haricots rouges jusqu'à ce que l'eau ressorte claire et secoue-les bien dans la passoire.",
+      "Mélange-les avec l'huile, la moitié du jus de citron vert, le sel et le poivre, puis tasse-les dans la boîte.",
+      "Coupe le poivron vert en petits dés et répartis-les sur les haricots.",
+      "Coupe l'avocat en cubes, arrose-les du reste de citron vert et pose-les en surface : au contact de l'air ils s'oxydent moins qu'enfouis.",
+      "Verse les graines de courge par-dessus au moment de manger pour qu'elles gardent leur croquant."
+    ],
+    "astuce": "Prépare la base haricots-poivron la veille et ajoute l'avocat le matin : c'est le seul ingrédient qui n'attend pas."
+  },
+  {
+    "slug": "bowl-au-comte-pomme-et-noix",
+    "titre": "Bowl au comté, pomme et noix",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "comte", "quantite_g": 160 },
+      { "slug": "pomme", "quantite_g": 200 },
+      { "slug": "noix", "quantite_g": 40 },
+      { "slug": "celeri-branche", "quantite_g": 150 },
+      { "slug": "moutarde", "quantite_g": 10 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Retire les fils du céleri en tirant dessus avec la lame d'un couteau, puis coupe les branches en fines demi-lunes.",
+      "Fouette la moutarde avec l'huile et le poivre pour obtenir une sauce qui nappe la cuillère.",
+      "Coupe la pomme en bâtonnets sans l'éplucher et enrobe-les tout de suite de sauce, le gras les empêche de brunir.",
+      "Coupe le comté en cubes et mélange-le avec le céleri et la pomme.",
+      "Mets en boîte et garde les noix concassées à part, elles ramolliraient au contact de la pomme."
+    ],
+    "astuce": "Sors le bowl du sac dix minutes avant de manger : le comté sorti du froid n'a presque aucun goût, tiède il s'ouvre complètement."
+  },
+  {
+    "slug": "bowl-aux-crevettes-mangue-et-avocat",
+    "titre": "Bowl aux crevettes, mangue et avocat",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "rapide", "monde"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "crevettes-cuites", "quantite_g": 220 },
+      { "slug": "mangue", "quantite_g": 200 },
+      { "slug": "avocat", "quantite_g": 120 },
+      { "slug": "coriandre-fraiche", "quantite_g": 10 },
+      { "slug": "citron-vert", "quantite_g": 25 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Choisis une mangue ferme qui cède à peine sous le doigt et coupe-la en cubes : trop mûre, elle se transforme en purée dans le sac.",
+      "Coupe l'avocat en cubes et arrose mangue et avocat du jus de citron vert, l'acidité les tient toute la matinée.",
+      "Mélange l'huile, le sel, le poivre et la coriandre ciselée avec les fruits.",
+      "Range les crevettes d'un côté de la boîte et les fruits de l'autre, sans mélanger : le jus sucré ramollirait les crevettes.",
+      "Ferme, garde au frais avec un pack de froid et mélange d'un coup de fourchette au moment de manger."
+    ],
+    "astuce": "Si tu n'as pas de coriandre, un peu de zeste de citron vert râpé donne le même effet de fraîcheur."
+  }
+]

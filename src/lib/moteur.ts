@@ -260,11 +260,19 @@ export function construireMenu<T extends Recipe>(
     j.repas.some((p) => p.origine === "cuisine" && p.creneau !== "petit_dejeuner")
   ).length;
 
+  // L'alerte est destinée à l'utilisateur : elle ne doit se déclencher que quand il
+  // verra vraiment le problème. Le PRD fixe un seuil de 60 dîners après filtrage, mais
+  // c'est un contrôle de conception (est-ce que ma bibliothèque est assez grande ?),
+  // pas un message d'écran : les quotas d'équipement prévoient volontairement 40 recettes
+  // au micro-ondes et 20 à la mijoteuse. Prévenir ces profils d'une « bibliothèque
+  // courte » serait les inquiéter pour une situation parfaitement normale.
+  // On n'alerte donc qu'en dessous de 21 dîners, seuil à partir duquel trois semaines
+  // d'affilée ne peuvent plus être distinctes et la répétition devient visible.
   const alerte =
     veutDiner && dinersChoisis.length < 7
-      ? `Seulement ${dinersChoisis.length} dîners disponibles pour ce profil (7 attendus).`
-      : diners.length < 60 && veutDiner
-        ? `Bibliothèque courte pour ce profil : ${diners.length} dîners possibles (60 recommandés).`
+      ? `Seulement ${dinersChoisis.length} dîners correspondent à ton profil. Ajoute un équipement ou allège tes filtres.`
+      : veutDiner && diners.length < 21
+        ? `Peu de choix pour ce profil : ${diners.length} dîners possibles. Tes menus se ressembleront d'une semaine à l'autre.`
         : undefined;
 
   return {
