@@ -89,6 +89,13 @@ NEXT_PUBLIC_PAYWALL_MOCK=0
 7. Redéployer, puis **faire un vrai paiement à 39 €** avec sa propre carte, vérifier
    l'arrivée dans la table `users`, et se rembourser. C'est le seul test qui compte.
 
+   Ce que ce test valide, et qu'aucun autre ne valide : au retour de Stripe, le
+   menu interroge `/api/session` pour vérifier la session auprès de Stripe et
+   ouvrir l'accès dans CE navigateur. Le webhook confirme le paiement côté
+   serveur quelques secondes plus tard, mais il ne peut pas toucher le navigateur
+   de la personne — sans cette vérification au retour, quelqu'un paie et reste
+   devant le mur.
+
 ---
 
 ## 4. L'e-mail — la brique qui manque encore
@@ -144,7 +151,23 @@ Un lien par créateur, sans exception — c'est ce qui permet de payer au bon RP
 
 ---
 
-## 6. Avant d'ouvrir les vannes
+## 6. Le trou connu : se reconnecter
+
+Aujourd'hui l'accès vit dans le navigateur. Quelqu'un qui vide son navigateur,
+change de téléphone ou passe en navigation privée **perd l'accès qu'il a payé**,
+et n'a aucun moyen de le retrouver.
+
+Ce n'est pas gênant le premier jour — tout le trafic est neuf — mais ça le devient
+dès la deuxième semaine, et c'est une demande de remboursement à chaque fois.
+
+La réparation demande le canal e-mail de l'étape 4 : la personne saisit son
+adresse, on lui envoie un lien de connexion, ce lien pose le cookie d'accès.
+Une demi-journée une fois Resend ou Brevo branché. **À faire avant de payer des
+clippeurs**, pas avant d'ouvrir.
+
+---
+
+## 7. Avant d'ouvrir les vannes
 
 - [ ] Un menu généré, de bout en bout, sur un vrai téléphone
 - [ ] Un paiement réel encaissé puis remboursé

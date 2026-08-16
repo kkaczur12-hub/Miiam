@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { CarteRepas } from "@/components/CarteRepas";
 import { ComparateurMagasins } from "@/components/ComparateurMagasins";
@@ -20,6 +20,7 @@ import {
   JOURS_ESSAI,
   useAcces,
   useMenu,
+  verifierRetourPaiement,
 } from "@/lib/menu-client";
 import { lireReponses } from "@/lib/reponses";
 import { suivre } from "@/lib/suivi";
@@ -38,10 +39,24 @@ const ABREGE = ["LUN", "MAR", "MER", "JEU", "VEN"];
  * photos comprises. Il a tort de renoncer au compte, qui est le seul canal de retour
  * du produit et sa seule réponse au problème de rétention qu'il identifie lui-même.
  */
-export default function EcranMenu() {
+/**
+ * `useSearchParams` force le rendu côté client : il faut donc une frontière de
+ * suspense, sinon Next refuse de pré-rendre la page. Le squelette sert de
+ * repli — il est de toute façon ce qu'on affiche pendant le chargement du menu.
+ */
+export default function PageMenu() {
+  return (
+    <Suspense fallback={<Squelette />}>
+      <EcranMenu />
+    </Suspense>
+  );
+}
+
+function EcranMenu() {
   const { data, erreur, chargement, recharger } = useMenu();
   const acces = useAcces();
   const router = useRouter();
+  const params = useSearchParams();
   const [feter, setFeter] = useState(false);
 
   // On ne consomme la demande qu'une fois le menu réellement à l'écran : des
@@ -49,6 +64,21 @@ export default function EcranMenu() {
   useEffect(() => {
     if (!chargement && consommerConfettis()) setFeter(true);
   }, [chargement]);
+
+  // Le retour de Stripe. Sans ce contrôle, quelqu'un qui vient de payer revient
+  // sur un écran encore verrouillé : le webhook confirme le paiement côté serveur
+  // quelques secondes plus tard, mais il ne peut pas toucher CE navigateur.
+  useEffect(() => {
+    const idSession = params.get("session");
+    if (params.get("paiement") !== "ok" || !idSession) return;
+    verifierRetourPaiement(idSession).then((ouvert) => {
+      if (ouvert) {
+        suivre("paiement");
+        setFeter(true);
+      }
+      router.replace("/menu");
+    });
+  }, [params, router]);
 
   // Les deux dernières mesures du tunnel. « mur » ne se déclenche que si la
   // personne voit vraiment le verrou : c'est le dénominateur du taux de paiement.

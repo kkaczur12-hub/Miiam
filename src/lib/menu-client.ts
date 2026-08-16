@@ -120,6 +120,26 @@ export function demarrerEssai(email: string) {
   poserCookieAcces();
 }
 
+/**
+ * Au retour de Stripe. On ne se fie pas au paramètre d'URL — le serveur
+ * interroge Stripe sur l'identifiant de session, et n'ouvre que si c'est payé.
+ * Sans cela, quelqu'un ouvrirait l'URL de succès à la main et débloquerait tout.
+ */
+export async function verifierRetourPaiement(idSession: string): Promise<boolean> {
+  try {
+    const r = await fetch(`/api/session?id=${encodeURIComponent(idSession)}`);
+    const j = await r.json();
+    if (!j.ouvert) return false;
+    if (j.email) window.localStorage.setItem(CLE_EMAIL, j.email);
+    window.localStorage.setItem(CLE_ABONNE, "1");
+    if (j.formule) window.localStorage.setItem("miam.formule", j.formule);
+    poserCookieAcces();
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export function activerAbonnement(formule: string) {
   window.localStorage.setItem(CLE_ABONNE, "1");
   window.localStorage.setItem("miam.formule", formule);
