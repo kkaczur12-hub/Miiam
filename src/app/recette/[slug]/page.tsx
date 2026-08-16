@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BoutonFavori } from "@/components/BoutonFavori";
 import { EtapesRecette } from "@/components/EtapesRecette";
+import { COULEUR_AMBIANCE } from "@/lib/couleurs";
 import { coutPortion, euros, formaterQuantite } from "@/lib/courses";
 import { magasinParId, recetteParSlug } from "@/lib/requetes";
 import { LIBELLE_ALLERGENE, LIBELLE_AMBIANCE, type Etape } from "@/lib/types";
@@ -74,7 +75,10 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
         {r.tags.length > 0 && (
           <div className="mt-3 flex flex-wrap gap-2">
             {r.tags.map((t) => (
-              <span key={t} className="rounded-full bg-menthe px-3 py-1 text-sm text-sapin">
+              <span
+                key={t}
+                className={`rounded-full px-3 py-1 text-sm font-medium ${COULEUR_AMBIANCE[t]}`}
+              >
                 {LIBELLE_AMBIANCE[t]}
               </span>
             ))}

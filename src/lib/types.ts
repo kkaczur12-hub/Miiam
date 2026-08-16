@@ -258,6 +258,10 @@ export interface Menu {
   nb_sessions_cuisine: number;
   magasin: string;
   nb_articles: number;
+  /** Minutes réellement passées aux fourneaux sur la semaine. */
+  temps_cuisine_min?: number;
+  /** Minutes de cuisine évitées grâce aux restes du dîner de la veille. */
+  temps_economise_min?: number;
 }
 
 export interface LigneCourses {

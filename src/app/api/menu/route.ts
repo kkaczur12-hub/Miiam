@@ -92,6 +92,22 @@ export async function POST(req: Request) {
     }
   const courses = substitutions.size ? construireListe(pourCourses, coef) : plan.courses;
 
+  // Le temps. Deux chiffres honnêtes, calculés et non estimés :
+  //  - ce qu'on passe vraiment aux fourneaux, la somme des plats qu'on cuisine ;
+  //  - ce qu'on ne passe pas, la somme des plats qu'on mange sans les cuisiner,
+  //    parce que le dîner de la veille a été fait en double.
+  // Le second est l'argument central du système des restes ; il mérite d'être dit.
+  let tempsCuisine = 0;
+  let tempsEconomise = 0;
+  for (const j of joursFinaux)
+    for (const p of j.repas) {
+      const rec = finales.get(p.recipe_id);
+      if (!rec) continue;
+      const duree = rec.temps_prep_min + rec.temps_cuisson_min;
+      if (p.origine === "cuisine") tempsCuisine += duree;
+      else tempsEconomise += duree;
+    }
+
   // Le même panier, chiffré dans les neuf enseignes.
   //
   // Le calcul est exact, pas approché : le coefficient d'enseigne s'applique au prix
@@ -119,6 +135,8 @@ export async function POST(req: Request) {
       jours: joursFinaux,
       cout_total: Math.round(joursFinaux.reduce((s, j) => s + j.cout, 0) * 100) / 100,
       nb_articles: courses.nbArticles,
+      temps_cuisine_min: tempsCuisine,
+      temps_economise_min: tempsEconomise,
     },
     recettes: Object.fromEntries(
       [...finales.values()].map((r) => [

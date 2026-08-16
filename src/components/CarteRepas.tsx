@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { COULEUR_AMBIANCE } from "@/lib/couleurs";
 import { euros } from "@/lib/courses";
 import { LIBELLE_AMBIANCE, LIBELLE_CRENEAU, type Creneau, type Recipe } from "@/lib/types";
 
@@ -52,7 +53,10 @@ export function CarteRepas({
           <span>·</span>
           <span>{origine === "reste" ? "À réchauffer" : `${temps} min`}</span>
           {recette.tags.slice(0, 1).map((t) => (
-            <span key={t} className="rounded-full bg-creme-profond px-2 py-0.5 text-[0.75rem]">
+            <span
+              key={t}
+              className={`rounded-full px-2 py-0.5 text-[0.75rem] font-medium ${COULEUR_AMBIANCE[t]}`}
+            >
               {LIBELLE_AMBIANCE[t]}
             </span>
           ))}

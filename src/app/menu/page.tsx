@@ -268,7 +268,7 @@ export default function EcranMenu() {
           <div className="mt-8">
             <Link
               href="/courses"
-              className="flex h-14 w-full items-center justify-center rounded-full bg-sapin font-semibold text-creme"
+              className="action flex h-14 w-full items-center justify-center rounded-full font-semibold text-creme"
             >
               Voir la liste de courses
             </Link>
@@ -318,7 +318,7 @@ export default function EcranMenu() {
 
             <Link
               href="/debloquer"
-              className="mt-4 flex w-full flex-col items-center justify-center rounded-full bg-sapin py-3.5 text-creme"
+              className="action mt-4 flex w-full flex-col items-center justify-center rounded-full py-3.5 text-creme"
             >
               <span className="text-[1.0625rem] font-semibold">
                 {acces.termine ? "Reprendre mon abonnement" : "Débloquer ma semaine"}

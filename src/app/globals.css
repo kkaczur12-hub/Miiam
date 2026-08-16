@@ -20,7 +20,26 @@
   --color-texte: #1c2320;
   --color-texte-doux: #5c6660;
   --color-trait: #e8e0d2;
+
+  /* ---------------------------------------------------------------------
+     La palette d'accents.
+     Le PRD n'en voulait qu'un seul, et c'était le bon réflexe pour une app
+     austère. Mais le produit s'adresse à quelqu'un qui scrollait TikTok il y a
+     quarante secondes : sans couleur, l'écran a l'air d'un tableur, et ça se
+     ressent immédiatement. On garde donc le crème et le sapin comme socle —
+     c'est la signature — et on ajoute quatre familles chaudes, chacune avec sa
+     version pâle pour les pastilles. Elles ne servent jamais de fond de page :
+     seulement des étiquettes, des icônes et des points d'attention.
+  --------------------------------------------------------------------- */
+  --color-vert-vif: #2f7d4f;
+  --color-ambre: #c77d1a;
+  --color-ambre-pale: #fbeed6;
   --color-corail: #d9552f;
+  --color-corail-pale: #fbe3d9;
+  --color-prune: #9a3b57;
+  --color-prune-pale: #f8e0e6;
+  --color-lagune: #1c6f80;
+  --color-lagune-pale: #d9edf1;
 
   --font-titre: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   --font-texte: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -29,6 +48,8 @@
   --radius-douce: 1rem;
 
   --shadow-carte: 0 1px 2px rgb(19 58 43 / 0.04), 0 8px 24px -12px rgb(19 58 43 / 0.16);
+  /* Le bouton principal porte l'action qui rapporte : il a droit à du relief. */
+  --shadow-action: 0 8px 20px -8px rgb(19 58 43 / 0.45);
   --shadow-flottant: 0 -1px 0 rgb(19 58 43 / 0.06), 0 -12px 32px -20px rgb(19 58 43 / 0.25);
 
   --animate-monte: monte 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
@@ -98,6 +119,13 @@ h3 {
   font-variant-numeric: tabular-nums;
   font-feature-settings: "tnum" 1;
   letter-spacing: -0.04em;
+}
+
+/* Le dégradé du bouton principal. Deux verts très proches : assez pour donner
+   du volume sous le pouce, pas assez pour ressembler à un bouton des années 2010. */
+.action {
+  background-image: linear-gradient(160deg, var(--color-vert-vif) 0%, var(--color-sapin) 78%);
+  box-shadow: var(--shadow-action);
 }
 
 /* Zone de lecture (fiche recette, étapes) : on rend la sélection au texte. */

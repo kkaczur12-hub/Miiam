@@ -13,7 +13,7 @@ const BASE =
   "transition-[transform,background-color,opacity] active:scale-[0.985] disabled:opacity-40 disabled:pointer-events-none";
 
 const VARIANTES = {
-  principal: "bg-sapin text-creme hover:bg-sapin-clair",
+  principal: "action text-creme",
   secondaire: "bg-carte text-sapin border border-trait hover:bg-creme-profond",
   fantome: "text-texte-doux hover:text-texte",
 } as const;

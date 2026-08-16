@@ -61,7 +61,7 @@ export function EtapesRecette({
 
         <Link
           href="/debloquer"
-          className="mt-3 flex h-14 w-full items-center justify-center rounded-full bg-sapin font-semibold text-creme"
+          className="action mt-3 flex h-14 w-full items-center justify-center rounded-full font-semibold text-creme"
         >
           Débloquer la recette
         </Link>
