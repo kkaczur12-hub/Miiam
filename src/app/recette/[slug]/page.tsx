@@ -32,6 +32,11 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
   const abonne = (await cookies()).get("miam_abonne")?.value === "1";
   const etapes = abonne ? toutesEtapes : toutesEtapes.slice(0, 1);
 
+  // Les ingrédients aussi sont derrière le mur : c'est ce qui permet de cuisiner
+  // sans l'app. On en montre deux — assez pour juger ce qu'il y a dedans.
+  const ingredients = abonne ? r.ingredients : r.ingredients.slice(0, 2);
+  const ingredientsCaches = r.ingredients.length - ingredients.length;
+
   return (
     <main className="lecture mx-auto w-full max-w-md pb-24">
       <div className="relative">
@@ -100,7 +105,7 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
           </span>
         </h2>
         <ul className="mt-3 divide-y divide-trait rounded-carte bg-carte px-4 shadow-carte">
-          {r.ingredients.map(({ ingredient, quantite_g }) => (
+          {ingredients.map(({ ingredient, quantite_g }) => (
             <li key={ingredient.id} className="flex items-center gap-3 py-3">
               <span className="text-xl leading-none">{ingredient.emoji}</span>
               <span className="flex-1 text-texte">{ingredient.nom}</span>
@@ -109,7 +114,28 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
               </span>
             </li>
           ))}
+
+          {ingredientsCaches > 0 && (
+            <li className="space-y-2.5 py-3" aria-hidden>
+              {Array.from({ length: Math.min(3, ingredientsCaches) }, (_, i) => (
+                <div key={i} className="flex items-center gap-3">
+                  <span className="h-5 w-5 shrink-0 rounded-full bg-creme-profond" />
+                  <span
+                    className="h-3 rounded-full bg-creme-profond"
+                    style={{ width: `${58 - i * 12}%` }}
+                  />
+                </div>
+              ))}
+            </li>
+          )}
         </ul>
+
+        {ingredientsCaches > 0 && (
+          <p className="mt-2 text-center text-sm text-texte-doux">
+            {ingredientsCaches} autre{ingredientsCaches > 1 ? "s" : ""} ingrédient
+            {ingredientsCaches > 1 ? "s" : ""} avec les quantités exactes.
+          </p>
+        )}
 
         <EtapesRecette
           etapes={etapes}

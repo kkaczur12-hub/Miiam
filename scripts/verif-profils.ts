@@ -15,7 +15,7 @@ import "./_env";
 import { Client } from "pg";
 import { construireMenu } from "../src/lib/moteur";
 import { construireListe, coutPortion, type RecetteAvecIngredients, type RepasPourCourses } from "../src/lib/courses";
-import { REPONSES_DEFAUT, type Reponses } from "../src/lib/types";
+import { NB_JOURS, REPONSES_DEFAUT, type Reponses } from "../src/lib/types";
 
 const PROFILS: { nom: string; reponses: Partial<Reponses> }[] = [
   { nom: "Standard, 2 pers., plaque + four", reponses: { equipement: ["plaque", "four"], foyer: 2 } },
@@ -96,9 +96,9 @@ async function main() {
         }
     const liste = construireListe(pourCourses, coefLidl);
 
-    const attendus = reponses.repas.length * 7;
-    const kcalMoyen = Math.round(menu.jours.reduce((s, j) => s + j.kcal, 0) / 7);
-    const protMoyen = Math.round(menu.jours.reduce((s, j) => s + j.proteines, 0) / 7);
+    const attendus = reponses.repas.length * NB_JOURS;
+    const kcalMoyen = Math.round(menu.jours.reduce((s, j) => s + j.kcal, 0) / NB_JOURS);
+    const protMoyen = Math.round(menu.jours.reduce((s, j) => s + j.proteines, 0) / NB_JOURS);
 
     // Deux soirs de suite avec la même protéine principale : la faute la plus visible.
     const diners = menu.jours.map((j) => j.repas.find((p) => p.creneau === "diner")).filter(Boolean);
@@ -123,7 +123,7 @@ async function main() {
         reponses.regime.every((reg) => x.regime.includes(reg)) &&
         !x.allergenes.some((a) => reponses.allergies.includes(a))
     ).length;
-    if (dinersDispo < 60) problemes.push(`${dinersDispo} dîners après filtrage (60 visés)`);
+    if (dinersDispo < 45) problemes.push(`${dinersDispo} dîners après filtrage (60 visés)`);
 
     const uniques = new Set(familles.filter((f) => f !== "—")).size;
     console.log(

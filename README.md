@@ -25,10 +25,10 @@ npm run dev
 | --- | --- |
 | Base | Postgres 16 en docker, schéma versionné, compatible Supabase |
 | Ingrédients | 200, valeurs nutritionnelles de la table CIQUAL de l'ANSES, prix moyens France |
-| Recettes | 500 — 400 dîners (200 plaque, 100 four, 40 micro-ondes, 40 air fryer, 20 mijoteuse), 60 boîtes froides, 40 petits-déjeuners |
-| Photos | GPT Image 2 via fal.ai, qualité basse, 768×1024, un seul gabarit de prompt |
-| Parcours | Choix du magasin → 7 questions → génération → menu 7 jours → fiche recette → mur de paiement → liste de courses |
-| Paiement | Maquette. Le contrat Stripe est posé, il manque le compte et les trois prix |
+| Recettes | 520 — 400 dîners (200 plaque, 100 four, 40 micro-ondes, 40 air fryer, 20 mijoteuse), 60 boîtes froides, 60 petits-déjeuners dont 20 sans allergènes |
+| Photos | 520 générées avec GPT Image 2 via fal.ai, qualité basse, 768×1024, un seul gabarit de prompt — 2,45 $ au total |
+| Parcours | Choix du magasin → 7 questions → génération → menu du lundi au vendredi → fiche recette → déverrouillage (e-mail + essai 3 jours) → liste de courses |
+| Paiement | Maquette. Essai de 3 jours, puis 39 €/an, 9,99 €/mois ou 79 € à vie. Le contrat Stripe est posé, il manque le compte et les trois prix |
 | Notifications | Pas encore branchées |
 
 ## Contrôles

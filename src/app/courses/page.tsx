@@ -6,7 +6,7 @@ import { BarreOnglets } from "@/components/BarreOnglets";
 import { euros } from "@/lib/courses";
 import {
   ecrireCoches,
-  estAbonne,
+  estDebloque,
   lireCoches,
   lireSemaine,
   useMenu,
@@ -42,14 +42,11 @@ export default function Courses() {
   // Le mur de paiement se déclenche ici, pas avant.
   useEffect(() => {
     if (!data) return;
-    if (estAbonne()) {
+    if (estDebloque()) {
       setAutorise(true);
       return;
     }
-    const info = `${data.courses.nbArticles} produits, triés par rayon, pour ${euros(
-      data.courses.resteAAcheter
-    )}${data.magasin ? ` chez ${data.magasin.nom}` : ""}.`;
-    router.replace(`/paywall?de=courses&info=${encodeURIComponent(info)}`);
+    router.replace("/debloquer");
   }, [data, router]);
 
   const parRayon = useMemo(() => {

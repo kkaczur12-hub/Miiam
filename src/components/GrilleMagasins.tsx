@@ -6,6 +6,12 @@ import { lireReponses, ecrireReponses } from "@/lib/reponses";
 import type { Magasin } from "@/lib/types";
 
 /**
+ * Extension du fichier logo, par enseigne. Le défaut est le SVG ; on ne liste
+ * ici que les enseignes pour lesquelles on n'a pas trouvé de vecteur propre.
+ */
+const EXTENSION: Record<string, string> = {};
+
+/**
  * Écran 1. La page d'accueil EST le choix du magasin : pas de présentation,
  * pas de navigation. On touche un logo et on est parti.
  *
@@ -16,6 +22,9 @@ import type { Magasin } from "@/lib/types";
 export function GrilleMagasins({ magasins }: { magasins: Magasin[] }) {
   const router = useRouter();
   const [choisi, setChoisi] = useState<string | null>(null);
+  // Les enseignes dont le logo n'a pas pu être chargé : on retombe alors sur le
+  // monogramme, jamais sur une icône d'image cassée.
+  const [sansLogo, setSansLogo] = useState<Record<string, true>>({});
 
   function choisir(id: string) {
     setChoisi(id);
@@ -40,12 +49,22 @@ export function GrilleMagasins({ magasins }: { magasins: Magasin[] }) {
             choisi === m.id ? "border-sapin ring-2 ring-sapin" : "border-trait"
           }`}
         >
-          <span
-            className="flex h-11 w-11 items-center justify-center rounded-xl text-[0.9375rem] font-bold"
-            style={{ backgroundColor: m.couleur, color: m.couleur_texte }}
-          >
-            {initiales(m.nom)}
-          </span>
+          {sansLogo[m.id] ? (
+            <span
+              className="flex h-11 w-11 items-center justify-center rounded-xl text-[0.9375rem] font-bold"
+              style={{ backgroundColor: m.couleur, color: m.couleur_texte }}
+            >
+              {initiales(m.nom)}
+            </span>
+          ) : (
+            /* eslint-disable-next-line @next/next/no-img-element */
+            <img
+              src={`/logos/${m.id}.${EXTENSION[m.id] ?? "svg"}`}
+              alt={m.nom}
+              className="mx-auto h-auto max-h-11 w-11 object-contain"
+              onError={() => setSansLogo((s) => ({ ...s, [m.id]: true }))}
+            />
+          )}
           <span className="mt-2 text-center text-[0.8125rem] font-semibold leading-tight text-texte">
             {m.nom}
           </span>
@@ -55,7 +74,7 @@ export function GrilleMagasins({ magasins }: { magasins: Magasin[] }) {
   );
 }
 
-/** Le monogramme de l'enseigne, faute d'avoir le droit d'utiliser le vrai logo. */
+/** Le monogramme de l'enseigne, en repli si le logo ne se charge pas. */
 function initiales(nom: string) {
   const mots = nom.replace(/[.]/g, " ").split(/\s+/).filter(Boolean);
   if (mots.length >= 2) return (mots[0][0] + mots[1][0]).toUpperCase();

@@ -34,9 +34,10 @@ Si un écran a besoin d'être expliqué, il est raté.
 | `src/app/page.tsx` | Écran 1 : la page d'accueil EST le choix du magasin |
 | `src/app/q/[etape]` | Écrans 2 à 8 : le questionnaire, une question par écran |
 | `src/app/generation` | Écran 9 : l'attente de 4 s, volontaire |
-| `src/app/menu` | Écran 10 : le résultat, entièrement gratuit |
+| `src/app/menu` | Écran 10 : le résultat, deux jours ouverts, le reste verrouillé |
 | `src/app/recette/[slug]` | Écran 11 : la fiche recette |
-| `src/app/paywall` | Écran 12 : le mur de paiement |
+| `src/app/debloquer` | Écran 12 : e-mail, formule, essai de 3 jours |
+| `src/lib/planifier.ts` | La boucle qui fait tenir le budget |
 | `src/app/courses` | La liste de courses, réservée aux abonnés |
 | `src/lib/moteur.ts` | L'algorithme de sélection (PRD 3.3) |
 | `src/lib/nutrition.ts` | Cible calorique, Mifflin-St Jeor, répartition de la journée |
@@ -63,8 +64,19 @@ Si un écran a besoin d'être expliqué, il est raté.
   atteignable pour le foyer — un solo qui veut trois repas ne peut pas choisir 30 €,
   parce que 30 € n'existe pas : seul, on achète des paquets entiers pour des portions
   uniques. C'est arithmétique, pas éditorial.
-- **Aucun e-mail demandé avant le paiement.** Les réponses vivent dans le localStorage ;
-  c'est Stripe qui apportera l'adresse.
+- **La semaine s'arrête le vendredi.** `NB_JOURS = 5` dans `src/lib/types.ts`. Deux
+  raisons : cinq jours au lieu de sept, c'est près de 30 % de courses en moins — ce qui
+  fait entrer un foyer d'une personne dans un budget crédible — et le week-end, personne
+  ne suit un planning. Le dîner du vendredi n'est jamais doublé, puisque samedi n'existe pas.
+- **On montre, puis on demande.** Les deux premières journées sont entières, photos et
+  prix compris ; les trois autres, les ingrédients, la préparation et la liste de courses
+  sont derrière le mur. Le PRD voulait tout montrer et ne jamais demander d'e-mail : il a
+  raison sur la première moitié — on ne vend rien à du trafic froid sans preuve — et tort
+  sur la seconde, puisqu'il identifie lui-même la rétention comme sa faiblesse n°1 tout en
+  se privant du seul canal de retour. Le contenu payant ne quitte pas le serveur pour un
+  visiteur non déverrouillé : la barrière n'est pas un flou CSS.
+- **L'essai dure 3 jours.** Assez pour cuisiner deux dîners et faire une vraie course,
+  c'est-à-dire assez pour juger le produit sur ce qu'il promet.
 - **Aucun menu de navigation avant le résultat.** La barre à quatre onglets
   (Plan · Préférences · Favoris · Compte) n'apparaît qu'à partir de l'écran du menu.
 

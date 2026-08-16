@@ -1,4 +1,5 @@
 import { kcalCreneau } from "./nutrition";
+import { NB_JOURS } from "./types";
 import type {
   Creneau,
   JourPlanifie,
@@ -91,6 +92,26 @@ function score(rec: Recipe, kcalVisees: number, r: Reponses, pression = 0): numb
 }
 
 /**
+ * Le premier mot significatif d'un titre — « Quiche », « Gratin », « Salade », « Wok ».
+ *
+ * La règle de variété ne regardait que la protéine. Elle laissait donc passer une
+ * quiche au saumon lundi et une quiche aux lardons mardi : deux familles différentes,
+ * mais la même assiette deux jours de suite, et le déjeuner du mardi est justement
+ * le reste de la quiche du lundi. Trois quiches sur deux jours, en somme.
+ */
+const MOTS_VIDES = new Set(["de", "du", "des", "la", "le", "les", "au", "aux", "a", "l", "d", "en"]);
+
+function formeDuPlat(titre: string): string {
+  const mots = titre
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .split(/[^a-z]+/)
+    .filter((m) => m.length > 1 && !MOTS_VIDES.has(m));
+  return mots[0] ?? "";
+}
+
+/**
  * Les ingrédients qui comptent pour la mutualisation : on ignore le placard,
  * qu'on possède déjà et qui ne fait pas monter la note.
  */
@@ -131,8 +152,10 @@ function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Re
   // doit jamais imposer sept plats fades parce qu'ils partagent une carotte.
   const panier = new Set<string>();
   const restants = [...notes];
+  const compteForme = new Map<string, number>();
+  let formePrecedente = "";
 
-  while (choisis.length < 7 && restants.length > 0) {
+  while (choisis.length < NB_JOURS && restants.length > 0) {
     let meilleurIndex = -1;
     let meilleureNote = -Infinity;
 
@@ -141,6 +164,12 @@ function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Re
       const fam = rec.famille_proteine ?? "autre";
       if (fam === precedente) continue;
       if ((compte.get(fam) ?? 0) >= 2) continue;
+      // Jamais deux fois la même forme de plat d'affilée, et jamais plus de deux
+      // fois dans la semaine. Le déjeuner du lendemain étant le reste du dîner,
+      // trois quiches sur cinq soirs, c'est six quiches vues sur quinze repas.
+      const forme = formeDuPlat(rec.titre);
+      if (forme === formePrecedente) continue;
+      if (forme && (compteForme.get(forme) ?? 0) >= 2) continue;
 
       const partages = ingredientsAAcheter(rec).filter((s) => panier.has(s)).length;
       const avecBonus = note + Math.min(partages, 4) * 2.5;
@@ -157,14 +186,17 @@ function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Re
     choisis.push(rec);
     compte.set(fam, (compte.get(fam) ?? 0) + 1);
     precedente = fam;
+    formePrecedente = formeDuPlat(rec.titre);
+    if (formePrecedente)
+      compteForme.set(formePrecedente, (compteForme.get(formePrecedente) ?? 0) + 1);
     for (const s of ingredientsAAcheter(rec)) panier.add(s);
   }
 
   // Bibliothèque trop petite pour ce profil : on complète en relâchant la règle
   // hebdomadaire, mais jamais celle des deux soirs de suite — c'est la plus visible.
-  if (choisis.length < 7) {
+  if (choisis.length < NB_JOURS) {
     for (const { rec } of notes) {
-      if (choisis.length === 7) break;
+      if (choisis.length === NB_JOURS) break;
       if (choisis.includes(rec)) continue;
       if ((rec.famille_proteine ?? "autre") === (choisis.at(-1)?.famille_proteine ?? "autre")) continue;
       choisis.push(rec);
@@ -236,13 +268,18 @@ export function construireMenu<T extends Recipe>(
   const recettes = new Map<string, T>();
   const jours: JourPlanifie[] = [];
 
-  /** Nombre de portions à cuisiner pour un dîner : le foyer, doublé s'il sert aussi de déjeuner. */
+  /**
+   * Nombre de portions à cuisiner pour un dîner : le foyer, doublé s'il sert aussi
+   * de déjeuner le lendemain. Le dîner du vendredi n'est jamais doublé — le samedi
+   * n'est pas planifié, et cuisiner double pour rien, c'est exactement le gaspillage
+   * que le produit prétend supprimer.
+   */
   const dinerSertAuDejeuner = (jour: number) =>
-    veutDej && jour < 6 && !joursBoite.has(jour + 1);
+    veutDej && jour < NB_JOURS - 1 && !joursBoite.has(jour + 1);
 
   let indexBoite = 0;
 
-  for (let jour = 0; jour < 7; jour++) {
+  for (let jour = 0; jour < NB_JOURS; jour++) {
     const repas: RepasPlanifie[] = [];
 
     if (veutPdj && pdjChoisis.length) {
@@ -325,9 +362,9 @@ export function construireMenu<T extends Recipe>(
   // On n'alerte donc qu'en dessous de 21 dîners, seuil à partir duquel trois semaines
   // d'affilée ne peuvent plus être distinctes et la répétition devient visible.
   const alerte =
-    veutDiner && dinersChoisis.length < 7
+    veutDiner && dinersChoisis.length < NB_JOURS
       ? `Seulement ${dinersChoisis.length} dîners correspondent à ton profil. Ajoute un équipement ou allège tes filtres.`
-      : veutDiner && diners.length < 21
+      : veutDiner && diners.length < 15
         ? `Peu de choix pour ce profil : ${diners.length} dîners possibles. Tes menus se ressembleront d'une semaine à l'autre.`
         : undefined;
 

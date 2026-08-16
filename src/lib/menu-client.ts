@@ -21,6 +21,11 @@ export interface ReponseMenu {
 
 const CLE_REMPLACEMENTS = "miam.remplacements";
 const CLE_ABONNE = "miam.abonne";
+const CLE_EMAIL = "miam.email";
+const CLE_ESSAI = "miam.essai_debut";
+
+/** Trois jours, pas sept : assez pour cuisiner deux dîners et faire une vraie course. */
+export const JOURS_ESSAI = 3;
 const CLE_COCHES = "miam.coches";
 const CLE_SEMAINE = "miam.semaine";
 
@@ -41,35 +46,124 @@ export function ajouterRemplacement(recipeId: string) {
 }
 
 /**
- * L'abonnement, côté navigateur. En attendant Stripe, c'est un simple drapeau :
- * il déverrouille exactement ce que le vrai paiement déverrouillera, ni plus ni moins,
- * pour qu'on puisse brancher Stripe sans toucher au reste du produit.
+ * L'accès, côté navigateur.
+ *
+ * Le produit est verrouillé : le menu se voit, mais les ingrédients, les étapes et
+ * la liste de courses demandent un compte et un essai. On distingue deux états :
+ *
+ *  - **l'essai** : trois jours, démarré une seule fois, carte enregistrée mais
+ *    non débitée. Assez pour cuisiner deux dîners et faire une vraie course —
+ *    c'est-à-dire assez pour juger le produit sur ce qu'il promet.
+ *  - **l'abonnement** : après conversion, ou souscrit directement.
+ *
+ * En attendant Stripe, ce sont des drapeaux locaux. Ils déverrouillent exactement
+ * ce que le vrai paiement déverrouillera, pour qu'on branche Stripe sans toucher
+ * une ligne d'interface.
  */
 export function estAbonne(): boolean {
   if (typeof window === "undefined") return false;
   return window.localStorage.getItem(CLE_ABONNE) === "1";
 }
 
+export function debutEssai(): Date | null {
+  if (typeof window === "undefined") return null;
+  const brut = window.localStorage.getItem(CLE_ESSAI);
+  return brut ? new Date(brut) : null;
+}
+
+export function finEssai(): Date | null {
+  const debut = debutEssai();
+  if (!debut) return null;
+  const fin = new Date(debut);
+  fin.setDate(fin.getDate() + JOURS_ESSAI);
+  return fin;
+}
+
+export function essaiActif(): boolean {
+  const fin = finEssai();
+  return fin !== null && fin.getTime() > Date.now();
+}
+
+/** Le seul test qui compte pour l'affichage : a-t-on le droit de voir le contenu payant ? */
+export function estDebloque(): boolean {
+  return estAbonne() || essaiActif();
+}
+
+export function lireEmail(): string {
+  if (typeof window === "undefined") return "";
+  return window.localStorage.getItem(CLE_EMAIL) ?? "";
+}
+
+/**
+ * Démarre l'essai. `email` vient de l'écran de déverrouillage — c'est le seul
+ * champ à taper de tout le produit, et il n'arrive qu'après le résultat.
+ */
+export function demarrerEssai(email: string) {
+  window.localStorage.setItem(CLE_EMAIL, email);
+  if (!window.localStorage.getItem(CLE_ESSAI)) {
+    window.localStorage.setItem(CLE_ESSAI, new Date().toISOString());
+  }
+  poserCookieAcces();
+}
+
 export function activerAbonnement(formule: string) {
   window.localStorage.setItem(CLE_ABONNE, "1");
   window.localStorage.setItem("miam.formule", formule);
-  // Doublé en cookie pour que le serveur puisse verrouiller le contenu payant
-  // AVANT de l'envoyer. Aujourd'hui ce cookie est falsifiable ; quand Stripe sera
-  // branché il deviendra une session signée, et la barrière sera réelle sans qu'une
-  // seule ligne d'interface ne bouge.
-  document.cookie = "miam_abonne=1; path=/; max-age=31536000; samesite=lax";
+  poserCookieAcces();
 }
 
 export function resilier() {
   window.localStorage.removeItem(CLE_ABONNE);
+  window.localStorage.removeItem(CLE_ESSAI);
   window.localStorage.removeItem("miam.formule");
   document.cookie = "miam_abonne=; path=/; max-age=0; samesite=lax";
 }
 
+/**
+ * Doublé en cookie pour que le serveur puisse verrouiller le contenu payant AVANT
+ * de l'envoyer. Aujourd'hui ce cookie est falsifiable ; quand Stripe sera branché
+ * il deviendra une session signée, et la barrière deviendra réelle sans qu'une
+ * seule ligne d'interface ne bouge.
+ */
+function poserCookieAcces() {
+  document.cookie = "miam_abonne=1; path=/; max-age=31536000; samesite=lax";
+}
+
 export function useAbonne() {
-  const [abonne, setAbonne] = useState(false);
-  useEffect(() => setAbonne(estAbonne()), []);
-  return abonne;
+  const [debloque, setDebloque] = useState(false);
+  useEffect(() => setDebloque(estDebloque()), []);
+  return debloque;
+}
+
+/** L'état d'accès complet, pour les écrans qui doivent expliquer où on en est. */
+export function useAcces() {
+  const [etat, setEtat] = useState<{
+    debloque: boolean;
+    abonne: boolean;
+    essai: boolean;
+    joursRestants: number;
+    email: string;
+    fin: Date | null;
+  }>({ debloque: false, abonne: false, essai: false, joursRestants: 0, email: "", fin: null });
+  const [pret, setPret] = useState(false);
+
+  useEffect(() => {
+    const fin = finEssai();
+    const restants = fin
+      ? Math.max(0, Math.ceil((fin.getTime() - Date.now()) / 86_400_000))
+      : 0;
+    setEtat({
+      debloque: estDebloque(),
+      abonne: estAbonne(),
+      essai: essaiActif(),
+      joursRestants: restants,
+      email: lireEmail(),
+      fin,
+    });
+    setPret(true);
+  }, []);
+
+  return { ...etat, pret };
 }
 
 /**
@@ -154,12 +248,4 @@ export function useMenu() {
   return { data, erreur, chargement, recharger: charger };
 }
 
-export const JOURS = [
-  "Lundi",
-  "Mardi",
-  "Mercredi",
-  "Jeudi",
-  "Vendredi",
-  "Samedi",
-  "Dimanche",
-];
+export { NOMS_JOURS as JOURS } from "./types";

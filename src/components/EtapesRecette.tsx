@@ -60,10 +60,10 @@ export function EtapesRecette({
         </p>
 
         <Link
-          href={`/paywall?de=recette&titre=${encodeURIComponent(titre)}`}
+          href="/debloquer"
           className="mt-3 flex h-14 w-full items-center justify-center rounded-full bg-sapin font-semibold text-creme"
         >
-          Voir les étapes de la recette
+          Débloquer la recette
         </Link>
         <p className="mt-3 text-center text-sm text-texte-doux">
           Résiliation en un clic, à tout moment.

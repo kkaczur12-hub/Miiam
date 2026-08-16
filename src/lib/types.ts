@@ -1,6 +1,18 @@
 // Types partagés — miroir exact des enums SQL de db/migrations/0001_init.sql.
 // Si tu ajoutes une valeur ici, ajoute-la aussi en base, et l'inverse.
 
+/**
+ * La semaine planifiée s'arrête le vendredi.
+ *
+ * Deux raisons, et la première est financière : cinq jours au lieu de sept, c'est
+ * près de 30 % de courses en moins, et c'est ce qui fait entrer un foyer d'une
+ * personne dans un budget crédible. La seconde est vraie : le week-end, personne
+ * ne suit un planning. On ne planifie donc pas ce qu'on sait ne pas être suivi.
+ */
+export const NB_JOURS = 5;
+
+export const NOMS_JOURS = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi"] as const;
+
 export type Rayon =
   | "fruits_legumes"
   | "boucherie"
