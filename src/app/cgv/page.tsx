@@ -1,0 +1,89 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { Logo } from "@/components/Logo";
+
+export const metadata: Metadata = {
+  title: "Conditions générales de vente — Miiam",
+  description: "Conditions générales de vente de Miiam : formules, essai gratuit et résiliation.",
+  robots: { index: false, follow: true },
+};
+
+/**
+ * Page minimale, comme demandé. Les prix et la durée d'essai reprennent ceux
+ * réellement affichés à l'écran de déverrouillage — jamais de chiffre différent
+ * entre cette page et le tunnel de paiement.
+ */
+export default function CGV() {
+  return (
+    <main className="mx-auto w-full max-w-md flex-1 px-5 pb-16 pt-8 lecture">
+      <Link href="/" aria-label="Retour à l'accueil">
+        <Logo className="h-7 w-auto text-sapin" />
+      </Link>
+
+      <h1 className="mt-8 text-[1.75rem] text-sapin">Conditions générales de vente</h1>
+
+      <div className="mt-6 space-y-6 text-[0.9375rem] leading-relaxed text-texte">
+        <section>
+          <h2 className="text-lg text-sapin">Objet</h2>
+          <p className="mt-1 text-texte-doux">
+            Miiam génère un menu de la semaine (petit-déjeuner, déjeuner et dîner), une liste de
+            courses automatique triée par rayon, et compare le coût du panier dans 9 enseignes.
+            Le questionnaire et le premier menu sont gratuits ; l&apos;abonnement débloque les
+            jours suivants, les recettes détaillées et la liste de courses.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg text-sapin">Formules et prix</h2>
+          <p className="mt-1 text-texte-doux">
+            Trois formules au choix : 39 € par an, 9,99 € par mois, ou 79 € en paiement unique à
+            vie. Les prix sont exprimés en euros, toutes taxes comprises.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg text-sapin">Essai gratuit</h2>
+          <p className="mt-1 text-texte-doux">
+            Un essai gratuit de 3 jours est proposé une fois par personne. Aucun débit n&apos;a
+            lieu pendant l&apos;essai. Un e-mail est envoyé avant le premier prélèvement, à la
+            fin des 3 jours, sauf résiliation avant cette date.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg text-sapin">Résiliation</h2>
+          <p className="mt-1 text-texte-doux">
+            L&apos;abonnement se résilie en un clic, à tout moment, depuis le compte. La
+            résiliation prend effet à la fin de la période déjà payée ; aucun engagement de durée
+            n&apos;est imposé au-delà de la formule choisie.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg text-sapin">Droit de rétractation</h2>
+          <p className="mt-1 text-texte-doux">
+            Conformément au code de la consommation, tu disposes d&apos;un délai de 14 jours pour
+            exercer ton droit de rétractation, sauf si tu as expressément demandé l&apos;accès
+            immédiat au service et renoncé à ce délai.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg text-sapin">Responsabilité</h2>
+          <p className="mt-1 text-texte-doux">
+            Les prix des courses sont des estimations et peuvent différer des prix réellement
+            constatés en magasin. Les informations nutritionnelles sont calculées à partir de la
+            table CIQUAL de l&apos;ANSES et des quantités indiquées dans chaque recette.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg text-sapin">Contact</h2>
+          <p className="mt-1 text-texte-doux">
+            Pour toute question relative à ces conditions, écris à [adresse e-mail à compléter].
+          </p>
+        </section>
+      </div>
+    </main>
+  );
+}

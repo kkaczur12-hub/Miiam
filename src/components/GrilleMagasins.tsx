@@ -1,9 +1,9 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { lireReponses, ecrireReponses } from "@/lib/reponses";
-import { capterSource, suivre } from "@/lib/suivi";
+import { suivre } from "@/lib/suivi";
 import type { Magasin } from "@/lib/types";
 
 /**
@@ -26,13 +26,6 @@ export function GrilleMagasins({ magasins }: { magasins: Magasin[] }) {
   // Les enseignes dont le logo n'a pas pu être chargé : on retombe alors sur le
   // monogramme, jamais sur une icône d'image cassée.
   const [sansLogo, setSansLogo] = useState<Record<string, true>>({});
-
-  // Première mesure du tunnel, et capture du lien tracké du clippeur : c'est lui
-  // qui dira plus tard quel créateur a amené un payeur, et donc combien lui verser.
-  useEffect(() => {
-    capterSource();
-    suivre("visite");
-  }, []);
 
   function choisir(id: string) {
     setChoisi(id);

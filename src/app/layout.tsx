@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Caveat, Inter, Manrope } from "next/font/google";
+import { MesureVisite } from "@/components/MesureVisite";
 import { ServiceWorker } from "@/components/ServiceWorker";
 import "./globals.css";
 
@@ -65,6 +66,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="fr" className={`${manrope.variable} ${inter.variable} ${caveat.variable} h-full`}>
       <body className="min-h-full flex flex-col">
         {children}
+        <MesureVisite />
         <ServiceWorker />
       </body>
     </html>
