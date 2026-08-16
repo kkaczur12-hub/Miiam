@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { CarteRepas } from "@/components/CarteRepas";
+import { ComparateurMagasins } from "@/components/ComparateurMagasins";
 import { InvitationEcranAccueil } from "@/components/InvitationEcranAccueil";
 import { Logo } from "@/components/Logo";
 import { euros } from "@/lib/courses";
@@ -173,6 +174,15 @@ export default function EcranMenu() {
               <path d="M9 18l6-6-6-6" />
             </svg>
           </Link>
+
+          {/* Où faire ces courses au moins cher. C'est le prolongement direct de la
+              promesse : le menu dit combien tu paieras, ceci dit où le payer le moins. */}
+          <ComparateurMagasins
+            comparaison={data.comparaison ?? []}
+            magasinActuel={magasin?.id ?? null}
+            onChangement={recharger}
+            compact
+          />
 
           <p className="mt-3 text-[0.9375rem] text-texte-doux">
             {menu.nb_recettes} repas · {menu.nb_sessions_cuisine}{" "}

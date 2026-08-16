@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
+import { ComparateurMagasins } from "@/components/ComparateurMagasins";
 import { euros } from "@/lib/courses";
 import {
   ecrireCoches,
@@ -27,7 +28,7 @@ import { LIBELLE_RAYON, ORDRE_RAYONS, type LigneCourses, type Rayon } from "@/li
  * Elle n'existe que pour un menu déjà généré : sans recettes, il n'y a rien à acheter.
  */
 export default function Courses() {
-  const { data, chargement } = useMenu();
+  const { data, chargement, recharger } = useMenu();
   const router = useRouter();
   const [semaine, setSemaine] = useState<string | null>(null);
   const [coches, setCoches] = useState<Record<string, boolean>>({});
@@ -234,6 +235,17 @@ export default function Courses() {
             );
           })}
         </div>
+
+        <section className="mt-8">
+          <h2 className="px-1 text-[0.75rem] font-bold uppercase tracking-wider text-texte-doux">
+            Où faire ces courses
+          </h2>
+          <ComparateurMagasins
+            comparaison={data.comparaison ?? []}
+            magasinActuel={data.magasin?.id ?? null}
+            onChangement={recharger}
+          />
+        </section>
       </main>
 
       {/* Le bloc qui compte, fixé à l'écran, au-dessus de la barre d'onglets. */}

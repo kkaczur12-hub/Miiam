@@ -9,6 +9,8 @@ export interface ReponseMenu {
   recettes: Record<string, Recipe>;
   courses: { lignes: LigneCourses[]; total: number; resteAAcheter: number; nbArticles: number };
   magasin: Magasin | null;
+  /** Le même panier chiffré dans les neuf enseignes, de la moins chère à la plus chère. */
+  comparaison: { id: string; nom: string; couleur: string; total: number }[];
   budget: {
     cible: number;
     reel: number;

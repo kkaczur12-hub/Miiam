@@ -57,13 +57,21 @@ export function GrilleMagasins({ magasins }: { magasins: Magasin[] }) {
               {initiales(m.nom)}
             </span>
           ) : (
-            /* eslint-disable-next-line @next/next/no-img-element */
-            <img
-              src={`/logos/${m.id}.${EXTENSION[m.id] ?? "svg"}`}
-              alt={m.nom}
-              className="mx-auto h-auto max-h-11 w-11 object-contain"
-              onError={() => setSansLogo((s) => ({ ...s, [m.id]: true }))}
-            />
+            /* Les neuf logos ont des proportions incomparables : Lidl est un carré,
+               Intermarché fait cinq fois plus large que haut. Contraindre la largeur
+               les met tous à 44 px de large, donc les logotypes tombent à 8 px de haut
+               et paraissent maigres à côté des carrés. On donne donc une BOÎTE commune
+               et on laisse chacun s'y inscrire : les carrés sont limités par la hauteur,
+               les larges par la largeur, et l'ensemble retrouve un poids visuel comparable. */
+            <span className="flex h-10 w-full items-center justify-center px-1.5">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={`/logos/${m.id}.${EXTENSION[m.id] ?? "svg"}`}
+                alt={m.nom}
+                className="max-h-full max-w-full object-contain"
+                onError={() => setSansLogo((s) => ({ ...s, [m.id]: true }))}
+              />
+            </span>
           )}
           <span className="mt-2 text-center text-[0.8125rem] font-semibold leading-tight text-texte">
             {m.nom}
