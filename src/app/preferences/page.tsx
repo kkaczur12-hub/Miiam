@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { Choix } from "@/components/EcranQuestion";
+import { VideFrigo } from "@/components/VideFrigo";
+import { lirePlacard, viderPlacard } from "@/lib/placard";
 import { bascule, useReponses } from "@/lib/reponses";
 import {
   LIBELLE_ALLERGENE,
@@ -30,6 +32,8 @@ import {
  * après le résultat : c'est une contrainte molle qui aurait fait abandonner dans le tunnel.
  */
 interface IngredientBannissable {
+  /** Présent depuis l'ajout du vide-frigo, qui raisonne en identifiants et non en slugs. */
+  id: string;
   slug: string;
   nom: string;
   emoji: string;
@@ -39,12 +43,19 @@ export default function Preferences() {
   const { reponses, modifier, pret } = useReponses();
   const router = useRouter();
   const [ingredients, setIngredients] = useState<IngredientBannissable[]>([]);
+  const [articlesFrigo, setArticlesFrigo] = useState<IngredientBannissable[]>([]);
+  const [nbPlacard, setNbPlacard] = useState(0);
 
   useEffect(() => {
     fetch("/api/ingredients")
       .then((r) => r.json())
       .then((j) => setIngredients(j.ingredients ?? []))
       .catch(() => setIngredients([]));
+    fetch("/api/ingredients?pour=videfrigo")
+      .then((r) => r.json())
+      .then((j) => setArticlesFrigo(j.ingredients ?? []))
+      .catch(() => setArticlesFrigo([]));
+    setNbPlacard(Object.keys(lirePlacard()).length);
   }, []);
 
   if (!pret) return <main className="min-h-dvh bg-creme" />;
@@ -224,6 +235,37 @@ export default function Preferences() {
               );
             })}
           </div>
+        </Section>
+
+        <Section titre="Ce que tu as déjà">
+          <VideFrigo articles={articlesFrigo} />
+
+          {/* Le placard se remplit tout seul en rangeant les courses. On l'expose
+              quand même : quelqu'un qui a déménagé, vidé ses placards ou changé de
+              vie doit pouvoir remettre le compteur à zéro sans nous écrire. */}
+          {nbPlacard > 0 && (
+            <div className="mt-3 flex items-center gap-3 rounded-carte bg-carte p-4 shadow-carte">
+              <span className="min-w-0 flex-1">
+                <span className="block font-semibold text-texte">
+                  {nbPlacard} produit{nbPlacard > 1 ? "s" : ""} entamé
+                  {nbPlacard > 1 ? "s" : ""} en mémoire
+                </span>
+                <span className="block text-[0.9375rem] leading-snug text-texte-doux">
+                  Les restes de tes dernières courses, déduits automatiquement.
+                </span>
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  viderPlacard();
+                  setNbPlacard(0);
+                }}
+                className="shrink-0 rounded-full border border-trait px-3.5 py-2 text-[0.875rem] text-texte-doux"
+              >
+                Vider
+              </button>
+            </div>
+          )}
         </Section>
 
         <Section titre="Ingrédients que tu ne veux pas">

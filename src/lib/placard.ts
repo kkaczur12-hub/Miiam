@@ -25,6 +25,19 @@ import type { LigneCourses, Rayon } from "./types";
  */
 
 const CLE = "miam.placard";
+const CLE_FRIGO = "miam.videfrigo";
+
+/**
+ * Le vide-frigo est modélisé autrement que le placard, et c'est délibéré.
+ *
+ * Le placard connaît des grammes : ils viennent d'un calcul, pas d'une déclaration.
+ * Le vide-frigo, lui, est une case cochée — « j'ai du riz ». Demander combien de
+ * grammes de riz il reste dans le paquet, c'est demander à quelqu'un d'aller peser
+ * son riz, et personne ne le fera. On considère donc qu'un ingrédient coché couvre
+ * le besoin de la semaine, et on ne l'ajoute jamais au placard : on ne sait pas ce
+ * qu'il en restera.
+ */
+const COUVRE_TOUT = 100_000;
 
 /** Les rayons dont le contenu traverse la semaine sans s'abîmer. */
 const RAYONS_QUI_SE_GARDENT: Rayon[] = [
@@ -81,8 +94,13 @@ export function restesApresCourses(
 ): Placard {
   const placard = lirePlacard();
 
+  const frigo = new Set(lireVideFrigo());
+
   for (const l of lignes) {
     if (!seConserve(l.rayon)) continue;
+    // Un ingrédient déclaré au vide-frigo n'entre pas au placard : on ne connaît pas
+    // la quantité réelle, et inventer un reste ferait sous-acheter la semaine suivante.
+    if (frigo.has(l.ingredient_id)) continue;
 
     const besoin = utilise[l.ingredient_id] ?? 0;
     const prisAuPlacard = stockUtilise[l.ingredient_id] ?? 0;
@@ -95,6 +113,32 @@ export function restesApresCourses(
   }
 
   return placard;
+}
+
+/** Les ingrédients déclarés au vide-frigo, par identifiant. */
+export function lireVideFrigo(): string[] {
+  if (typeof window === "undefined") return [];
+  try {
+    return JSON.parse(window.localStorage.getItem(CLE_FRIGO) ?? "[]");
+  } catch {
+    return [];
+  }
+}
+
+export function ecrireVideFrigo(ids: string[]) {
+  if (typeof window === "undefined") return;
+  window.localStorage.setItem(CLE_FRIGO, JSON.stringify(ids));
+}
+
+/**
+ * Ce qu'on envoie au serveur : le placard en grammes, plus les cases du vide-frigo
+ * traitées comme couvrant tout le besoin. Les deux se fondent en une seule notion —
+ * « ça, je l'ai déjà » — parce que la liste de courses n'a pas à savoir d'où ça vient.
+ */
+export function stockComplet(): Record<string, number> {
+  const stock = { ...lirePlacard() };
+  for (const id of lireVideFrigo()) stock[id] = COUVRE_TOUT;
+  return stock;
 }
 
 /** Enregistre les restes et rend le placard mis à jour. */

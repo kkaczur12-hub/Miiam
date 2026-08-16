@@ -28,6 +28,13 @@ export async function POST(req: Request) {
     remplacements?: Record<string, Remplacement>;
     /** Mode « fin de mois » : le menu le moins cher possible, sans toucher aux réglages. */
     economie?: boolean;
+    /**
+     * Ce qu'on a déjà chez soi, en grammes par identifiant d'ingrédient : les restes
+     * de la semaine passée et le vide-frigo déclaré, fusionnés côté navigateur.
+     * Le serveur ne le stocke pas — tant qu'il n'y a pas de compte, le placard vit
+     * dans le navigateur, comme le reste des réponses.
+     */
+    stock?: Record<string, number>;
   };
 
   const reponses: Reponses = { ...REPONSES_DEFAUT, ...corps.reponses };
@@ -53,7 +60,16 @@ export async function POST(req: Request) {
 
   // En mode fin de mois, la même planification rend aussi la semaine habituelle :
   // c'est la référence de l'écart annoncé (« 21 € de moins que ta semaine habituelle »).
-  const plan = planifier(ajustees, reponses, semaine, coef, { moinsCher: modeEconomie });
+  // On assainit le stock reçu : des valeurs négatives ou absurdes fausseraient les
+  // quantités de toute la liste, et il vient du navigateur.
+  const stock: Record<string, number> = {};
+  for (const [id, g] of Object.entries(corps.stock ?? {}))
+    if (typeof g === "number" && g > 0 && Number.isFinite(g)) stock[id] = Math.min(g, 50_000);
+
+  const plan = planifier(ajustees, reponses, semaine, coef, {
+    moinsCher: modeEconomie,
+    stock,
+  });
   const { menu, recettes, alerte } = plan.resultat;
 
   // Les remplacements demandés, résolus **en chaîne** : après un échange, la carte à
@@ -119,7 +135,7 @@ export async function POST(req: Request) {
         const rec = essais.get(p.recipe_id) ?? finales.get(p.recipe_id);
         if (rec) pourCourses.push({ recette: rec, portions: p.portions });
       }
-    return construireListe(pourCourses, coef);
+    return construireListe(pourCourses, coef, stock);
   };
   const courses = substitutions.size ? listeDe() : plan.courses;
 

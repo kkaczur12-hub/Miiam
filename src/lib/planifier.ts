@@ -1,4 +1,4 @@
-import { construireListe, type RecetteAvecIngredients, type RepasPourCourses } from "./courses";
+import { construireListe, type Liste, type RecetteAvecIngredients, type RepasPourCourses, type Stock } from "./courses";
 import { construireMenu, type ResultatMenu } from "./moteur";
 import type { LigneCourses, Reponses } from "./types";
 
@@ -32,12 +32,7 @@ const PALIERS = [0, 0.25, 0.5, 0.75, 1];
 
 export interface Plan {
   resultat: ResultatMenu<RecetteAvecIngredients>;
-  courses: {
-    lignes: LigneCourses[];
-    total: number;
-    resteAAcheter: number;
-    nbArticles: number;
-  };
+  courses: Liste;
   /**
    * Ce qu'aurait donné la semaine habituelle, renseigné uniquement en mode `moinsCher`.
    * Le mode fin de mois doit annoncer un écart (« 21 € de moins que ta semaine
@@ -77,6 +72,13 @@ export interface OptionsPlan {
    * exactement le contraire de ce que ce mode promet.
    */
   moinsCher?: boolean;
+  /**
+   * Ce qu'on a déjà chez soi — restes de la semaine passée et vide-frigo déclaré.
+   * Il compte dans le budget, et c'est voulu : le budget porte sur ce qu'on paiera
+   * en caisse, pas sur ce qu'on mangera. Un placard bien garni doit donc permettre
+   * une semaine plus riche à budget égal.
+   */
+  stock?: Stock;
 }
 
 export function planifier(
@@ -94,7 +96,7 @@ export function planifier(
 
   for (const pression of PALIERS) {
     const resultat = construireMenu(bibliotheque, reponses, semaine, [], pression);
-    const courses = listePour(resultat, coefMagasin);
+    const courses = listePour(resultat, coefMagasin, options.stock);
 
     // On garde toujours trace du moins cher : c'est lui qui donne le plancher,
     // et c'est lui qu'on affichera si le budget demandé est hors d'atteinte.
@@ -146,8 +148,9 @@ export function plancherBudget(
 
 function listePour(
   resultat: ResultatMenu<RecetteAvecIngredients>,
-  coefMagasin: number
-): Plan["courses"] {
+  coefMagasin: number,
+  stock?: Stock
+): Liste {
   const pourCourses: RepasPourCourses[] = [];
   for (const j of resultat.menu.jours)
     for (const p of j.repas) {
@@ -156,7 +159,7 @@ function listePour(
       const rec = resultat.recettes.get(p.recipe_id);
       if (rec) pourCourses.push({ recette: rec, portions: p.portions });
     }
-  return construireListe(pourCourses, coefMagasin);
+  return construireListe(pourCourses, coefMagasin, stock);
 }
 
 /**

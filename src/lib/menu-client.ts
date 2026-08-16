@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { stockComplet } from "./placard";
 import { lireReponses } from "./reponses";
 import type { LigneCourses, Magasin, Menu, Recipe } from "./types";
 
@@ -25,7 +26,18 @@ export interface ProfilAssiette {
 export interface ReponseMenu {
   menu: Menu;
   recettes: Record<string, Recipe>;
-  courses: { lignes: LigneCourses[]; total: number; resteAAcheter: number; nbArticles: number };
+  courses: {
+    lignes: LigneCourses[];
+    total: number;
+    resteAAcheter: number;
+    nbArticles: number;
+    /** Ce que le placard et le vide-frigo font économiser sur cette liste. */
+    economiePlacard: number;
+    /** Grammes nécessaires par ingrédient — sert à ranger les restes après les courses. */
+    besoins: Record<string, number>;
+    /** Grammes pris dans le stock par ingrédient. */
+    prisAuStock: Record<string, number>;
+  };
   magasin: Magasin | null;
   /** Le même panier chiffré dans les neuf enseignes, de la moins chère à la plus chère. */
   comparaison: { id: string; nom: string; couleur: string; total: number }[];
@@ -370,6 +382,7 @@ export function useMenu() {
         body: JSON.stringify({
           reponses: lireReponses(),
           semaine: lireSemaine(),
+          stock: stockComplet(),
           remplacements: lireRemplacements(),
           economie: modeEconomie(),
         }),

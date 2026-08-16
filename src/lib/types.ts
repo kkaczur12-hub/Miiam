@@ -275,4 +275,8 @@ export interface LigneCourses {
   recettes: string[];
   placard: boolean;
   coche: boolean;
+  /** Entièrement couvert par ce qu'on a déjà : rien à acheter. */
+  dejaPossede?: boolean;
+  /** Grammes pris dans le placard ou déclarés au vide-frigo. */
+  prisAuPlacard?: number;
 }

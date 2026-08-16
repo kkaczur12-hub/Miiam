@@ -4,7 +4,9 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { ComparateurMagasins } from "@/components/ComparateurMagasins";
+import { Icone } from "@/components/Icones";
 import { NotePrix } from "@/components/NotePrix";
+import { VideFrigo } from "@/components/VideFrigo";
 import { euros } from "@/lib/courses";
 import {
   ecrireCoches,
@@ -14,6 +16,7 @@ import {
   useMenu,
   viderCoches,
 } from "@/lib/menu-client";
+import { rangerLesCourses, seConserve } from "@/lib/placard";
 import { LIBELLE_RAYON, ORDRE_RAYONS, type LigneCourses, type Rayon } from "@/lib/types";
 
 /**
@@ -34,6 +37,17 @@ export default function Courses() {
   const [semaine, setSemaine] = useState<string | null>(null);
   const [coches, setCoches] = useState<Record<string, boolean>>({});
   const [autorise, setAutorise] = useState<boolean | null>(null);
+  const [articlesFrigo, setArticlesFrigo] = useState<
+    { id: string; slug: string; nom: string; emoji: string }[]
+  >([]);
+  const [range, setRange] = useState(false);
+
+  useEffect(() => {
+    fetch("/api/ingredients?pour=videfrigo")
+      .then((r) => r.json())
+      .then((j) => setArticlesFrigo(j.ingredients ?? []))
+      .catch(() => setArticlesFrigo([]));
+  }, []);
 
   useEffect(() => {
     const s = lireSemaine();
@@ -75,6 +89,21 @@ export default function Courses() {
   function toutDecocher() {
     setCoches({});
     viderCoches(semaine!);
+  }
+
+  /**
+   * Ranger les courses : ce qui reste des paquets entamés part au placard et sera
+   * déduit de la semaine suivante. C'est le geste qui transforme l'arrondi au
+   * conditionnement — le vrai coupable du prix d'une semaine solo — en économie
+   * dès la deuxième semaine.
+   */
+  function ranger() {
+    rangerLesCourses(
+      data!.courses.lignes,
+      data!.courses.besoins ?? {},
+      data!.courses.prisAuStock ?? {}
+    );
+    setRange(true);
   }
 
   const lignes = data.courses.lignes;
@@ -157,6 +186,23 @@ export default function Courses() {
           </div>
         </div>
 
+        <VideFrigo articles={articlesFrigo} onChangement={recharger} compact />
+
+        {data.courses.economiePlacard > 0 && (
+          <p className="mt-3 flex items-start gap-2 rounded-douce bg-lagune-pale px-4 py-3 text-[0.9375rem] leading-snug text-lagune">
+            <Icone nom="coche" className="mt-0.5 h-4 w-4 shrink-0" />
+            {/* Formulation choisie avec soin : « X € de cette liste sont déjà chez
+                toi » est exactement vrai, là où « X € en moins » serait un
+                contrefactuel douteux — sans placard, le moteur aurait composé un
+                menu différent, et moins cher. On énonce ce qu'on mesure, pas une
+                comparaison avec une semaine qui n'a jamais existé. */}
+            <span>
+              <span className="font-semibold">{euros(data.courses.economiePlacard)}</span> de
+              cette liste sont déjà chez toi — tu ne les rachètes pas.
+            </span>
+          </p>
+        )}
+
         <div className="mt-7 space-y-6">
           {ORDRE_RAYONS.filter((r) => parRayon.has(r)).map((rayon) => {
             const dansLeRayon = parRayon.get(rayon)!;
@@ -238,6 +284,43 @@ export default function Courses() {
             );
           })}
         </div>
+
+        {/* Le geste qui fait baisser la semaine suivante. Il n'a de sens qu'au
+            retour du magasin, donc il vit en bas de la liste, pas en haut. */}
+        {(() => {
+          const reportables = data.courses.lignes.filter(
+            (l) => !l.dejaPossede && !l.placard && seConserve(l.rayon) && l.quantite_g > 0
+          ).length;
+          if (reportables === 0) return null;
+          return (
+            <section className="mt-8 rounded-carte bg-carte p-4 shadow-carte">
+              {range ? (
+                <p className="flex items-center gap-2 font-semibold text-vert-vif">
+                  <Icone nom="coche" className="h-5 w-5 shrink-0" />
+                  Rangé. On déduira ces restes de ta semaine prochaine.
+                </p>
+              ) : (
+                <>
+                  <p className="font-semibold text-texte">Tu as fait tes courses&nbsp;?</p>
+                  <p className="mt-1 text-[0.9375rem] leading-snug text-texte-doux">
+                    On retient ce qui reste des {reportables} paquets qui se gardent — riz,
+                    pâtes, conserves, surgelés — et on le déduit de ta liste de la semaine
+                    prochaine. C&apos;est là qu&apos;on récupère l&apos;argent perdu à
+                    racheter un paquet déjà entamé.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={ranger}
+                    className="action mt-3.5 flex h-12 w-full items-center justify-center gap-2 rounded-full font-semibold text-creme"
+                  >
+                    <Icone nom="panier" className="h-4 w-4" />
+                    J&apos;ai fait mes courses
+                  </button>
+                </>
+              )}
+            </section>
+          );
+        })()}
 
         <section className="mt-8">
           <h2 className="px-1 text-[0.75rem] font-bold uppercase tracking-wider text-texte-doux">
