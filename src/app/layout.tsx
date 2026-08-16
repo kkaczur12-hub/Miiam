@@ -18,7 +18,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Miam — ton menu de la semaine en 30 secondes",
+  title: "Miiam — ton menu de la semaine en 30 secondes",
   description:
     "Ton menu de la semaine, le coût affiché en gros, les macros exactes et la liste de courses triée par rayon. Adapté à ton magasin.",
   manifest: "/manifest.webmanifest",
@@ -32,11 +32,11 @@ export const metadata: Metadata = {
   },
   appleWebApp: {
     capable: true,
-    title: "Miam",
+    title: "Miiam",
     statusBarStyle: "default",
   },
   openGraph: {
-    title: "Miam — je mange bien toute la semaine pour 12 €",
+    title: "Miiam — je mange bien toute la semaine pour 12 €",
     description: "Ton menu de la semaine en 30 secondes, avec le prix et la liste de courses.",
     type: "website",
   },

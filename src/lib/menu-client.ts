@@ -86,6 +86,18 @@ export function essaiActif(): boolean {
   return fin !== null && fin.getTime() > Date.now();
 }
 
+/**
+ * L'essai a existé et il est fini. À distinguer de « pas encore d'essai » : les deux
+ * mènent au même écran verrouillé, mais on ne dit pas la même chose à quelqu'un qui
+ * découvre le produit et à quelqu'un dont l'essai vient d'expirer. Sans ce test, la
+ * seconde personne voit son menu se refermer sans explication, ce qui se lit comme
+ * une panne plutôt que comme une fin d'essai.
+ */
+export function essaiTermine(): boolean {
+  const fin = finEssai();
+  return fin !== null && fin.getTime() <= Date.now() && !estAbonne();
+}
+
 /** Le seul test qui compte pour l'affichage : a-t-on le droit de voir le contenu payant ? */
 export function estDebloque(): boolean {
   return estAbonne() || essaiActif();
@@ -143,10 +155,19 @@ export function useAcces() {
     debloque: boolean;
     abonne: boolean;
     essai: boolean;
+    termine: boolean;
     joursRestants: number;
     email: string;
     fin: Date | null;
-  }>({ debloque: false, abonne: false, essai: false, joursRestants: 0, email: "", fin: null });
+  }>({
+    debloque: false,
+    abonne: false,
+    essai: false,
+    termine: false,
+    joursRestants: 0,
+    email: "",
+    fin: null,
+  });
   const [pret, setPret] = useState(false);
 
   useEffect(() => {
@@ -158,6 +179,7 @@ export function useAcces() {
       debloque: estDebloque(),
       abonne: estAbonne(),
       essai: essaiActif(),
+      termine: essaiTermine(),
       joursRestants: restants,
       email: lireEmail(),
       fin,

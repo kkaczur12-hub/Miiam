@@ -31,7 +31,7 @@ export default function Generation() {
 
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center px-8">
-      <Logo className="h-6 w-auto text-sapin opacity-60" />
+      <Logo className="h-7 w-auto text-sapin opacity-60" />
 
       <div className="mt-12 w-full max-w-xs space-y-5">
         {ETAPES.map((texte, i) => {

@@ -166,6 +166,24 @@ async function main() {
       // pas une recette. Mieux vaut la voir maintenant que dans un menu.
       if (calc.kcal < 120 || calc.kcal > 1300)
         avertissements.push(`${r.slug} : ${Math.round(calc.kcal)} kcal la portion — quantités douteuses`);
+
+      // Un dîner doit être un repas, pas un accompagnement.
+      //
+      // Le contrôle a été ajouté après coup, en découvrant que 26 dîners de la
+      // bibliothèque — dont un quart du lot air fryer — étaient en réalité des plats
+      // d'accompagnement : « Carottes rôties au cumin », 243 kcal et 4 g de protéines.
+      // Quelqu'un qui n'a qu'un air fryer se retrouvait avec ça à 21 h.
+      //
+      // La règle tolère les deux formes légitimes de dîner léger : très protéiné même
+      // si peu calorique (un dos de cabillaud aux légumes), ou consistant même si
+      // modestement protéiné (un gratin dauphinois). Elle ne tolère pas les deux à la fois.
+      if (
+        r.type_repas === "diner" &&
+        !(calc.proteines >= 15 || (calc.kcal >= 450 && calc.proteines >= 10))
+      )
+        avertissements.push(
+          `${r.slug} : ${Math.round(calc.kcal)} kcal et ${Math.round(calc.proteines)} g de protéines — accompagnement, pas un dîner`
+        );
       if (calc.cout > 8)
         avertissements.push(`${r.slug} : ${calc.cout.toFixed(2)} € la portion — cher pour le produit`);
 

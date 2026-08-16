@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { euros } from "@/lib/courses";
-import { demarrerEssai, JOURS_ESSAI, useMenu } from "@/lib/menu-client";
+import { demarrerEssai, JOURS_ESSAI, useAcces, useMenu } from "@/lib/menu-client";
 
 /**
  * L'écran de déverrouillage — le seul endroit du produit où l'on tape quelque chose,
@@ -51,6 +51,7 @@ const FORMULES = [
 
 export default function Debloquer() {
   const { data } = useMenu();
+  const acces = useAcces();
   const router = useRouter();
 
   const [email, setEmail] = useState("");
@@ -70,8 +71,13 @@ export default function Debloquer() {
     .filter((r) => r.image_url)
     .slice(0, 3);
 
+  // Un essai déjà consommé ne se represente pas : promettre « gratuit 3 jours » à
+  // quelqu'un qui vient de les épuiser serait un mensonge, et Stripe facturerait
+  // immédiatement. On bascule le discours sans changer l'écran.
+  const essaiDisponible = !acces.termine && !acces.abonne;
+
   const finEssai = new Date();
-  finEssai.setDate(finEssai.getDate() + JOURS_ESSAI);
+  finEssai.setDate(finEssai.getDate() + (essaiDisponible ? JOURS_ESSAI : 0));
   const dateFin = finEssai.toLocaleDateString("fr-FR", { day: "numeric", month: "long" });
   const choisie = FORMULES.find((f) => f.id === formule)!;
 
@@ -95,7 +101,11 @@ export default function Debloquer() {
     const r = await fetch("/api/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ formule, email: email.trim(), essai: JOURS_ESSAI }),
+      body: JSON.stringify({
+        formule,
+        email: email.trim(),
+        essai: essaiDisponible ? JOURS_ESSAI : 0,
+      }),
     });
     const json = await r.json();
     if (json.url) window.location.href = json.url;
@@ -122,7 +132,9 @@ export default function Debloquer() {
           Ta semaine est prête&nbsp;!
         </h1>
         <p className="mt-2 text-texte-doux">
-          Entre ton e-mail pour débloquer tes {nbRepas} repas.
+          {essaiDisponible
+            ? `Entre ton e-mail pour débloquer tes ${nbRepas} repas.`
+            : "Ton essai est terminé. Choisis ta formule pour retrouver tes menus."}
         </p>
 
         {/* Ce qu'on a déjà fabriqué pour la personne. On le montre avant de demander. */}
@@ -209,20 +221,35 @@ export default function Debloquer() {
 
         {/* La facturation, écrite en clair. C'est ce qui évite les litiges bancaires. */}
         <div className="mt-4 rounded-douce bg-menthe px-4 py-3.5 text-[0.9375rem] text-sapin">
-          <p className="font-semibold">Aucun débit aujourd&apos;hui.</p>
-          <p className="mt-0.5 opacity-90">Ta carte ne sert qu&apos;à activer l&apos;essai.</p>
-          <dl className="mt-2.5 space-y-1 border-t border-menthe-trait pt-2.5">
-            <div className="flex gap-2">
-              <dt className="w-24 shrink-0 font-semibold">Avant la fin</dt>
-              <dd className="opacity-90">un e-mail avant toute facturation.</dd>
-            </div>
-            <div className="flex gap-2">
-              <dt className="w-24 shrink-0 font-semibold">Le {dateFin}</dt>
-              <dd className="opacity-90">
-                {choisie.prix} {choisie.periode}. Annulable en un clic.
-              </dd>
-            </div>
-          </dl>
+          {essaiDisponible ? (
+            <>
+              <p className="font-semibold">Aucun débit aujourd&apos;hui.</p>
+              <p className="mt-0.5 opacity-90">
+                Ta carte ne sert qu&apos;à activer l&apos;essai.
+              </p>
+              <dl className="mt-2.5 space-y-1 border-t border-menthe-trait pt-2.5">
+                <div className="flex gap-2">
+                  <dt className="w-24 shrink-0 font-semibold">Avant la fin</dt>
+                  <dd className="opacity-90">un e-mail avant toute facturation.</dd>
+                </div>
+                <div className="flex gap-2">
+                  <dt className="w-24 shrink-0 font-semibold">Le {dateFin}</dt>
+                  <dd className="opacity-90">
+                    {choisie.prix} {choisie.periode}. Annulable en un clic.
+                  </dd>
+                </div>
+              </dl>
+            </>
+          ) : (
+            <>
+              <p className="font-semibold">
+                {choisie.prix} {choisie.periode}, débité aujourd&apos;hui.
+              </p>
+              <p className="mt-0.5 opacity-90">
+                Tu as déjà utilisé ton essai gratuit. Résiliation en un clic, à tout moment.
+              </p>
+            </>
+          )}
         </div>
 
         {erreur && <p className="mt-3 text-center text-[0.9375rem] text-corail">{erreur}</p>}
@@ -237,7 +264,9 @@ export default function Debloquer() {
             {enCours ? "…" : `Débloquer mes ${nbRepas} repas`}
           </span>
           <span className="text-[0.8125rem] opacity-80">
-            Essai gratuit {JOURS_ESSAI} jours · 0 € aujourd&apos;hui
+            {essaiDisponible
+              ? `Essai gratuit ${JOURS_ESSAI} jours · 0 € aujourd'hui`
+              : `${choisie.prix} ${choisie.periode}`}
           </span>
         </button>
 

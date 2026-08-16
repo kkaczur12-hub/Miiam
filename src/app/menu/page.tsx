@@ -6,6 +6,7 @@ import { BarreOnglets } from "@/components/BarreOnglets";
 import { CarteRepas } from "@/components/CarteRepas";
 import { ComparateurMagasins } from "@/components/ComparateurMagasins";
 import { InvitationEcranAccueil } from "@/components/InvitationEcranAccueil";
+import { NotePrix } from "@/components/NotePrix";
 import { Logo } from "@/components/Logo";
 import { euros } from "@/lib/courses";
 import {
@@ -83,11 +84,11 @@ export default function EcranMenu() {
   return (
     <>
       <main className={`mx-auto w-full max-w-md px-5 pt-6 ${verrouille ? "pb-72" : "pb-40"}`}>
-        <div className="flex items-center justify-between">
-          <Logo className="h-6 w-auto text-sapin" />
+        <div className="flex items-center justify-between gap-3">
+          <Logo className="h-8 w-auto text-sapin" />
           <Link
             href="/preferences"
-            className="flex items-center gap-1.5 rounded-full border border-trait bg-carte px-3.5 py-1.5 text-sm text-texte-doux"
+            className="flex shrink-0 items-center gap-1.5 rounded-full border border-trait bg-carte px-3.5 py-1.5 text-sm text-texte-doux"
           >
             <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
               <path d="M5 6h14M5 12h14M5 18h14" />
@@ -150,6 +151,10 @@ export default function EcranMenu() {
                 </Link>
               </div>
             )}
+
+            {/* Le chiffre est une estimation haute, et le dire vaut mieux que le taire :
+                une bonne surprise en caisse construit la confiance, l'inverse la détruit. */}
+            <NotePrix compact />
           </div>
 
           {/* Raccourci vers la liste : c'est la deuxième chose qu'on cherche après le prix. */}
@@ -294,12 +299,19 @@ export default function EcranMenu() {
                 </svg>
               </span>
               <div className="min-w-0 flex-1">
+                {/* On ne dit pas la même chose à quelqu'un qui découvre le produit et à
+                    quelqu'un dont l'essai vient d'expirer. Sans cette distinction, la
+                    seconde personne voit son menu se refermer sans un mot, ce qui se lit
+                    comme une panne plutôt que comme une fin d'essai. */}
                 <p className="font-semibold text-texte">
-                  Tes {menu.nb_recettes} repas sont prêts
+                  {acces.termine
+                    ? "Ton essai est terminé"
+                    : `Tes ${menu.nb_recettes} repas sont prêts`}
                 </p>
                 <p className="mt-0.5 text-[0.9375rem] leading-snug text-texte-doux">
-                  Débloque les {joursCaches} derniers jours, les ingrédients, la préparation
-                  pas à pas et ta liste de courses.
+                  {acces.termine
+                    ? "Ton menu continue d'être généré chaque semaine. Reprends là où tu t'étais arrêté."
+                    : `Débloque les ${joursCaches} derniers jours, les ingrédients, la préparation pas à pas et ta liste de courses.`}
                 </p>
               </div>
             </div>
@@ -308,9 +320,13 @@ export default function EcranMenu() {
               href="/debloquer"
               className="mt-4 flex w-full flex-col items-center justify-center rounded-full bg-sapin py-3.5 text-creme"
             >
-              <span className="text-[1.0625rem] font-semibold">Débloquer ma semaine</span>
+              <span className="text-[1.0625rem] font-semibold">
+                {acces.termine ? "Reprendre mon abonnement" : "Débloquer ma semaine"}
+              </span>
               <span className="text-[0.8125rem] opacity-80">
-                Essai gratuit {JOURS_ESSAI} jours · 0 € aujourd&apos;hui
+                {acces.termine
+                  ? "À partir de 3,25 € par mois"
+                  : `Essai gratuit ${JOURS_ESSAI} jours · 0 € aujourd'hui`}
               </span>
             </Link>
             <p className="mt-2.5 text-center text-[0.8125rem] text-texte-doux">

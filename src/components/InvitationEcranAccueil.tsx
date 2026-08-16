@@ -41,7 +41,7 @@ export function InvitationEcranAccueil() {
     <div className="mt-6 flex items-start gap-3 rounded-carte bg-menthe px-4 py-4 animate-monte">
       <span className="text-2xl leading-none">📲</span>
       <div className="min-w-0 flex-1">
-        <p className="font-semibold text-sapin">Ajoute Miam à ton écran d&apos;accueil</p>
+        <p className="font-semibold text-sapin">Ajoute Miiam à ton écran d&apos;accueil</p>
         <p className="mt-0.5 text-[0.9375rem] leading-snug text-sapin/80">
           {ios
             ? "Touche Partager, puis « Sur l'écran d'accueil ». Tu retrouveras ta liste au magasin en une seconde."

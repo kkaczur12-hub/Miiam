@@ -1,4 +1,4 @@
-# MIAM
+# MIIAM
 
 Générateur de menus de la semaine. Web app française, mobile d'abord, pensée pour du
 trafic TikTok. **La promesse, c'est l'argent, pas le menu** : « je mange bien toute la

@@ -164,8 +164,7 @@ export function ComparateurMagasins({
 
       {ouvert && (
         <p className="mt-3 border-t border-trait pt-3 text-[0.8125rem] leading-snug text-texte-doux">
-          Prix moyens constatés en France, appliqués à ton panier. Touche une enseigne
-          pour y adapter ton menu et ta liste.
+          Touche une enseigne pour y adapter ton menu et ta liste.
         </p>
       )}
     </div>

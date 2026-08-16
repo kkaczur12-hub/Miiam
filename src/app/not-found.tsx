@@ -9,7 +9,7 @@ import { Logo } from "@/components/Logo";
 export default function Introuvable() {
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center px-8 text-center">
-      <Logo className="h-6 w-auto text-sapin opacity-60" />
+      <Logo className="h-7 w-auto text-sapin opacity-60" />
 
       <p className="mt-10 text-5xl" aria-hidden>
         🍽️

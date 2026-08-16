@@ -41,7 +41,7 @@ export default function Compte() {
   return (
     <>
       <main className="mx-auto w-full max-w-md px-5 pb-32 pt-6">
-        <Logo className="h-6 w-auto text-sapin" />
+        <Logo className="h-8 w-auto text-sapin" />
         <h1 className="mt-7 text-[2rem] leading-tight text-sapin">Compte</h1>
 
         <div className="mt-7 rounded-carte bg-carte p-5 shadow-carte">

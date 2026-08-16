@@ -1,4 +1,4 @@
-# Miam
+# Miiam
 
 Ton menu de la semaine en 30 secondes, avec le prix en gros, les macros exactes et
 la liste de courses triée par rayon.

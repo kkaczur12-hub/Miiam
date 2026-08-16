@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { ComparateurMagasins } from "@/components/ComparateurMagasins";
+import { NotePrix } from "@/components/NotePrix";
 import { euros } from "@/lib/courses";
 import {
   ecrireCoches,
@@ -91,7 +92,7 @@ export default function Courses() {
 
   async function partager() {
     const texte = [
-      `Ma liste de courses Miam — ${euros(data!.courses.resteAAcheter)}`,
+      `Ma liste de courses Miiam — ${euros(data!.courses.resteAAcheter)}`,
       "",
       ...ORDRE_RAYONS.filter((r) => parRayon.has(r)).flatMap((r) => [
         `— ${LIBELLE_RAYON[r]} —`,
@@ -245,6 +246,7 @@ export default function Courses() {
             magasinActuel={data.magasin?.id ?? null}
             onChangement={recharger}
           />
+          <NotePrix />
         </section>
       </main>
 
