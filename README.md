@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Miam
 
-## Getting Started
+Ton menu de la semaine en 30 secondes, avec le prix en gros, les macros exactes et
+la liste de courses triée par rayon.
 
-First, run the development server:
+**La promesse, c'est l'argent, pas le menu.** Le crochet n'est pas « je ne sais pas quoi
+manger », c'est « je mange bien toute la semaine pour 12 € ».
+
+## Démarrer
 
 ```bash
+docker compose up -d      # Postgres 16, port 54329
+cp .env.example .env.local && $EDITOR .env.local
+npm install
+npm run migrate
+npm run seed:magasins
+npm run seed:ingredients
+npm run seed:recettes
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Où en est le produit
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| | |
+| --- | --- |
+| Base | Postgres 16 en docker, schéma versionné, compatible Supabase |
+| Ingrédients | 200, valeurs nutritionnelles de la table CIQUAL de l'ANSES, prix moyens France |
+| Recettes | 500 — 400 dîners (200 plaque, 100 four, 40 micro-ondes, 40 air fryer, 20 mijoteuse), 60 boîtes froides, 40 petits-déjeuners |
+| Photos | GPT Image 2 via fal.ai, qualité basse, 768×1024, un seul gabarit de prompt |
+| Parcours | Choix du magasin → 7 questions → génération → menu 7 jours → fiche recette → mur de paiement → liste de courses |
+| Paiement | Maquette. Le contrat Stripe est posé, il manque le compte et les trois prix |
+| Notifications | Pas encore branchées |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Contrôles
 
-## Learn More
+```bash
+npm run verif             # 13 profils réalistes, couverture de la bibliothèque
+npx tsc --noEmit          # types
+npm run build             # build de production
+```
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+La documentation de travail, les invariants à ne pas casser et les scripts de
+génération sont dans [AGENTS.md](AGENTS.md). Le PRD fait autorité : [prd.MD](prd.MD).

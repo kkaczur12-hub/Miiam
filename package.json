@@ -8,7 +8,11 @@
     "start": "next start",
     "migrate": "tsx scripts/migrate.ts",
     "seed:magasins": "tsx scripts/seed-magasins.ts",
-    "seed:ingredients": "tsx scripts/seed-ingredients.ts"
+    "seed:ingredients": "tsx scripts/seed-ingredients.ts",
+    "seed:recettes": "tsx scripts/seed-recettes.ts",
+    "verif": "tsx scripts/verif-profils.ts",
+    "images": "tsx scripts/gen-images.ts",
+    "marque": "tsx scripts/gen-marque.ts"
   },
   "dependencies": {
     "dotenv": "^17.4.2",

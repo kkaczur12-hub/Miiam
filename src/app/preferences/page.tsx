@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { Choix } from "@/components/EcranQuestion";
 import { bascule, useReponses } from "@/lib/reponses";
@@ -27,9 +28,23 @@ import {
  * C'est aussi ici qu'on trouve les ingrédients détestés, volontairement repoussés
  * après le résultat : c'est une contrainte molle qui aurait fait abandonner dans le tunnel.
  */
+interface IngredientBannissable {
+  slug: string;
+  nom: string;
+  emoji: string;
+}
+
 export default function Preferences() {
   const { reponses, modifier, pret } = useReponses();
   const router = useRouter();
+  const [ingredients, setIngredients] = useState<IngredientBannissable[]>([]);
+
+  useEffect(() => {
+    fetch("/api/ingredients")
+      .then((r) => r.json())
+      .then((j) => setIngredients(j.ingredients ?? []))
+      .catch(() => setIngredients([]));
+  }, []);
 
   if (!pret) return <main className="min-h-dvh bg-creme" />;
 
@@ -181,6 +196,35 @@ export default function Preferences() {
                   }`}
                 >
                   {LIBELLE_AMBIANCE[a]}
+                </button>
+              );
+            })}
+          </div>
+        </Section>
+
+        <Section titre="Ingrédients que tu ne veux pas">
+          <p className="-mt-2 mb-3 text-sm text-texte-doux">
+            Aucune recette qui en contient ne te sera proposée.
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {ingredients.map((i) => {
+              const banni = reponses.ingredients_bannis.includes(i.slug);
+              return (
+                <button
+                  key={i.slug}
+                  type="button"
+                  onClick={() =>
+                    modifier({ ingredients_bannis: bascule(reponses.ingredients_bannis, i.slug) })
+                  }
+                  aria-pressed={banni}
+                  className={`flex items-center gap-1.5 rounded-full border px-3.5 py-2 text-[0.9375rem] transition-colors ${
+                    banni
+                      ? "border-corail bg-corail text-white line-through"
+                      : "border-trait bg-carte text-texte"
+                  }`}
+                >
+                  <span aria-hidden>{i.emoji}</span>
+                  {i.nom}
                 </button>
               );
             })}

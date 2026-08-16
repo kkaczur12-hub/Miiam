@@ -34,7 +34,13 @@ export async function POST(req: Request) {
   const coef = magasin?.coef_prix ?? 1;
 
   // Les coûts en base sont des prix nationaux : on les module par l'enseigne choisie.
-  const ajustees = toutes.map((r) => ({ ...r, cout_portion: coutPortion(r, coef) }));
+  // Les ingrédients bannis s'appliquent ici, et pas dans le moteur : c'est le seul
+  // endroit qui connaît la composition des recettes. Volontairement repoussé après
+  // le résultat — dans le tunnel, cette question fait abandonner.
+  const bannis = new Set(reponses.ingredients_bannis ?? []);
+  const ajustees = toutes
+    .filter((r) => !r.ingredients.some((i) => bannis.has(i.ingredient.slug)))
+    .map((r) => ({ ...r, cout_portion: coutPortion(r, coef) }));
 
   const { menu, recettes, alerte } = construireMenu(ajustees, reponses, semaine);
 
