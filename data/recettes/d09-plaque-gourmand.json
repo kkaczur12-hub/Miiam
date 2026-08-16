@@ -527,30 +527,30 @@
   },
   {
     "slug": "poelee-butternut-creme-thym",
-    "titre": "Poêlée de butternut à la crème et au thym",
+    "titre": "Poêlée de butternut aux lardons et à la crème",
     "type_repas": "diner",
-    "temps_prep_min": 12,
-    "temps_cuisson_min": 18,
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
     "portions_base": 2,
     "materiel": ["plaque"],
     "tags": ["gourmand", "famille"],
-    "famille_proteine": null,
+    "famille_proteine": "porc",
     "ingredients": [
-      { "slug": "courge-butternut", "quantite_g": 600 },
+      { "slug": "courge-butternut", "quantite_g": 500 },
       { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "lardons", "quantite_g": 150 },
       { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
-      { "slug": "comte", "quantite_g": 50 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "comte", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
       { "slug": "thym", "quantite_g": 2 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      { "slug": "sel", "quantite_g": 2 }
     ],
     "etapes": [
       "Épluche la butternut à l'économe, retire les graines à la cuillère et coupe la chair en cubes de deux centimètres.",
-      "Fais chauffer l'huile à feu vif et fais colorer les cubes 5 minutes sans trop remuer : ces faces dorées apportent le goût sucré grillé.",
-      "Ajoute l'oignon émincé, le thym et trois cuillères d'eau, couvre et laisse 10 minutes à feu moyen.",
-      "Vérifie avec la pointe d'un couteau que la courge est tendre, puis verse la crème et mélange 2 minutes.",
-      "Coupe le feu, parsème le comté râpé, couvre 1 minute pour le faire fondre, sale et poivre."
+      "Fais rissoler les lardons cinq minutes à feu vif dans la poêle sans matière grasse, puis sors-les en laissant leur gras dans la poêle.",
+      "Ajoute l'huile et fais colorer les cubes de courge 5 minutes sans trop remuer : ces faces dorées apportent le goût sucré grillé.",
+      "Ajoute l'oignon émincé, le thym et trois cuillères d'eau, couvre et laisse 10 minutes à feu moyen, jusqu'à ce qu'un couteau traverse la courge sans forcer.",
+      "Remets les lardons, verse la crème, parsème le comté râpé, couvre une minute pour le faire fondre et sale à peine : les lardons ont déjà salé le plat."
     ],
     "astuce": "Passe la butternut 2 minutes dans l'eau bouillante avant de l'éplucher si la peau résiste à l'économe."
   }

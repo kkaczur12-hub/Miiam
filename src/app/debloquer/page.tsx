@@ -4,27 +4,27 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Icone, type NomIcone } from "@/components/Icones";
+import { LogoMagasin } from "@/components/LogoMagasin";
 import { euros } from "@/lib/courses";
 import { demarrerEssai, JOURS_ESSAI, useAcces, useMenu } from "@/lib/menu-client";
+import { suivre } from "@/lib/suivi";
 
 /**
- * L'écran de déverrouillage — le seul endroit du produit où l'on tape quelque chose,
- * et il n'arrive qu'après avoir montré le résultat.
+ * L'écran de déverrouillage.
  *
- * Quatre principes, dans cet ordre :
+ * Il tient sur un écran et demi, pas davantage. C'était sa version longue le vrai
+ * problème : quatre pavés de bénéfices, un tableau de facturation et trois blocs de
+ * réassurance faisaient scroller trois fois quelqu'un qui avait déjà décidé. Une
+ * page de vente qui se déroule est une page de vente qu'on abandonne.
  *
- *  1. **On montre avant de demander.** Le prix de la semaine, les articles, le temps
- *     épargné et de vraies photos du menu sont là, au-dessus du champ. Sur du trafic
- *     froid, c'est la différence entre un mur et une proposition.
- *  2. **On donne envie.** Un décor chaleureux, des chiffres qui claquent, des bénéfices
- *     écrits en langage de vraie vie. Quelqu'un qui scrollait TikTok il y a quarante
- *     secondes ne lit pas un tableau comparatif, il ressent ou il part.
- *  3. **On ne cache pas la facturation.** La date exacte du premier prélèvement, le
- *     montant, et la promesse d'un e-mail avant. Un client qui comprend ne conteste pas ;
- *     un litige bancaire coûte 15 € et abîme le compte.
- *  4. **On ne raconte rien de faux.** Pas de « +5 600 foyers nous font confiance »
- *     tant que ce n'est pas vrai. Les preuves affichées ici sont toutes vérifiables :
- *     le nombre de recettes, l'origine des macros, le nombre d'enseignes comparées.
+ * Ce qui reste, dans l'ordre où on le cherche :
+ *  1. la preuve — les photos de SA semaine, ses chiffres à lui ;
+ *  2. le champ, tout de suite ;
+ *  3. le prix, en trois lignes ;
+ *  4. le bouton, toujours sous le pouce.
+ *
+ * Un principe qui ne bouge pas : **on ne raconte rien de faux.** Pas de
+ * « +5 600 foyers nous font confiance » tant que ce n'est pas vrai.
  */
 
 const FORMULES = [
@@ -32,38 +32,18 @@ const FORMULES = [
     id: "annuel",
     prix: "39 €",
     periode: "/ an",
-    equivalent: "3,25 € par mois",
-    badge: "Le plus choisi",
+    // 39 € contre 12 × 9,99 € : l'économie est réelle, pas un prix barré inventé.
+    equivalent: "3,25 €/mois · 67 % de moins qu'au mois",
+    badge: "−67 %",
   },
   { id: "mensuel", prix: "9,99 €", periode: "/ mois", equivalent: "sans engagement" },
-  { id: "vie", prix: "79 €", periode: "une fois", equivalent: "aucun abonnement" },
+  { id: "vie", prix: "79 €", periode: "une fois", equivalent: "rentabilisé en 2 ans" },
 ] as const;
 
-const BENEFICES: { titre: string; detail: string; icone: NomIcone; fond: string }[] = [
-  {
-    titre: "Fini le casse-tête du soir",
-    detail: "Cinq dîners choisis, expliqués pas à pas.",
-    icone: "poele",
-    fond: "bg-menthe text-sapin",
-  },
-  {
-    titre: "Tes courses calées sur ton budget",
-    detail: "Quantités justes, rien qui pourrit au frigo.",
-    icone: "ticket",
-    fond: "bg-ambre-pale text-ambre",
-  },
-  {
-    titre: "Ta liste triée par rayon",
-    detail: "Tu suis le chemin du magasin, tu coches, tu sors.",
-    icone: "liste",
-    fond: "bg-corail-pale text-corail",
-  },
-  {
-    titre: "Jamais à court d'idées",
-    detail: "Régénère ta semaine autant de fois que tu veux.",
-    icone: "recharger",
-    fond: "bg-lagune-pale text-lagune",
-  },
+const PREUVES: { icone: NomIcone; texte: string }[] = [
+  { icone: "coche", texte: "Annulation en un clic" },
+  { icone: "cadenasOuvert", texte: "Sans engagement" },
+  { icone: "cadenas", texte: "Paiement sécurisé" },
 ];
 
 export default function Debloquer() {
@@ -82,7 +62,7 @@ export default function Debloquer() {
   const nbRepas = data?.menu.nb_recettes ?? 15;
   const nbArticles = data?.courses.nbArticles ?? 0;
   const cout = data?.courses.resteAAcheter ?? 0;
-  const magasin = data?.magasin?.nom;
+  const magasin = data?.magasin;
   const economise = data?.menu.temps_economise_min ?? 0;
 
   const photos = Object.values(data?.recettes ?? {})
@@ -112,6 +92,7 @@ export default function Debloquer() {
       // exactement ce que le vrai paiement débloquera, pour que le reste du produit
       // soit testable de bout en bout.
       demarrerEssai(email.trim());
+      suivre("essai");
       router.replace("/menu");
       return;
     }
@@ -135,19 +116,17 @@ export default function Debloquer() {
 
   return (
     <>
-      <main className="mx-auto w-full max-w-md pb-44">
-        {/* Le décor. Une photo d'ambiance sous un voile crème : elle réchauffe l'écran
-            sans jamais disputer la lisibilité au titre, qui reste en vert sapin plein. */}
-        <header className="relative overflow-hidden rounded-b-carte">
+      <main className="mx-auto w-full max-w-md pb-40">
+        <header className="relative">
           <div
-            className="absolute inset-0 bg-menthe bg-cover bg-center"
+            className="absolute inset-0 bg-creme-profond bg-cover bg-center"
             style={{ backgroundImage: "url(/fonds/fond-hero.jpg)" }}
             aria-hidden
           />
-          <div className="absolute inset-0 bg-creme/45" aria-hidden />
+          <div className="absolute inset-0 bg-creme/40" aria-hidden />
           <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-creme to-transparent" aria-hidden />
 
-          <div className="relative px-5 pb-8 pt-5">
+          <div className="relative px-5 pb-7 pt-5">
             <Link
               href="/menu"
               aria-label="Revenir au menu"
@@ -158,221 +137,186 @@ export default function Debloquer() {
               </svg>
             </Link>
 
-            <p className="mt-6 text-[0.75rem] font-bold uppercase tracking-[0.18em] text-vert-vif">
-              Ta semaine est prête
-            </p>
-            <h1 className="mt-1.5 text-[2.375rem] leading-[1.05] text-sapin">
-              Il ne reste plus
+            <h1 className="mt-5 text-[2.5rem] leading-[1.02] text-sapin">
+              Ta semaine
               <br />
-              qu&apos;à cuisiner.
+              est prête&nbsp;!
             </h1>
-
-            {/* Une preuve, et elle est vraie : on ne s'invente pas des milliers de foyers. */}
-            <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-carte/90 px-3.5 py-2 text-[0.875rem] text-sapin shadow-carte backdrop-blur">
-              <Icone nom="feuille" className="h-4 w-4 shrink-0 text-vert-vif" />
-              <span>
-                <span className="font-semibold">520 recettes</span> · macros calculées sur la
-                table CIQUAL de l&apos;ANSES
-              </span>
-            </div>
+            <p className="manuscrit mt-1 text-[1.5rem] text-sapin/75">
+              Il ne reste plus qu&apos;à cuisiner.
+            </p>
           </div>
         </header>
 
         <div className="px-5">
-          {/* Les quatre chiffres de la semaine. Tous calculés, aucun décoratif. */}
-          <div className="-mt-4 grid grid-cols-4 gap-1.5 rounded-carte bg-carte px-2 py-4 shadow-carte">
-            <Stat icone="assiette" fond="bg-menthe text-sapin" valeur={String(nbRepas)} libelle="repas" />
-            <Stat icone="panier" fond="bg-ambre-pale text-ambre" valeur={String(nbArticles)} libelle="articles" />
-            <Stat icone="euro" fond="bg-corail-pale text-corail" valeur={euros(cout, 0)} libelle="de courses" />
-            <Stat
-              icone="horloge"
-              fond="bg-lagune-pale text-lagune"
-              valeur={formaterDuree(economise)}
-              libelle="épargnées"
-            />
-          </div>
-
-          {magasin && (
-            <p className="mt-3 text-center text-[0.9375rem] text-texte-doux">
-              Prévue pour <span className="font-semibold text-texte">{magasin}</span>
-            </p>
-          )}
-
-          {photos.length > 0 && (
-            <section className="mt-8">
-              <h2 className="flex items-center gap-2 text-xl text-sapin">
-                <Icone nom="feuille" className="h-5 w-5 text-vert-vif" />
-                Les recettes de ta semaine
-              </h2>
-              <div className="mt-3 grid grid-cols-3 gap-2.5">
+          {/* La preuve : ses photos, ses chiffres. Une carte, quatre nombres, trois
+              images — c'est tout ce qu'il faut pour croire au produit. */}
+          <div className="-mt-2 overflow-hidden rounded-carte bg-carte shadow-carte">
+            {photos.length > 0 && (
+              <div className="flex gap-1 p-1">
                 {photos.map((r, i) => (
-                  <figure key={r.id} className="min-w-0">
+                  <div key={r.id} className="relative min-w-0 flex-1">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={r.image_url!}
                       alt={r.titre}
-                      className="aspect-[3/4] w-full rounded-xl object-cover shadow-carte"
+                      className="aspect-[4/5] w-full rounded-xl object-cover"
                     />
-                    <figcaption
-                      className={`mt-1.5 text-[0.8125rem] font-medium leading-tight text-texte ${
-                        i === 2 ? "opacity-35" : ""
-                      }`}
-                    >
-                      {r.titre}
-                    </figcaption>
-                  </figure>
+                    {i === 2 && (
+                      <span className="absolute inset-0 flex items-center justify-center rounded-xl bg-sapin/45 text-creme backdrop-blur-[2px]">
+                        <span className="text-center text-[0.75rem] font-semibold leading-tight">
+                          +{Math.max(0, nbRepas - 2)}
+                          <br />
+                          repas
+                        </span>
+                      </span>
+                    )}
+                  </div>
                 ))}
               </div>
-            </section>
-          )}
+            )}
 
-          <section className="mt-8 grid grid-cols-2 gap-2.5">
-            {BENEFICES.map((b) => (
-              <div key={b.titre} className="rounded-carte bg-carte p-3.5 shadow-carte">
-                <span
-                  className={`flex h-9 w-9 items-center justify-center rounded-full ${b.fond}`}
-                  aria-hidden
-                >
-                  <Icone nom={b.icone} className="h-[18px] w-[18px]" />
-                </span>
-                <p className="mt-2.5 font-semibold leading-tight text-texte">{b.titre}</p>
-                <p className="mt-1 text-[0.8125rem] leading-snug text-texte-doux">{b.detail}</p>
-              </div>
-            ))}
-          </section>
-
-          <section className="mt-8">
-            <label className="block">
-              <span className="sr-only">Ton e-mail</span>
-              <input
-                type="email"
-                inputMode="email"
-                autoComplete="email"
-                placeholder="Ton e-mail"
-                value={email}
-                onChange={(e) => {
-                  setEmail(e.target.value);
-                  setErreur(null);
-                }}
-                className="h-14 w-full rounded-full border border-trait bg-carte px-5 text-[1.0625rem] text-texte shadow-carte outline-none placeholder:text-texte-doux focus:border-sapin"
-              />
-            </label>
-
-            <div className="mt-3 space-y-2.5">
-              {FORMULES.map((f) => {
-                const actif = formule === f.id;
-                return (
-                  <button
-                    key={f.id}
-                    type="button"
-                    onClick={() => setFormule(f.id)}
-                    aria-pressed={actif}
-                    className={`flex w-full items-center gap-3 rounded-douce border-2 px-4 py-3.5 text-left transition-colors ${
-                      actif ? "border-vert-vif bg-menthe" : "border-trait bg-carte"
-                    }`}
-                  >
-                    <span
-                      className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 ${
-                        actif ? "border-vert-vif" : "border-trait"
-                      }`}
-                    >
-                      {actif && <span className="h-2.5 w-2.5 rounded-full bg-vert-vif" />}
-                    </span>
-                    <span className="flex-1">
-                      <span className="flex flex-wrap items-baseline gap-x-1.5">
-                        <span className="chiffre text-[1.25rem] text-sapin">{f.prix}</span>
-                        <span className="text-[0.9375rem] text-texte-doux">{f.periode}</span>
-                        {"badge" in f && f.badge && (
-                          <span className="rounded-full bg-ambre px-2 py-0.5 text-[0.625rem] font-bold uppercase tracking-wider text-white">
-                            ⭐ {f.badge}
-                          </span>
-                        )}
-                      </span>
-                      <span className="block text-[0.8125rem] text-texte-doux">{f.equivalent}</span>
-                    </span>
-                  </button>
-                );
-              })}
+            <div className="grid grid-cols-4 gap-1 px-2 pb-4 pt-2">
+              <Stat icone="assiette" fond="bg-menthe text-sapin" valeur={String(nbRepas)} libelle="repas" />
+              <Stat icone="panier" fond="bg-ambre-pale text-ambre" valeur={String(nbArticles)} libelle="articles" />
+              <Stat icone="euro" fond="bg-corail-pale text-corail" valeur={euros(cout, 0)} libelle="de courses" />
+              <Stat icone="horloge" fond="bg-lagune-pale text-lagune" valeur={formaterDuree(economise)} libelle="épargnées" />
             </div>
 
-            {/* La facturation, écrite en clair. C'est ce qui évite les litiges bancaires. */}
-            <div className="mt-3 rounded-douce bg-menthe px-4 py-3.5 text-[0.9375rem] text-sapin">
-              {essaiDisponible ? (
-                <>
-                  <p className="flex items-center gap-2 font-semibold">
-                    <Icone nom="cadenas" className="h-4 w-4 shrink-0" />
-                    Aucun débit aujourd&apos;hui.
-                  </p>
-                  <p className="mt-0.5 opacity-90">
-                    Ta carte ne sert qu&apos;à activer l&apos;essai.
-                  </p>
-                  <dl className="mt-2.5 space-y-1 border-t border-menthe-trait pt-2.5">
-                    <div className="flex gap-2">
-                      <dt className="w-24 shrink-0 font-semibold">Avant la fin</dt>
-                      <dd className="opacity-90">un e-mail avant toute facturation.</dd>
-                    </div>
-                    <div className="flex gap-2">
-                      <dt className="w-24 shrink-0 font-semibold">Le {dateFin}</dt>
-                      <dd className="opacity-90">
-                        {choisie.prix} {choisie.periode}. Annulable en un clic.
-                      </dd>
-                    </div>
-                  </dl>
-                </>
-              ) : (
-                <>
-                  <p className="font-semibold">
-                    {choisie.prix} {choisie.periode}, débité aujourd&apos;hui.
-                  </p>
-                  <p className="mt-0.5 opacity-90">
-                    Tu as déjà utilisé ton essai gratuit. Résiliation en un clic, à tout moment.
-                  </p>
-                </>
-              )}
-            </div>
-
-            {erreur && <p className="mt-3 text-center text-[0.9375rem] text-corail">{erreur}</p>}
-
-            <div className="mt-5 grid grid-cols-3 gap-2 text-center text-[0.75rem] text-texte-doux">
-              <Garantie icone="coche" titre="Annulation" detail="en un clic" />
-              <Garantie icone="cadenasOuvert" titre="Sans engagement" detail="à tout moment" />
-              <Garantie icone="cadenas" titre="Paiement" detail="sécurisé" />
-            </div>
-
-            {maquette && (
-              <p className="mt-6 rounded-douce bg-creme-profond px-4 py-3 text-center text-[0.8125rem] text-texte-doux">
-                Mode maquette : Stripe n&apos;est pas encore connecté. Aucune carte n&apos;est
-                demandée et aucun paiement n&apos;est effectué.
+            {magasin && (
+              <p className="flex items-center justify-center gap-2 border-t border-trait px-4 py-2.5 text-[0.875rem] text-texte-doux">
+                Prévue pour
+                <LogoMagasin
+                  id={magasin.id}
+                  nom={magasin.nom}
+                  couleur={magasin.couleur}
+                  className="h-5 w-9"
+                />
+                <span className="font-semibold text-texte">{magasin.nom}</span>
               </p>
             )}
-          </section>
+          </div>
+
+          <input
+            type="email"
+            inputMode="email"
+            autoComplete="email"
+            placeholder="Ton e-mail"
+            aria-label="Ton e-mail"
+            value={email}
+            onChange={(e) => {
+              setEmail(e.target.value);
+              setErreur(null);
+            }}
+            className="mt-4 h-14 w-full rounded-full border border-trait bg-carte px-5 text-[1.0625rem] text-texte shadow-carte outline-none placeholder:text-texte-doux focus:border-vert-vif"
+          />
+
+          <div className="mt-2.5 space-y-2">
+            {FORMULES.map((f) => {
+              const actif = formule === f.id;
+              return (
+                <button
+                  key={f.id}
+                  type="button"
+                  onClick={() => setFormule(f.id)}
+                  aria-pressed={actif}
+                  className={`flex w-full items-center gap-3 rounded-douce border-2 px-4 py-3 text-left transition-colors ${
+                    actif ? "border-vert-vif bg-menthe" : "border-trait bg-carte"
+                  }`}
+                >
+                  <span className="min-w-0 flex-1">
+                    <span className="flex flex-wrap items-baseline gap-x-1.5">
+                      <span className="chiffre text-[1.375rem] leading-none text-sapin">
+                        {f.prix}
+                      </span>
+                      <span className="text-[0.9375rem] text-texte-doux">{f.periode}</span>
+                      {"badge" in f && f.badge && (
+                        <span className="rounded-full bg-corail px-2 py-0.5 text-[0.6875rem] font-bold text-white">
+                          {f.badge}
+                        </span>
+                      )}
+                    </span>
+                    <span className="mt-0.5 block text-[0.8125rem] leading-tight text-texte-doux">
+                      {f.equivalent}
+                    </span>
+                  </span>
+                  <span
+                    className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 ${
+                      actif ? "border-vert-vif bg-vert-vif" : "border-trait"
+                    }`}
+                  >
+                    {actif && <span className="h-2 w-2 rounded-full bg-carte" />}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          {/* La facturation en une ligne. Le détail complet noyait l'essentiel :
+              aucun débit aujourd'hui, un e-mail avant, et la date exacte. */}
+          <p className="mt-2.5 flex items-start gap-2 rounded-douce bg-menthe px-3.5 py-2.5 text-[0.8125rem] leading-snug text-sapin">
+            <Icone nom="cadenas" className="mt-0.5 h-4 w-4 shrink-0" />
+            {essaiDisponible ? (
+              <span>
+                <span className="font-semibold">Aucun débit aujourd&apos;hui.</span> Un e-mail
+                avant toute facturation, puis {choisie.prix} {choisie.periode} le {dateFin}.
+              </span>
+            ) : (
+              <span>
+                <span className="font-semibold">
+                  {choisie.prix} {choisie.periode}, débité aujourd&apos;hui.
+                </span>{" "}
+                Tu as déjà utilisé ton essai gratuit.
+              </span>
+            )}
+          </p>
+
+          {erreur && <p className="mt-2.5 text-center text-[0.9375rem] text-corail">{erreur}</p>}
+
+          <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[0.75rem] text-texte-doux">
+            {PREUVES.map((p) => (
+              <span key={p.texte} className="flex items-center gap-1.5">
+                <Icone nom={p.icone} className="h-3.5 w-3.5 text-vert-vif" />
+                {p.texte}
+              </span>
+            ))}
+          </div>
+
+          {maquette && (
+            <p className="mt-4 rounded-douce bg-creme-profond px-4 py-2.5 text-center text-[0.75rem] text-texte-doux">
+              Mode maquette : Stripe n&apos;est pas connecté, aucune carte n&apos;est demandée.
+            </p>
+          )}
         </div>
       </main>
 
       {/* Le bouton reste sous le pouce pendant tout le défilement : c'est l'action
           qui rapporte, elle ne doit jamais demander de remonter la page. */}
-      <div className="fixed inset-x-0 bottom-0 z-40 zone-sure bg-gradient-to-t from-creme via-creme to-creme/0 px-5 pt-6">
+      <div className="fixed inset-x-0 bottom-0 z-40 zone-sure bg-gradient-to-t from-creme via-creme to-creme/0 px-5 pt-8">
         <div className="mx-auto w-full max-w-md">
           <button
             type="button"
             onClick={soumettre}
             disabled={enCours}
-            className="action flex w-full flex-col items-center justify-center rounded-full py-3.5 text-creme transition-transform active:scale-[0.985] disabled:opacity-50"
+            className="action flex w-full items-center gap-3 rounded-full py-3.5 pl-5 pr-3 text-creme transition-transform active:scale-[0.985] disabled:opacity-50"
           >
-            <span className="text-[1.0625rem] font-semibold">
-              {enCours ? "…" : `Débloquer mes ${nbRepas} repas`}
+            <Icone nom="cadenasOuvert" className="h-5 w-5 shrink-0" />
+            <span className="flex-1 text-center">
+              <span className="block text-[1.0625rem] font-semibold">
+                {enCours ? "…" : `Débloquer mes ${nbRepas} repas`}
+              </span>
+              <span className="block text-[0.8125rem] opacity-85">
+                {essaiDisponible
+                  ? `Essai gratuit ${JOURS_ESSAI} j · 0 € aujourd'hui`
+                  : `${choisie.prix} ${choisie.periode}`}
+              </span>
             </span>
-            <span className="text-[0.8125rem] opacity-85">
-              {essaiDisponible
-                ? `Essai gratuit ${JOURS_ESSAI} jours · 0 € aujourd'hui`
-                : `${choisie.prix} ${choisie.periode}`}
+            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-creme/20">
+              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
             </span>
           </button>
-          <p className="mt-2 text-center text-[0.8125rem] text-texte-doux">
-            {essaiDisponible
-              ? `Puis ${choisie.prix} ${choisie.periode} · annulable à tout moment`
-              : "Annulable à tout moment"}
-          </p>
         </div>
       </div>
     </>
@@ -393,27 +337,15 @@ function Stat({
   return (
     <div className="min-w-0 text-center">
       <span
-        className={`mx-auto flex h-9 w-9 items-center justify-center rounded-full ${fond}`}
+        className={`mx-auto flex h-8 w-8 items-center justify-center rounded-full ${fond}`}
         aria-hidden
       >
-        <Icone nom={icone} className="h-[18px] w-[18px]" />
+        <Icone nom={icone} className="h-4 w-4" />
       </span>
-      <div className="chiffre mt-1.5 truncate text-[1.125rem] leading-tight text-sapin">
+      <div className="chiffre mt-1 truncate text-[1.0625rem] leading-tight text-sapin">
         {valeur}
       </div>
       <div className="text-[0.6875rem] leading-tight text-texte-doux">{libelle}</div>
-    </div>
-  );
-}
-
-function Garantie({ icone, titre, detail }: { icone: NomIcone; titre: string; detail: string }) {
-  return (
-    <div>
-      <span className="mx-auto flex h-6 w-6 items-center justify-center text-vert-vif" aria-hidden>
-        <Icone nom={icone} className="h-[18px] w-[18px]" />
-      </span>
-      <div className="mt-0.5 font-semibold text-texte">{titre}</div>
-      <div>{detail}</div>
     </div>
   );
 }

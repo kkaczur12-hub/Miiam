@@ -2,12 +2,15 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { CarteRepas } from "@/components/CarteRepas";
 import { ComparateurMagasins } from "@/components/ComparateurMagasins";
+import { Confettis, consommerConfettis } from "@/components/Confettis";
+import { Icone } from "@/components/Icones";
+import { LogoMagasin } from "@/components/LogoMagasin";
 import { InvitationEcranAccueil } from "@/components/InvitationEcranAccueil";
 import { NotePrix } from "@/components/NotePrix";
-import { Logo } from "@/components/Logo";
 import { euros } from "@/lib/courses";
 import {
   ajouterRemplacement,
@@ -18,26 +21,42 @@ import {
   useAcces,
   useMenu,
 } from "@/lib/menu-client";
+import { lireReponses } from "@/lib/reponses";
+import { suivre } from "@/lib/suivi";
 
 const ABREGE = ["LUN", "MAR", "MER", "JEU", "VEN"];
 
 /**
  * Écran 10 — le résultat.
  *
- * Le menu est visible, le détail est verrouillé. On montre le prix de la semaine,
- * le budget tenu, les photos et les titres des plats ; on garde derrière le mur les
- * jours suivants, les ingrédients, la préparation pas à pas et la liste de courses.
+ * Le menu se voit, le détail se déverrouille. On montre le prix de la semaine, le
+ * budget tenu, les photos et les titres des plats ; on garde derrière le mur les
+ * jours suivants, les ingrédients, la préparation et la liste de courses.
  *
  * C'est le compromis entre les deux thèses. Le PRD a raison de dire qu'on ne vend
  * rien à du trafic froid sans montrer le résultat — d'où les deux journées entières,
  * photos comprises. Il a tort de renoncer au compte, qui est le seul canal de retour
  * du produit et sa seule réponse au problème de rétention qu'il identifie lui-même.
- * On montre, puis on demande.
  */
 export default function EcranMenu() {
   const { data, erreur, chargement, recharger } = useMenu();
   const acces = useAcces();
   const router = useRouter();
+  const [feter, setFeter] = useState(false);
+
+  // On ne consomme la demande qu'une fois le menu réellement à l'écran : des
+  // confettis qui tombent sur un squelette de chargement fêtent le vide.
+  useEffect(() => {
+    if (!chargement && consommerConfettis()) setFeter(true);
+  }, [chargement]);
+
+  // Les deux dernières mesures du tunnel. « mur » ne se déclenche que si la
+  // personne voit vraiment le verrou : c'est le dénominateur du taux de paiement.
+  useEffect(() => {
+    if (chargement || !acces.pret) return;
+    suivre("menu");
+    if (!acces.debloque) suivre("mur");
+  }, [chargement, acces.pret, acces.debloque]);
 
   if (chargement && !data) return <Squelette />;
 
@@ -47,7 +66,7 @@ export default function EcranMenu() {
         <p className="text-texte-doux">{erreur ?? "Une erreur est survenue."}</p>
         <button
           onClick={() => router.push("/")}
-          className="mt-6 rounded-full bg-sapin px-6 py-3 font-semibold text-creme"
+          className="action mt-6 rounded-full px-6 py-3 font-semibold text-creme"
         >
           Recommencer
         </button>
@@ -57,6 +76,7 @@ export default function EcranMenu() {
 
   const { menu, recettes, magasin, courses, budget } = data;
   const verrouille = acces.pret && !acces.debloque;
+  const foyer = lireReponses().foyer;
 
   // Deux journées entières visibles : assez pour juger la variété et la qualité
   // des plats, pas assez pour se passer de l'abonnement.
@@ -83,105 +103,121 @@ export default function EcranMenu() {
 
   return (
     <>
-      <main className={`mx-auto w-full max-w-md px-5 pt-6 ${verrouille ? "pb-72" : "pb-40"}`}>
-        <div className="flex items-center justify-between gap-3">
-          <Logo className="h-8 w-auto text-sapin" />
-          <Link
-            href="/preferences"
-            className="flex shrink-0 items-center gap-1.5 rounded-full border border-trait bg-carte px-3.5 py-1.5 text-sm text-texte-doux"
-          >
-            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M5 6h14M5 12h14M5 18h14" />
-              <circle cx="9" cy="6" r="2" />
-              <circle cx="15" cy="12" r="2" />
-              <circle cx="8" cy="18" r="2" />
-            </svg>
-            Préférences
-          </Link>
-        </div>
+      <Confettis actif={feter} />
+      <main className={`mx-auto w-full max-w-md ${verrouille ? "pb-80" : "pb-32"}`}>
+        {/* Le bandeau. Une photo d'ambiance sous un voile crème : elle réchauffe
+            l'écran sans jamais disputer la lisibilité au titre. Le texte reste dans
+            la moitié gauche, là où le fond est le plus calme. */}
+        <header className="relative">
+          <div
+            className="absolute inset-0 bg-creme-profond bg-cover bg-center"
+            style={{ backgroundImage: "url(/fonds/fond-menu.jpg)" }}
+            aria-hidden
+          />
+          <div className="absolute inset-0 bg-creme/40" aria-hidden />
+          <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-creme to-transparent" aria-hidden />
 
-        {acces.essai && (
-          <p className="mt-4 rounded-douce bg-menthe px-4 py-2.5 text-[0.9375rem] text-sapin">
-            Essai en cours — {acces.joursRestants}{" "}
-            {acces.joursRestants > 1 ? "jours restants" : "jour restant"} sur {JOURS_ESSAI}.
-          </p>
-        )}
-
-        {/* Le prix, avant tout le reste. C'est le montant des courses, pas celui de
-            la nourriture consommée : c'est ce qu'on paiera en caisse. */}
-        <div className="mt-6 animate-monte">
-          <div className="chiffre text-[3.5rem] leading-none text-sapin">
-            {euros(courses.resteAAcheter)}
-          </div>
-          <p className="mt-1 text-lg text-texte">pour ta semaine, du lundi au vendredi</p>
-
-          {/* La barre de budget transforme un chiffre isolé en preuve.
-              « 16 € sous ton budget » se comprend d'un coup d'œil ; « 73,78 € » non. */}
-          <div className="mt-4 rounded-carte bg-carte p-4 shadow-carte">
-            <div className="h-2 w-full overflow-hidden rounded-full bg-creme-profond">
-              <div
-                className={`h-full rounded-full transition-[width] duration-700 ease-out ${
-                  budget.tenu ? "bg-sapin" : "bg-corail"
-                }`}
-                style={{ width: `${remplissage}%` }}
-              />
-            </div>
-            {budget.tenu ? (
-              <p className="mt-2.5 flex items-center gap-1.5 text-[0.9375rem] font-semibold text-sapin">
-                <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M20 6L9 17l-5-5" />
-                </svg>
-                {economie >= 1
-                  ? `${euros(economie, 0)} sous ton budget de ${euros(budget.cible, 0)}`
-                  : `Pile dans ton budget de ${euros(budget.cible, 0)}`}
+          <div className="relative px-5 pb-8 pt-7">
+            <div className="flex items-start justify-between gap-3">
+              <p className="text-[0.75rem] font-bold uppercase tracking-[0.18em] text-corail">
+                Ta semaine est prête
               </p>
-            ) : (
-              <div className="mt-2.5">
-                <p className="text-[0.9375rem] font-semibold text-texte">
-                  Au-dessus de ton budget de {euros(budget.cible, 0)}
-                </p>
-                <p className="mt-1 text-[0.9375rem] leading-snug text-texte-doux">
-                  {budget.message}
-                </p>
-                <Link
-                  href="/preferences"
-                  className="mt-2 inline-block text-[0.9375rem] font-medium text-sapin underline underline-offset-4"
-                >
-                  Ajuster mes réglages
-                </Link>
-              </div>
-            )}
+              <Link
+                href="/preferences"
+                className="-mt-1 flex shrink-0 items-center gap-1.5 rounded-full bg-carte/90 px-3.5 py-1.5 text-sm text-sapin shadow-carte backdrop-blur"
+              >
+                <Icone nom="liste" className="h-4 w-4" />
+                Préférences
+              </Link>
+            </div>
 
-            {/* Le chiffre est une estimation haute, et le dire vaut mieux que le taire :
-                une bonne surprise en caisse construit la confiance, l'inverse la détruit. */}
-            <NotePrix compact />
+            <h1 className="mt-1 text-[2.75rem] leading-[1] text-sapin">bon appétit&nbsp;!</h1>
+            <p className="manuscrit mt-1.5 text-[1.5rem] text-sapin/75">
+              On a tout prévu pour toi.
+            </p>
+
+            {acces.essai && (
+              <p className="mt-3 inline-block rounded-full bg-carte/90 px-3.5 py-1.5 text-[0.875rem] text-sapin shadow-carte backdrop-blur">
+                Essai en cours — {acces.joursRestants}{" "}
+                {acces.joursRestants > 1 ? "jours restants" : "jour restant"} sur {JOURS_ESSAI}
+              </p>
+            )}
+          </div>
+        </header>
+
+        <div className="px-5">
+          {/* Le prix et la liste, côte à côte. Ce sont les deux seules choses qu'on
+              cherche en arrivant : combien, et qu'est-ce que j'achète. */}
+          <div className="-mt-3 flex overflow-hidden rounded-carte bg-carte shadow-carte">
+            <div className="min-w-0 flex-1 p-4">
+              <p className="text-[0.6875rem] font-bold uppercase tracking-wider text-texte-doux">
+                Coût estimé
+              </p>
+              <p className="chiffre mt-0.5 text-[2rem] leading-none text-sapin">
+                {euros(courses.resteAAcheter)}
+              </p>
+
+              <div className="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-creme-profond">
+                <div
+                  className={`h-full rounded-full transition-[width] duration-700 ease-out ${
+                    budget.tenu ? "bg-vert-vif" : "bg-corail"
+                  }`}
+                  style={{ width: `${remplissage}%` }}
+                />
+              </div>
+
+              {budget.tenu ? (
+                <p className="mt-2 flex items-center gap-1.5 text-[0.875rem] font-semibold text-vert-vif">
+                  <Icone nom="coche" className="h-4 w-4 shrink-0" />
+                  {economie >= 1
+                    ? `${euros(economie, 0)} sous ton budget`
+                    : "Pile dans ton budget"}
+                </p>
+              ) : (
+                <p className="mt-2 text-[0.875rem] font-semibold text-corail">
+                  {euros(-economie, 0)} au-dessus de ton budget
+                </p>
+              )}
+            </div>
+
+            {/* Le raccourci vers la liste, en ambre : c'est le seul bloc de l'écran
+                qui n'est pas vert, donc le seul qui attire l'œil sans le disputer. */}
+            <Link
+              href={verrouille ? "/debloquer" : "/courses"}
+              className="flex w-[47%] shrink-0 flex-col justify-center gap-1 bg-ambre-pale p-4"
+            >
+              <span className="flex items-center gap-1.5 text-[0.8125rem] leading-tight text-ambre">
+                {magasin ? (
+                  <>
+                    <LogoMagasin
+                      id={magasin.id}
+                      nom={magasin.nom}
+                      couleur={magasin.couleur}
+                      className="h-4 w-7"
+                    />
+                    Prévu pour {magasin.nom}
+                  </>
+                ) : (
+                  <>
+                    <Icone nom="panier" className="h-3.5 w-3.5 shrink-0" />
+                    Prévu pour ton magasin
+                  </>
+                )}
+              </span>
+              <span className="flex items-center gap-1 font-semibold leading-tight text-texte">
+                Liste de courses
+                <svg viewBox="0 0 24 24" className="ml-auto h-4 w-4 shrink-0 text-ambre" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </span>
+              <span className="text-[0.8125rem] leading-tight text-texte-doux">
+                {courses.nbArticles} articles
+              </span>
+            </Link>
           </div>
 
-          {/* Raccourci vers la liste : c'est la deuxième chose qu'on cherche après le prix. */}
-          <Link
-            href={verrouille ? "/debloquer" : "/courses"}
-            className="mt-3 flex items-center gap-3 rounded-carte bg-carte p-4 shadow-carte"
-          >
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-menthe text-sapin">
-              <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M4 8h16l-1.4 10.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 8z" />
-                <path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2" />
-              </svg>
-            </span>
-            <span className="min-w-0 flex-1">
-              <span className="block font-semibold text-texte">Liste de courses</span>
-              <span className="block text-[0.9375rem] text-texte-doux">
-                {courses.nbArticles} articles
-                {magasin ? ` · prévue pour ${magasin.nom}` : ""}
-              </span>
-            </span>
-            <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0 text-texte-doux" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M9 18l6-6-6-6" />
-            </svg>
-          </Link>
+          <NotePrix compact />
 
-          {/* Où faire ces courses au moins cher. C'est le prolongement direct de la
-              promesse : le menu dit combien tu paieras, ceci dit où le payer le moins. */}
           <ComparateurMagasins
             comparaison={data.comparaison ?? []}
             magasinActuel={magasin?.id ?? null}
@@ -189,149 +225,152 @@ export default function EcranMenu() {
             compact
           />
 
-          <p className="mt-3 text-[0.9375rem] text-texte-doux">
-            {menu.nb_recettes} repas · {menu.nb_sessions_cuisine}{" "}
-            {menu.nb_sessions_cuisine > 1 ? "sessions de cuisine" : "session de cuisine"}
-          </p>
-        </div>
+          {data.alerte && (
+            <p className="mt-3 rounded-douce bg-creme-profond px-4 py-3 text-sm text-texte-doux">
+              {data.alerte}
+            </p>
+          )}
 
-        {data.alerte && (
-          <p className="mt-4 rounded-douce bg-creme-profond px-4 py-3 text-sm text-texte-doux">
-            {data.alerte}
-          </p>
-        )}
+          {!verrouille && <InvitationEcranAccueil />}
 
-        {!verrouille && <InvitationEcranAccueil />}
-
-        <div className="mt-8 space-y-4">
-          {joursVisibles.map((jour) => (
-            <section
-              key={jour.jour}
-              className="rounded-carte bg-carte px-4 pb-3 pt-4 shadow-carte"
-            >
-              <div className="flex items-baseline gap-2.5">
-                <span className="rounded-full bg-menthe px-2.5 py-1 text-[0.625rem] font-bold tracking-wider text-sapin">
-                  {ABREGE[jour.jour]}
-                </span>
-                <h2 className="text-xl text-sapin">{JOURS[jour.jour]}</h2>
-              </div>
-
-              <div className="mt-1 divide-y divide-trait">
-                {jour.repas.map((p) => {
-                  const rec = recettes[p.recipe_id];
-                  if (!rec) return null;
-                  return (
-                    <CarteRepas
-                      key={`${p.creneau}-${p.recipe_id}`}
-                      recette={rec}
-                      creneau={p.creneau}
-                      origine={p.origine}
-                      onChanger={verrouille ? undefined : () => changer(p.recipe_id)}
-                    />
-                  );
-                })}
-              </div>
-
-              {/* Les totaux du jour : c'est ce chiffre qui rend le produit crédible
-                  sur la muscu. Volontairement pas de prix ici — le prix vit sur
-                  chaque plat et en tête d'écran. */}
-              <div className="mt-1 flex items-center gap-4 border-t border-trait pt-3 text-[0.9375rem]">
-                <span className="text-texte-doux">
-                  <span className="chiffre text-texte">{jour.kcal}</span> kcal
-                </span>
-                <span className="text-texte-doux">
-                  <span className="chiffre text-texte">{jour.proteines} g</span> de protéines
-                </span>
-              </div>
-            </section>
-          ))}
-        </div>
-
-        {verrouille && joursCaches > 0 && (
-          <div className="relative mt-4">
-            {/* Un aperçu volontairement tronqué : on prouve que la suite existe. */}
-            <div className="rounded-carte bg-carte px-4 py-5 shadow-carte" aria-hidden>
-              {menu.jours.slice(2).map((jour) => (
-                <div key={jour.jour} className="flex items-center gap-3 py-2.5">
-                  <span className="rounded-full bg-menthe px-2.5 py-1 text-[0.625rem] font-bold tracking-wider text-sapin">
+          {/* Les jours. Un en-tête par jour, une carte par repas : la photo porte
+              l'envie, et une vignette noyée dans une ligne de texte n'en donne aucune. */}
+          <div className="mt-7 space-y-6">
+            {joursVisibles.map((jour) => (
+              <section key={jour.jour}>
+                <div className="flex items-baseline gap-2.5 px-1">
+                  <span className="rounded-full bg-corail px-2.5 py-1 text-[0.625rem] font-bold tracking-wider text-white">
                     {ABREGE[jour.jour]}
                   </span>
-                  <span className="h-3 flex-1 rounded-full bg-creme-profond" />
+                  <h2 className="text-xl text-sapin">{JOURS[jour.jour]}</h2>
+                  <span className="ml-auto text-[0.8125rem] text-texte-doux">
+                    <span className="chiffre text-texte">{jour.kcal}</span> kcal ·{" "}
+                    <span className="chiffre text-texte">{jour.proteines} g</span>
+                  </span>
                 </div>
-              ))}
-            </div>
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 rounded-b-carte bg-gradient-to-t from-creme to-transparent" />
-          </div>
-        )}
 
-        {!verrouille && (
-          <div className="mt-8">
-            <Link
-              href="/courses"
-              className="action flex h-14 w-full items-center justify-center rounded-full font-semibold text-creme"
-            >
-              Voir la liste de courses
-            </Link>
-            <button
-              type="button"
-              onClick={semaineSuivante}
-              className="mt-4 flex w-full items-center justify-center gap-2 rounded-full border border-trait bg-carte py-3.5 font-semibold text-sapin"
-            >
-              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M3 12a9 9 0 0 1 15.5-6.2M21 12a9 9 0 0 1-15.5 6.2" />
-                <path d="M19 3v5h-5M5 21v-5h5" />
-              </svg>
-              Régénérer la semaine
-            </button>
+                <div className="mt-2.5 space-y-2.5">
+                  {jour.repas.map((p) => {
+                    const rec = recettes[p.recipe_id];
+                    if (!rec) return null;
+                    return (
+                      <CarteRepas
+                        key={`${p.creneau}-${p.recipe_id}`}
+                        recette={rec}
+                        creneau={p.creneau}
+                        origine={p.origine}
+                        foyer={foyer}
+                        onChanger={verrouille ? undefined : () => changer(p.recipe_id)}
+                      />
+                    );
+                  })}
+                </div>
+              </section>
+            ))}
           </div>
-        )}
+
+          {verrouille && joursCaches > 0 && (
+            <div className="relative mt-5">
+              {/* Un aperçu volontairement tronqué : on prouve que la suite existe. */}
+              <div className="space-y-2.5" aria-hidden>
+                {menu.jours.slice(2).map((jour) => (
+                  <div
+                    key={jour.jour}
+                    className="flex items-center gap-3 rounded-carte bg-carte p-3 shadow-carte"
+                  >
+                    <span className="h-14 w-[72px] shrink-0 rounded-xl bg-creme-profond" />
+                    <span className="flex-1 space-y-2">
+                      <span className="block h-3 w-3/4 rounded-full bg-creme-profond" />
+                      <span className="block h-3 w-1/2 rounded-full bg-creme-profond" />
+                    </span>
+                  </div>
+                ))}
+              </div>
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-creme to-transparent" />
+            </div>
+          )}
+
+          {!verrouille && (
+            <div className="mt-8">
+              <Link
+                href="/courses"
+                className="action flex h-14 w-full items-center justify-center gap-2 rounded-full font-semibold text-creme"
+              >
+                <Icone nom="panier" className="h-5 w-5" />
+                Voir la liste de courses
+              </Link>
+              <button
+                type="button"
+                onClick={semaineSuivante}
+                className="mt-3 flex w-full items-center justify-center gap-2 py-3 font-semibold text-vert-vif"
+              >
+                <Icone nom="recharger" className="h-4 w-4" />
+                Régénérer la semaine
+              </button>
+            </div>
+          )}
+        </div>
       </main>
 
       {/* Le mur, posé en surcouche plutôt qu'à la place du menu. */}
       {verrouille && (
-        <div className="fixed inset-x-0 bottom-0 z-40 zone-sure border-t border-trait bg-creme/95 px-5 pt-5 shadow-flottant backdrop-blur-md">
+        <div className="fixed inset-x-0 bottom-0 z-40 zone-sure rounded-t-carte border-t border-trait bg-carte px-5 pt-5 shadow-flottant">
           <div className="mx-auto w-full max-w-md">
-            <div className="flex items-start gap-3">
+            <div className="flex items-center gap-3">
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-menthe text-sapin">
-                <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                  <rect x="4.5" y="10.5" width="15" height="9.5" rx="2.5" />
-                  <path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" />
-                </svg>
+                <Icone nom="assiette" className="h-5 w-5" />
               </span>
-              <div className="min-w-0 flex-1">
-                {/* On ne dit pas la même chose à quelqu'un qui découvre le produit et à
-                    quelqu'un dont l'essai vient d'expirer. Sans cette distinction, la
-                    seconde personne voit son menu se refermer sans un mot, ce qui se lit
-                    comme une panne plutôt que comme une fin d'essai. */}
-                <p className="font-semibold text-texte">
-                  {acces.termine
-                    ? "Ton essai est terminé"
-                    : `Tes ${menu.nb_recettes} repas sont prêts`}
-                </p>
-                <p className="mt-0.5 text-[0.9375rem] leading-snug text-texte-doux">
-                  {acces.termine
-                    ? "Ton menu continue d'être généré chaque semaine. Reprends là où tu t'étais arrêté."
-                    : `Débloque les ${joursCaches} derniers jours, les ingrédients, la préparation pas à pas et ta liste de courses.`}
-                </p>
-              </div>
+              {/* On ne dit pas la même chose à quelqu'un qui découvre le produit et à
+                  quelqu'un dont l'essai vient d'expirer. Sans cette distinction, la
+                  seconde personne voit son menu se refermer sans un mot, ce qui se lit
+                  comme une panne plutôt que comme une fin d'essai. */}
+              <p className="text-lg font-semibold leading-tight text-sapin">
+                {acces.termine ? "Ton essai est terminé" : "Ta semaine est prête"}
+              </p>
             </div>
+
+            <p className="mt-2.5 text-[0.9375rem] leading-snug text-texte-doux">
+              {acces.termine ? (
+                "Ton menu continue d'être généré chaque semaine. Reprends là où tu t'étais arrêté."
+              ) : (
+                <>
+                  Tes <span className="font-semibold text-texte">{menu.nb_recettes} repas</span>{" "}
+                  sont prêts. Débloque les {joursCaches} derniers jours, les ingrédients, la
+                  prépa pas à pas et ta liste de courses.
+                </>
+              )}
+            </p>
+
+            <button
+              type="button"
+              onClick={semaineSuivante}
+              className="mx-auto mt-3 flex items-center gap-2 py-1.5 text-[0.9375rem] font-semibold text-vert-vif"
+            >
+              <Icone nom="recharger" className="h-4 w-4" />
+              Régénérer la semaine
+            </button>
 
             <Link
               href="/debloquer"
-              className="action mt-4 flex w-full flex-col items-center justify-center rounded-full py-3.5 text-creme"
+              className="action mt-2 flex w-full items-center gap-3 rounded-full py-3.5 pl-5 pr-3 text-creme"
             >
-              <span className="text-[1.0625rem] font-semibold">
-                {acces.termine ? "Reprendre mon abonnement" : "Débloquer ma semaine"}
+              <Icone nom="cadenas" className="h-5 w-5 shrink-0" />
+              <span className="flex-1 text-center">
+                <span className="block text-[1.0625rem] font-semibold">
+                  {acces.termine ? "Reprendre mon abonnement" : "Débloquer recettes & liste"}
+                </span>
+                <span className="block text-[0.8125rem] opacity-85">
+                  {acces.termine
+                    ? "À partir de 3,25 € par mois"
+                    : `Essai gratuit ${JOURS_ESSAI} j · 0 € aujourd'hui`}
+                </span>
               </span>
-              <span className="text-[0.8125rem] opacity-80">
-                {acces.termine
-                  ? "À partir de 3,25 € par mois"
-                  : `Essai gratuit ${JOURS_ESSAI} jours · 0 € aujourd'hui`}
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-creme/20">
+                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
               </span>
             </Link>
-            <p className="mt-2.5 text-center text-[0.8125rem] text-texte-doux">
-              Résiliation en un clic, à tout moment.
-            </p>
           </div>
         </div>
       )}
@@ -349,7 +388,7 @@ function Squelette() {
       <div className="mt-3 h-4 w-64 rounded bg-creme-profond" />
       <div className="mt-8 space-y-4">
         {[0, 1, 2].map((i) => (
-          <div key={i} className="h-52 rounded-carte bg-carte shadow-carte" />
+          <div key={i} className="h-28 rounded-carte bg-carte shadow-carte" />
         ))}
       </div>
     </main>

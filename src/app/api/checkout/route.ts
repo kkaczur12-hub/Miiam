@@ -1,36 +1,40 @@
 import { NextResponse } from "next/server";
+import { FORMULES, prixDe, stripe, type IdFormule } from "@/lib/stripe";
+
+export const dynamic = "force-dynamic";
 
 /**
- * Stripe Checkout — pas encore branché : il n'y a pas de compte Stripe à ce stade.
+ * Ouvre une session Stripe Checkout.
  *
- * Ce fichier fixe le contrat pour que le branchement ne demande que d'ajouter les clés
- * et de créer les trois prix. Le reste du produit n'aura pas à bouger d'une ligne.
+ * Trois choses non négociables, et chacune a une raison d'argent :
  *
- * À faire quand le compte existe :
- *   1. `npm i stripe`
- *   2. créer les trois prix (39 €/an, 9,99 €/mois, 79 € une fois) et mettre leurs id ici
- *   3. renseigner STRIPE_SECRET_KEY et retirer NEXT_PUBLIC_PAYWALL_MOCK de .env.local
- *   4. activer Apple Pay et Google Pay dans le tableau de bord Stripe — c'est une case
- *      à cocher, et sans elle on perd la moitié des gens venus de TikTok
- *   5. brancher le webhook `checkout.session.completed` pour créer l'utilisateur :
- *      c'est Stripe qui apporte l'e-mail, on ne le demande jamais nous-mêmes
+ *  - **Apple Pay et Google Pay.** Stripe les active tout seul sur Checkout dès
+ *    que le domaine est vérifié dans le tableau de bord. Sans eux, on demande un
+ *    numéro de carte à quelqu'un qui scrollait TikTok il y a quarante secondes,
+ *    et on perd la moitié des gens.
+ *  - **L'e-mail vient de Stripe.** On ne le redemande pas, on le pré-remplit et
+ *    Stripe le confirme : c'est ainsi qu'on obtient une adresse sans jamais avoir
+ *    fait taper un champ de plus qu'il n'en faut.
+ *  - **Le libellé bancaire est explicite.** Un relevé où figure « MIIAM » plutôt
+ *    qu'un nom de société inconnu, c'est un litige évité. Un litige coûte 15 €
+ *    et abîme le compte ; une résiliation coûte zéro.
  */
-
-const PRIX: Record<string, { env: string; mode: "subscription" | "payment" }> = {
-  annuel: { env: "STRIPE_PRICE_ANNUEL", mode: "subscription" },
-  mensuel: { env: "STRIPE_PRICE_MENSUEL", mode: "subscription" },
-  vie: { env: "STRIPE_PRICE_VIE", mode: "payment" },
-};
-
 export async function POST(req: Request) {
-  const { formule } = (await req.json()) as { formule?: string };
-  const config = formule ? PRIX[formule] : undefined;
+  const { formule, email, essai } = (await req.json()) as {
+    formule?: string;
+    email?: string;
+    essai?: number;
+  };
 
-  if (!config) {
+  const id = formule as IdFormule | undefined;
+  if (!id || !(id in FORMULES)) {
     return NextResponse.json({ erreur: "Formule inconnue." }, { status: 400 });
   }
 
-  if (!process.env.STRIPE_SECRET_KEY || !process.env[config.env]) {
+  const client = stripe();
+  const prix = prixDe(id);
+
+  if (!client || !prix) {
     return NextResponse.json(
       {
         erreur:
@@ -40,13 +44,46 @@ export async function POST(req: Request) {
     );
   }
 
-  // Implémentation à venir : stripe.checkout.sessions.create({
-  //   mode: config.mode,
-  //   line_items: [{ price: process.env[config.env]!, quantity: 1 }],
-  //   success_url: `${origine}/courses?paiement=ok`,
-  //   cancel_url: `${origine}/paywall?de=${retour}`,
-  //   automatic_tax: { enabled: true },
-  //   customer_creation: "always",
-  // })
-  return NextResponse.json({ erreur: "Non implémenté." }, { status: 501 });
+  const site =
+    process.env.NEXT_PUBLIC_SITE_URL ?? new URL(req.url).origin.replace(/\/$/, "");
+  const config = FORMULES[id];
+
+  try {
+    const session = await client.checkout.sessions.create({
+      mode: config.mode,
+      line_items: [{ price: prix, quantity: 1 }],
+      customer_email: email || undefined,
+      // Sans cela, un paiement unique ne crée pas de client et on perd le lien
+      // entre l'e-mail et l'achat à vie.
+      customer_creation: config.mode === "payment" ? "always" : undefined,
+      // L'essai ne s'applique qu'aux abonnements, et seulement s'il reste dû :
+      // quelqu'un qui l'a déjà consommé est facturé immédiatement.
+      subscription_data:
+        config.mode === "subscription" && essai && essai > 0
+          ? {
+              trial_period_days: essai,
+              trial_settings: {
+                end_behavior: { missing_payment_method: "cancel" },
+              },
+            }
+          : undefined,
+      // La carte est enregistrée pendant l'essai, mais rien n'est débité :
+      // c'est exactement ce que promet l'écran de déverrouillage.
+      payment_method_collection:
+        config.mode === "subscription" && essai && essai > 0 ? "always" : undefined,
+      allow_promotion_codes: true,
+      automatic_tax: { enabled: true },
+      locale: "fr",
+      success_url: `${site}/menu?paiement=ok&session={CHECKOUT_SESSION_ID}`,
+      cancel_url: `${site}/debloquer?paiement=annule`,
+    });
+
+    return NextResponse.json({ url: session.url });
+  } catch (e) {
+    console.error("[miiam] Stripe Checkout :", (e as Error).message);
+    return NextResponse.json(
+      { erreur: "Le paiement n'a pas pu démarrer. Réessaie dans un instant." },
+      { status: 502 }
+    );
+  }
 }

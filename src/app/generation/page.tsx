@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import { Confettis, demanderConfettis } from "@/components/Confettis";
 import { Logo } from "@/components/Logo";
 
 const ETAPES = [
@@ -24,7 +25,11 @@ export default function Generation() {
       setTimeout(() => setEtape(1), 1300),
       setTimeout(() => setEtape(2), 2600),
       setTimeout(() => setEtape(3), 3900),
-      setTimeout(() => router.replace("/menu"), 4400),
+      setTimeout(() => {
+        // La récompense de l'attente : les confettis tombent à l'arrivée du menu.
+        demanderConfettis();
+        router.replace("/menu");
+      }, 4400),
     ];
     return () => minuteries.forEach(clearTimeout);
   }, [router]);

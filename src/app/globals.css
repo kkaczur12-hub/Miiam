@@ -43,6 +43,7 @@
 
   --font-titre: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   --font-texte: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-main: var(--font-caveat), ui-rounded, cursive;
 
   --radius-carte: 1.5rem;
   --radius-douce: 1rem;
@@ -119,6 +120,13 @@ h3 {
   font-variant-numeric: tabular-nums;
   font-feature-settings: "tnum" 1;
   letter-spacing: -0.04em;
+}
+
+/* La phrase manuscrite. Une par écran, jamais deux : c'est un accent, pas une police. */
+.manuscrit {
+  font-family: var(--font-main);
+  font-weight: 600;
+  line-height: 1.15;
 }
 
 /* Le dégradé du bouton principal. Deux verts très proches : assez pour donner

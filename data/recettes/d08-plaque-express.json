@@ -299,16 +299,17 @@
   },
   {
     "slug": "courgettes-poelees-saumon-fume",
-    "titre": "Courgettes poêlées au saumon fumé",
+    "titre": "Penne aux courgettes et au saumon fumé",
     "type_repas": "diner",
     "temps_prep_min": 5,
-    "temps_cuisson_min": 9,
+    "temps_cuisson_min": 13,
     "portions_base": 2,
     "materiel": ["plaque"],
     "tags": ["rapide", "healthy"],
     "famille_proteine": "poisson_gras",
     "ingredients": [
-      { "slug": "courgette", "quantite_g": 400 },
+      { "slug": "courgette", "quantite_g": 350 },
+      { "slug": "penne", "quantite_g": 160 },
       { "slug": "saumon-fume", "quantite_g": 100 },
       { "slug": "creme-liquide-legere", "quantite_g": 80 },
       { "slug": "huile-d-olive", "quantite_g": 15 },
@@ -316,11 +317,11 @@
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
+      "Fais bouillir une grande casserole d'eau salée et lance la cuisson des penne selon le temps du paquet.",
       "Coupe les courgettes en rondelles fines, de l'épaisseur d'une pièce : plus c'est fin, plus ça cuit vite.",
-      "Chauffe l'huile à feu vif et étale les rondelles en une couche, sans les empiler.",
-      "Laisse-les trois minutes sans remuer pour qu'elles colorent, puis mélange et poursuis cinq minutes à feu moyen.",
-      "Elles sont prêtes quand elles sont tendres sous la spatule mais gardent leur forme.",
-      "Verse la crème, coupe le feu, ajoute le saumon fumé en lanières, poivre et remue juste une fois pour ne pas le cuire."
+      "Chauffe l'huile à feu vif dans une poêle, étale les rondelles en une couche et laisse-les trois minutes sans remuer pour qu'elles colorent.",
+      "Mélange et poursuis cinq minutes à feu moyen : elles sont prêtes quand elles sont tendres sous la spatule mais gardent leur forme.",
+      "Égoutte les pâtes, verse-les dans la poêle avec la crème, coupe le feu, ajoute le saumon fumé en lanières, poivre et remue une seule fois pour ne pas le cuire."
     ],
     "astuce": "Le saumon fumé s'ajoute toujours hors du feu : cuit, il devient sec et perd son goût."
   },
@@ -354,31 +355,32 @@
   },
   {
     "slug": "poelee-pois-chiches-citron-persil",
-    "titre": "Poêlée de pois chiches au citron et persil",
+    "titre": "Poêlée de pois chiches à la feta, citron et persil",
     "type_repas": "diner",
     "temps_prep_min": 3,
-    "temps_cuisson_min": 8,
+    "temps_cuisson_min": 10,
     "portions_base": 2,
     "materiel": ["plaque"],
     "tags": ["rapide", "healthy"],
     "famille_proteine": "legumineuse",
     "ingredients": [
       { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "feta", "quantite_g": 150 },
       { "slug": "ail", "quantite_g": 10 },
       { "slug": "citron", "quantite_g": 40 },
       { "slug": "persil-frais", "quantite_g": 10 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "sel", "quantite_g": 2 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
       "Égoutte les pois chiches et sèche-les dans un torchon : c'est la seule façon qu'ils dorent au lieu de bouillir.",
       "Chauffe l'huile à feu vif et jette les pois chiches en une couche, puis laisse quatre minutes sans remuer.",
-      "Secoue la poêle, ajoute l'ail écrasé et poursuis trois minutes : arrête dès que l'ail sent bon, avant qu'il ne brunisse.",
-      "Sale, poivre, coupe le feu et presse le demi-citron par-dessus.",
-      "Ajoute le persil ciselé et sers tout de suite, tant que les pois chiches sont encore croustillants."
+      "Secoue la poêle, ajoute l'ail écrasé et poursuis quatre minutes : arrête dès que l'ail sent bon, avant qu'il ne brunisse.",
+      "Coupe le feu, presse le demi-citron par-dessus, poivre et sale très légèrement, la feta apportera déjà du sel.",
+      "Émiette la feta sur les pois chiches brûlants, ajoute le persil ciselé et sers tout de suite, tant qu'ils sont encore croustillants."
     ],
-    "astuce": "Une cuillère de fromage blanc ou de yaourt à côté transforme ça en plat complet."
+    "astuce": "Écrase une poignée de pois chiches à la fourchette en fin de cuisson : ils s'accrochent à la feta et lient toute la poêlée."
   },
   {
     "slug": "quesadillas-haricots-rouges-cheddar",

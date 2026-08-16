@@ -40,7 +40,12 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# MIAM
-/public/plats
+# MIIAM
+# Les 520 photos de plats SONT versionnées (52 Mo) : Vercel les sert depuis son
+# CDN, ce qui satisfait la règle du PRD (« ne jamais servir une image depuis
+# l'API »), et c'est ce qui permet de déployer sans dépendre d'un bucket. Quand
+# le stockage Supabase sera en place, scripts/televerser-images.ts les y pousse
+# et réécrit les URL en base — on pourra alors les retirer du dépôt.
 /data/ciqual*.xls
+/data/ciqual_2020_fr.xls
 /data/test-image.jpg

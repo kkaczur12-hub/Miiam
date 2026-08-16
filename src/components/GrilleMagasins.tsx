@@ -1,8 +1,9 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { lireReponses, ecrireReponses } from "@/lib/reponses";
+import { capterSource, suivre } from "@/lib/suivi";
 import type { Magasin } from "@/lib/types";
 
 /**
@@ -26,6 +27,13 @@ export function GrilleMagasins({ magasins }: { magasins: Magasin[] }) {
   // monogramme, jamais sur une icône d'image cassée.
   const [sansLogo, setSansLogo] = useState<Record<string, true>>({});
 
+  // Première mesure du tunnel, et capture du lien tracké du clippeur : c'est lui
+  // qui dira plus tard quel créateur a amené un payeur, et donc combien lui verser.
+  useEffect(() => {
+    capterSource();
+    suivre("visite");
+  }, []);
+
   function choisir(id: string) {
     setChoisi(id);
     ecrireReponses({ ...lireReponses(), magasin: id });
@@ -33,6 +41,7 @@ export function GrilleMagasins({ magasins }: { magasins: Magasin[] }) {
     // pouvoir appliquer le coefficient de l'enseigne. Sans ça, un plat affiché à
     // 2,20 € dans le menu apparaît à 2,59 € sur sa fiche, et le prix perd toute crédibilité.
     document.cookie = `miam_magasin=${id}; path=/; max-age=31536000; samesite=lax`;
+    suivre("magasin");
     // Un battement pour que la sélection soit visible avant la transition.
     setTimeout(() => router.push("/q/1"), 160);
   }

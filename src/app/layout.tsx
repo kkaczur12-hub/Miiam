@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Manrope } from "next/font/google";
+import { Caveat, Inter, Manrope } from "next/font/google";
 import { ServiceWorker } from "@/components/ServiceWorker";
 import "./globals.css";
 
@@ -13,6 +13,14 @@ const manrope = Manrope({
 
 const inter = Inter({
   variable: "--font-inter",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+// Une manuscrite, pour une seule phrase par écran : celle qui parle à la personne
+// plutôt que du produit. Utilisée ailleurs, elle deviendrait illisible et bavarde.
+const caveat = Caveat({
+  variable: "--font-caveat",
   subsets: ["latin"],
   display: "swap",
 });
@@ -54,7 +62,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="fr" className={`${manrope.variable} ${inter.variable} h-full`}>
+    <html lang="fr" className={`${manrope.variable} ${inter.variable} ${caveat.variable} h-full`}>
       <body className="min-h-full flex flex-col">
         {children}
         <ServiceWorker />

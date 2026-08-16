@@ -172,29 +172,30 @@
   },
   {
     "slug": "gratin-patates-douces-lait-de-coco",
-    "titre": "Gratin de patates douces au lait de coco",
+    "titre": "Gratin de patates douces et lentilles corail au coco",
     "type_repas": "diner",
     "temps_prep_min": 12,
     "temps_cuisson_min": 33,
     "portions_base": 2,
     "materiel": ["four"],
     "tags": ["healthy", "monde"],
-    "famille_proteine": null,
+    "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "patate-douce", "quantite_g": 600 },
+      { "slug": "patate-douce", "quantite_g": 500 },
+      { "slug": "lentilles-corail", "quantite_g": 100 },
       { "slug": "lait-de-coco", "quantite_g": 250 },
       { "slug": "oignon-rouge", "quantite_g": 80 },
-      { "slug": "curcuma", "quantite_g": 3 },
       { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "curcuma", "quantite_g": 3 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
-      "Allume le four à 200°C, épluche les patates douces et coupe-les en rondelles de 3 mm, plus épaisses que ça elles n'auront pas le temps de fondre.",
-      "Émince l'oignon rouge en fines lamelles et mélange-le aux rondelles avec l'huile, le curcuma, le sel et le poivre.",
-      "Range le tout en couches serrées dans le plat, puis verse le lait de coco jusqu'à ce qu'il affleure la surface.",
-      "Couvre d'une feuille d'aluminium et enfourne 22 minutes : la vapeur piégée attendrit les rondelles à cœur.",
-      "Retire l'aluminium et poursuis 11 minutes pour que le dessus caramélise en taches brunes et que le lait de coco réduise en sauce nappante."
+      "Allume le four à 200 °C, épluche les patates douces et coupe-les en rondelles de 3 mm : plus épaisses, elles n'auront pas le temps de fondre.",
+      "Rince les lentilles corail à l'eau froide et étale-les au fond du plat avec l'oignon rouge émincé, le curcuma, l'huile, le sel et le poivre.",
+      "Range les rondelles en couches serrées par-dessus, puis verse le lait de coco et 20 centilitres d'eau chaude jusqu'à affleurer la surface.",
+      "Couvre d'une feuille d'aluminium et enfourne 22 minutes : la vapeur piégée cuit les lentilles en même temps qu'elle attendrit les rondelles.",
+      "Retire l'aluminium et poursuis 11 minutes, jusqu'à ce que le dessus caramélise en taches brunes et qu'un couteau traverse les rondelles sans forcer."
     ],
     "astuce": "Le lait de coco peut se séparer en cuisant : donne un coup de cuillère au moment de servir, il redevient homogène."
   },
@@ -456,30 +457,30 @@
   },
   {
     "slug": "tian-courgettes-tomates-oignon",
-    "titre": "Tian de courgettes, tomates et oignon",
+    "titre": "Tian de courgettes et tomates au boulgour et feta",
     "type_repas": "diner",
     "temps_prep_min": 12,
     "temps_cuisson_min": 33,
     "portions_base": 2,
     "materiel": ["four"],
     "tags": ["healthy", "famille"],
-    "famille_proteine": null,
+    "famille_proteine": "fromage",
     "ingredients": [
       { "slug": "courgette", "quantite_g": 350 },
-      { "slug": "tomate", "quantite_g": 350 },
+      { "slug": "tomate", "quantite_g": 300 },
       { "slug": "oignon-rouge", "quantite_g": 100 },
-      { "slug": "ail", "quantite_g": 5 },
-      { "slug": "herbes-de-provence", "quantite_g": 3 },
+      { "slug": "boulgour", "quantite_g": 120 },
+      { "slug": "feta", "quantite_g": 150 },
       { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      { "slug": "herbes-de-provence", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 }
     ],
     "etapes": [
-      "Allume le four à 200°C, frotte le plat avec la gousse d'ail coupée en deux puis huile-le légèrement.",
-      "Coupe courgettes, tomates et oignon rouge en rondelles de la même épaisseur, 4 mm : c'est la régularité qui fait que tout cuit ensemble.",
-      "Range les rondelles debout et bien serrées en alternant courgette, tomate, oignon, en rangées qui remplissent le plat.",
-      "Arrose du reste d'huile, sale, poivre et parsème les herbes de Provence sur toute la surface.",
-      "Enfourne 33 minutes : les bords des rondelles doivent être colorés et le fond du plat contenir un jus court et parfumé."
+      "Allume le four à 200 °C et verse le boulgour au fond du plat avec l'oignon rouge émincé, le sel et 25 centilitres d'eau chaude.",
+      "Coupe les courgettes et les tomates en rondelles de la même épaisseur, 4 mm : c'est la régularité qui fait que tout cuit ensemble.",
+      "Range les rondelles debout et bien serrées sur le boulgour en alternant courgette et tomate, arrose d'huile et parsème les herbes.",
+      "Couvre d'une feuille d'aluminium et enfourne 22 minutes : c'est la vapeur piégée qui gonfle le boulgour.",
+      "Retire l'aluminium, émiette la feta sur les rondelles et poursuis 11 minutes, jusqu'à ce que les bords colorent et que le boulgour ait bu tout le liquide."
     ],
     "astuce": "Sale les tomates seulement au moment d'enfourner, sinon elles rendent leur eau et le tian baigne."
   },

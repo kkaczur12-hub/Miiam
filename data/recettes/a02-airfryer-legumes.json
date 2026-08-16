@@ -1,7 +1,7 @@
 [
   {
     "slug": "airfryer-frites-maison-sauce-yaourt",
-    "titre": "Frites maison et sauce au yaourt à l'air fryer",
+    "titre": "Frites maison au cheddar à l'air fryer",
     "type_repas": "diner",
     "temps_prep_min": 10,
     "temps_cuisson_min": 20,
@@ -13,15 +13,19 @@
       "famille",
       "gourmand"
     ],
-    "famille_proteine": null,
+    "famille_proteine": "fromage",
     "ingredients": [
       {
         "slug": "pomme-de-terre",
         "quantite_g": 600
       },
       {
-        "slug": "yaourt-grec",
+        "slug": "cheddar-en-tranches",
         "quantite_g": 120
+      },
+      {
+        "slug": "yaourt-grec",
+        "quantite_g": 100
       },
       {
         "slug": "huile-de-tournesol",
@@ -43,9 +47,9 @@
     "etapes": [
       "Coupe les pommes de terre en bâtonnets d'un centimètre d'épaisseur, tous de la même taille pour qu'ils cuisent ensemble.",
       "Rince-les à l'eau froide pour enlever l'amidon, puis sèche-les à fond dans un torchon : c'est l'étape qui décide du croustillant.",
-      "Mélange-les avec l'huile, juste assez pour qu'elles brillent, et étale-les en une seule couche dans le panier préchauffé à 200 °C.",
-      "Cuis vingt minutes à 200 °C en secouant le panier toutes les cinq minutes, sinon les frites du fond restent molles et pâles.",
-      "Mélange le yaourt grec avec l'ail en poudre, le sel et le poivre, et sale les frites dès qu'elles sortent du panier."
+      "Mélange-les avec l'huile, étale-les en une seule couche dans le panier préchauffé à 200 °C et cuis dix-huit minutes en secouant toutes les cinq minutes.",
+      "Rassemble les frites dans un petit plat qui entre dans le panier, sale, couvre des tranches de cheddar et remets deux minutes à 180 °C, le temps que le fromage coule.",
+      "Mélange le yaourt grec avec l'ail en poudre et le poivre, et sers cette sauce à côté des frites brûlantes."
     ],
     "astuce": "Si tu doubles la quantité, fais deux fournées : un panier trop rempli produit des frites vapeur, jamais des frites dorées."
   },
@@ -101,7 +105,7 @@
   },
   {
     "slug": "airfryer-patate-douce-cumin-feta",
-    "titre": "Patate douce au cumin et à la feta à l'air fryer",
+    "titre": "Patate douce, feta et graines de courge à l'air fryer",
     "type_repas": "diner",
     "temps_prep_min": 8,
     "temps_cuisson_min": 20,
@@ -111,7 +115,7 @@
     ],
     "tags": [
       "healthy",
-      "monde"
+      "proteines"
     ],
     "famille_proteine": "fromage",
     "ingredients": [
@@ -121,7 +125,11 @@
       },
       {
         "slug": "feta",
-        "quantite_g": 100
+        "quantite_g": 180
+      },
+      {
+        "slug": "graines-de-courge",
+        "quantite_g": 40
       },
       {
         "slug": "huile-d-olive",
@@ -143,8 +151,8 @@
     "etapes": [
       "Épluche les patates douces et coupe-les en cubes de deux centimètres : plus petits, ils se transforment en purée à l'intérieur du panier.",
       "Mélange-les avec l'huile, le cumin, le sel et le poivre.",
-      "Étale-les en une seule couche dans le panier préchauffé à 190 °C et cuis vingt minutes en secouant toutes les sept minutes.",
-      "Baisse à 180 °C si les bords noircissent avant que le cœur soit fondant : la patate douce est sucrée et caramélise vite.",
+      "Étale-les en une seule couche dans le panier préchauffé à 190 °C et cuis dix-huit minutes en secouant toutes les sept minutes.",
+      "Ajoute les graines de courge pour les deux dernières minutes, juste le temps qu'elles grillent et sentent la noisette.",
       "Émiette la feta froide sur les cubes brûlants au moment de servir, elle ramollit juste assez sans fondre."
     ],
     "astuce": "Sale léger : la feta est déjà très salée et il vaut mieux rectifier dans l'assiette."
@@ -161,7 +169,7 @@
     ],
     "tags": [
       "healthy",
-      "monde"
+      "proteines"
     ],
     "famille_proteine": "legumineuse",
     "ingredients": [
@@ -171,11 +179,15 @@
       },
       {
         "slug": "pois-chiches-en-conserve",
-        "quantite_g": 240
+        "quantite_g": 400
+      },
+      {
+        "slug": "graines-de-courge",
+        "quantite_g": 40
       },
       {
         "slug": "huile-d-olive",
-        "quantite_g": 20
+        "quantite_g": 25
       },
       {
         "slug": "curcuma",
@@ -191,11 +203,11 @@
       }
     ],
     "etapes": [
-      "Détaille le chou-fleur en petits bouquets réguliers et égoutte les pois chiches, puis sèche-les dans un torchon.",
+      "Détaille le chou-fleur en petits bouquets réguliers, égoutte les pois chiches et sèche-les dans un torchon.",
       "Mélange le tout avec l'huile, le curcuma, le cumin et le sel jusqu'à obtenir une couleur jaune uniforme.",
       "Étale en une seule couche dans le panier préchauffé à 190 °C : si ça dépasse, fais deux fournées.",
-      "Cuis vingt minutes à 190 °C en secouant énergiquement toutes les six minutes pour que les pois chiches roulent et sèchent de partout.",
-      "C'est prêt quand les bouquets sont dorés aux pointes et que les pois chiches craquent sous la dent."
+      "Cuis dix-huit minutes à 190 °C en secouant énergiquement toutes les six minutes pour que les pois chiches roulent et sèchent de partout.",
+      "Ajoute les graines de courge et poursuis deux minutes : c'est prêt quand les bouquets sont dorés aux pointes et que les pois chiches craquent sous la dent."
     ],
     "astuce": "Sers avec un filet de citron : l'acidité réveille le curcuma, qui reste sinon un peu plat."
   },
@@ -305,7 +317,7 @@
   },
   {
     "slug": "airfryer-aubergines-roties-feta",
-    "titre": "Aubergines rôties à la feta à l'air fryer",
+    "titre": "Aubergines et pois chiches rôtis à la feta à l'air fryer",
     "type_repas": "diner",
     "temps_prep_min": 8,
     "temps_cuisson_min": 18,
@@ -321,15 +333,19 @@
     "ingredients": [
       {
         "slug": "aubergine",
-        "quantite_g": 500
+        "quantite_g": 400
+      },
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 300
       },
       {
         "slug": "feta",
-        "quantite_g": 100
+        "quantite_g": 150
       },
       {
         "slug": "huile-d-olive",
-        "quantite_g": 20
+        "quantite_g": 25
       },
       {
         "slug": "origan",
@@ -346,28 +362,28 @@
     ],
     "etapes": [
       "Coupe les aubergines en cubes de trois centimètres : plus petits, ils absorberaient toute l'huile et s'effondreraient.",
-      "Mélange-les avec l'huile, l'origan et le poivre, en remuant jusqu'à ce que l'huile soit entièrement bue.",
-      "Étale-les en une seule couche dans le panier préchauffé à 190 °C et cuis dix-huit minutes en secouant toutes les six minutes.",
-      "Les cubes sont cuits quand ils sont dorés dehors et complètement fondants dedans : s'ils résistent au couteau, c'est trop tôt.",
-      "Sale à la sortie et émiette la feta par-dessus pendant que les aubergines sont encore chaudes."
+      "Égoutte les pois chiches, sèche-les dans un torchon, puis mélange-les aux cubes d'aubergine avec l'huile, l'origan et le poivre.",
+      "Étale le tout en une seule couche dans le panier préchauffé à 190 °C et cuis dix-huit minutes en secouant toutes les six minutes.",
+      "C'est cuit quand les aubergines sont dorées dehors et fondantes dedans et que les pois chiches craquent : si un cube résiste au couteau, c'est trop tôt.",
+      "Sale à la sortie et émiette la feta par-dessus pendant que tout est encore brûlant."
     ],
     "astuce": "Si les aubergines te semblent sèches en cours de cuisson, ne rajoute pas d'huile : elles la reboiront et deviendront grasses."
   },
   {
     "slug": "airfryer-poivrons-rotis-mozzarella",
-    "titre": "Poivrons rôtis à la mozzarella à l'air fryer",
+    "titre": "Poivrons rôtis, œufs et mozzarella à l'air fryer",
     "type_repas": "diner",
     "temps_prep_min": 8,
-    "temps_cuisson_min": 16,
+    "temps_cuisson_min": 20,
     "portions_base": 2,
     "materiel": [
       "air_fryer"
     ],
     "tags": [
       "healthy",
-      "gourmand"
+      "proteines"
     ],
-    "famille_proteine": "fromage",
+    "famille_proteine": "oeuf",
     "ingredients": [
       {
         "slug": "poivron-rouge",
@@ -378,12 +394,16 @@
         "quantite_g": 250
       },
       {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
         "slug": "mozzarella",
         "quantite_g": 125
       },
       {
         "slug": "huile-d-olive",
-        "quantite_g": 15
+        "quantite_g": 20
       },
       {
         "slug": "origan",
@@ -396,10 +416,10 @@
     ],
     "etapes": [
       "Coupe les poivrons en larges lanières et retire soigneusement toutes les graines et les parties blanches, qui sont amères.",
-      "Mélange-les avec l'huile, l'origan et le sel.",
-      "Étale-les peau vers le bas dans le panier préchauffé à 200 °C et cuis quatorze minutes en secouant deux fois.",
+      "Mélange-les avec l'huile, l'origan et le sel, étale-les dans le panier préchauffé à 200 °C et cuis quatorze minutes en secouant deux fois.",
       "Ils sont prêts quand la peau se marque de taches brunes et que les lanières s'affaissent, signe que la chair est fondante.",
-      "Égoutte et déchire la mozzarella en morceaux, pose-la sur les poivrons et remets deux minutes à 180 °C pour qu'elle fonde."
+      "Verse les poivrons dans un petit plat qui entre dans le panier, creuse quatre nids à la cuillère et casse un œuf dans chacun.",
+      "Déchire la mozzarella égouttée par-dessus et remets six minutes à 170 °C : c'est prêt quand les blancs sont pris et les jaunes encore coulants."
     ],
     "astuce": "Sèche la mozzarella dans du papier absorbant avant de l'ajouter, sinon son eau détrempe les poivrons."
   },
@@ -729,11 +749,11 @@
       },
       {
         "slug": "feta",
-        "quantite_g": 100
+        "quantite_g": 180
       },
       {
         "slug": "huile-d-olive",
-        "quantite_g": 20
+        "quantite_g": 25
       },
       {
         "slug": "herbes-de-provence",
@@ -753,13 +773,13 @@
       "Étale-les en une seule couche dans le panier préchauffé à 200 °C : entassés, le givre fond et ils cuisent à la vapeur.",
       "Cuis vingt minutes à 200 °C en secouant le panier toutes les cinq minutes pour évacuer l'humidité.",
       "Les cinq premières minutes servent à faire partir l'eau du givre, c'est normal que rien ne dore avant.",
-      "Sale à la fin, émiette la feta sur les légumes brûlants et sers immédiatement."
+      "Sale à la fin, émiette toute la feta sur les légumes brûlants et sers immédiatement, quand elle commence tout juste à ramollir."
     ],
     "astuce": "Si le sachet a fait des blocs de glace, casse-les avant : un bloc au centre restera froid pendant que le reste brûle."
   },
   {
     "slug": "airfryer-haricots-verts-ail-amandes",
-    "titre": "Haricots verts à l'ail et aux amandes à l'air fryer",
+    "titre": "Haricots verts, tofu fumé et amandes à l'air fryer",
     "type_repas": "diner",
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
@@ -771,11 +791,15 @@
       "healthy",
       "rapide"
     ],
-    "famille_proteine": null,
+    "famille_proteine": "tofu",
     "ingredients": [
       {
         "slug": "haricots-verts-surgeles",
-        "quantite_g": 450
+        "quantite_g": 400
+      },
+      {
+        "slug": "tofu-fume",
+        "quantite_g": 200
       },
       {
         "slug": "amandes",
@@ -787,7 +811,7 @@
       },
       {
         "slug": "huile-d-olive",
-        "quantite_g": 15
+        "quantite_g": 25
       },
       {
         "slug": "sel",
@@ -799,17 +823,17 @@
       }
     ],
     "etapes": [
-      "Mélange les haricots verts encore surgelés avec l'huile, le sel et le poivre, sans attendre qu'ils décongèlent.",
-      "Étale-les dans le panier préchauffé à 200 °C et cuis onze minutes en secouant toutes les quatre minutes.",
-      "Ajoute l'ail haché et les amandes concassées et poursuis quatre minutes à 190 °C.",
-      "L'ail n'entre qu'à la fin parce qu'il noircit et devient amer s'il reste plus de cinq minutes dans l'air chaud.",
-      "Sers quand les haricots sont ridés et marqués de brun et que les amandes sentent le grillé."
+      "Coupe le tofu fumé en cubes de deux centimètres et sèche-les dans un papier absorbant, sinon ils resteront mous.",
+      "Mélange les haricots verts encore surgelés et les cubes de tofu avec l'huile, le sel et le poivre, sans attendre qu'ils décongèlent.",
+      "Étale le tout dans le panier préchauffé à 200 °C et cuis onze minutes en secouant toutes les quatre minutes.",
+      "Ajoute l'ail haché et les amandes concassées et poursuis quatre minutes à 190 °C : l'ail n'entre qu'à la fin parce qu'il noircit et devient amer.",
+      "Sers quand les haricots sont ridés et marqués de brun et que les cubes de tofu sont dorés et fermes sur toutes les faces."
     ],
     "astuce": "Des haricots encore mouillés après cuisson veulent dire panier trop chargé : partage-les en deux fournées."
   },
   {
     "slug": "airfryer-butternut-miel-noix",
-    "titre": "Courge butternut au miel et aux noix à l'air fryer",
+    "titre": "Butternut au miel, noix et comté à l'air fryer",
     "type_repas": "diner",
     "temps_prep_min": 12,
     "temps_cuisson_min": 18,
@@ -818,14 +842,18 @@
       "air_fryer"
     ],
     "tags": [
-      "healthy",
-      "gourmand"
+      "gourmand",
+      "famille"
     ],
-    "famille_proteine": null,
+    "famille_proteine": "fromage",
     "ingredients": [
       {
         "slug": "courge-butternut",
         "quantite_g": 500
+      },
+      {
+        "slug": "comte",
+        "quantite_g": 120
       },
       {
         "slug": "noix",
@@ -850,18 +878,18 @@
     ],
     "etapes": [
       "Épluche la butternut, retire les graines et coupe la chair en cubes de trois centimètres.",
-      "Mélange-les avec l'huile, le thym et le sel, en gardant le miel de côté pour la fin.",
-      "Étale les cubes en une seule couche dans le panier préchauffé à 190 °C et cuis quinze minutes en secouant deux fois.",
-      "Arrose de miel, ajoute les noix concassées et poursuis trois minutes à 180 °C, pas plus : le miel noircit très vite.",
-      "Les cubes sont prêts quand la pointe d'un couteau les traverse sans effort et que les bords sont caramélisés."
+      "Mélange les cubes avec l'huile, le thym et le sel, en gardant le miel de côté pour la fin.",
+      "Étale-les en une seule couche dans le panier préchauffé à 190 °C et cuis quinze minutes en secouant deux fois.",
+      "Arrose de miel, ajoute les noix concassées et le comté râpé, puis poursuis trois minutes à 180 °C, pas plus : le miel noircit très vite.",
+      "C'est prêt quand la pointe d'un couteau traverse un cube sans effort et que le comté a fondu en filets dorés."
     ],
     "astuce": "Une butternut se coupe mal quand elle est entière : tranche-la d'abord en deux dans la longueur pour avoir une base stable."
   },
   {
     "slug": "airfryer-carottes-roties-cumin-yaourt",
-    "titre": "Carottes rôties au cumin et yaourt à l'air fryer",
+    "titre": "Carottes et pois chiches rôtis au cumin à l'air fryer",
     "type_repas": "diner",
-    "temps_prep_min": 8,
+    "temps_prep_min": 10,
     "temps_cuisson_min": 20,
     "portions_base": 2,
     "materiel": [
@@ -869,21 +897,29 @@
     ],
     "tags": [
       "healthy",
-      "monde"
+      "proteines"
     ],
-    "famille_proteine": null,
+    "famille_proteine": "legumineuse",
     "ingredients": [
       {
         "slug": "carotte",
-        "quantite_g": 500
+        "quantite_g": 400
       },
       {
-        "slug": "yaourt-grec",
-        "quantite_g": 120
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 350
+      },
+      {
+        "slug": "skyr",
+        "quantite_g": 200
+      },
+      {
+        "slug": "amandes",
+        "quantite_g": 30
       },
       {
         "slug": "huile-d-olive",
-        "quantite_g": 15
+        "quantite_g": 25
       },
       {
         "slug": "cumin",
@@ -900,16 +936,16 @@
     ],
     "etapes": [
       "Coupe les carottes en bâtonnets épais comme un doigt : trop fins, ils sécheraient avant de caraméliser.",
-      "Mélange-les avec l'huile, le cumin, le sel et le poivre.",
-      "Étale-les en une seule couche dans le panier préchauffé à 190 °C et cuis vingt minutes.",
-      "Secoue le panier toutes les six minutes ; les carottes doivent se rider et brunir sur les arêtes.",
-      "Sers-les tièdes sur le yaourt grec étalé au fond de l'assiette, le contraste chaud-froid fait tout le plat."
+      "Égoutte les pois chiches, sèche-les dans un torchon et mélange-les aux carottes avec l'huile, le cumin et le poivre.",
+      "Étale le tout en une seule couche dans le panier préchauffé à 190 °C et cuis dix-sept minutes en secouant toutes les six minutes.",
+      "Ajoute les amandes concassées pour les trois dernières minutes : plus tôt, elles noirciraient et deviendraient amères.",
+      "Sale, étale le skyr au fond des assiettes et pose dessus les carottes et les pois chiches brûlants, qui doivent craquer sous la dent."
     ],
     "astuce": "Des carottes très épaisses ? Coupe-les en deux dans la longueur, elles cuiront à la même vitesse que les fines."
   },
   {
     "slug": "airfryer-champignons-farcis-fromage-herbes",
-    "titre": "Champignons farcis au fromage ail et fines herbes",
+    "titre": "Champignons farcis au fromage frais et à l'emmental",
     "type_repas": "diner",
     "temps_prep_min": 10,
     "temps_cuisson_min": 12,
@@ -921,7 +957,7 @@
       "gourmand",
       "famille"
     ],
-    "famille_proteine": null,
+    "famille_proteine": "fromage",
     "ingredients": [
       {
         "slug": "champignon-de-paris",
@@ -930,6 +966,10 @@
       {
         "slug": "fromage-ail-et-fines-herbes",
         "quantite_g": 120
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 100
       },
       {
         "slug": "chapelure",
@@ -950,10 +990,10 @@
     ],
     "etapes": [
       "Retire les pieds des champignons en les faisant pivoter et essuie les chapeaux avec un papier, sans les laver à l'eau.",
-      "Garnis chaque chapeau d'une cuillère de fromage ail et fines herbes, sans déborder.",
+      "Garnis chaque chapeau d'une cuillère de fromage ail et fines herbes, puis couvre d'emmental râpé sans déborder.",
       "Mélange la chapelure avec l'huile, le sel et le poivre, puis parsème ce mélange sur la farce.",
       "Pose les chapeaux à plat, farce vers le haut, dans le panier préchauffé à 180 °C, sans les empiler.",
-      "Cuis douze minutes à 180 °C sans les retourner : ils sont prêts quand la chapelure est dorée et que le jus perle autour."
+      "Cuis douze minutes à 180 °C sans les retourner : ils sont prêts quand la chapelure est dorée, l'emmental fondu et que le jus perle autour."
     ],
     "astuce": "Choisis des champignons larges et bien creux : les petits n'accueillent presque pas de farce et se dessèchent."
   },

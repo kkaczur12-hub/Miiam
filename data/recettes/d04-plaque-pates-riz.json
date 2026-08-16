@@ -28,17 +28,18 @@
   },
   {
     "slug": "penne-tomate-basilic",
-    "titre": "Penne tomate et basilic",
+    "titre": "Penne tomate, mozzarella et basilic",
     "type_repas": "diner",
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
     "materiel": ["plaque"],
     "tags": ["rapide", "healthy"],
-    "famille_proteine": null,
+    "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "penne", "quantite_g": 160 },
+      { "slug": "penne", "quantite_g": 180 },
       { "slug": "coulis-de-tomate", "quantite_g": 400 },
+      { "slug": "mozzarella", "quantite_g": 150 },
       { "slug": "basilic-frais", "quantite_g": 15 },
       { "slug": "ail", "quantite_g": 10 },
       { "slug": "huile-d-olive", "quantite_g": 15 },
@@ -49,8 +50,8 @@
       "Fais bouillir une grande casserole d'eau salée et lance la cuisson des penne selon le temps du paquet.",
       "Dans une poêle, fais chauffer l'huile à feu doux et laisse blondir l'ail écrasé une minute : s'il brunit il devient amer, alors garde le feu bas.",
       "Verse le coulis de tomate, sale, poivre et laisse réduire dix minutes à feu moyen jusqu'à ce que la sauce accroche à la cuillère.",
-      "Égoutte les pâtes et fais-les revenir deux minutes dans la sauce pour qu'elles s'en imprègnent au lieu de la porter en surface.",
-      "Coupe le feu, déchire le basilic à la main par-dessus et sers aussitôt, tant que les feuilles sont encore vertes."
+      "Égoutte les pâtes, fais-les revenir deux minutes dans la sauce, coupe le feu et ajoute la mozzarella égouttée coupée en dés.",
+      "Couvre une minute pour que la mozzarella file, déchire le basilic à la main par-dessus et sers aussitôt, tant que les feuilles sont vertes."
     ],
     "astuce": "Ajoute une pincée de sucre si le coulis est acide, elle suffit à arrondir la sauce."
   },

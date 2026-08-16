@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { use, useEffect, useState } from "react";
 import { Choix, EcranQuestion, NB_ETAPES } from "@/components/EcranQuestion";
 import { bascule, useReponses } from "@/lib/reponses";
+import { suivre } from "@/lib/suivi";
 import {
   LIBELLE_AMBIANCE,
   LIBELLE_MATERIEL,
@@ -26,8 +27,14 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
   // par défaut puis les remplacer ferait clignoter les choix déjà faits.
   if (!pret) return <div className="min-h-dvh bg-creme" />;
 
-  const suivant = () =>
-    router.push(etape >= NB_ETAPES ? "/generation" : `/q/${etape + 1}`);
+  const suivant = () => {
+    if (etape >= NB_ETAPES) {
+      suivre("questionnaire");
+      router.push("/generation");
+      return;
+    }
+    router.push(`/q/${etape + 1}`);
+  };
 
   switch (etape) {
     // -----------------------------------------------------------------------
