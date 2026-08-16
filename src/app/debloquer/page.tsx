@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { BandeauRecettes } from "@/components/BandeauRecettes";
 import { Icone, type NomIcone } from "@/components/Icones";
 import { LogoMagasin } from "@/components/LogoMagasin";
 import { euros } from "@/lib/courses";
@@ -27,17 +28,41 @@ import { suivre } from "@/lib/suivi";
  * « +5 600 foyers nous font confiance » tant que ce n'est pas vrai.
  */
 
+/**
+ * Les trois formules.
+ *
+ * Le PRD veut le prix **par semaine** comme ancrage — « 0,75 €, c'est le prix de
+ * rien » — mais il prévient aussi contre le piège : la vraie somme prélevée doit
+ * rester lisible, « pas grise sur crème en corps 9 ». On garde donc le montant
+ * réellement débité en gros, et l'équivalent hebdomadaire juste à côté, dans la
+ * même taille que le reste. On garde tout l'effet psychologique et on ne prend
+ * aucun risque : c'est cette clarté qui transforme un futur litige bancaire en
+ * simple résiliation.
+ */
 const FORMULES = [
   {
     id: "annuel",
     prix: "39 €",
     periode: "/ an",
     // 39 € contre 12 × 9,99 € : l'économie est réelle, pas un prix barré inventé.
-    equivalent: "3,25 €/mois · 67 % de moins qu'au mois",
+    semaine: "0,75 € par semaine",
+    equivalent: "67 % de moins qu'au mois",
     badge: "−67 %",
   },
-  { id: "mensuel", prix: "9,99 €", periode: "/ mois", equivalent: "sans engagement" },
-  { id: "vie", prix: "79 €", periode: "une fois", equivalent: "rentabilisé en 2 ans" },
+  {
+    id: "mensuel",
+    prix: "9,99 €",
+    periode: "/ mois",
+    semaine: "2,30 € par semaine",
+    equivalent: "sans engagement",
+  },
+  {
+    id: "vie",
+    prix: "79 €",
+    periode: "une fois",
+    semaine: "payé une seule fois",
+    equivalent: "rentabilisé en 2 ans",
+  },
 ] as const;
 
 const PREUVES: { icone: NomIcone; texte: string }[] = [
@@ -65,9 +90,8 @@ export default function Debloquer() {
   const magasin = data?.magasin;
   const economise = data?.menu.temps_economise_min ?? 0;
 
-  const photos = Object.values(data?.recettes ?? {})
-    .filter((r) => r.image_url)
-    .slice(0, 3);
+  // Toute la semaine, pas trois plats : le bandeau défile, donc il peut tout montrer.
+  const photos = Object.values(data?.recettes ?? {});
 
   // Un essai déjà consommé ne se represente pas : promettre « gratuit 3 jours » à
   // quelqu'un qui vient de les épuiser serait un mensonge, et Stripe facturerait
@@ -152,29 +176,9 @@ export default function Debloquer() {
           {/* La preuve : ses photos, ses chiffres. Une carte, quatre nombres, trois
               images — c'est tout ce qu'il faut pour croire au produit. */}
           <div className="-mt-2 overflow-hidden rounded-carte bg-carte shadow-carte">
-            {photos.length > 0 && (
-              <div className="flex gap-1 p-1">
-                {photos.map((r, i) => (
-                  <div key={r.id} className="relative min-w-0 flex-1">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={r.image_url!}
-                      alt={r.titre}
-                      className="aspect-[4/5] w-full rounded-xl object-cover"
-                    />
-                    {i === 2 && (
-                      <span className="absolute inset-0 flex items-center justify-center rounded-xl bg-sapin/45 text-creme backdrop-blur-[2px]">
-                        <span className="text-center text-[0.75rem] font-semibold leading-tight">
-                          +{Math.max(0, nbRepas - 2)}
-                          <br />
-                          repas
-                        </span>
-                      </span>
-                    )}
-                  </div>
-                ))}
-              </div>
-            )}
+            <div className="p-1">
+              <BandeauRecettes recettes={photos} />
+            </div>
 
             <div className="grid grid-cols-4 gap-1 px-2 pb-4 pt-2">
               <Stat icone="assiette" fond="bg-menthe text-sapin" valeur={String(nbRepas)} libelle="repas" />
@@ -236,8 +240,14 @@ export default function Debloquer() {
                         </span>
                       )}
                     </span>
-                    <span className="mt-0.5 block text-[0.8125rem] leading-tight text-texte-doux">
-                      {f.equivalent}
+                    {/* Le prix par semaine, l'ancrage du PRD. « Environ » parce
+                        qu'un mois ne fait pas quatre semaines rondes — et écrire
+                        un chiffre faux sur un écran de paiement se paie cher. */}
+                    <span className="mt-0.5 block text-[0.8125rem] leading-tight">
+                      <span className="font-semibold text-vert-vif">
+                        {f.id === "vie" ? f.semaine : `soit environ ${f.semaine}`}
+                      </span>
+                      <span className="text-texte-doux"> · {f.equivalent}</span>
                     </span>
                   </span>
                   <span

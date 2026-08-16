@@ -122,6 +122,29 @@ h3 {
   letter-spacing: -0.04em;
 }
 
+/* Le bandeau de plats qui défile.
+   La bande contient deux fois la même liste ; on la translate d'exactement la
+   moitié de sa largeur, ce qui ramène la seconde copie là où était la première :
+   la boucle est invisible et ne coûte pas une ligne de JavaScript. */
+@keyframes defile {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.defile {
+  animation: defile 38s linear infinite;
+}
+
+/* Au doigt ou à la souris, on reprend la main sur la bande. */
+.defile:hover,
+.defile:active {
+  animation-play-state: paused;
+}
+
 /* La phrase manuscrite. Une par écran, jamais deux : c'est un accent, pas une police. */
 .manuscrit {
   font-family: var(--font-main);
