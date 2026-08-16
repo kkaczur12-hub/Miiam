@@ -9,13 +9,13 @@ export const metadata: Metadata = {
 };
 
 /**
- * Page minimale, comme demandé. Les prix et la durée d'essai reprennent ceux
- * réellement affichés à l'écran de déverrouillage — jamais de chiffre différent
- * entre cette page et le tunnel de paiement.
+ * Ce qui relève du produit (prix, essai, résiliation, rétractation) est écrit
+ * correctement — ce sont des faits du produit, pas des inconnues d'entreprise.
+ * Seuls les identifiants d'entreprise restent en marqueurs à compléter.
  */
 export default function CGV() {
   return (
-    <main className="mx-auto w-full max-w-md flex-1 px-5 pb-16 pt-8 lecture">
+    <main className="mx-auto w-full max-w-2xl flex-1 px-5 pb-16 pt-8 lecture">
       <Link href="/" aria-label="Retour à l'accueil">
         <Logo className="h-7 w-auto text-sapin" />
       </Link>
@@ -34,10 +34,23 @@ export default function CGV() {
         </section>
 
         <section>
+          <h2 className="text-lg text-sapin">Vendeur</h2>
+          <p className="mt-1 text-texte-doux">
+            [À COMPLÉTER : raison sociale], [À COMPLÉTER : SIREN], [À COMPLÉTER : adresse]. Voir
+            les{" "}
+            <Link href="/mentions-legales" className="underline underline-offset-4">
+              mentions légales
+            </Link>
+            .
+          </p>
+        </section>
+
+        <section>
           <h2 className="text-lg text-sapin">Formules et prix</h2>
           <p className="mt-1 text-texte-doux">
-            Trois formules au choix : 39 € par an, 9,99 € par mois, ou 79 € en paiement unique à
-            vie. Les prix sont exprimés en euros, toutes taxes comprises.
+            Trois formules au choix : 39 € par an (soit environ 0,75 € par semaine), 9,99 € par
+            mois (soit environ 2,30 € par semaine), ou 79 € en paiement unique à vie. Les prix
+            sont exprimés en euros, toutes taxes comprises.
           </p>
         </section>
 
@@ -64,7 +77,11 @@ export default function CGV() {
           <p className="mt-1 text-texte-doux">
             Conformément au code de la consommation, tu disposes d&apos;un délai de 14 jours pour
             exercer ton droit de rétractation, sauf si tu as expressément demandé l&apos;accès
-            immédiat au service et renoncé à ce délai.
+            immédiat au service et renoncé à ce délai. Voir la{" "}
+            <Link href="/remboursements" className="underline underline-offset-4">
+              page remboursements
+            </Link>
+            .
           </p>
         </section>
 
@@ -80,7 +97,8 @@ export default function CGV() {
         <section>
           <h2 className="text-lg text-sapin">Contact</h2>
           <p className="mt-1 text-texte-doux">
-            Pour toute question relative à ces conditions, écris à [adresse e-mail à compléter].
+            Pour toute question relative à ces conditions, écris à [À COMPLÉTER : e-mail de
+            contact].
           </p>
         </section>
       </div>

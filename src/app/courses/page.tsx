@@ -130,7 +130,9 @@ export default function Courses() {
               <span className="chiffre text-texte">
                 {pris} sur {lignes.length}
               </span>{" "}
-              {pris > 1 ? "articles pris" : "article pris"}
+              {/* L'accord se fait sur le total, pas sur le compteur : « 0 sur 33
+                  article pris » est grammaticalement défendable mais se lit mal. */}
+              {lignes.length > 1 ? "articles pris" : "article pris"}
             </span>
             {pris > 0 && (
               <button

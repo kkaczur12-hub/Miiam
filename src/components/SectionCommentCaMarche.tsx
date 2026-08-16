@@ -1,58 +1,48 @@
 import { ApparitionScroll } from "@/components/ApparitionScroll";
 import { Icone, type NomIcone } from "@/components/Icones";
 
-const ETAPES: { icone: NomIcone; fond: string; titre: string; texte: string }[] = [
+const ETAPES: { icone: NomIcone; titre: string; texte: string }[] = [
   {
     icone: "coche",
-    fond: "bg-menthe text-sapin",
-    titre: "7 questions, aucun clavier",
-    texte: "Repas, budget, équipement, régime : sept écrans à toucher, rien à taper.",
+    titre: "Tu réponds à 7 questions",
+    texte: "Budget, magasin, goûts et équipement — sans clavier, rien à taper.",
   },
   {
     icone: "assiette",
-    fond: "bg-ambre-pale text-ambre",
-    titre: "Ton menu et son prix",
-    texte: "15 repas pour la semaine, calories et protéines calculées, prix affiché avant d'acheter.",
+    titre: "Miiam prépare ta semaine",
+    texte: "15 repas du lundi au vendredi, pile dans le budget que tu as choisi.",
   },
   {
     icone: "liste",
-    fond: "bg-lagune-pale text-lagune",
-    titre: "La liste triée par rayon",
-    texte: "Une liste de courses automatique, dans l'ordre du magasin, à cocher pendant tes courses.",
+    titre: "Ta liste est prête",
+    texte: "Triée par rayon du magasin, à cocher directement pendant tes courses.",
   },
 ];
 
-/**
- * Trois étapes, de la question au planning des repas complet. Le nombre est
- * volontairement bas : c'est un rappel visuel du tunnel, pas une explication.
- */
+/** Trois étapes, du questionnaire au planning des repas complet. */
 export function SectionCommentCaMarche() {
   return (
-    <section className="px-5 py-14" aria-labelledby="comment-titre">
-      <h2 id="comment-titre" className="text-[1.75rem] text-sapin">
-        Comment ça marche
+    <section className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8" aria-labelledby="comment-titre">
+      <h2 id="comment-titre" className="text-center text-[1.875rem] text-sapin sm:text-[2.25rem]">
+        Comment ça marche&nbsp;?
       </h2>
-      <p className="mt-1.5 text-texte-doux">
-        De 7 questions à ton planning des repas complet, en moins d&apos;une minute.
-      </p>
 
-      <ol className="mt-7 space-y-5">
+      <ol className="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-3 sm:gap-6">
         {ETAPES.map((e, i) => (
           <li key={e.titre}>
-            <ApparitionScroll delai={i * 90} className="flex gap-4 rounded-carte bg-carte p-4 shadow-carte">
-              <span
-                className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full ${e.fond}`}
-                aria-hidden
-              >
-                <Icone nom={e.icone} className="h-5 w-5" />
-              </span>
-              <div className="min-w-0">
-                <p className="flex items-center gap-2 font-semibold text-texte">
-                  <span className="text-[0.75rem] font-bold text-texte-doux">{i + 1}.</span>
-                  {e.titre}
-                </p>
-                <p className="mt-1 text-[0.9375rem] leading-snug text-texte-doux">{e.texte}</p>
+            <ApparitionScroll delai={i * 100} className="flex flex-col items-center text-center">
+              <div className="relative">
+                <span className="flex h-16 w-16 items-center justify-center rounded-full bg-menthe text-sapin">
+                  <Icone nom={e.icone} className="h-7 w-7" />
+                </span>
+                <span className="absolute -right-1 -top-1 flex h-6 w-6 items-center justify-center rounded-full bg-sapin text-[0.75rem] font-bold text-creme">
+                  {i + 1}
+                </span>
               </div>
+              <p className="mt-4 font-semibold text-texte">{e.titre}</p>
+              <p className="mt-1.5 max-w-[220px] text-[0.9375rem] leading-snug text-texte-doux">
+                {e.texte}
+              </p>
             </ApparitionScroll>
           </li>
         ))}

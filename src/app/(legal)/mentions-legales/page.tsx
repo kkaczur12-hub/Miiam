@@ -9,14 +9,14 @@ export const metadata: Metadata = {
 };
 
 /**
- * Page minimale, comme demandé. Les identifiants d'entreprise (raison sociale,
- * SIRET, adresse, hébergeur) sont laissés en repère explicite : les inventer
- * serait publier une fausse information légale, ce que ce projet ne fait jamais.
- * À compléter avant la mise en ligne réelle.
+ * Page minimale mais honnête, comme demandé. Les identifiants d'entreprise
+ * (raison sociale, SIREN, adresse, hébergeur) sont laissés en marqueurs
+ * explicites : les inventer serait publier une fausse information légale, ce
+ * que ce projet ne fait jamais. Le propriétaire les complète avant mise en ligne.
  */
 export default function MentionsLegales() {
   return (
-    <main className="mx-auto w-full max-w-md flex-1 px-5 pb-16 pt-8 lecture">
+    <main className="mx-auto w-full max-w-2xl flex-1 px-5 pb-16 pt-8 lecture">
       <Link href="/" aria-label="Retour à l'accueil">
         <Logo className="h-7 w-auto text-sapin" />
       </Link>
@@ -27,21 +27,21 @@ export default function MentionsLegales() {
         <section>
           <h2 className="text-lg text-sapin">Éditeur du site</h2>
           <p className="mt-1 text-texte-doux">
-            Miiam est édité par [raison sociale à compléter], [forme juridique], au capital de
-            [montant] €, immatriculée au RCS de [ville] sous le numéro [SIRET], dont le siège
-            social est situé [adresse à compléter].
+            Miiam est édité par [À COMPLÉTER : raison sociale], [À COMPLÉTER : forme juridique],
+            immatriculée sous le numéro SIREN [À COMPLÉTER : SIREN], dont le siège social est
+            situé [À COMPLÉTER : adresse].
           </p>
           <p className="mt-1 text-texte-doux">
-            Directeur de la publication : [nom à compléter]. Contact : [adresse e-mail à
-            compléter].
+            Directeur de la publication : [À COMPLÉTER : nom]. Contact :{" "}
+            [À COMPLÉTER : e-mail de contact].
           </p>
         </section>
 
         <section>
           <h2 className="text-lg text-sapin">Hébergement</h2>
           <p className="mt-1 text-texte-doux">
-            Le site est hébergé par [hébergeur à compléter], [adresse de l&apos;hébergeur à
-            compléter].
+            Le site est hébergé par [À COMPLÉTER : hébergeur], [À COMPLÉTER : adresse de
+            l&apos;hébergeur].
           </p>
         </section>
 
@@ -55,7 +55,7 @@ export default function MentionsLegales() {
         </section>
 
         <section>
-          <h2 className="text-lg text-sapin">Données nutritionnelles</h2>
+          <h2 className="text-lg text-sapin">Données nutritionnelles et prix</h2>
           <p className="mt-1 text-texte-doux">
             Les calories, protéines, glucides et lipides affichés sont calculés à partir de la
             table CIQUAL de l&apos;ANSES et des quantités de chaque recette. Les prix des courses
@@ -67,7 +67,11 @@ export default function MentionsLegales() {
         <section>
           <h2 className="text-lg text-sapin">Contact</h2>
           <p className="mt-1 text-texte-doux">
-            Pour toute question, écris à [adresse e-mail à compléter].
+            Pour toute question, écris à [À COMPLÉTER : e-mail de contact] ou consulte la{" "}
+            <Link href="/contact" className="underline underline-offset-4">
+              page contact
+            </Link>
+            .
           </p>
         </section>
       </div>

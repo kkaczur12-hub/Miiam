@@ -1,24 +1,29 @@
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
 
-/**
- * Le pied de page. Sobre : deux liens légaux et le rappel de résiliation, rien
- * qui concurrence la grille du hero pour l'attention.
- */
+const LIENS = [
+  { href: "#tarifs", label: "Tarifs" },
+  { href: "/mentions-legales", label: "Mentions légales" },
+  { href: "/cgv", label: "CGV" },
+  { href: "/confidentialite", label: "Confidentialité" },
+  { href: "/remboursements", label: "Remboursements" },
+  { href: "/contact", label: "Contact" },
+] as const;
+
+/** Le pied de page. Sobre, aucun lien ne concurrence les boutons d'action de la page. */
 export function PiedDePage() {
   return (
-    <footer className="border-t border-trait px-5 py-10 text-center">
+    <footer className="border-t border-trait px-5 py-10 text-center sm:px-8">
       <Logo className="mx-auto h-6 w-auto text-sapin/70" />
       <p className="mx-auto mt-3 max-w-xs text-[0.8125rem] leading-snug text-texte-doux">
         Résiliation en un clic, à tout moment.
       </p>
-      <nav className="mt-4 flex items-center justify-center gap-4 text-[0.8125rem] text-texte-doux">
-        <Link href="/mentions-legales" className="underline underline-offset-4">
-          Mentions légales
-        </Link>
-        <Link href="/cgv" className="underline underline-offset-4">
-          CGV
-        </Link>
+      <nav className="mx-auto mt-4 flex max-w-md flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[0.8125rem] text-texte-doux">
+        {LIENS.map((l) => (
+          <Link key={l.href} href={l.href} className="underline underline-offset-4">
+            {l.label}
+          </Link>
+        ))}
       </nav>
     </footer>
   );

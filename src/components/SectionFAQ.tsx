@@ -40,8 +40,9 @@ export const FAQ_ITEMS = [
 /** Questions en `<details>` natif : pas de JavaScript pour un simple accordéon. */
 export function SectionFAQ() {
   return (
-    <section className="bg-creme-profond px-5 py-14" aria-labelledby="faq-titre">
-      <h2 id="faq-titre" className="text-[1.75rem] text-sapin">
+    <section className="bg-creme-profond px-5 py-16 sm:px-8" aria-labelledby="faq-titre">
+      <div className="mx-auto w-full max-w-3xl">
+      <h2 id="faq-titre" className="text-center text-[1.875rem] text-sapin sm:text-[2.25rem]">
         Questions fréquentes
       </h2>
 
@@ -67,6 +68,7 @@ export function SectionFAQ() {
           </details>
         ))}
       </ApparitionScroll>
+      </div>
     </section>
   );
 }
