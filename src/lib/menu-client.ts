@@ -9,6 +9,13 @@ export interface ReponseMenu {
   recettes: Record<string, Recipe>;
   courses: { lignes: LigneCourses[]; total: number; resteAAcheter: number; nbArticles: number };
   magasin: Magasin | null;
+  budget: {
+    cible: number;
+    reel: number;
+    tenu: boolean;
+    plancher: number;
+    message?: string;
+  };
   alerte?: string;
 }
 

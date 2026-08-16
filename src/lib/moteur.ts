@@ -58,7 +58,13 @@ export function filtresDurs<T extends Recipe>(recettes: T[], r: Reponses): T[] {
 // Étape 3 — Score
 // ---------------------------------------------------------------------------
 
-function score(rec: Recipe, kcalVisees: number, r: Reponses): number {
+/**
+ * `pression` va de 0 à 1 : c'est le poids qu'on met sur le prix quand le menu
+ * dépasse le budget demandé. À 0 on choisit ce qui colle le mieux à la cible
+ * calorique et aux goûts ; à 1 on sacrifie tout le reste au prix. La boucle qui
+ * la fait monter est dans planifier.ts — ici on se contente d'en tenir compte.
+ */
+function score(rec: Recipe, kcalVisees: number, r: Reponses, pression = 0): number {
   let s = 100;
   s -= Math.abs(rec.kcal_portion - kcalVisees) / 10;
 
@@ -68,7 +74,7 @@ function score(rec: Recipe, kcalVisees: number, r: Reponses): number {
   // « Budget serré » : le budget hebdomadaire par personne couvre 21 repas.
   // En dessous de 55 €, chaque euro par portion pèse lourd.
   const serre = r.objectif === "petit_budget" || r.budget <= 55;
-  if (serre) s -= rec.cout_portion * 3;
+  s -= rec.cout_portion * ((serre ? 3 : 0) + pression * 9);
 
   // Les ambiances choisies ne sont pas un filtre dur — sinon la bibliothèque se vide.
   // Elles poussent, elles n'excluent pas.
@@ -84,6 +90,18 @@ function score(rec: Recipe, kcalVisees: number, r: Reponses): number {
   return s;
 }
 
+/**
+ * Les ingrédients qui comptent pour la mutualisation : on ignore le placard,
+ * qu'on possède déjà et qui ne fait pas monter la note.
+ */
+function ingredientsAAcheter(rec: Recipe): string[] {
+  const avec = rec as Recipe & {
+    ingredients?: { ingredient: { slug: string; placard: boolean } }[];
+  };
+  if (!avec.ingredients) return [];
+  return avec.ingredients.filter((i) => !i.ingredient.placard).map((i) => i.ingredient.slug);
+}
+
 // ---------------------------------------------------------------------------
 // Étape 4 — Variété
 // ---------------------------------------------------------------------------
@@ -92,23 +110,54 @@ function score(rec: Recipe, kcalVisees: number, r: Reponses): number {
  * Jamais la même protéine principale deux soirs de suite, jamais plus de deux fois
  * dans la semaine. Sans cette règle on sort sept poulets-riz et l'utilisateur part.
  */
-function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Reponses, alea: () => number): T[] {
+function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Reponses, alea: () => number, pression: number): T[] {
   const notes = candidats
-    .map((rec) => ({ rec, note: score(rec, kcalVisees, r) + alea() * 6 }))
+    .map((rec) => ({ rec, note: score(rec, kcalVisees, r, pression) + alea() * 6 }))
     .sort((a, b) => b.note - a.note);
 
   const choisis: T[] = [];
   const compte = new Map<string, number>();
   let precedente: string | null = null;
 
-  for (const { rec } of notes) {
-    if (choisis.length === 7) break;
+  // Mutualisation des ingrédients. Plus les sept dîners partagent d'ingrédients,
+  // moins on achète de produits distincts, et moins on jette : acheter un paquet
+  // de 400 g pour en utiliser 150 g, c'est ce qui fait exploser la note d'une
+  // personne seule. Le PRD le dit : « plus tu as de recettes distinctes, plus tu
+  // achètes d'ingrédients différents, plus la note monte. »
+  //
+  // La sélection devient donc gloutonne : on choisit le meilleur, puis on rejuge
+  // les suivants en tenant compte de ce qui est déjà dans le panier. Le bonus est
+  // volontairement modeste — il départage des recettes de qualité voisine, il ne
+  // doit jamais imposer sept plats fades parce qu'ils partagent une carotte.
+  const panier = new Set<string>();
+  const restants = [...notes];
+
+  while (choisis.length < 7 && restants.length > 0) {
+    let meilleurIndex = -1;
+    let meilleureNote = -Infinity;
+
+    for (let i = 0; i < restants.length; i++) {
+      const { rec, note } = restants[i];
+      const fam = rec.famille_proteine ?? "autre";
+      if (fam === precedente) continue;
+      if ((compte.get(fam) ?? 0) >= 2) continue;
+
+      const partages = ingredientsAAcheter(rec).filter((s) => panier.has(s)).length;
+      const avecBonus = note + Math.min(partages, 4) * 2.5;
+      if (avecBonus > meilleureNote) {
+        meilleureNote = avecBonus;
+        meilleurIndex = i;
+      }
+    }
+
+    if (meilleurIndex === -1) break;
+
+    const { rec } = restants.splice(meilleurIndex, 1)[0];
     const fam = rec.famille_proteine ?? "autre";
-    if (fam === precedente) continue;
-    if ((compte.get(fam) ?? 0) >= 2) continue;
     choisis.push(rec);
     compte.set(fam, (compte.get(fam) ?? 0) + 1);
     precedente = fam;
+    for (const s of ingredientsAAcheter(rec)) panier.add(s);
   }
 
   // Bibliothèque trop petite pour ce profil : on complète en relâchant la règle
@@ -130,9 +179,9 @@ function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Re
 // ---------------------------------------------------------------------------
 
 /** Deux ou trois options en rotation. Jamais sept petits-déjeuners différents. */
-function tirerPetitsDejeuners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Reponses, alea: () => number): T[] {
+function tirerPetitsDejeuners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Reponses, alea: () => number, pression: number): T[] {
   const tries = candidats
-    .map((rec) => ({ rec, note: score(rec, kcalVisees, r) + alea() * 4 }))
+    .map((rec) => ({ rec, note: score(rec, kcalVisees, r, pression) + alea() * 4 }))
     .sort((a, b) => b.note - a.note)
     .map((x) => x.rec);
   return tries.slice(0, Math.min(3, tries.length));
@@ -155,7 +204,9 @@ export function construireMenu<T extends Recipe>(
   r: Reponses,
   semaine: string,
   /** Jours (0 = lundi) où l'utilisateur ne veut pas de restes : on met une boîte froide. */
-  joursSansRestes: number[] = []
+  joursSansRestes: number[] = [],
+  /** Poids mis sur le prix, de 0 à 1. Voir `score` et planifier.ts. */
+  pression = 0
 ): ResultatMenu<T> {
   const alea = generateur(graineDepuisReponses(r, semaine));
   const dispo = filtresDurs(toutes, r);
@@ -171,14 +222,14 @@ export function construireMenu<T extends Recipe>(
   const kcalDiner = kcalCreneau(r.objectif, r.repas, "diner");
   const kcalPdj = kcalCreneau(r.objectif, r.repas, "petit_dejeuner");
 
-  const dinersChoisis = veutDiner ? tirerDiners(diners, kcalDiner, r, alea) : [];
-  const pdjChoisis = veutPdj ? tirerPetitsDejeuners(pdj, kcalPdj, r, alea) : [];
+  const dinersChoisis = veutDiner ? tirerDiners(diners, kcalDiner, r, alea, pression) : [];
+  const pdjChoisis = veutPdj ? tirerPetitsDejeuners(pdj, kcalPdj, r, alea, pression) : [];
 
   // Le lundi midi n'a pas de dîner de la veille : boîte froide, comme les jours
   // où l'utilisateur a coché « je ne veux pas de restes ».
   const joursBoite = new Set<number>([0, ...joursSansRestes]);
   const boitesTriees = boites
-    .map((rec) => ({ rec, note: score(rec, kcalCreneau(r.objectif, r.repas, "dejeuner"), r) + alea() * 5 }))
+    .map((rec) => ({ rec, note: score(rec, kcalCreneau(r.objectif, r.repas, "dejeuner"), r, pression) + alea() * 5 }))
     .sort((a, b) => b.note - a.note)
     .map((x) => x.rec);
 
@@ -254,10 +305,15 @@ export function construireMenu<T extends Recipe>(
 
   const coutTotal = arrondi(jours.reduce((s, j) => s + j.cout, 0));
 
-  // Une session de cuisine = un jour où l'on cuisine vraiment un dîner ou une boîte froide.
-  // Les déjeuners issus des restes et les petits-déjeuners n'en sont pas.
+  // Une session de cuisine = un jour où l'on allume vraiment quelque chose.
+  // Un déjeuner repris de la veille n'en est pas une, un petit-déjeuner non plus,
+  // et une boîte froide qui s'assemble sans cuisson non plus — d'où le test sur
+  // le matériel : c'est lui qui distingue « cuisiner » de « composer une assiette ».
   const sessions = jours.filter((j) =>
-    j.repas.some((p) => p.origine === "cuisine" && p.creneau !== "petit_dejeuner")
+    j.repas.some((p) => {
+      if (p.origine !== "cuisine" || p.creneau === "petit_dejeuner") return false;
+      return (recettes.get(p.recipe_id)?.materiel.length ?? 0) > 0;
+    })
   ).length;
 
   // L'alerte est destinée à l'utilisateur : elle ne doit se déclencher que quand il

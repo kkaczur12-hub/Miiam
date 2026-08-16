@@ -1,0 +1,519 @@
+[
+  {
+    "slug": "skyr-poire-noisettes-matin",
+    "titre": "Skyr à la poire et aux noisettes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "skyr", "quantite_g": 400 },
+      { "slug": "poire", "quantite_g": 320 },
+      { "slug": "noisettes", "quantite_g": 50 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Sors le skyr du frigo et bats-le une trentaine de secondes à la fourchette : il est très ferme au sortir du pot et devient crémeux dès qu'on le fouette.",
+      "Coupe les poires en deux, retire le cœur avec la pointe d'un couteau, puis taille-les en petits cubes sans les éplucher.",
+      "Concasse les noisettes en les écrasant sous le plat d'un couteau, en une seule pression franche pour éviter qu'elles ne sautent partout.",
+      "Répartis le skyr dans deux bols, pose les cubes de poire par-dessus puis les éclats de noisettes.",
+      "Fais couler le miel en filet au dernier moment, sinon il descend au fond du bol et tu ne le sens plus."
+    ],
+    "astuce": "Si les poires sont dures, écrase-en la moitié à la fourchette avec le miel : ça fait une purée qui parfume tout le bol."
+  },
+  {
+    "slug": "fromage-blanc-banane-cacahuete-matin",
+    "titre": "Fromage blanc, banane et beurre de cacahuète",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 400 },
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 50 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Mets le beurre de cacahuète dans un bol et travaille-le une minute à la fourchette avec deux cuillères de fromage blanc : il est trop épais pour se mélanger d'un coup.",
+      "Ajoute le reste du fromage blanc et remue jusqu'à obtenir une crème beige uniforme, sans traînée blanche.",
+      "Coupe les bananes en rondelles d'un demi-centimètre, ni trop fines pour qu'elles tiennent, ni trop épaisses.",
+      "Répartis la crème dans deux bols et dispose les rondelles de banane en couronne dessus.",
+      "Termine par le miel en filet et sers tout de suite, avant que la banane ne noircisse."
+    ],
+    "astuce": "Sans miel sous la main, écrase une demi-banane supplémentaire dans la crème : elle sucre le bol toute seule."
+  },
+  {
+    "slug": "yaourt-grec-abricots-graines-courge",
+    "titre": "Yaourt grec aux abricots secs et graines de courge",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "yaourt-grec", "quantite_g": 400 },
+      { "slug": "abricots-secs", "quantite_g": 80 },
+      { "slug": "graines-de-courge", "quantite_g": 50 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Coupe les abricots secs en lanières avec des ciseaux de cuisine : c'est bien plus rapide qu'au couteau parce qu'ils collent à la lame.",
+      "Verse le yaourt grec dans un saladier et remue-le trente secondes pour le détendre.",
+      "Ajoute la moitié des abricots dans le yaourt et mélange, garde l'autre moitié pour le dessus.",
+      "Répartis dans deux bols, parsème des abricots restants et des graines de courge.",
+      "Arrose de miel et sers frais."
+    ],
+    "astuce": "Si les abricots sont très secs, laisse-les cinq minutes dans un fond d'eau chaude avant de les couper : ils redeviennent moelleux."
+  },
+  {
+    "slug": "skyr-kiwi-graines-tournesol",
+    "titre": "Bol de skyr, kiwi et graines de tournesol",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "skyr", "quantite_g": 450 },
+      { "slug": "kiwi", "quantite_g": 270 },
+      { "slug": "graines-de-tournesol", "quantite_g": 50 },
+      { "slug": "miel", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "Coupe chaque kiwi en deux dans la largeur et récupère la chair à la cuillère en tournant contre la peau : tu perds beaucoup moins de fruit qu'en l'épluchant.",
+      "Détaille la chair en rondelles épaisses.",
+      "Fouette le skyr trente secondes à la fourchette pour qu'il devienne lisse, puis répartis-le dans deux bols.",
+      "Dispose les rondelles de kiwi dessus et parsème les graines de tournesol.",
+      "Termine par le miel, qui va équilibrer l'acidité du kiwi."
+    ],
+    "astuce": "Ajoute le kiwi au tout dernier moment : son acidité fait légèrement grainer le skyr s'il attend."
+  },
+  {
+    "slug": "oeufs-brouilles-avocat-ciboulette-matin",
+    "titre": "Œufs brouillés à l'avocat et à la ciboulette",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "avocat", "quantite_g": 300 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Casse les œufs dans un bol, sale, poivre et bats-les à la fourchette juste assez pour que le jaune et le blanc se mélangent.",
+      "Fais chauffer l'huile dans une poêle à feu doux : à feu vif les œufs deviennent caoutchouteux en trente secondes.",
+      "Verse les œufs et remue lentement avec une spatule en ramenant sans arrêt les bords vers le centre.",
+      "Coupe le feu quand il reste encore un peu de liquide brillant entre les morceaux d'œuf : la chaleur de la poêle finit la cuisson toute seule.",
+      "Coupe l'avocat en deux, retire le noyau, prélève la chair à la cuillère et taille-la en gros cubes.",
+      "Sers les œufs avec l'avocat à côté et parsème de ciboulette ciselée."
+    ],
+    "astuce": "Si tes œufs ont tourné en grains secs, incorpore un morceau d'avocat écrasé hors du feu : ça leur redonne du crémeux."
+  },
+  {
+    "slug": "omelette-tomates-cerises-feta-matin",
+    "titre": "Omelette aux tomates cerises et à la feta",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "feta", "quantite_g": 100 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les tomates cerises en deux et émiette la feta grossièrement entre tes doigts.",
+      "Bats les œufs avec le poivre et très peu de sel : la feta est déjà salée et sale l'omelette à elle seule.",
+      "Chauffe l'huile à feu moyen, jette les tomates côté coupé vers le bas et laisse-les deux minutes sans y toucher pour qu'elles rendent leur eau.",
+      "Verse les œufs par-dessus, répartis la feta et baisse le feu.",
+      "Couvre trois minutes : l'omelette est prête quand le dessus n'est plus liquide mais reste brillant, et tu peux la plier en deux avant de servir."
+    ],
+    "astuce": "Pas de couvercle ? Termine la cuisson en glissant une assiette retournée sur la poêle, ça piège la vapeur pareil."
+  },
+  {
+    "slug": "oeufs-au-plat-jambon-avocat",
+    "titre": "Œufs au plat, jambon et avocat",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "jambon-blanc", "quantite_g": 160 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Chauffe l'huile à feu moyen et pose les tranches de jambon dans la poêle une minute par face, juste pour qu'elles dorent sur les bords.",
+      "Pousse le jambon sur un côté de la poêle et casse les œufs dans l'espace libre, un par un, au ras de la poêle pour ne pas crever le jaune.",
+      "Baisse le feu et laisse trois minutes : le blanc est cuit quand il est opaque partout, y compris autour du jaune.",
+      "Pendant ce temps, coupe l'avocat en deux, retire le noyau et détaille la chair en lamelles dans la peau, puis prélève-les à la cuillère.",
+      "Sale et poivre les œufs seulement à la fin, sinon le sel pique le jaune et fait des taches blanches, et sers avec le jambon et l'avocat."
+    ],
+    "astuce": "Pour un jaune encore coulant, couvre la poêle une minute au lieu de trois : la vapeur cuit le dessus du blanc sans toucher au jaune."
+  },
+  {
+    "slug": "avocat-jambon-noix-matin",
+    "titre": "Assiette d'avocat, jambon et cerneaux de noix",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "avocat", "quantite_g": 300 },
+      { "slug": "jambon-blanc", "quantite_g": 160 },
+      { "slug": "noix", "quantite_g": 40 },
+      { "slug": "citron", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les avocats en deux, retire le noyau en tapant dessus avec la lame du couteau et en tournant, puis prélève la chair à la cuillère.",
+      "Taille l'avocat en lamelles et arrose-le tout de suite du jus de citron : c'est ce qui l'empêche de brunir pendant que tu prépares le reste.",
+      "Roule les tranches de jambon sur elles-mêmes et coupe-les en deux pour en faire des bouchées.",
+      "Casse les cerneaux de noix en deux à la main.",
+      "Dresse l'avocat et le jambon dans deux assiettes, parsème de noix, ajoute l'huile d'olive, sale et poivre."
+    ],
+    "astuce": "Un avocat trop ferme s'écrase très bien à la fourchette avec le citron : ça devient une tartinade à poser sur le jambon."
+  },
+  {
+    "slug": "ricotta-mangue-noisettes",
+    "titre": "Ricotta à la mangue et aux noisettes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "ricotta", "quantite_g": 350 },
+      { "slug": "mangue", "quantite_g": 350 },
+      { "slug": "noisettes", "quantite_g": 40 },
+      { "slug": "miel", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "Pose la mangue debout et passe le couteau de chaque côté du noyau plat qui la traverse en son milieu : tu obtiens deux belles joues.",
+      "Quadrille la chair de chaque joue sans percer la peau, retourne-la comme un hérisson et coupe les cubes à la base.",
+      "Fouette la ricotta une minute à la fourchette avec la moitié du miel pour la rendre lisse et légère.",
+      "Répartis la ricotta dans deux bols et pose les cubes de mangue dessus.",
+      "Concasse les noisettes sous la lame d'un couteau, parsème-les et termine par le reste du miel."
+    ],
+    "astuce": "Une mangue mûre cède légèrement sous le pouce près du pédoncule ; si la tienne est dure, remplace-la par de la banane."
+  },
+  {
+    "slug": "polenta-lait-coco-dattes",
+    "titre": "Polenta au lait de coco et aux dattes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "polenta", "quantite_g": 100 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "dattes", "quantite_g": 60 },
+      { "slug": "amandes", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Verse la polenta, le lait de coco et 250 ml d'eau dans un grand saladier, deux fois plus grand que le volume, car ça monte beaucoup en chauffant.",
+      "Chauffe 3 minutes à pleine puissance, sors le saladier et remue énergiquement pour casser les grumeaux du fond.",
+      "Remets 3 minutes : la polenta est prête quand elle nappe la cuillère et qu'un sillon tracé dedans se referme lentement.",
+      "Dénoyaute les dattes et coupe-les en petits morceaux, concasse les amandes.",
+      "Répartis la polenta dans deux bols et parsème de dattes et d'amandes."
+    ],
+    "astuce": "Trop épaisse en refroidissant ? Ajoute deux cuillères d'eau chaude et fouette, elle redevient crémeuse immédiatement."
+  },
+  {
+    "slug": "smoothie-bowl-banane-coco-cacahuete",
+    "titre": "Smoothie bowl banane-coco au beurre de cacahuète",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "banane", "quantite_g": 360 },
+      { "slug": "lait-de-coco", "quantite_g": 150 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 50 },
+      { "slug": "graines-de-chia", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Écrase les bananes à la fourchette dans un saladier jusqu'à obtenir une purée sans gros morceaux : c'est elle qui donne la texture épaisse du bol.",
+      "Ajoute le lait de coco petit à petit en mélangeant, pour garder une crème qui tient à la cuillère et ne coule pas.",
+      "Incorpore le beurre de cacahuète et fouette une minute jusqu'à ce qu'il disparaisse complètement.",
+      "Répartis dans deux bols et parsème les graines de chia sur le dessus.",
+      "Laisse reposer deux minutes avant de manger : les graines gonflent légèrement et arrêtent de crisser sous la dent."
+    ],
+    "astuce": "Utilise des bananes très mûres, tachées de noir : elles s'écrasent sans effort et sucrent le bol sans ajout."
+  },
+  {
+    "slug": "patate-douce-ecrasee-cacahuete",
+    "titre": "Patate douce écrasée au beurre de cacahuète",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "patate-douce", "quantite_g": 500 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 70 },
+      { "slug": "banane", "quantite_g": 120 },
+      { "slug": "amandes", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Coupe la patate douce en cubes de deux centimètres sans l'éplucher, la peau part toute seule après cuisson si tu n'en veux pas.",
+      "Mets les cubes dans un plat avec deux cuillères d'eau, couvre d'une assiette et chauffe 8 minutes à pleine puissance.",
+      "Vérifie avec la pointe d'un couteau : elle doit entrer sans résistance, sinon remets deux minutes.",
+      "Écrase les cubes à la fourchette avec le beurre de cacahuète, la chaleur le fait fondre et lier l'ensemble.",
+      "Répartis dans deux bols, ajoute la banane en rondelles et les amandes concassées."
+    ],
+    "astuce": "Le résultat est plus onctueux si tu écrases pendant que c'est brûlant : froide, la patate douce devient pâteuse."
+  },
+  {
+    "slug": "compote-amandes-chia-raisins",
+    "titre": "Bol de compote, amandes et graines de chia",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "compote-de-pomme-sans-sucre", "quantite_g": 550 },
+      { "slug": "amandes", "quantite_g": 60 },
+      { "slug": "graines-de-chia", "quantite_g": 30 },
+      { "slug": "raisins-secs", "quantite_g": 50 }
+    ],
+    "etapes": [
+      "Verse la compote dans un saladier et ajoute les graines de chia, puis mélange bien pour qu'aucune ne reste collée en paquet.",
+      "Laisse reposer trois minutes : les graines absorbent le jus de la compote et l'épaississent, c'est ce qui tient au ventre.",
+      "Pendant ce temps, concasse grossièrement les amandes sous la lame d'un couteau.",
+      "Ajoute les raisins secs dans la compote et remue une dernière fois.",
+      "Répartis dans deux bols et parsème les amandes juste avant de manger pour qu'elles restent croquantes."
+    ],
+    "astuce": "Préparé la veille au frigo, ce bol devient encore plus épais : ajoute alors les amandes seulement au moment de servir."
+  },
+  {
+    "slug": "tofu-brouille-curcuma-tomates",
+    "titre": "Tofu brouillé au curcuma et tomates cerises",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 400 },
+      { "slug": "tomate-cerise", "quantite_g": 250 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "curcuma", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Presse le bloc de tofu entre deux feuilles de papier absorbant pour en chasser l'eau : sans ça il rendra du jus et ne dorera jamais.",
+      "Émiette-le à la main directement dans un bol, en morceaux irréguliers de la taille d'un œuf brouillé.",
+      "Chauffe l'huile à feu vif, jette le tofu et laisse-le trois minutes sans remuer pour qu'il attrape une face dorée.",
+      "Ajoute le curcuma, le sel et le poivre, mélange, puis ajoute les tomates cerises coupées en deux.",
+      "Poursuis deux minutes : c'est prêt quand les tomates s'affaissent et colorent le tofu en orangé."
+    ],
+    "astuce": "Le curcuma colore mais parfume peu : s'il te reste du paprika, une pincée en plus donne un vrai goût fumé."
+  },
+  {
+    "slug": "assiette-saumon-fume-avocat-fromage-frais",
+    "titre": "Assiette de saumon fumé, avocat et fromage frais",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "saumon-fume", "quantite_g": 150 },
+      { "slug": "avocat", "quantite_g": 250 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 80 },
+      { "slug": "citron", "quantite_g": 30 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sors le saumon du frigo cinq minutes avant : très froid il n'a presque aucun goût.",
+      "Coupe l'avocat en deux, retire le noyau et écrase la chair à la fourchette avec le jus du citron et le poivre.",
+      "Étale l'écrasé d'avocat au fond de deux assiettes en une couche épaisse.",
+      "Dépose les tranches de saumon dessus en les repliant en vagues plutôt qu'à plat, ça se mange mieux.",
+      "Ajoute des petites quenelles de fromage ail et fines herbes prises à la cuillère à café, et donne un dernier tour de moulin à poivre."
+    ],
+    "astuce": "Un filet de citron sur le saumon au dernier moment réveille tout le plat, mais ne le mets pas d'avance : l'acide le fait blanchir."
+  },
+  {
+    "slug": "fromage-blanc-pomme-rapee-noix",
+    "titre": "Bol de fromage blanc, pomme râpée et noix",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 450 },
+      { "slug": "pomme", "quantite_g": 300 },
+      { "slug": "noix", "quantite_g": 50 },
+      { "slug": "miel", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "Râpe les pommes avec la peau sur la grille à gros trous, en t'arrêtant quand tu arrives au trognon.",
+      "Mélange la pomme râpée au fromage blanc tout de suite : le contact avec le laitage l'empêche de brunir.",
+      "Casse les cerneaux de noix entre tes doigts en morceaux irréguliers.",
+      "Répartis le mélange dans deux bols et parsème les noix.",
+      "Fais couler le miel par-dessus et sers sans attendre, tant que la pomme est encore croquante."
+    ],
+    "astuce": "Une pomme acide type verte fonctionne mieux qu'une pomme sucrée : elle tient à la râpe et tranche avec le fromage blanc."
+  },
+  {
+    "slug": "petits-suisses-fraises-amandes",
+    "titre": "Petits-suisses aux fraises et aux amandes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "petit-suisse", "quantite_g": 360 },
+      { "slug": "fraise", "quantite_g": 300 },
+      { "slug": "amandes", "quantite_g": 50 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Lave les fraises entières puis équeute-les seulement après : à l'envers, elles se gorgent d'eau et perdent leur goût.",
+      "Coupe-les en quatre, et garde quelques moitiés entières pour la déco.",
+      "Renverse les petits-suisses dans un saladier et écrase-les à la fourchette avec le miel jusqu'à obtenir une crème lisse.",
+      "Ajoute les trois quarts des fraises et mélange délicatement pour ne pas les réduire en purée.",
+      "Répartis dans deux bols, pose les fraises restantes et parsème les amandes concassées."
+    ],
+    "astuce": "Hors saison, remplace les fraises par des fruits rouges surgelés sortis dix minutes avant : ils rendent un jus qui rosit toute la crème."
+  },
+  {
+    "slug": "skyr-cacao-banane-cacahuete",
+    "titre": "Bol de skyr au cacao et à la banane",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "skyr", "quantite_g": 450 },
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 40 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 15 },
+      { "slug": "miel", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "Mets le cacao et le miel dans un saladier avec deux grosses cuillères de skyr et travaille en pâte lisse : versé sur tout le skyr d'un coup, le cacao fait des grumeaux impossibles à rattraper.",
+      "Ajoute le reste du skyr et mélange jusqu'à une couleur brune uniforme, sans traînée blanche.",
+      "Détends le beurre de cacahuète dans un petit bol avec une cuillère à café d'eau chaude pour qu'il devienne coulant.",
+      "Répartis le skyr au cacao dans deux bols et pose les bananes coupées en rondelles.",
+      "Zèbre le dessus avec le beurre de cacahuète coulant et sers."
+    ],
+    "astuce": "Le cacao non sucré est franchement amer : goûte avant de servir et rajoute un peu de miel si ça râpe la gorge."
+  },
+  {
+    "slug": "avocat-tomate-graines-tournesol-matin",
+    "titre": "Assiette d'avocat, tomate et graines de tournesol",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "avocat", "quantite_g": 300 },
+      { "slug": "tomate", "quantite_g": 240 },
+      { "slug": "graines-de-tournesol", "quantite_g": 50 },
+      { "slug": "citron", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les tomates en rondelles épaisses et étale-les dans deux assiettes, puis sale-les tout de suite pour qu'elles rendent un peu de jus.",
+      "Ouvre les avocats, retire le noyau et taille la chair en lamelles que tu poses en éventail sur les tomates.",
+      "Presse le citron sur l'ensemble : c'est ce jus qui garde l'avocat vert et remplace la moitié de l'assaisonnement.",
+      "Arrose d'huile d'olive et donne un tour de moulin à poivre.",
+      "Parsème généreusement de graines de tournesol pour le croquant et sers frais."
+    ],
+    "astuce": "Un avocat s'ouvre proprement en le coupant en deux dans la longueur puis en tournant les deux moitiés en sens inverse."
+  },
+  {
+    "slug": "bol-kiwi-clementine-amandes-dattes",
+    "titre": "Bol de kiwi, clémentine et amandes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "kiwi", "quantite_g": 180 },
+      { "slug": "clementine", "quantite_g": 240 },
+      { "slug": "dattes", "quantite_g": 80 },
+      { "slug": "amandes", "quantite_g": 70 }
+    ],
+    "etapes": [
+      "Épluche les clémentines et sépare les quartiers, en retirant les fils blancs qui restent accrochés, c'est eux qui donnent l'amertume.",
+      "Coupe les kiwis en deux et récupère la chair à la cuillère en longeant la peau, puis taille-la en rondelles.",
+      "Dénoyaute les dattes en les ouvrant sur la longueur avec le pouce et coupe-les en lanières.",
+      "Concasse les amandes sous la lame d'un couteau, en gros éclats plutôt qu'en poudre.",
+      "Mélange les fruits et les dattes dans deux bols, parsème les amandes et sers tout de suite."
+    ],
+    "astuce": "Les dattes collent au couteau : passe la lame sous l'eau chaude entre deux coupes et ça glisse."
+  }
+]

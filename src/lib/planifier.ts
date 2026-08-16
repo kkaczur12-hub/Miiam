@@ -1,0 +1,156 @@
+import { construireListe, type RecetteAvecIngredients, type RepasPourCourses } from "./courses";
+import { construireMenu, type ResultatMenu } from "./moteur";
+import type { LigneCourses, Reponses } from "./types";
+
+/**
+ * Le budget, pour de vrai.
+ *
+ * Le curseur de l'écran 3 promet un montant par semaine et par personne. Jusqu'ici
+ * ce chiffre ne faisait que peser un peu dans le score, et le menu pouvait sortir au
+ * double du budget demandé sans que personne ne le signale. C'est le pire défaut
+ * possible pour un produit dont toute la promesse est le prix.
+ *
+ * On procède donc en deux temps :
+ *
+ *  1. On construit le menu, on monte la vraie liste de courses — celle avec les
+ *     paquets entiers, parce que c'est ce qu'on paie en caisse — et on compare au
+ *     budget. Tant qu'on dépasse, on relance en mettant plus de poids sur le prix.
+ *
+ *  2. Si même à pression maximale on ne rentre pas, **on le dit**. On ne fabrique
+ *     pas un chiffre flatteur, et on n'affiche pas non plus le budget demandé comme
+ *     s'il était tenu : on explique ce qu'il faudrait changer pour y arriver.
+ *
+ * Le plancher n'est pas une opinion, c'est une conséquence arithmétique : à une
+ * personne, une barquette de 400 g de viande sert un repas et demi, le reste part
+ * dans les autres repas ou au congélateur. Plus le foyer est grand, plus le coût
+ * par personne baisse — c'est exactement ce que le produit doit expliquer plutôt
+ * que le cacher derrière un curseur qui descend à 30 €.
+ */
+
+/** Les paliers de pression essayés, du plus gourmand au plus économe. */
+const PALIERS = [0, 0.25, 0.5, 0.75, 1];
+
+export interface Plan {
+  resultat: ResultatMenu<RecetteAvecIngredients>;
+  courses: {
+    lignes: LigneCourses[];
+    total: number;
+    resteAAcheter: number;
+    nbArticles: number;
+  };
+  budget: {
+    /** Ce que la personne a demandé, pour tout le foyer. */
+    cible: number;
+    /** Ce que coûtera vraiment le passage en caisse. */
+    reel: number;
+    /** Vrai si on tient la promesse. */
+    tenu: boolean;
+    /** Le moins cher qu'on sache faire pour ce profil, tous leviers activés. */
+    plancher: number;
+    /** Message honnête à afficher quand on ne tient pas. */
+    message?: string;
+  };
+}
+
+export function planifier(
+  bibliotheque: RecetteAvecIngredients[],
+  reponses: Reponses,
+  semaine: string,
+  coefMagasin = 1
+): Plan {
+  const cible = reponses.budget * reponses.foyer;
+
+  type Essai = { resultat: ResultatMenu<RecetteAvecIngredients>; courses: Plan["courses"] };
+  let meilleur: Essai | null = null;
+  let retenu: Essai | null = null;
+
+  for (const pression of PALIERS) {
+    const resultat = construireMenu(bibliotheque, reponses, semaine, [], pression);
+    const courses = listePour(resultat, coefMagasin);
+
+    // On garde toujours trace du moins cher : c'est lui qui donne le plancher,
+    // et c'est lui qu'on affichera si le budget demandé est hors d'atteinte.
+    if (!meilleur || courses.resteAAcheter < meilleur.courses.resteAAcheter)
+      meilleur = { resultat, courses };
+
+    if (courses.resteAAcheter <= cible) {
+      retenu = { resultat, courses };
+      break;
+    }
+  }
+
+  const plancher = meilleur!.courses.resteAAcheter;
+  const choisi = retenu ?? meilleur!;
+  const tenu = retenu !== null;
+
+  return {
+    resultat: choisi.resultat,
+    courses: choisi.courses,
+    budget: {
+      cible: arrondi(cible),
+      reel: choisi.courses.resteAAcheter,
+      tenu,
+      plancher: arrondi(plancher),
+      message: tenu ? undefined : messageDepassement(reponses, cible, plancher),
+    },
+  };
+}
+
+/**
+ * Le plancher réaliste pour un profil, sans construire le menu qu'on affichera.
+ * Sert au curseur de l'écran 3 : plutôt que de laisser choisir 30 € quand le
+ * minimum est à 62 €, on borne le curseur et on explique pourquoi.
+ */
+export function plancherBudget(
+  bibliotheque: RecetteAvecIngredients[],
+  reponses: Reponses,
+  semaine: string,
+  coefMagasin = 1
+): number {
+  const resultat = construireMenu(bibliotheque, reponses, semaine, [], 1);
+  const courses = listePour(resultat, coefMagasin);
+  // Par personne, arrondi aux 5 € supérieurs : le curseur avance par pas de 5.
+  return Math.ceil(courses.resteAAcheter / reponses.foyer / 5) * 5;
+}
+
+function listePour(
+  resultat: ResultatMenu<RecetteAvecIngredients>,
+  coefMagasin: number
+): Plan["courses"] {
+  const pourCourses: RepasPourCourses[] = [];
+  for (const j of resultat.menu.jours)
+    for (const p of j.repas) {
+      // Un déjeuner repris de la veille n'achète rien : le dîner doublé l'a payé.
+      if (p.origine !== "cuisine") continue;
+      const rec = resultat.recettes.get(p.recipe_id);
+      if (rec) pourCourses.push({ recette: rec, portions: p.portions });
+    }
+  return construireListe(pourCourses, coefMagasin);
+}
+
+/**
+ * Le message affiché quand le budget n'est pas tenable. Il doit dire trois choses :
+ * combien ça coûte vraiment, pourquoi, et quoi faire. Pas d'excuse, pas de jargon.
+ */
+function messageDepassement(r: Reponses, cible: number, plancher: number): string {
+  const parPersonne = Math.ceil(plancher / r.foyer);
+  const nbRepas = r.repas.length;
+
+  const pistes: string[] = [];
+  if (r.foyer === 1)
+    pistes.push("cuisiner pour deux fait tomber le prix par personne d'environ un tiers, parce qu'on achète les mêmes paquets");
+  if (nbRepas === 3)
+    pistes.push("retirer le petit-déjeuner enlève à peu près un quart de la note");
+  if (r.regime.length > 0)
+    pistes.push("ton régime écarte une partie des recettes les moins chères");
+
+  const base = `Ton budget est à ${Math.round(cible)} € pour la semaine, et le menu le moins cher qu'on sache composer pour ton profil revient à ${Math.round(plancher)} € — soit ${parPersonne} € par personne.`;
+
+  return pistes.length
+    ? `${base} Pour descendre : ${pistes.join(" ; ")}.`
+    : `${base} On a pris les recettes les moins chères de la bibliothèque.`;
+}
+
+function arrondi(n: number) {
+  return Math.round(n * 100) / 100;
+}

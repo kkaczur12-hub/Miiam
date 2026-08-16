@@ -36,7 +36,7 @@ export default function EcranMenu() {
     );
   }
 
-  const { menu, recettes, magasin, courses } = data;
+  const { menu, recettes, magasin, courses, budget } = data;
 
   async function changer(recipeId: string) {
     ajouterRemplacement(recipeId);
@@ -79,6 +79,34 @@ export default function EcranMenu() {
             {menu.nb_sessions_cuisine > 1 ? "sessions de cuisine" : "session de cuisine"}
             {magasin && ` · Prévu pour ${magasin.nom}`} · {courses.nbArticles} articles
           </p>
+
+          {/* Le verdict du budget, dit franchement.
+              Tenu : on le montre, c'est la preuve que la promesse est réelle.
+              Pas tenu : on l'annonce et on explique quoi changer, plutôt que
+              d'afficher un gros chiffre à côté d'un budget qu'on a ignoré. */}
+          {budget.tenu ? (
+            <p className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-menthe px-3 py-1.5 text-[0.875rem] text-sapin">
+              <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+              Dans ton budget de {euros(budget.cible, 0)}
+            </p>
+          ) : (
+            <div className="mt-4 rounded-douce border border-trait bg-carte px-4 py-3.5">
+              <p className="text-[0.9375rem] font-semibold text-texte">
+                On n&apos;a pas pu tenir ton budget.
+              </p>
+              <p className="mt-1 text-[0.9375rem] leading-snug text-texte-doux">
+                {budget.message}
+              </p>
+              <Link
+                href="/preferences"
+                className="mt-2.5 inline-block text-[0.9375rem] font-medium text-sapin underline underline-offset-4"
+              >
+                Ajuster mes réglages
+              </Link>
+            </div>
+          )}
         </div>
 
         {data.alerte && (

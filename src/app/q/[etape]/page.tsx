@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { use } from "react";
+import { use, useEffect, useState } from "react";
 import { Choix, EcranQuestion, NB_ETAPES } from "@/components/EcranQuestion";
 import { bascule, useReponses } from "@/lib/reponses";
 import {
@@ -90,42 +90,7 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
 
     // -----------------------------------------------------------------------
     case 3:
-      return (
-        <EcranQuestion
-          etape={3}
-          question="Quel est ton budget ?"
-          aide="Par semaine et par personne."
-          rassurance="Jusqu'à 25 % d'économies par rapport à tes courses habituelles."
-          suivant={suivant}
-        >
-          <div className="rounded-carte bg-carte px-5 py-8 shadow-carte">
-            <div className="text-center">
-              <span className="chiffre text-[4rem] leading-none text-sapin">
-                {reponses.budget}
-              </span>
-              <span className="chiffre ml-1 text-3xl text-sapin">€</span>
-            </div>
-            <input
-              type="range"
-              min={30}
-              max={150}
-              step={5}
-              value={reponses.budget}
-              onChange={(e) => modifier({ budget: Number(e.target.value) })}
-              aria-label="Budget par semaine et par personne"
-              className="mt-8 h-2 w-full cursor-pointer appearance-none rounded-full bg-menthe accent-sapin
-                         [&::-webkit-slider-thumb]:h-8 [&::-webkit-slider-thumb]:w-8
-                         [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full
-                         [&::-webkit-slider-thumb]:border-4 [&::-webkit-slider-thumb]:border-carte
-                         [&::-webkit-slider-thumb]:bg-sapin [&::-webkit-slider-thumb]:shadow-carte"
-            />
-            <div className="mt-2 flex justify-between text-sm text-texte-doux">
-              <span>30 €</span>
-              <span>150 €</span>
-            </div>
-          </div>
-        </EcranQuestion>
-      );
+      return <EcranBudget />;
 
     // -----------------------------------------------------------------------
     case 4: {
@@ -275,6 +240,101 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
       );
     }
   }
+}
+
+/**
+ * Écran 3 — le budget.
+ *
+ * Le curseur ne descend pas sous le minimum réellement atteignable pour ce foyer.
+ * Avant, il allait jusqu'à 30 € quelle que soit la configuration : quelqu'un de seul
+ * qui voulait ses trois repas choisissait 30 € et recevait un menu à 75 €. Promettre
+ * un prix au premier écran pour le démentir au dixième, c'est casser la seule chose
+ * que ce produit vend.
+ *
+ * Le minimum vient du serveur, qui compose vraiment le menu le moins cher possible
+ * pour ce profil. Ce n'est pas une estimation : c'est le résultat de l'algorithme.
+ */
+function EcranBudget() {
+  const router = useRouter();
+  const { reponses, modifier, pret } = useReponses();
+  const [plancher, setPlancher] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (!pret) return;
+    const params = new URLSearchParams({
+      foyer: String(reponses.foyer),
+      repas: reponses.repas.join(","),
+      magasin: reponses.magasin,
+    });
+    fetch(`/api/budget?${params}`)
+      .then((r) => r.json())
+      .then((j) => {
+        const p = Number(j.plancher) || 30;
+        setPlancher(p);
+        // On remonte le curseur si la valeur retenue n'est plus atteignable —
+        // typiquement quand la personne revient en arrière et réduit le foyer.
+        if (reponses.budget < p) modifier({ budget: Math.min(150, p + 10) });
+      })
+      .catch(() => setPlancher(30));
+    // On ne veut relancer que si le foyer ou les repas changent.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pret, reponses.foyer, reponses.repas.join(",")]);
+
+  const min = plancher ?? 30;
+  const valeur = Math.max(reponses.budget, min);
+  const nbRepas = reponses.repas.length;
+
+  return (
+    <EcranQuestion
+      etape={3}
+      question="Quel est ton budget ?"
+      aide="Par semaine et par personne."
+      rassurance="Jusqu'à 25 % d'économies par rapport à tes courses habituelles."
+      suivant={() => router.push("/q/4")}
+    >
+      <div className="rounded-carte bg-carte px-5 py-8 shadow-carte">
+        <div className="text-center">
+          <span className="chiffre text-[4rem] leading-none text-sapin">{valeur}</span>
+          <span className="chiffre ml-1 text-3xl text-sapin">€</span>
+        </div>
+
+        <div className="mt-2 text-center text-[0.9375rem] text-texte-doux">
+          soit <span className="chiffre text-texte">{(valeur / (nbRepas * 7)).toFixed(2).replace(".", ",")} €</span> le repas
+        </div>
+
+        <input
+          type="range"
+          min={min}
+          max={150}
+          step={5}
+          value={valeur}
+          onChange={(e) => modifier({ budget: Number(e.target.value) })}
+          aria-label="Budget par semaine et par personne"
+          className="mt-7 h-2 w-full cursor-pointer appearance-none rounded-full bg-menthe accent-sapin
+                     [&::-webkit-slider-thumb]:h-8 [&::-webkit-slider-thumb]:w-8
+                     [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full
+                     [&::-webkit-slider-thumb]:border-4 [&::-webkit-slider-thumb]:border-carte
+                     [&::-webkit-slider-thumb]:bg-sapin [&::-webkit-slider-thumb]:shadow-carte"
+        />
+        <div className="mt-2 flex justify-between text-sm text-texte-doux">
+          <span>{min} €</span>
+          <span>150 €</span>
+        </div>
+      </div>
+
+      {plancher !== null && plancher > 30 && (
+        <p className="mt-4 text-[0.9375rem] leading-snug text-texte-doux">
+          En dessous de <span className="font-semibold text-texte">{plancher} €</span>, on ne
+          peut pas tenir {nbRepas === 3 ? "trois repas par jour" : `${nbRepas} repas par jour`} pour{" "}
+          {reponses.foyer === 1 ? "une personne" : `${reponses.foyer} personnes`} sans mentir sur
+          le contenu du panier
+          {reponses.foyer === 1
+            ? " — seul, on achète des paquets entiers pour des portions uniques."
+            : "."}
+        </p>
+      )}
+    </EcranQuestion>
+  );
 }
 
 function BoutonRond({

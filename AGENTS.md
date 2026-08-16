@@ -56,6 +56,13 @@ Si un écran a besoin d'être expliqué, il est raté.
   coût : le dîner doublé l'a déjà payé. C'est le bug qui gonfle le total de 50 %.
 - **Le chiffre en tête du menu est le montant des courses**, pas celui de la nourriture
   consommée. C'est ce qu'on paie en caisse, et c'est la promesse du produit.
+- **Le budget est une contrainte, pas une décoration.** `src/lib/planifier.ts` construit
+  le menu, monte la vraie liste de courses, compare au budget, et relance en pesant plus
+  lourd sur le prix tant qu'on dépasse. S'il n'y arrive pas, il le dit à l'écran et
+  explique quoi changer. Le curseur de l'écran 3 est borné au minimum réellement
+  atteignable pour le foyer — un solo qui veut trois repas ne peut pas choisir 30 €,
+  parce que 30 € n'existe pas : seul, on achète des paquets entiers pour des portions
+  uniques. C'est arithmétique, pas éditorial.
 - **Aucun e-mail demandé avant le paiement.** Les réponses vivent dans le localStorage ;
   c'est Stripe qui apportera l'adresse.
 - **Aucun menu de navigation avant le résultat.** La barre à quatre onglets

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
-import { construireListe, coutPortion, type RepasPourCourses } from "@/lib/courses";
-import { construireMenu, remplacer } from "@/lib/moteur";
+import { construireListe, coutPortion, type RecetteAvecIngredients, type RepasPourCourses } from "@/lib/courses";
+import { remplacer } from "@/lib/moteur";
+import { planifier } from "@/lib/planifier";
 import { bibliotheque, magasinParId } from "@/lib/requetes";
 import { REPONSES_DEFAUT, type Reponses } from "@/lib/types";
 
@@ -8,8 +9,8 @@ export const dynamic = "force-dynamic";
 
 /**
  * Génère le menu de la semaine. Aucune IA, aucune écriture : une lecture en mémoire
- * et une centaine de lignes de calcul. Ça prend quelques millisecondes — l'attente
- * visible de quatre secondes est ajoutée côté écran, volontairement.
+ * et quelques centaines de lignes de calcul. Ça prend quelques millisecondes —
+ * l'attente visible de quatre secondes est ajoutée côté écran, volontairement.
  */
 export async function POST(req: Request) {
   const corps = (await req.json()) as {
@@ -24,10 +25,7 @@ export async function POST(req: Request) {
 
   const toutes = await bibliotheque();
   if (toutes.length === 0) {
-    return NextResponse.json(
-      { erreur: "La bibliothèque de recettes est vide." },
-      { status: 503 }
-    );
+    return NextResponse.json({ erreur: "La bibliothèque de recettes est vide." }, { status: 503 });
   }
 
   const magasin = await magasinParId(reponses.magasin);
@@ -42,10 +40,11 @@ export async function POST(req: Request) {
     .filter((r) => !r.ingredients.some((i) => bannis.has(i.ingredient.slug)))
     .map((r) => ({ ...r, cout_portion: coutPortion(r, coef) }));
 
-  const { menu, recettes, alerte } = construireMenu(ajustees, reponses, semaine);
+  const plan = planifier(ajustees, reponses, semaine, coef);
+  const { menu, recettes, alerte } = plan.resultat;
 
   // Le bouton « Changer » : chaque clic décale d'un cran dans la liste des équivalents.
-  const substitutions = new Map<string, (typeof ajustees)[number]>();
+  const substitutions = new Map<string, RecetteAvecIngredients>();
   const utilisees = [...recettes.keys()];
   for (const [id, clics] of Object.entries(corps.remplacements ?? {})) {
     const actuelle = recettes.get(id);
@@ -55,7 +54,7 @@ export async function POST(req: Request) {
   }
 
   const finales = new Map(recettes);
-  for (const [id, autre] of substitutions) finales.set(autre.id, autre);
+  for (const [, autre] of substitutions) finales.set(autre.id, autre);
 
   const joursFinaux = menu.jours.map((j) => ({
     ...j,
@@ -66,8 +65,8 @@ export async function POST(req: Request) {
   }));
 
   // Recalcul des totaux après remplacement — sinon le prix affiché ment.
-  // Même règle qu'au moteur : on compte ce qui est mangé ce jour-là, pour le foyer,
-  // et jamais les portions cuisinées (sinon le reste de la veille est payé deux fois).
+  // On compte ce qui est mangé ce jour-là, pour le foyer, et jamais les portions
+  // cuisinées : sinon le reste de la veille serait payé deux fois.
   for (const j of joursFinaux) {
     let kcal = 0, prot = 0, cout = 0;
     for (const p of j.repas) {
@@ -82,24 +81,23 @@ export async function POST(req: Request) {
     j.cout = Math.round(cout * 100) / 100;
   }
 
-  // La liste de courses : seulement ce qu'on cuisine vraiment. Un déjeuner
-  // « reste de la veille » ne rachète rien, il est déjà payé par le dîner doublé.
+  // La liste de courses est recalculée après les remplacements, sinon elle
+  // décrirait un menu que la personne ne voit plus à l'écran.
   const pourCourses: RepasPourCourses[] = [];
-  for (const j of joursFinaux) {
+  for (const j of joursFinaux)
     for (const p of j.repas) {
       if (p.origine !== "cuisine") continue;
       const rec = finales.get(p.recipe_id);
       if (rec) pourCourses.push({ recette: rec, portions: p.portions });
     }
-  }
-  const liste = construireListe(pourCourses, coef);
+  const courses = substitutions.size ? construireListe(pourCourses, coef) : plan.courses;
 
   return NextResponse.json({
     menu: {
       ...menu,
       jours: joursFinaux,
       cout_total: Math.round(joursFinaux.reduce((s, j) => s + j.cout, 0) * 100) / 100,
-      nb_articles: liste.nbArticles,
+      nb_articles: courses.nbArticles,
     },
     recettes: Object.fromEntries(
       [...finales.values()].map((r) => [
@@ -122,7 +120,14 @@ export async function POST(req: Request) {
         },
       ])
     ),
-    courses: liste,
+    courses,
+    // Un remplacement peut faire sortir du budget : on recalcule le verdict plutôt
+    // que de garder celui du plan initial, qui deviendrait un mensonge.
+    budget: {
+      ...plan.budget,
+      reel: courses.resteAAcheter,
+      tenu: courses.resteAAcheter <= plan.budget.cible,
+    },
     magasin,
     alerte,
   });
