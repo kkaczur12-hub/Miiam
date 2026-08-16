@@ -21,7 +21,7 @@ export function SectionRecettesEnvie({ recettes }: { recettes: RepasMaquette[] }
         <br className="hidden sm:block" /> vraiment envie de cuisiner.
       </h2>
       <p className="mt-2 text-texte-doux">
-        Des idées de repas pour la semaine, avec le prix par personne affiché tout de suite.
+        Des idées de repas pour la semaine, avec leur prix par personne.
       </p>
 
       <ul className="mt-8 space-y-3">

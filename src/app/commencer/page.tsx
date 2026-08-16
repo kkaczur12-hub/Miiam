@@ -20,7 +20,7 @@ export default async function Commencer() {
 
   return (
     <main className="mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-10 pt-8">
-      <Logo className="h-9 w-auto text-sapin" />
+      <Logo className="text-[2.125rem] text-sapin" />
 
       <h1 className="mt-8 text-[2.125rem] leading-[1.06] text-sapin">
         Où fais-tu tes courses&nbsp;?

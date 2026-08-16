@@ -8,9 +8,9 @@ import { Logo } from "@/components/Logo";
  */
 export function EnTeteLanding() {
   return (
-    <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-5 sm:px-8">
+    <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-4 sm:px-8 sm:py-5">
       <Link href="/" aria-label="Accueil Miiam">
-        <Logo className="h-7 w-auto text-sapin" />
+        <Logo className="text-[2.125rem] text-sapin sm:text-[2.375rem]" />
       </Link>
       <Link
         href="/compte"

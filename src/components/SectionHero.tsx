@@ -1,36 +1,57 @@
 import Link from "next/link";
 import { MaquetteTelephone, type RepasMaquette } from "@/components/MaquetteTelephone";
+import { euros } from "@/lib/courses";
 
 /**
- * Le hero. Deux colonnes sur ordinateur, empilé sur téléphone — la maquette
- * de téléphone passe alors sous le texte plutôt qu'à côté, pour ne pas pousser
- * le bouton d'action hors du premier écran sur mobile.
+ * Le hero.
  *
- * La ligne de preuve ne contient aucun chiffre d'utilisateurs : le produit n'en
- * a pas encore, et « +5 600 foyers nous font confiance » serait un mensonge.
- * On ne montre que ce qui est vérifiable — le nombre de recettes, le nombre
- * d'enseignes comparées.
+ * **L'accroche est le prix, pas la question du soir.** Le PRD est catégorique :
+ * « La promesse, c'est l'argent, pas le menu. Le crochet n'est pas je ne sais pas
+ * quoi manger, c'est je mange bien toute la semaine pour 12 €. C'est ce chiffre
+ * qui fait la vidéo, qui fait le commentaire, qui fait le partage. » Le
+ * concurrent ouvre sur « Qu'est-ce qu'on mange ce soir ? » ; reprendre sa
+ * formulation nous rendrait comparables au lieu de différents, et nous ferait
+ * abandonner le seul angle que le produit sait tenir mieux que lui.
+ *
+ * Le chiffre affiché est calculé en base à chaque rendu — vrai menu, vraie liste
+ * de courses avec ses paquets entiers. Il est donc démontrable trente secondes
+ * plus tard, quand la personne génère le sien.
+ *
+ * Deux colonnes sur ordinateur, empilé sur téléphone : la maquette passe sous le
+ * texte pour ne jamais pousser le bouton hors du premier écran.
  */
-export function SectionHero({ repas }: { repas: RepasMaquette[] }) {
+export function SectionHero({
+  repas,
+  prixExemple,
+  nbRepas,
+  enseigne,
+}: {
+  repas: RepasMaquette[];
+  prixExemple: number;
+  nbRepas: number;
+  enseigne: string;
+}) {
   return (
-    <section className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 px-5 pb-16 pt-4 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:pb-24 lg:pt-10">
+    <section className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 px-5 pb-16 pt-4 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:pb-24 lg:pt-6">
       <div>
-        <h1 className="text-[2.5rem] leading-[1.05] text-sapin sm:text-[3.25rem]">
-          Qu&apos;est-ce qu&apos;on
+        <h1 className="text-[2.75rem] leading-[1.02] text-sapin sm:text-[3.5rem]">
+          {nbRepas} repas pour la semaine.
           <br />
-          mange ce soir&nbsp;?
+          <span className="text-vert-vif">{euros(prixExemple, 0)} de courses.</span>
         </h1>
-        <p className="manuscrit mt-2 text-[1.5rem] text-vert-vif">
-          Ton menu de la semaine, prêt en 30 secondes.
-        </p>
-        <p className="mt-4 max-w-md text-[1.0625rem] leading-snug text-texte-doux">
-          15 repas du lundi au vendredi, le prix des courses affiché avant d&apos;acheter, et une
-          liste de courses automatique triée par rayon.
+
+        <p className="mt-3 max-w-md text-[1.0625rem] leading-snug text-texte-doux">
+          Tu sais ce que tu manges et ce que tu paies, avant d&apos;aller au magasin.
+          {enseigne && (
+            <span className="block text-[0.9375rem]">
+              Exemple pour une personne, du lundi au vendredi, chez {enseigne}.
+            </span>
+          )}
         </p>
 
         <Link
           href="/commencer"
-          className="action mt-7 flex h-14 w-full max-w-xs items-center justify-center gap-2 rounded-full font-semibold text-creme"
+          className="action mt-7 flex h-14 w-full max-w-xs items-center justify-center gap-2 rounded-full text-[1.0625rem] font-semibold text-creme"
         >
           Commencer gratuitement
           <svg
@@ -47,8 +68,11 @@ export function SectionHero({ repas }: { repas: RepasMaquette[] }) {
           </svg>
         </Link>
 
+        {/* Aucun chiffre d'utilisateurs : le produit n'en a pas encore, et
+            « +5 600 foyers nous font confiance » serait un mensonge. On ne montre
+            que du vérifiable. */}
         <p className="mt-4 text-[0.875rem] text-texte-doux">
-          520 recettes · prix comparés dans 9 enseignes · essai gratuit 3 jours
+          520 recettes · essai gratuit 3 jours · résiliation en un clic
         </p>
       </div>
 

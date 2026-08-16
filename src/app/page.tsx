@@ -3,11 +3,15 @@ import { EnTeteLanding } from "@/components/EnTeteLanding";
 import { PiedDePage } from "@/components/PiedDePage";
 import { SectionCommentCaMarche } from "@/components/SectionCommentCaMarche";
 import { SectionCTAFinal } from "@/components/SectionCTAFinal";
+import { SectionEnseignes } from "@/components/SectionEnseignes";
 import { FAQ_ITEMS, SectionFAQ } from "@/components/SectionFAQ";
 import { SectionHero } from "@/components/SectionHero";
 import { FORMULES_PRIX, SectionPrix } from "@/components/SectionPrix";
 import { SectionRecettesEnvie } from "@/components/SectionRecettesEnvie";
-import { bibliotheque } from "@/lib/requetes";
+import { coutPortion } from "@/lib/courses";
+import { planifier } from "@/lib/planifier";
+import { bibliotheque, magasins } from "@/lib/requetes";
+import { REPONSES_DEFAUT } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
 
@@ -38,6 +42,13 @@ export const metadata: Metadata = {
  * de vraies recettes et de vrais prix chargés en base pour l'aperçu du menu et
  * la maquette de téléphone.
  */
+/** Le lundi de la semaine en cours : la graine du menu d'exemple. */
+function lundiProchain(): string {
+  const d = new Date();
+  d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+  return d.toISOString().slice(0, 10);
+}
+
 export default async function Accueil() {
   // Un seul chargement de la bibliothèque, partagé entre la maquette de
   // téléphone du hero et la bande « des repas que tu auras envie de cuisiner » :
@@ -47,6 +58,24 @@ export default async function Accueil() {
 
   const pourMaquette = avecPhoto.slice(0, 4);
   const pourEnvie = avecPhoto.slice(4, 10);
+  const listeMagasins = await magasins();
+
+  // Le chiffre du hero est CALCULÉ, pas écrit à la main.
+  //
+  // C'est le prix réel d'une semaine complète pour une personne, dans l'enseigne
+  // la moins chère : on compose vraiment le menu, on monte la vraie liste de
+  // courses avec ses paquets entiers, et on affiche ce qu'elle coûte. Un chiffre
+  // d'accroche saisi en dur vieillirait au premier changement de prix, et surtout
+  // il serait démenti par le premier menu généré — c'est-à-dire trente secondes
+  // plus tard, sur la seule promesse que ce produit vend.
+  const moinsChere = [...listeMagasins].sort((a, b) => a.coef_prix - b.coef_prix)[0];
+  const coef = moinsChere?.coef_prix ?? 1;
+  const exemple = planifier(
+    biblio.map((r) => ({ ...r, cout_portion: coutPortion(r, coef) })),
+    { ...REPONSES_DEFAUT, magasin: moinsChere?.id ?? "", foyer: 1, objectif: "petit_budget", budget: 200 },
+    lundiProchain(),
+    coef
+  );
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -86,7 +115,13 @@ export default async function Accueil() {
 
       <div className="flex-1">
         <EnTeteLanding />
-        <SectionHero repas={pourMaquette} />
+        <SectionHero
+          repas={pourMaquette}
+          prixExemple={exemple.courses.resteAAcheter}
+          nbRepas={exemple.resultat.menu.nb_recettes}
+          enseigne={moinsChere?.nom ?? ""}
+        />
+        <SectionEnseignes magasins={listeMagasins} />
         <SectionCommentCaMarche />
         <SectionRecettesEnvie recettes={pourEnvie} />
         <SectionPrix />

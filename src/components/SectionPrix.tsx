@@ -34,10 +34,10 @@ export function SectionPrix() {
   return (
     <section id="tarifs" className="mx-auto w-full max-w-3xl scroll-mt-6 px-5 py-16 sm:px-8" aria-labelledby="prix-titre">
       <h2 id="prix-titre" className="text-center text-[1.875rem] text-sapin sm:text-[2.25rem]">
-        Un menu semaine pas cher
+        Combien ça coûte
       </h2>
       <p className="mt-2 text-center text-texte-doux">
-        3 jours d&apos;essai gratuit, puis l&apos;une de ces trois formules. Résiliable en un clic.
+        3 jours d&apos;essai gratuit, puis l&apos;une de ces trois formules.
       </p>
 
       <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">

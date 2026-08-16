@@ -14,7 +14,7 @@ const LIENS = [
 export function PiedDePage() {
   return (
     <footer className="border-t border-trait px-5 py-10 text-center sm:px-8">
-      <Logo className="mx-auto h-6 w-auto text-sapin/70" />
+      <Logo className="mx-auto text-[1.5rem] text-sapin/70" />
       <p className="mx-auto mt-3 max-w-xs text-[0.8125rem] leading-snug text-texte-doux">
         Résiliation en un clic, à tout moment.
       </p>
