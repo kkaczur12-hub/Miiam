@@ -15,12 +15,16 @@ import { euros } from "@/lib/courses";
 import {
   ajouterRemplacement,
   avancerSemaine,
+  definirModeEconomie,
+  echangerContre,
+  echangerPlusieurs,
   estDebloque,
   JOURS,
   JOURS_ESSAI,
   useAcces,
   useMenu,
   verifierRetourPaiement,
+  type ReponseMenu,
 } from "@/lib/menu-client";
 import { lireReponses } from "@/lib/reponses";
 import { suivre } from "@/lib/suivi";
@@ -107,6 +111,8 @@ function EcranMenu() {
   const { menu, recettes, magasin, courses, budget } = data;
   const verrouille = acces.pret && !acces.debloque;
   const foyer = lireReponses().foyer;
+  const echanges = data.echanges;
+  const eco = data.economie;
 
   // Deux journées entières visibles : assez pour juger la variété et la qualité
   // des plats, pas assez pour se passer de l'abonnement.
@@ -116,6 +122,25 @@ function EcranMenu() {
   async function changer(recipeId: string) {
     ajouterRemplacement(recipeId);
     await recharger();
+  }
+
+  async function echanger(recipeId: string, cibleId: string) {
+    echangerContre(recipeId, cibleId);
+    await recharger();
+  }
+
+  async function toutEchanger() {
+    echangerPlusieurs(
+      Object.entries(echanges?.propositions ?? {}).map(([id, p]) => [id, p.recette_id])
+    );
+    await recharger();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  async function basculerEconomie(actif: boolean) {
+    definirModeEconomie(actif);
+    await recharger();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   async function semaineSuivante() {
@@ -246,6 +271,70 @@ function EcranMenu() {
             </Link>
           </div>
 
+          {/* Le total économisable. On annonce le prix d'arrivée, pas un pourcentage :
+              « descendre à 52 € » se vérifie en caisse, « −18 % » ne se vérifie nulle part. */}
+          {echanges && echanges.nb > 0 && echanges.gain_total > 0 && (
+            <div className="mt-3 rounded-carte border border-menthe-trait bg-menthe/70 p-4">
+              <p className="flex items-start gap-2 text-[0.9375rem] leading-snug text-sapin">
+                <Icone nom="flecheBas" className="mt-0.5 h-4 w-4 shrink-0 text-vert-vif" />
+                <span>
+                  Tu peux descendre à{" "}
+                  <span className="chiffre font-semibold">{euros(echanges.total_apres, 0)}</span> en
+                  échangeant {echanges.nb} {echanges.nb > 1 ? "plats" : "plat"}.
+                </span>
+              </p>
+              <button
+                type="button"
+                onClick={toutEchanger}
+                className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-full bg-vert-vif py-2.5 text-[0.9375rem] font-semibold text-creme"
+              >
+                Tout échanger — {euros(echanges.gain_total)} de moins
+              </button>
+            </div>
+          )}
+
+          {/* Le mode fin de mois. Actif, il se voit et il s'explique ; inactif, il est
+              une proposition discrète — ce n'est pas le mode par défaut du produit. */}
+          {eco?.actif ? (
+            <div className="mt-3 rounded-carte border border-corail/25 bg-corail-pale/60 p-4">
+              <p className="flex items-center gap-2 font-semibold text-corail">
+                <Icone nom="ticket" className="h-4 w-4 shrink-0" />
+                Mode fin de mois
+                {eco.ecart >= 1 && ` — ${euros(eco.ecart, 0)} de moins que ta semaine habituelle.`}
+              </p>
+              <p className="mt-1.5 text-[0.875rem] leading-snug text-texte-doux">
+                {/* Le mode ne peut rien retirer à une semaine déjà au plancher : on le
+                    dit, plutôt que de laisser croire à une baisse qui n'a pas eu lieu. */}
+                {eco.ecart < 1
+                  ? "Ta semaine habituelle était déjà au prix le plus bas qu'on sache faire pour ton profil : il n'y a rien de plus à gratter ici."
+                  : phraseCompromis(eco)}
+              </p>
+              <button
+                type="button"
+                onClick={() => basculerEconomie(false)}
+                className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-full border border-corail/40 py-2.5 text-[0.9375rem] font-semibold text-corail"
+              >
+                <Icone nom="recharger" className="h-4 w-4" />
+                Revenir à ma semaine habituelle
+              </button>
+            </div>
+          ) : (
+            <button
+              type="button"
+              onClick={() => basculerEconomie(true)}
+              className="mt-3 flex w-full items-center gap-2 rounded-douce border border-trait bg-carte px-4 py-3 text-left text-[0.9375rem] text-texte shadow-carte"
+            >
+              <Icone nom="ticket" className="h-4 w-4 shrink-0 text-corail" />
+              <span className="flex-1 leading-snug">
+                <span className="font-semibold">Mode fin de mois</span> — la même semaine, au
+                prix le plus bas qu'on sache faire.
+              </span>
+              <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0 text-texte-doux" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          )}
+
           <NotePrix compact />
 
           <ComparateurMagasins
@@ -283,6 +372,9 @@ function EcranMenu() {
                   {jour.repas.map((p) => {
                     const rec = recettes[p.recipe_id];
                     if (!rec) return null;
+                    // L'échange reste ouvert même derrière le mur : il ne révèle aucun
+                    // contenu payant, et la promesse du produit, c'est l'argent.
+                    const prop = echanges?.propositions?.[p.recipe_id];
                     return (
                       <CarteRepas
                         key={`${p.creneau}-${p.recipe_id}`}
@@ -291,6 +383,8 @@ function EcranMenu() {
                         origine={p.origine}
                         foyer={foyer}
                         onChanger={verrouille ? undefined : () => changer(p.recipe_id)}
+                        proposition={prop}
+                        onEchanger={prop ? () => echanger(p.recipe_id, prop.recette_id) : undefined}
                       />
                     );
                   })}
@@ -408,6 +502,35 @@ function EcranMenu() {
       {!verrouille && <BarreOnglets />}
     </>
   );
+}
+
+/**
+ * Ce que le mode fin de mois coûte vraiment, dit avant de le découvrir dans son
+ * assiette. Les chiffres sont mesurés sur les deux menus, jamais supposés : selon
+ * la bibliothèque et le profil, le mode peut très bien ne rien retirer du tout, et
+ * annoncer une perte imaginaire serait le même mensonge à l'envers.
+ *
+ * Le premier constat, lui, est toujours vrai : à pression maximale le moteur ne
+ * regarde plus que le prix, et plus du tout les goûts déclarés.
+ */
+function phraseCompromis(eco: Extract<ReponseMenu["economie"], { actif: true }>): string {
+  const av = eco.habituelle;
+  const ap = eco.actuelle;
+  const pertes: string[] = [];
+
+  if (ap.familles < av.familles)
+    pertes.push(`moins de variété (${ap.familles} familles de protéines au lieu de ${av.familles})`);
+  if (ap.viande_poisson < av.viande_poisson)
+    pertes.push(
+      `moins de viande et de poisson (${ap.viande_poisson} dîners sur 5 au lieu de ${av.viande_poisson})`
+    );
+  if (ap.legumineuses > av.legumineuses)
+    pertes.push(
+      `plus de légumineuses (${ap.legumineuses} dîners au lieu de ${av.legumineuses})`
+    );
+
+  const base = "On ne choisit plus que sur le prix : tes goûts ne pèsent plus dans le tirage.";
+  return pertes.length ? `${base} Concrètement : ${pertes.join(", ")}.` : base;
 }
 
 function Squelette() {

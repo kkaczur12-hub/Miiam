@@ -4,6 +4,24 @@ import { useCallback, useEffect, useState } from "react";
 import { lireReponses } from "./reponses";
 import type { LigneCourses, Magasin, Menu, Recipe } from "./types";
 
+/** Un équivalent moins cher proposé sous un plat. `economie` est en euros sur la liste. */
+export interface PropositionEchange {
+  recette_id: string;
+  titre: string;
+  slug: string;
+  kcal_portion: number;
+  cout_portion: number;
+  /** Ce que le passage en caisse perd vraiment si on accepte — pas un écart au portion. */
+  economie: number;
+}
+
+/** Ce que valent les dîners de la semaine, mesuré : sert à dire ce que le mode fin de mois coûte. */
+export interface ProfilAssiette {
+  familles: number;
+  viande_poisson: number;
+  legumineuses: number;
+}
+
 export interface ReponseMenu {
   menu: Menu;
   recettes: Record<string, Recipe>;
@@ -11,6 +29,23 @@ export interface ReponseMenu {
   magasin: Magasin | null;
   /** Le même panier chiffré dans les neuf enseignes, de la moins chère à la plus chère. */
   comparaison: { id: string; nom: string; couleur: string; total: number }[];
+  echanges: {
+    /** recipe_id du plat à l'écran → l'équivalent moins cher proposé. */
+    propositions: Record<string, PropositionEchange>;
+    nb: number;
+    /** Le total si l'on accepte tout, calculé en appliquant les échanges ensemble. */
+    total_apres: number;
+    gain_total: number;
+  };
+  economie:
+    | { actif: false }
+    | {
+        actif: true;
+        habituel: number;
+        ecart: number;
+        habituelle: ProfilAssiette;
+        actuelle: ProfilAssiette;
+      };
   budget: {
     cible: number;
     reel: number;
@@ -22,6 +57,7 @@ export interface ReponseMenu {
 }
 
 const CLE_REMPLACEMENTS = "miam.remplacements";
+const CLE_ECONOMIE = "miam.economie";
 const CLE_ABONNE = "miam.abonne";
 const CLE_EMAIL = "miam.email";
 const CLE_ESSAI = "miam.essai_debut";
@@ -31,20 +67,83 @@ export const JOURS_ESSAI = 3;
 const CLE_COCHES = "miam.coches";
 const CLE_SEMAINE = "miam.semaine";
 
-/** Les remplacements demandés via le bouton « Changer », par recette. */
-export function lireRemplacements(): Record<string, number> {
+/**
+ * Un remplacement demandé sur un plat. Deux gestes, deux formes :
+ *  - `clics` : le bouton « Changer », qui décale d'un cran dans les équivalents ;
+ *  - `cible` : l'échange « pour économiser », qui vise une recette **précise** —
+ *    c'est celle qu'on a annoncée à l'écran, pas le cran suivant d'une liste.
+ */
+export type Remplacement = { clics: number } | { cible: string };
+
+/**
+ * Les remplacements demandés, par recette.
+ *
+ * Le format a changé : c'était `recipe_id → nombre de clics`. Le vieux contenu est
+ * simplement ignoré à la lecture — c'est du localStorage, la migration se résume à
+ * ne pas le comprendre, et l'écran se recharge sur un menu propre.
+ */
+export function lireRemplacements(): Record<string, Remplacement> {
   if (typeof window === "undefined") return {};
+  let brut: unknown;
   try {
-    return JSON.parse(window.localStorage.getItem(CLE_REMPLACEMENTS) ?? "{}");
+    brut = JSON.parse(window.localStorage.getItem(CLE_REMPLACEMENTS) ?? "{}");
   } catch {
     return {};
   }
+  if (!brut || typeof brut !== "object") return {};
+
+  const propres: Record<string, Remplacement> = {};
+  for (const [id, v] of Object.entries(brut as Record<string, unknown>)) {
+    if (!v || typeof v !== "object") continue;
+    const o = v as { clics?: unknown; cible?: unknown };
+    if (typeof o.cible === "string") propres[id] = { cible: o.cible };
+    else if (typeof o.clics === "number" && o.clics > 0) propres[id] = { clics: o.clics };
+  }
+  return propres;
+}
+
+function ecrireRemplacements(r: Record<string, Remplacement>) {
+  window.localStorage.setItem(CLE_REMPLACEMENTS, JSON.stringify(r));
 }
 
 export function ajouterRemplacement(recipeId: string) {
   const actuels = lireRemplacements();
-  actuels[recipeId] = (actuels[recipeId] ?? 0) + 1;
-  window.localStorage.setItem(CLE_REMPLACEMENTS, JSON.stringify(actuels));
+  const courant = actuels[recipeId];
+  const clics = courant && "clics" in courant ? courant.clics : 0;
+  actuels[recipeId] = { clics: clics + 1 };
+  ecrireRemplacements(actuels);
+}
+
+/** L'échange « pour économiser » : on vise la recette proposée, et elle seule. */
+export function echangerContre(recipeId: string, cibleId: string) {
+  const actuels = lireRemplacements();
+  actuels[recipeId] = { cible: cibleId };
+  ecrireRemplacements(actuels);
+}
+
+export function echangerPlusieurs(paires: [string, string][]) {
+  const actuels = lireRemplacements();
+  for (const [id, cible] of paires) actuels[id] = { cible };
+  ecrireRemplacements(actuels);
+}
+
+/**
+ * Le mode « fin de mois ». Il vit dans le localStorage pour survivre au rechargement,
+ * et il ne touche jamais aux réglages enregistrés : c'est un drapeau passé à l'API,
+ * pas un budget réécrit dans le dos de la personne.
+ *
+ * Basculer vide les remplacements : le menu change entièrement, et des échanges
+ * accrochés à des plats qui ont disparu n'auraient plus de sens.
+ */
+export function modeEconomie(): boolean {
+  if (typeof window === "undefined") return false;
+  return window.localStorage.getItem(CLE_ECONOMIE) === "1";
+}
+
+export function definirModeEconomie(actif: boolean) {
+  if (actif) window.localStorage.setItem(CLE_ECONOMIE, "1");
+  else window.localStorage.removeItem(CLE_ECONOMIE);
+  window.localStorage.removeItem(CLE_REMPLACEMENTS);
 }
 
 /**
@@ -272,6 +371,7 @@ export function useMenu() {
           reponses: lireReponses(),
           semaine: lireSemaine(),
           remplacements: lireRemplacements(),
+          economie: modeEconomie(),
         }),
       });
       const json = await r.json();

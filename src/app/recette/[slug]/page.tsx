@@ -146,6 +146,7 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
           nbEtapes={toutesEtapes.length}
           astuce={abonne ? r.astuce : null}
           titre={r.titre}
+          slug={r.slug}
         />
       </div>
     </main>

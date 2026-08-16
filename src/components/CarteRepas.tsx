@@ -27,14 +27,21 @@ export function CarteRepas({
   origine,
   foyer = 1,
   onChanger,
+  proposition,
+  onEchanger,
 }: {
   recette: Recipe;
   creneau: Creneau;
   origine: "cuisine" | "reste";
   foyer?: number;
   onChanger?: () => void;
+  /** L'équivalent moins cher, quand il en existe un qui vaille le geste. */
+  proposition?: { titre: string; economie: number };
+  onEchanger?: () => void;
 }) {
   const temps = recette.temps_prep_min + recette.temps_cuisson_min;
+  // Un plat repris de la veille ne s'échange pas seul : on toucherait au dîner d'hier.
+  const echangeable = proposition && onEchanger && origine === "cuisine";
 
   return (
     <article className="overflow-hidden rounded-carte bg-carte shadow-carte">
@@ -87,6 +94,27 @@ export function CarteRepas({
           </div>
         </div>
       </div>
+
+      {/* L'échange qui fait baisser la note. Le montant annoncé est celui que la
+          liste de courses perd vraiment — pas un écart de prix au portion. */}
+      {echangeable && (
+        <button
+          type="button"
+          onClick={onEchanger}
+          className="flex w-full items-center gap-2 border-t border-menthe-trait bg-menthe/70 px-3.5 py-2.5 text-left transition-colors active:bg-menthe"
+        >
+          <Icone nom="flecheBas" className="h-4 w-4 shrink-0 text-vert-vif" />
+          <span className="min-w-0 flex-1 text-[0.8125rem] leading-snug text-texte">
+            <span className="font-semibold text-vert-vif">
+              {euros(proposition!.economie)} de moins
+            </span>{" "}
+            avec «&nbsp;{proposition!.titre}&nbsp;»
+          </span>
+          <span className="shrink-0 rounded-full bg-vert-vif px-3 py-1 text-[0.75rem] font-semibold text-creme">
+            Échanger
+          </span>
+        </button>
+      )}
 
       {/* Un plat repris de la veille ne se change pas seul : on changerait le dîner d'hier. */}
       {onChanger && origine === "cuisine" && (

@@ -1,11 +1,20 @@
 import { NextResponse } from "next/server";
 import { construireListe, coutPortion, type RecetteAvecIngredients, type RepasPourCourses } from "@/lib/courses";
-import { remplacer } from "@/lib/moteur";
+import { ECHANGE_GAIN_MIN, filtresDurs, remplacer, remplacerMoinsCher, remplacerPar } from "@/lib/moteur";
+import { kcalCible } from "@/lib/nutrition";
 import { planifier } from "@/lib/planifier";
 import { bibliotheque, magasinParId, magasins } from "@/lib/requetes";
-import { REPONSES_DEFAUT, type Reponses } from "@/lib/types";
+import { NB_JOURS, REPONSES_DEFAUT, type JourPlanifie, type Reponses } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
+
+/**
+ * Une demande de remplacement, telle qu'elle vit dans le localStorage.
+ *  - `clics`  : le bouton « Changer », qui décale d'un cran dans les équivalents ;
+ *  - `cible`  : l'échange « pour économiser », qui vise une recette précise.
+ * L'ancien format (recipe_id → nombre) est simplement ignoré côté client.
+ */
+type Remplacement = { clics?: number; cible?: string };
 
 /**
  * Génère le menu de la semaine. Aucune IA, aucune écriture : une lecture en mémoire
@@ -16,12 +25,14 @@ export async function POST(req: Request) {
   const corps = (await req.json()) as {
     reponses?: Partial<Reponses>;
     semaine?: string;
-    /** Remplacements demandés depuis le bouton « Changer » : recipe_id → nombre de clics. */
-    remplacements?: Record<string, number>;
+    remplacements?: Record<string, Remplacement>;
+    /** Mode « fin de mois » : le menu le moins cher possible, sans toucher aux réglages. */
+    economie?: boolean;
   };
 
   const reponses: Reponses = { ...REPONSES_DEFAUT, ...corps.reponses };
   const semaine = corps.semaine ?? semaineCourante();
+  const modeEconomie = corps.economie === true;
 
   const toutes = await bibliotheque();
   if (toutes.length === 0) {
@@ -40,17 +51,34 @@ export async function POST(req: Request) {
     .filter((r) => !r.ingredients.some((i) => bannis.has(i.ingredient.slug)))
     .map((r) => ({ ...r, cout_portion: coutPortion(r, coef) }));
 
-  const plan = planifier(ajustees, reponses, semaine, coef);
+  // En mode fin de mois, la même planification rend aussi la semaine habituelle :
+  // c'est la référence de l'écart annoncé (« 21 € de moins que ta semaine habituelle »).
+  const plan = planifier(ajustees, reponses, semaine, coef, { moinsCher: modeEconomie });
   const { menu, recettes, alerte } = plan.resultat;
 
-  // Le bouton « Changer » : chaque clic décale d'un cran dans la liste des équivalents.
+  // Les remplacements demandés, résolus **en chaîne** : après un échange, la carte à
+  // l'écran porte l'identifiant du nouveau plat, et c'est lui qu'un second échange
+  // désigne. Sans cette boucle, le deuxième geste sur un même plat ne ferait rien.
   const substitutions = new Map<string, RecetteAvecIngredients>();
   const utilisees = [...recettes.keys()];
-  for (const [id, clics] of Object.entries(corps.remplacements ?? {})) {
-    const actuelle = recettes.get(id);
-    if (!actuelle || clics <= 0) continue;
-    const autre = remplacer(ajustees, reponses, actuelle, utilisees, clics - 1);
-    if (autre) substitutions.set(id, autre);
+  const demandes = corps.remplacements ?? {};
+  for (const [idOrigine, depart] of recettes) {
+    let courante = depart;
+    const vus = new Set<string>([courante.id]);
+    for (let garde = 0; garde < 10; garde++) {
+      const dem = demandes[courante.id];
+      if (!dem || typeof dem !== "object") break;
+      const suivante =
+        typeof dem.cible === "string"
+          ? remplacerPar(ajustees, reponses, courante, dem.cible)
+          : typeof dem.clics === "number" && dem.clics > 0
+            ? remplacer(ajustees, reponses, courante, utilisees, dem.clics - 1)
+            : null;
+      if (!suivante || vus.has(suivante.id)) break;
+      vus.add(suivante.id);
+      courante = suivante;
+    }
+    if (courante.id !== idOrigine) substitutions.set(idOrigine, courante);
   }
 
   const finales = new Map(recettes);
@@ -83,14 +111,116 @@ export async function POST(req: Request) {
 
   // La liste de courses est recalculée après les remplacements, sinon elle
   // décrirait un menu que la personne ne voit plus à l'écran.
-  const pourCourses: RepasPourCourses[] = [];
+  const listeDe = (essais: Map<string, RecetteAvecIngredients> = new Map()) => {
+    const pourCourses: RepasPourCourses[] = [];
+    for (const j of joursFinaux)
+      for (const p of j.repas) {
+        if (p.origine !== "cuisine") continue;
+        const rec = essais.get(p.recipe_id) ?? finales.get(p.recipe_id);
+        if (rec) pourCourses.push({ recette: rec, portions: p.portions });
+      }
+    return construireListe(pourCourses, coef);
+  };
+  const courses = substitutions.size ? listeDe() : plan.courses;
+
+  // ---------------------------------------------------------------------------
+  // « Échanger pour économiser »
+  //
+  // Le chiffre annoncé sous un plat n'est PAS l'écart de prix par portion : c'est la
+  // vraie différence sur la liste de courses, celle qu'on paie en caisse, une fois
+  // les paquets entiers arrondis et les ingrédients mutualisés. Un écart affiché qui
+  // ne se réalise pas est pire que pas d'écart du tout — et un plat 60 centimes moins
+  // cher à la portion peut très bien faire monter le panier s'il ajoute un ingrédient
+  // qu'on n'achetait pas encore.
+  //
+  // Les propositions s'excluent mutuellement au fur et à mesure : sans ça, deux dîners
+  // se verraient proposer la même poêlée de pois chiches, et « tout échanger » la
+  // servirait deux fois dans la semaine.
+  // ---------------------------------------------------------------------------
+  const dispoEchange = filtresDurs(ajustees, reponses);
+  const presents: string[] = [];
+  const aExaminer: string[] = [];
   for (const j of joursFinaux)
     for (const p of j.repas) {
-      if (p.origine !== "cuisine") continue;
-      const rec = finales.get(p.recipe_id);
-      if (rec) pourCourses.push({ recette: rec, portions: p.portions });
+      if (!presents.includes(p.recipe_id)) presents.push(p.recipe_id);
+      if (p.origine === "cuisine" && !aExaminer.includes(p.recipe_id)) aExaminer.push(p.recipe_id);
     }
-  const courses = substitutions.size ? construireListe(pourCourses, coef) : plan.courses;
+
+  // Deux garde-fous que la version initiale n'avait pas, et qui répondent chacun
+  // à un vrai défaut de produit.
+  //
+  // **La dérive calorique.** Le plafond de 25 % s'applique au plat remplacé, donc
+  // il se compose : trois tours d'échanges successifs peuvent emmener la semaine
+  // très bas sans qu'aucune étape n'ait l'air abusive. On borne donc la SEMAINE,
+  // pas l'assiette : dès qu'elle descend sous 92 % de la cible calorique, plus
+  // aucune proposition n'apparaît. La chaîne s'arrête d'elle-même.
+  const cibleSemaine = kcalCible(reponses.objectif) * NB_JOURS;
+  let kcalCourante = joursFinaux.reduce((s, j) => s + j.kcal, 0);
+  const planchersKcal = cibleSemaine * 0.92;
+
+  // Combien de repas de la semaine chaque recette occupe : un dîner doublé nourrit
+  // aussi le déjeuner du lendemain, l'échanger déplace donc deux fois ses calories.
+  const occurrences = new Map<string, number>();
+  for (const j of joursFinaux)
+    for (const p of j.repas) occurrences.set(p.recipe_id, (occurrences.get(p.recipe_id) ?? 0) + 1);
+
+  const exclus = [...presents];
+  const propositions: Record<string, { recette_id: string; titre: string; slug: string; kcal_portion: number; cout_portion: number; economie: number }> = {};
+  const toutesPropositions = new Map<string, RecetteAvecIngredients>();
+
+  for (const id of aExaminer) {
+    const actuelle = finales.get(id);
+    if (!actuelle) continue;
+    const candidate = remplacerMoinsCher(dispoEchange, reponses, actuelle, exclus);
+    if (!candidate) continue;
+
+    const gain = arrondi(courses.resteAAcheter - listeDe(new Map([[id, candidate]])).resteAAcheter);
+    if (gain < ECHANGE_GAIN_MIN) continue;
+
+    const parts = occurrences.get(id) ?? 1;
+    const apres = kcalCourante + (candidate.kcal_portion - actuelle.kcal_portion) * parts;
+    if (apres < planchersKcal) continue;
+    kcalCourante = apres;
+
+    exclus.push(candidate.id);
+    toutesPropositions.set(id, candidate);
+    propositions[id] = {
+      recette_id: candidate.id,
+      titre: candidate.titre,
+      slug: candidate.slug,
+      kcal_portion: candidate.kcal_portion,
+      cout_portion: candidate.cout_portion,
+      economie: gain,
+    };
+  }
+
+  // **La densité.** Sans plafond, plus de la moitié des plats portaient une ligne
+  // « tu paies trop cher ». C'est vrai, et c'est contre-productif : un écran où la
+  // majorité des cartes se dédisent démolit le menu qu'on vient de promettre. On ne
+  // garde donc que les trois plus gros gains — ceux qui valent le geste — et le
+  // total annoncé ne porte que sur eux, pour que « tout échanger » fasse exactement
+  // ce que l'écran montre. Les suivants réapparaîtront au tour d'après.
+  const MAX_PROPOSITIONS = 3;
+  const retenues = Object.entries(propositions)
+    .sort((a, b) => b[1].economie - a[1].economie)
+    .slice(0, MAX_PROPOSITIONS);
+
+  for (const id of Object.keys(propositions))
+    if (!retenues.some(([garde]) => garde === id)) {
+      delete propositions[id];
+      toutesPropositions.delete(id);
+    }
+
+  // Le total économisable si l'on accepte tout. Il se calcule en appliquant les
+  // échanges **ensemble**, jamais en additionnant les gains individuels : deux plats
+  // remplacés peuvent partager un ingrédient, et la somme serait alors fausse.
+  const listeToutEchange = toutesPropositions.size ? listeDe(toutesPropositions) : null;
+  const echanges = {
+    propositions,
+    nb: Object.keys(propositions).length,
+    total_apres: listeToutEchange?.resteAAcheter ?? courses.resteAAcheter,
+    gain_total: arrondi(courses.resteAAcheter - (listeToutEchange?.resteAAcheter ?? courses.resteAAcheter)),
+  };
 
   // Le temps. Deux chiffres honnêtes, calculés et non estimés :
   //  - ce qu'on passe vraiment aux fourneaux, la somme des plats qu'on cuisine ;
@@ -128,8 +258,28 @@ export async function POST(req: Request) {
     }))
     .sort((a, b) => a.total - b.total);
 
+  // Le mode fin de mois se raconte avec des chiffres calculés, pas avec des adjectifs :
+  // ce qu'on gagne (l'écart avec la semaine habituelle) et ce qu'on perd (des familles
+  // de protéines, des dîners de viande ou de poisson). Une personne qui découvre le
+  // second point toute seule dans son assiette se sent flouée.
+  const economie =
+    modeEconomie && plan.habituel
+      ? {
+          actif: true as const,
+          habituel: plan.habituel.courses.resteAAcheter,
+          ecart: arrondi(plan.habituel.courses.resteAAcheter - courses.resteAAcheter),
+          habituelle: profilAssiette(
+            plan.habituel.resultat.menu.jours,
+            plan.habituel.resultat.recettes
+          ),
+          actuelle: profilAssiette(joursFinaux, finales),
+        }
+      : { actif: false as const };
+
   return NextResponse.json({
     comparaison,
+    echanges,
+    economie,
     menu: {
       ...menu,
       jours: joursFinaux,
@@ -170,6 +320,43 @@ export async function POST(req: Request) {
     magasin,
     alerte,
   });
+}
+
+/** Les familles de protéines qu'on achète au rayon frais, celles qui font la note. */
+const VIANDE_POISSON = new Set([
+  "poulet",
+  "dinde",
+  "boeuf",
+  "porc",
+  "agneau",
+  "poisson_blanc",
+  "poisson_gras",
+  "fruits_de_mer",
+]);
+
+/** De quoi sont faits les dîners de la semaine — mesuré, jamais supposé. */
+function profilAssiette(
+  jours: JourPlanifie[],
+  recettes: Map<string, RecetteAvecIngredients>
+): { familles: number; viande_poisson: number; legumineuses: number } {
+  const familles = new Set<string>();
+  let viande = 0;
+  let legumineuses = 0;
+  for (const j of jours)
+    for (const p of j.repas) {
+      if (p.creneau !== "diner") continue;
+      const rec = recettes.get(p.recipe_id);
+      if (!rec) continue;
+      const f = rec.famille_proteine ?? "autre";
+      familles.add(f);
+      if (VIANDE_POISSON.has(f)) viande++;
+      if (f === "legumineuse") legumineuses++;
+    }
+  return { familles: familles.size, viande_poisson: viande, legumineuses };
+}
+
+function arrondi(n: number) {
+  return Math.round(n * 100) / 100;
 }
 
 /** Le lundi de la semaine en cours, au format ISO — la graine du tirage. */

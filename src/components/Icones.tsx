@@ -26,6 +26,7 @@ export type NomIcone =
   | "cadenas"
   | "cadenasOuvert"
   | "coche"
+  | "flecheBas"
   | "feuille";
 
 export function Icone({ nom, className = "h-5 w-5" }: { nom: NomIcone; className?: string }) {
@@ -60,11 +61,15 @@ export function Icone({ nom, className = "h-5 w-5" }: { nom: NomIcone; className
           <path d="M12 7.5V12l3 1.8" />
         </svg>
       );
+    // Poêle redessinée plus franche : la première version était si fine qu'elle
+    // disparaissait sur le dégradé vert du bouton « Cuisiner », là où elle est
+    // justement la plus utilisée.
     case "poele":
       return (
-        <svg {...c}>
-          <path d="M3.5 13.5h12.5a0 0 0 0 1 0 0v1a5.5 5.5 0 0 1-5.5 5.5H9a5.5 5.5 0 0 1-5.5-5.5v-1z" />
-          <path d="M16 15h4.5M8 10.5V9M12 10.5V8.5" />
+        <svg {...c} strokeWidth={2}>
+          <path d="M2.8 12.5h13.4v2.2a5.7 5.7 0 0 1-5.7 5.7H8.5a5.7 5.7 0 0 1-5.7-5.7v-2.2z" />
+          <path d="M16.2 14.2h4.4" />
+          <path d="M7.5 9.4V7.8M11.5 9.4V7.2" />
         </svg>
       );
     case "ticket":
@@ -107,6 +112,14 @@ export function Icone({ nom, className = "h-5 w-5" }: { nom: NomIcone; className
         <svg {...c}>
           <circle cx="12" cy="12" r="8.5" />
           <path d="M8.5 12.2l2.4 2.3 4.6-4.8" />
+        </svg>
+      );
+    // La flèche qui descend : le prix qui baisse. Elle ne sert qu'aux gains.
+    case "flecheBas":
+      return (
+        <svg {...c}>
+          <path d="M12 4.5v15" />
+          <path d="M6 13.5l6 6 6-6" />
         </svg>
       );
     case "feuille":

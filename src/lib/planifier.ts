@@ -38,6 +38,16 @@ export interface Plan {
     resteAAcheter: number;
     nbArticles: number;
   };
+  /**
+   * Ce qu'aurait donné la semaine habituelle, renseigné uniquement en mode `moinsCher`.
+   * Le mode fin de mois doit annoncer un écart (« 21 € de moins que ta semaine
+   * habituelle ») : la référence sort de la même boucle, plutôt que d'une seconde
+   * planification qui referait cinq fois le même travail.
+   */
+  habituel?: {
+    resultat: ResultatMenu<RecetteAvecIngredients>;
+    courses: Plan["courses"];
+  };
   budget: {
     /** Ce que la personne a demandé, pour tout le foyer. */
     cible: number;
@@ -52,11 +62,29 @@ export interface Plan {
   };
 }
 
+export interface OptionsPlan {
+  /**
+   * Mode « fin de mois » : on parcourt tous les paliers sans s'arrêter au premier qui
+   * tient le budget, et on garde le panier le moins cher — c'est-à-dire exactement le
+   * `plancher` que la boucle calcule déjà. Le budget enregistré n'est pas modifié :
+   * on ne touche pas aux réglages de la personne, on cesse simplement de s'en contenter.
+   *
+   * On ne se contente pas de la pression 1. La pression pèse sur le prix **par
+   * portion**, alors que la note en caisse dépend des paquets entiers et des
+   * ingrédients partagés : le palier le plus dur n'est pas toujours le moins cher au
+   * total. Sur treize profils, trois sortaient plus chers à pression 1 qu'au palier
+   * retenu par la boucle normale — annoncer une baisse et livrer une hausse serait
+   * exactement le contraire de ce que ce mode promet.
+   */
+  moinsCher?: boolean;
+}
+
 export function planifier(
   bibliotheque: RecetteAvecIngredients[],
   reponses: Reponses,
   semaine: string,
-  coefMagasin = 1
+  coefMagasin = 1,
+  options: OptionsPlan = {}
 ): Plan {
   const cible = reponses.budget * reponses.foyer;
 
@@ -73,19 +101,23 @@ export function planifier(
     if (!meilleur || courses.resteAAcheter < meilleur.courses.resteAAcheter)
       meilleur = { resultat, courses };
 
-    if (courses.resteAAcheter <= cible) {
+    // En mode « moins cher », le budget n'est plus une ligne d'arrivée : on note au
+    // passage le menu que la boucle normale aurait retenu, et on continue.
+    if (!retenu && courses.resteAAcheter <= cible) {
       retenu = { resultat, courses };
-      break;
+      if (!options.moinsCher) break;
     }
   }
 
   const plancher = meilleur!.courses.resteAAcheter;
-  const choisi = retenu ?? meilleur!;
-  const tenu = retenu !== null;
+  const habituel = retenu ?? meilleur!;
+  const choisi = options.moinsCher ? meilleur! : habituel;
+  const tenu = choisi.courses.resteAAcheter <= cible;
 
   return {
     resultat: choisi.resultat,
     courses: choisi.courses,
+    habituel: options.moinsCher ? habituel : undefined,
     budget: {
       cible: arrondi(cible),
       reel: choisi.courses.resteAAcheter,
@@ -107,10 +139,9 @@ export function plancherBudget(
   semaine: string,
   coefMagasin = 1
 ): number {
-  const resultat = construireMenu(bibliotheque, reponses, semaine, [], 1);
-  const courses = listePour(resultat, coefMagasin);
+  const plan = planifier(bibliotheque, reponses, semaine, coefMagasin, { moinsCher: true });
   // Par personne, arrondi aux 5 € supérieurs : le curseur avance par pas de 5.
-  return Math.ceil(courses.resteAAcheter / reponses.foyer / 5) * 5;
+  return Math.ceil(plan.courses.resteAAcheter / reponses.foyer / 5) * 5;
 }
 
 function listePour(

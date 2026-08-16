@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Icone } from "@/components/Icones";
 import { useAbonne } from "@/lib/menu-client";
 import type { Etape } from "@/lib/types";
 
@@ -17,11 +18,13 @@ export function EtapesRecette({
   nbEtapes,
   astuce,
   titre,
+  slug,
 }: {
   etapes: Etape[];
   nbEtapes: number;
   astuce: string | null;
   titre: string;
+  slug: string;
 }) {
   const abonne = useAbonne();
   const complet = abonne && etapes.length === nbEtapes;
@@ -75,6 +78,34 @@ export function EtapesRecette({
   return (
     <div className="mt-9">
       <h2 className="text-xl text-sapin">Préparation</h2>
+
+      {/* L'entrée du mode mains libres. Elle n'apparaît qu'une fois la recette
+          déverrouillée — la page /cuisine refait le contrôle côté serveur, mais
+          proposer un bouton qui redirige vers le mur serait une fausse promesse. */}
+      <Link
+        href={`/recette/${slug}/cuisine`}
+        className="action mt-3 flex items-center gap-3 rounded-full py-3 pl-5 pr-4 text-creme transition-transform active:scale-[0.985]"
+      >
+        <Icone nom="poele" className="h-6 w-6 shrink-0" />
+        <span className="flex-1 text-left">
+          <span className="block font-semibold">Cuisiner</span>
+          <span className="block text-[0.8125rem] opacity-85">
+            Une étape à la fois, l&apos;écran reste allumé
+          </span>
+        </span>
+        <svg
+          viewBox="0 0 24 24"
+          className="h-5 w-5 shrink-0"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </Link>
+
       <ol className="mt-3 space-y-4 rounded-carte bg-carte px-4 py-5 shadow-carte">
         {etapes.map((e) => (
           <li key={e.n} className="flex gap-3">

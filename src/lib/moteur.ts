@@ -383,6 +383,25 @@ export function construireMenu<T extends Recipe>(
 }
 
 /**
+ * Les plats interchangeables avec celui-ci : même type de recette, compatibles avec
+ * le matériel, le régime et les allergies, et absents de la semaine en cours.
+ * C'est le socle commun des trois variantes de remplacement ci-dessous.
+ */
+function equivalents<T extends Recipe>(
+  toutes: T[],
+  r: Reponses,
+  actuelle: Recipe,
+  dejaUtilisees: string[]
+): T[] {
+  return filtresDurs(toutes, r).filter(
+    (x) =>
+      x.type_repas === actuelle.type_repas &&
+      x.id !== actuelle.id &&
+      !dejaUtilisees.includes(x.id)
+  );
+}
+
+/**
  * Remplace un plat par un autre du même profil : même créneau, même type de recette,
  * calories proches, et jamais un plat déjà présent dans la semaine.
  */
@@ -393,16 +412,60 @@ export function remplacer<T extends Recipe>(
   dejaUtilisees: string[],
   decalage = 0
 ): T | null {
-  const dispo = filtresDurs(toutes, r)
-    .filter((x) => x.type_repas === actuelle.type_repas)
-    .filter((x) => x.id !== actuelle.id && !dejaUtilisees.includes(x.id))
-    .sort(
-      (a, b) =>
-        Math.abs(a.kcal_portion - actuelle.kcal_portion) -
-        Math.abs(b.kcal_portion - actuelle.kcal_portion)
-    );
+  const dispo = equivalents(toutes, r, actuelle, dejaUtilisees).sort(
+    (a, b) =>
+      Math.abs(a.kcal_portion - actuelle.kcal_portion) -
+      Math.abs(b.kcal_portion - actuelle.kcal_portion)
+  );
   if (!dispo.length) return null;
   return dispo[decalage % dispo.length];
+}
+
+/** En dessous de ce gain par portion, l'échange ne vaut pas le geste qu'on demande. */
+export const ECHANGE_GAIN_MIN = 0.5;
+/** Au-delà de cet écart calorique, on ne fait pas des économies : on fait maigrir la semaine. */
+export const ECHANGE_ECART_KCAL_MAX = 0.25;
+
+/**
+ * La variante « économie » de `remplacer` : parmi les mêmes équivalents, le **moins
+ * cher** plutôt que le plus proche en calories.
+ *
+ * Les deux garde-fous ne sont pas cosmétiques. Sans le plafond calorique, le moins
+ * cher est toujours le plus vide : on remplacerait un plat à 700 kcal par une salade
+ * à 250 et on annoncerait ça comme une économie. Sans le gain minimum, on
+ * demanderait un geste pour vingt centimes.
+ */
+export function remplacerMoinsCher<T extends Recipe>(
+  toutes: T[],
+  r: Reponses,
+  actuelle: Recipe,
+  dejaUtilisees: string[]
+): T | null {
+  const marge = actuelle.kcal_portion * ECHANGE_ECART_KCAL_MAX;
+  let meilleur: T | null = null;
+  for (const x of equivalents(toutes, r, actuelle, dejaUtilisees)) {
+    if (Math.abs(x.kcal_portion - actuelle.kcal_portion) > marge) continue;
+    if (!meilleur || x.cout_portion < meilleur.cout_portion) meilleur = x;
+  }
+  if (!meilleur) return null;
+  return actuelle.cout_portion - meilleur.cout_portion >= ECHANGE_GAIN_MIN ? meilleur : null;
+}
+
+/**
+ * L'échange visé : on ne prend pas le cran suivant dans une liste, on prend
+ * exactement la recette qu'on a proposée à l'écran. On revalide quand même le
+ * profil — la demande vient du localStorage, elle peut dater d'avant un changement
+ * d'équipement ou de régime.
+ */
+export function remplacerPar<T extends Recipe>(
+  toutes: T[],
+  r: Reponses,
+  actuelle: Recipe,
+  cibleId: string
+): T | null {
+  const cible = toutes.find((x) => x.id === cibleId);
+  if (!cible || cible.id === actuelle.id || cible.type_repas !== actuelle.type_repas) return null;
+  return filtresDurs([cible], r).length ? cible : null;
 }
 
 function arrondi(n: number) {
