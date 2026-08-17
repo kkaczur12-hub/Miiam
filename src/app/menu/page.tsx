@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
+import { Annulation, type Annulable } from "@/components/Annulation";
+import { BandeauHorsLigne, BarreActivite } from "@/components/BarreActivite";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { CarteRepas } from "@/components/CarteRepas";
 import { ComparateurMagasins } from "@/components/ComparateurMagasins";
@@ -21,12 +23,14 @@ import {
   estDebloque,
   JOURS,
   JOURS_ESSAI,
+  lireRemplacements,
+  restaurerRemplacements,
   useAcces,
   useMenu,
   verifierRetourPaiement,
   type ReponseMenu,
 } from "@/lib/menu-client";
-import { bannirPlat } from "@/lib/refus";
+import { bannirPlat, reautoriserPlat } from "@/lib/refus";
 import { lireReponses } from "@/lib/reponses";
 import { suivre } from "@/lib/suivi";
 
@@ -58,11 +62,12 @@ export default function PageMenu() {
 }
 
 function EcranMenu() {
-  const { data, erreur, chargement, recharger } = useMenu();
+  const { data, erreur, chargement, occupe, horsLigne, recharger } = useMenu();
   const acces = useAcces();
   const router = useRouter();
   const params = useSearchParams();
   const [feter, setFeter] = useState(false);
+  const [annulable, setAnnulable] = useState<Annulable | null>(null);
 
   // On ne consomme la demande qu'une fois le menu réellement à l'écran : des
   // confettis qui tombent sur un squelette de chargement fêtent le vide.
@@ -121,8 +126,18 @@ function EcranMenu() {
   const joursCaches = menu.jours.length - joursVisibles.length;
 
   async function refuser(recipeId: string) {
-    bannirPlat(recipeId, recettes[recipeId]?.titre ?? "Plat refusé");
+    const titre = recettes[recipeId]?.titre ?? "Plat refusé";
+    bannirPlat(recipeId, titre);
     await recharger();
+    // Un filtre dur posé sur un pouce qui glisse : on laisse huit secondes pour
+    // revenir en arrière, sinon il faut aller le repêcher dans les préférences.
+    setAnnulable({
+      message: `« ${titre} » ne te sera plus proposé.`,
+      annuler: async () => {
+        reautoriserPlat(recipeId);
+        await recharger();
+      },
+    });
   }
 
   async function changer(recipeId: string) {
@@ -136,11 +151,23 @@ function EcranMenu() {
   }
 
   async function toutEchanger() {
+    // La photo d'avant, prise avant d'écrire : c'est la seule façon d'annuler un
+    // geste qui touche cinq plats d'un coup.
+    const avant = lireRemplacements();
+    const nb = Object.keys(echanges?.propositions ?? {}).length;
     echangerPlusieurs(
       Object.entries(echanges?.propositions ?? {}).map(([id, p]) => [id, p.recette_id])
     );
     await recharger();
     window.scrollTo({ top: 0, behavior: "smooth" });
+    setAnnulable({
+      message: `${nb} plat${nb > 1 ? "s" : ""} échangé${nb > 1 ? "s" : ""}.`,
+      annuler: async () => {
+        restaurerRemplacements(avant);
+        await recharger();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      },
+    });
   }
 
   async function basculerEconomie(actif: boolean) {
@@ -165,6 +192,9 @@ function EcranMenu() {
   return (
     <>
       <Confettis actif={feter} />
+      <BarreActivite actif={occupe} />
+      <BandeauHorsLigne actif={horsLigne} />
+      <Annulation action={annulable} onFini={() => setAnnulable(null)} />
       <main className={`mx-auto w-full max-w-md ${verrouille ? "pb-80" : "pb-32"}`}>
         {/* Le bandeau. Une photo d'ambiance sous un voile crème : elle réchauffe
             l'écran sans jamais disputer la lisibilité au titre. Le texte reste dans
@@ -292,6 +322,7 @@ function EcranMenu() {
               <button
                 type="button"
                 onClick={toutEchanger}
+                disabled={occupe}
                 className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-full bg-vert-vif py-2.5 text-[0.9375rem] font-semibold text-creme"
               >
                 Tout échanger — {euros(echanges.gain_total)} de moins
@@ -318,6 +349,7 @@ function EcranMenu() {
               <button
                 type="button"
                 onClick={() => basculerEconomie(false)}
+                disabled={occupe}
                 className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-full border border-corail/40 py-2.5 text-[0.9375rem] font-semibold text-corail"
               >
                 <Icone nom="recharger" className="h-4 w-4" />
@@ -328,6 +360,7 @@ function EcranMenu() {
             <button
               type="button"
               onClick={() => basculerEconomie(true)}
+              disabled={occupe}
               className="mt-3 flex w-full items-center gap-2 rounded-douce border border-trait bg-carte px-4 py-3 text-left text-[0.9375rem] text-texte shadow-carte"
             >
               <Icone nom="ticket" className="h-4 w-4 shrink-0 text-corail" />
@@ -392,6 +425,7 @@ function EcranMenu() {
                         onRefuser={verrouille ? undefined : () => refuser(p.recipe_id)}
                         proposition={prop}
                         onEchanger={prop ? () => echanger(p.recipe_id, prop.recette_id) : undefined}
+                        occupe={occupe}
                       />
                     );
                   })}
@@ -433,6 +467,7 @@ function EcranMenu() {
               <button
                 type="button"
                 onClick={semaineSuivante}
+                disabled={occupe}
                 className="mt-3 flex w-full items-center justify-center gap-2 py-3 font-semibold text-vert-vif"
               >
                 <Icone nom="recharger" className="h-4 w-4" />

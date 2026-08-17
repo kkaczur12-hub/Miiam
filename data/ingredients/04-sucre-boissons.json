@@ -8,15 +8,19 @@
     "unite_achat": "g",
     "pas_achat_g": 1000,
     "poids_piece_g": null,
-    "prix_kg": 2.20,
+    "prix_kg": 2.2,
     "ciqual_code": "9311",
     "kcal_100g": 367,
     "proteines_100g": 13.3,
     "glucides_100g": 57.9,
     "lipides_100g": 6.51,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -28,15 +32,19 @@
     "unite_achat": "g",
     "pas_achat_g": 750,
     "poids_piece_g": null,
-    "prix_kg": 4.50,
+    "prix_kg": 4.5,
     "ciqual_code": "32004",
     "kcal_100g": 418,
     "proteines_100g": 7.49,
     "glucides_100g": 66.6,
     "lipides_100g": 12.2,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -48,15 +56,19 @@
     "unite_achat": "g",
     "pas_achat_g": 500,
     "poids_piece_g": null,
-    "prix_kg": 3.50,
+    "prix_kg": 3.5,
     "ciqual_code": "32014",
     "kcal_100g": 380,
     "proteines_100g": 8.14,
     "glucides_100g": 82.8,
     "lipides_100g": 1.05,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -68,7 +80,7 @@
     "unite_achat": "g",
     "pas_achat_g": 500,
     "poids_piece_g": null,
-    "prix_kg": 9.90,
+    "prix_kg": 9.9,
     "ciqual_code": "31008",
     "kcal_100g": 327,
     "proteines_100g": 0.56,
@@ -88,7 +100,7 @@
     "unite_achat": "g",
     "pas_achat_g": 370,
     "poids_piece_g": null,
-    "prix_kg": 4.20,
+    "prix_kg": 4.2,
     "ciqual_code": "31024",
     "kcal_100g": 251,
     "proteines_100g": 0.5,
@@ -108,14 +120,20 @@
     "unite_achat": "g",
     "pas_achat_g": 400,
     "poids_piece_g": null,
-    "prix_kg": 6.90,
+    "prix_kg": 6.9,
     "ciqual_code": "31032",
     "kcal_100g": 539,
     "proteines_100g": 5.02,
     "glucides_100g": 57.9,
     "lipides_100g": 32.4,
-    "allergenes": ["fruits_a_coque", "lactose", "soja"],
-    "regimes_exclus": ["sans_lactose"],
+    "allergenes": [
+      "fruits_a_coque",
+      "lactose",
+      "soja"
+    ],
+    "regimes_exclus": [
+      "sans_lactose"
+    ],
     "famille_proteine": null,
     "placard": false
   },
@@ -128,7 +146,7 @@
     "unite_achat": "g",
     "pas_achat_g": 1000,
     "poids_piece_g": null,
-    "prix_kg": 1.30,
+    "prix_kg": 1.3,
     "ciqual_code": "31016",
     "kcal_100g": 399,
     "proteines_100g": 0,
@@ -148,7 +166,7 @@
     "unite_achat": "g",
     "pas_achat_g": 75,
     "poids_piece_g": null,
-    "prix_kg": 8.00,
+    "prix_kg": 8.0,
     "ciqual_code": "31044",
     "kcal_100g": 397,
     "proteines_100g": 0.1,
@@ -168,7 +186,7 @@
     "unite_achat": "g",
     "pas_achat_g": 100,
     "poids_piece_g": null,
-    "prix_kg": 13.50,
+    "prix_kg": 13.5,
     "ciqual_code": "31074",
     "kcal_100g": 591,
     "proteines_100g": 10.4,
@@ -188,14 +206,19 @@
     "unite_achat": "g",
     "pas_achat_g": 100,
     "poids_piece_g": null,
-    "prix_kg": 10.50,
+    "prix_kg": 10.5,
     "ciqual_code": "31004",
     "kcal_100g": 537,
     "proteines_100g": 7.5,
     "glucides_100g": 55.6,
     "lipides_100g": 30.8,
-    "allergenes": ["lactose", "soja"],
-    "regimes_exclus": ["sans_lactose"],
+    "allergenes": [
+      "lactose",
+      "soja"
+    ],
+    "regimes_exclus": [
+      "sans_lactose"
+    ],
     "famille_proteine": null,
     "placard": false
   },
@@ -208,7 +231,7 @@
     "unite_achat": "g",
     "pas_achat_g": 250,
     "poids_piece_g": null,
-    "prix_kg": 9.50,
+    "prix_kg": 9.5,
     "ciqual_code": "18100",
     "kcal_100g": 387,
     "proteines_100g": 22.4,
@@ -228,15 +251,17 @@
     "unite_achat": "g",
     "pas_achat_g": 350,
     "poids_piece_g": null,
-    "prix_kg": 8.90,
+    "prix_kg": 8.9,
     "ciqual_code": "15202",
     "kcal_100g": 625,
     "proteines_100g": 22.2,
     "glucides_100g": 16.1,
     "lipides_100g": 52.5,
-    "allergenes": ["arachide"],
+    "allergenes": [
+      "arachide"
+    ],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "graines",
     "placard": false
   },
   {
@@ -248,15 +273,17 @@
     "unite_achat": "g",
     "pas_achat_g": 200,
     "poids_piece_g": null,
-    "prix_kg": 15.00,
+    "prix_kg": 15.0,
     "ciqual_code": "15000",
     "kcal_100g": 600,
     "proteines_100g": 18.8,
     "glucides_100g": 9.51,
     "lipides_100g": 51.3,
-    "allergenes": ["fruits_a_coque"],
+    "allergenes": [
+      "fruits_a_coque"
+    ],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "graines",
     "placard": false
   },
   {
@@ -268,15 +295,17 @@
     "unite_achat": "g",
     "pas_achat_g": 125,
     "poids_piece_g": null,
-    "prix_kg": 19.90,
+    "prix_kg": 19.9,
     "ciqual_code": "15005",
     "kcal_100g": 690,
     "proteines_100g": 13.3,
     "glucides_100g": 6.88,
     "lipides_100g": 67.3,
-    "allergenes": ["fruits_a_coque"],
+    "allergenes": [
+      "fruits_a_coque"
+    ],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "graines",
     "placard": false
   },
   {
@@ -288,15 +317,17 @@
     "unite_achat": "g",
     "pas_achat_g": 125,
     "poids_piece_g": null,
-    "prix_kg": 18.90,
+    "prix_kg": 18.9,
     "ciqual_code": "15004",
     "kcal_100g": 628,
     "proteines_100g": 14.4,
     "glucides_100g": 7.16,
     "lipides_100g": 56.9,
-    "allergenes": ["fruits_a_coque"],
+    "allergenes": [
+      "fruits_a_coque"
+    ],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "graines",
     "placard": false
   },
   {
@@ -308,7 +339,7 @@
     "unite_achat": "g",
     "pas_achat_g": 250,
     "poids_piece_g": null,
-    "prix_kg": 6.50,
+    "prix_kg": 6.5,
     "ciqual_code": "13046",
     "kcal_100g": 321,
     "proteines_100g": 3.0,
@@ -328,13 +359,15 @@
     "unite_achat": "g",
     "pas_achat_g": 250,
     "poids_piece_g": null,
-    "prix_kg": 9.90,
+    "prix_kg": 9.9,
     "ciqual_code": "13001",
     "kcal_100g": 239,
     "proteines_100g": 2.88,
     "glucides_100g": 59.1,
     "lipides_100g": 0.5,
-    "allergenes": ["sulfites"],
+    "allergenes": [
+      "sulfites"
+    ],
     "regimes_exclus": [],
     "famille_proteine": null,
     "placard": false
@@ -348,7 +381,7 @@
     "unite_achat": "g",
     "pas_achat_g": 500,
     "poids_piece_g": null,
-    "prix_kg": 6.50,
+    "prix_kg": 6.5,
     "ciqual_code": "13011",
     "kcal_100g": 282,
     "proteines_100g": 1.81,
@@ -368,7 +401,7 @@
     "unite_achat": "g",
     "pas_achat_g": 250,
     "poids_piece_g": null,
-    "prix_kg": 11.90,
+    "prix_kg": 11.9,
     "ciqual_code": "15047",
     "kcal_100g": 460,
     "proteines_100g": 16.5,
@@ -376,7 +409,7 @@
     "lipides_100g": 30.7,
     "allergenes": [],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "graines",
     "placard": false
   },
   {
@@ -388,7 +421,7 @@
     "unite_achat": "g",
     "pas_achat_g": 200,
     "poids_piece_g": null,
-    "prix_kg": 12.90,
+    "prix_kg": 12.9,
     "ciqual_code": null,
     "kcal_100g": 559,
     "proteines_100g": 30.2,
@@ -396,7 +429,7 @@
     "lipides_100g": 49.1,
     "allergenes": [],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "graines",
     "placard": false
   },
   {
@@ -408,7 +441,7 @@
     "unite_achat": "g",
     "pas_achat_g": 200,
     "poids_piece_g": null,
-    "prix_kg": 7.90,
+    "prix_kg": 7.9,
     "ciqual_code": "15011",
     "kcal_100g": 600,
     "proteines_100g": 21.3,
@@ -416,7 +449,7 @@
     "lipides_100g": 55.5,
     "allergenes": [],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "graines",
     "placard": false
   },
   {
@@ -428,15 +461,21 @@
     "unite_achat": "g",
     "pas_achat_g": 200,
     "poids_piece_g": null,
-    "prix_kg": 5.50,
+    "prix_kg": 5.5,
     "ciqual_code": "24015",
     "kcal_100g": 449,
     "proteines_100g": 8.06,
     "glucides_100g": 74.5,
     "lipides_100g": 12.1,
-    "allergenes": ["gluten", "lactose"],
-    "regimes_exclus": ["sans_gluten", "sans_lactose"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten",
+      "lactose"
+    ],
+    "regimes_exclus": [
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -448,7 +487,7 @@
     "unite_achat": "g",
     "pas_achat_g": 88,
     "poids_piece_g": null,
-    "prix_kg": 9.00,
+    "prix_kg": 9.0,
     "ciqual_code": "11046",
     "kcal_100g": 142,
     "proteines_100g": 1.96,
@@ -468,7 +507,7 @@
     "unite_achat": "ml",
     "pas_achat_g": 20,
     "poids_piece_g": null,
-    "prix_kg": 80.00,
+    "prix_kg": 80.0,
     "ciqual_code": null,
     "kcal_100g": 288,
     "proteines_100g": 0.1,
@@ -488,7 +527,7 @@
     "unite_achat": "g",
     "pas_achat_g": 400,
     "poids_piece_g": null,
-    "prix_kg": 3.60,
+    "prix_kg": 3.6,
     "ciqual_code": "13187",
     "kcal_100g": 56.4,
     "proteines_100g": 1.13,
@@ -508,7 +547,7 @@
     "unite_achat": "ml",
     "pas_achat_g": 1000,
     "poids_piece_g": null,
-    "prix_kg": 1.60,
+    "prix_kg": 1.6,
     "ciqual_code": "2070",
     "kcal_100g": 45.4,
     "proteines_100g": 0.61,
@@ -528,7 +567,7 @@
     "unite_achat": "ml",
     "pas_achat_g": 1000,
     "poids_piece_g": null,
-    "prix_kg": 1.30,
+    "prix_kg": 1.3,
     "ciqual_code": "2074",
     "kcal_100g": 48.9,
     "proteines_100g": 0.17,
@@ -548,7 +587,7 @@
     "unite_achat": "g",
     "pas_achat_g": 250,
     "poids_piece_g": null,
-    "prix_kg": 13.90,
+    "prix_kg": 13.9,
     "ciqual_code": "18003",
     "kcal_100g": 397,
     "proteines_100g": 14.4,
@@ -568,7 +607,7 @@
     "unite_achat": "g",
     "pas_achat_g": 50,
     "poids_piece_g": null,
-    "prix_kg": 36.00,
+    "prix_kg": 36.0,
     "ciqual_code": null,
     "kcal_100g": 0,
     "proteines_100g": 0,
@@ -588,7 +627,7 @@
     "unite_achat": "g",
     "pas_achat_g": 200,
     "poids_piece_g": null,
-    "prix_kg": 16.90,
+    "prix_kg": 16.9,
     "ciqual_code": "18152",
     "kcal_100g": 323,
     "proteines_100g": 3.3,

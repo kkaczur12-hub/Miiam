@@ -3,6 +3,7 @@ import { construireListe, coutPortion, type RecetteAvecIngredients, type RepasPo
 import { ECHANGE_GAIN_MIN, filtresDurs, remplacer, remplacerMoinsCher, remplacerPar } from "@/lib/moteur";
 import { kcalCible } from "@/lib/nutrition";
 import { planifier } from "@/lib/planifier";
+import { profilServe, reserveAuxPetitsBudgets } from "@/lib/ordinaire";
 import { bibliotheque, magasinParId, magasins } from "@/lib/requetes";
 import { COEF_APPETIT, NB_JOURS, REPONSES_DEFAUT, type JourPlanifie, type Reponses } from "@/lib/types";
 
@@ -60,8 +61,17 @@ export async function POST(req: Request) {
   // endroit qui connaît la composition des recettes. Volontairement repoussé après
   // le résultat — dans le tunnel, cette question fait abandonner.
   const bannis = new Set(reponses.ingredients_bannis ?? []);
+
+  // Les plats ordinaires sans aucun légume — pâtes au ketchup, spaghetti au beurre —
+  // ne sortent que pour « petit budget » et pour le raccourci « étudiant ». Ils sont
+  // les moins chers de la bibliothèque et ce sont ceux que la cible cuisine vraiment,
+  // mais les servir à quelqu'un qui a répondu « manger mieux » serait lui donner
+  // autre chose que ce qu'il a demandé.
+  const serrePourLePrix = profilServe(reponses);
+
   const ajustees = toutes
     .filter((r) => !r.ingredients.some((i) => bannis.has(i.ingredient.slug)))
+    .filter((r) => serrePourLePrix || !reserveAuxPetitsBudgets(r))
     .map((r) => ({ ...r, cout_portion: coutPortion(r, coef) }));
 
   // En mode fin de mois, la même planification rend aussi la semaine habituelle :

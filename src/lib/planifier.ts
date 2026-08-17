@@ -1,6 +1,7 @@
 import { construireListe, type Liste, type RecetteAvecIngredients, type RepasPourCourses, type Stock } from "./courses";
 import { construireMenu, type ResultatMenu } from "./moteur";
-import type { LigneCourses, Reponses } from "./types";
+import { kcalCible } from "./nutrition";
+import { NB_JOURS, type LigneCourses, type Reponses } from "./types";
 
 /**
  * Le budget, pour de vrai.
@@ -92,30 +93,67 @@ export function planifier(
 ): Plan {
   const cible = reponses.budget * reponses.foyer;
 
-  type Essai = { resultat: ResultatMenu<RecetteAvecIngredients>; courses: Plan["courses"] };
+  type Essai = {
+    resultat: ResultatMenu<RecetteAvecIngredients>;
+    courses: Plan["courses"];
+    kcal: number;
+  };
   let meilleur: Essai | null = null;
   let retenu: Essai | null = null;
+  /** Le palier le plus nourrissant, quand aucun ne tient le plancher calorique. */
+  let plusNourrissant: Essai | null = null;
+
+  // Le plancher calorique de la semaine.
+  //
+  // C'est le garde-fou qui empêche le moteur d'acheter de la baisse de prix en
+  // rétrécissant les assiettes. Sans lui, la pression sur le prix trouvait un marché
+  // parfaitement rationnel et parfaitement malhonnête : mesuré, la semaine tombait à
+  // 1 819 kcal par jour pour une cible de 2 258, et on annonçait ça comme une
+  // économie. Une baisse obtenue en servant moins à manger n'est pas une baisse.
+  //
+  // Il vit ici, sur la semaine entière, et non dans le score plat par plat. La
+  // raison est mesurée elle aussi : la cible d'un dîner ressort à 903 kcal quand la
+  // bibliothèque a été écrite entre 430 et 800 kcal la portion. Pénaliser chaque
+  // plat « en manque » ferait courir le moteur après les rares plats les plus
+  // caloriques, donc les plus chers — le prix montait de 4 € et les quarante plats
+  // ordinaires disparaissaient du tirage.
+  //
+  // 90 % : assez pour bloquer la dérive, assez souple pour ne pas rejeter une
+  // semaine honnête que l'arrondi des portions place juste sous la cible.
+  const kcalCibleSemaine = kcalCible(reponses.objectif, reponses.appetit) * NB_JOURS;
+  const plancherKcal = kcalCibleSemaine * 0.9;
 
   for (const pression of PALIERS) {
     const resultat = construireMenu(bibliotheque, reponses, semaine, [], pression);
     const courses = listePour(resultat, coefMagasin, options.stock, options.coefPortion ?? 1);
+    const kcal = kcalDeLaSemaine(resultat);
+    const essai = { resultat, courses, kcal };
 
-    // On garde toujours trace du moins cher : c'est lui qui donne le plancher,
-    // et c'est lui qu'on affichera si le budget demandé est hors d'atteinte.
+    if (!plusNourrissant || kcal > plusNourrissant.kcal) plusNourrissant = essai;
+
+    // On garde trace du moins cher — c'est lui qui donne le plancher et c'est lui
+    // qu'on affiche si le budget demandé est hors d'atteinte — mais **seulement
+    // parmi les semaines qui nourrissent vraiment**.
+    if (kcal < plancherKcal) continue;
     if (!meilleur || courses.resteAAcheter < meilleur.courses.resteAAcheter)
-      meilleur = { resultat, courses };
+      meilleur = essai;
 
     // En mode « moins cher », le budget n'est plus une ligne d'arrivée : on note au
     // passage le menu que la boucle normale aurait retenu, et on continue.
     if (!retenu && courses.resteAAcheter <= cible) {
-      retenu = { resultat, courses };
+      retenu = essai;
       if (!options.moinsCher) break;
     }
   }
 
-  const plancher = meilleur!.courses.resteAAcheter;
-  const habituel = retenu ?? meilleur!;
-  const choisi = options.moinsCher ? meilleur! : habituel;
+  // Si aucun palier ne nourrit — profil très contraint, bibliothèque étroite — on
+  // sert la semaine la plus copieuse plutôt que la moins chère. Mieux vaut annoncer
+  // un budget dépassé que servir cinq jours de sous-alimentation en silence.
+  meilleur ??= plusNourrissant!;
+
+  const plancher = meilleur.courses.resteAAcheter;
+  const habituel = retenu ?? meilleur;
+  const choisi = options.moinsCher ? meilleur : habituel;
   const tenu = choisi.courses.resteAAcheter <= cible;
 
   return {
@@ -130,6 +168,21 @@ export function planifier(
       message: tenu ? undefined : messageDepassement(reponses, cible, plancher),
     },
   };
+}
+
+/**
+ * Les calories réellement servies sur la semaine, par personne.
+ *
+ * On somme les portions du menu, pas les recettes distinctes : un déjeuner repris de
+ * la veille nourrit autant que le dîner dont il vient, et l'oublier ferait rejeter
+ * comme insuffisantes des semaines qui ne le sont pas.
+ */
+function kcalDeLaSemaine(resultat: ResultatMenu<RecetteAvecIngredients>): number {
+  let total = 0;
+  for (const jour of resultat.menu.jours)
+    for (const repas of jour.repas)
+      total += resultat.recettes.get(repas.recipe_id)?.kcal_portion ?? 0;
+  return total;
 }
 
 /**

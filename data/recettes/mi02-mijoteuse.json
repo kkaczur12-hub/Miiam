@@ -1,0 +1,569 @@
+[
+  {
+    "slug": "mijoteuse-poulet-effiloche-tomate-paprika",
+    "titre": "Poulet effiloché à la tomate et au paprika",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 270,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "cuisse-de-poulet", "quantite_g": 450 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "oignon", "quantite_g": 120 },
+      { "slug": "paprika", "quantite_g": 5 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Pose les cuisses de poulet crues au fond de la cuve, peau vers le haut, sans chercher à les dorer : la cuisson lente les rendra assez tendres pour s'effilocher.",
+      "Émince l'oignon et répartis-le autour du poulet, puis verse les tomates concassées par-dessus.",
+      "Ajoute le paprika, l'huile, le sel et le poivre, referme le couvercle et lance quatre heures trente en position haute.",
+      "Sors les cuisses, retire la peau et les os, puis défais la chair en filaments avec deux fourchettes : elle doit se séparer sans aucune résistance.",
+      "Remets la chair effilochée dans la sauce, mélange et goûte avant de resaler."
+    ],
+    "astuce": "Si la sauce te paraît trop liquide, laisse le couvercle entrouvert vingt minutes avant d'y remettre la chair."
+  },
+  {
+    "slug": "mijoteuse-poulet-citron-olives",
+    "titre": "Cuisses de poulet au citron et aux olives",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 240,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["famille", "monde"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "cuisse-de-poulet", "quantite_g": 450 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "citron", "quantite_g": 80 },
+      { "slug": "olives-vertes", "quantite_g": 60 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "thym", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en gros cubes de trois centimètres et étale-les au fond de la cuve : elles servent de socle et boiront le jus du poulet.",
+      "Pose les cuisses crues dessus, peau vers le haut, puis glisse les olives et les gousses d'ail écrasées entre les morceaux.",
+      "Coupe le citron en fines rondelles, pose-les sur le poulet, arrose d'huile, sale et ajoute le thym.",
+      "Verse 15 cl d'eau au bord de la cuve sans arroser le poulet, referme et lance quatre heures en position haute.",
+      "C'est prêt quand la chair se détache de l'os d'un simple coup de fourchette et que les pommes de terre s'écrasent sans forcer."
+    ],
+    "astuce": "Retire les rondelles de citron avant de servir : au-delà de quatre heures, leur écorce devient amère."
+  },
+  {
+    "slug": "mijoteuse-poulet-moutarde-champignons-conserve",
+    "titre": "Poulet mijoté à la moutarde et aux champignons",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 240,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "cuisse-de-poulet", "quantite_g": 450 },
+      { "slug": "champignons-en-conserve", "quantite_g": 250 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "moutarde", "quantite_g": 30 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Étale l'oignon émincé au fond de la cuve et pose les cuisses de poulet crues par-dessus.",
+      "Égoutte les champignons et répartis-les autour du poulet.",
+      "Délaye la moutarde dans 10 cl d'eau, verse le mélange dans la cuve, sale et poivre.",
+      "Referme et lance quatre heures en position haute sans soulever le couvercle : chaque ouverture coûte vingt minutes de cuisson.",
+      "Verse la crème à la toute fin, mélange doucement et laisse cinq minutes couvercle fermé pour qu'elle chauffe sans trancher."
+    ],
+    "astuce": "N'ajoute jamais la crème au début : quatre heures de chaleur la feraient grainer."
+  },
+  {
+    "slug": "mijoteuse-poulet-effiloche-ketchup-pommes-de-terre",
+    "titre": "Poulet effiloché au ketchup et pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 270,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "cuisse-de-poulet", "quantite_g": 400 },
+      { "slug": "pomme-de-terre", "quantite_g": 450 },
+      { "slug": "ketchup", "quantite_g": 60 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de trois centimètres et dispose-les au fond de la cuve.",
+      "Mélange dans un bol le ketchup, la moutarde, le paprika, le sel, le poivre et 10 cl d'eau.",
+      "Pose les cuisses de poulet crues sur les pommes de terre et nappe-les de cette sauce.",
+      "Referme et lance quatre heures trente en position haute.",
+      "Retire la peau et les os, effiloche la chair à la fourchette et remélange-la à la sauce et aux pommes de terre."
+    ],
+    "astuce": "La sauce colle un peu au fond en fin de cuisson : c'est là qu'est le goût, gratte-la avec une cuillère en bois."
+  },
+  {
+    "slug": "mijoteuse-chili-dinde-haricots-rouges",
+    "titre": "Chili de dinde aux haricots rouges",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 270,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["famille", "monde"],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      { "slug": "escalope-de-dinde", "quantite_g": 320 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
+      { "slug": "tomates-concassees", "quantite_g": 300 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les escalopes de dinde en cubes de deux centimètres et mets-les crues dans la cuve.",
+      "Ajoute les tomates concassées, le cumin, le piment, l'huile et le sel, puis mélange pour enrober la viande.",
+      "Referme et lance quatre heures en position basse : la dinde est maigre et la position haute la dessécherait.",
+      "Ajoute les haricots rouges et le maïs égouttés et rincés, mélange, puis poursuis trente minutes.",
+      "Le chili est prêt quand la dinde se défait à la cuillère et que la sauce nappe sans être liquide."
+    ],
+    "astuce": "Mis dès le départ, les haricots en conserve se réduiraient en purée : ils n'ont besoin que de la dernière demi-heure."
+  },
+  {
+    "slug": "mijoteuse-boeuf-hache-courgettes-tomate",
+    "titre": "Bœuf haché mijoté aux courgettes et à la tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 240,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 280 },
+      { "slug": "courgette", "quantite_g": 350 },
+      { "slug": "tomates-concassees", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 350 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "herbes-de-provence", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Émiette la viande hachée crue en petits morceaux directement dans la cuve, pour qu'elle ne forme pas un bloc en cuisant.",
+      "Coupe les pommes de terre en cubes de deux centimètres et les courgettes en demi-rondelles épaisses, puis ajoute-les.",
+      "Verse les tomates concassées, l'huile, les herbes, le sel et le poivre, et mélange une seule fois.",
+      "Referme et lance quatre heures en position basse, sans ajouter d'eau : la courgette en rend déjà beaucoup.",
+      "Mélange à la fin : les pommes de terre doivent s'écraser sous la cuillère et la sauce être épaisse."
+    ],
+    "astuce": "Trop de jus ? Retire le couvercle le dernier quart d'heure, la vapeur s'échappe et la sauce se resserre."
+  },
+  {
+    "slug": "mijoteuse-boeuf-lentilles-vertes-carottes",
+    "titre": "Bœuf mijoté aux lentilles vertes et carottes",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 270,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "boeuf-a-bourguignon", "quantite_g": 220 },
+      { "slug": "lentilles-vertes", "quantite_g": 160 },
+      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les lentilles vertes à l'eau froide et verse-les dans la cuve, sans les faire tremper.",
+      "Coupe le bœuf en cubes de quatre centimètres et pose-les crus sur les lentilles, sans chercher à les colorer.",
+      "Ajoute les carottes en rondelles épaisses, l'oignon haché, l'huile, le thym et le poivre.",
+      "Émiette le bouillon cube et verse 60 cl d'eau pour couvrir les lentilles de deux centimètres, puis referme.",
+      "Lance quatre heures trente en position haute, puis goûte une lentille : elle doit être tendre tout en gardant sa forme."
+    ],
+    "astuce": "Ne sale pas au départ : le sel durcit la peau des lentilles, le bouillon suffit et tu ajusteras à la fin."
+  },
+  {
+    "slug": "mijoteuse-porc-chou-blanc-paprika",
+    "titre": "Porc mijoté au chou blanc et au paprika",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 300,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "saute-de-porc", "quantite_g": 300 },
+      { "slug": "chou-blanc", "quantite_g": 350 },
+      { "slug": "pomme-de-terre", "quantite_g": 420 },
+      { "slug": "paprika", "quantite_g": 5 },
+      { "slug": "huile-d-olive", "quantite_g": 12 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Émince le chou blanc en lanières d'un centimètre et étale-les au fond de la cuve.",
+      "Coupe les pommes de terre en cubes de trois centimètres et le porc en morceaux de quatre, puis pose le tout sur le chou sans chercher à le dorer.",
+      "Saupoudre de paprika, sale, poivre, arrose d'huile et verse 20 cl d'eau.",
+      "Referme et lance cinq heures en position basse : le chou et le porc rendent leur eau lentement et se confisent.",
+      "C'est prêt quand le porc se défait à la fourchette et que le chou est translucide et fondant."
+    ],
+    "astuce": "Le chou en dessous et la viande au-dessus : dans l'autre sens, le chou reste croquant et la viande baigne."
+  },
+  {
+    "slug": "mijoteuse-porc-curry-carottes",
+    "titre": "Sauté de porc au curry et aux carottes",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 270,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["monde", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "saute-de-porc", "quantite_g": 300 },
+      { "slug": "carotte", "quantite_g": 350 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "curry", "quantite_g": 6 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le porc en cubes de trois centimètres et dépose-les crus dans la cuve.",
+      "Ajoute les carottes en rondelles épaisses et l'oignon émincé.",
+      "Mélange le curry avec le lait de coco dans un bol pour éviter les grumeaux, puis verse sur la viande.",
+      "Sale, poivre, referme et lance quatre heures trente en position basse.",
+      "La sauce doit être jaune et nappante et les carottes se couper à la cuillère ; mélange bien avant de servir."
+    ],
+    "astuce": "Le lait de coco se sépare parfois en fin de cuisson : un mélange énergique le remet en émulsion."
+  },
+  {
+    "slug": "mijoteuse-saucisses-toulouse-lentilles-vertes",
+    "titre": "Saucisses de Toulouse aux lentilles vertes",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 240,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "saucisse-de-toulouse", "quantite_g": 250 },
+      { "slug": "lentilles-vertes", "quantite_g": 180 },
+      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les lentilles à l'eau froide et verse-les dans la cuve.",
+      "Ajoute les carottes en rondelles, l'oignon haché, le thym et le poivre.",
+      "Pose les saucisses entières et crues par-dessus, sans les piquer, pour qu'elles gardent leur jus.",
+      "Émiette le bouillon cube et verse 65 cl d'eau : les lentilles doivent être couvertes de deux centimètres.",
+      "Referme et lance quatre heures en position basse, puis coupe les saucisses en rondelles et mélange-les aux lentilles."
+    ],
+    "astuce": "Goûte avant de saler : le bouillon et les saucisses salent déjà beaucoup le plat."
+  },
+  {
+    "slug": "mijoteuse-merguez-pois-chiches-poivrons",
+    "titre": "Merguez mijotées aux pois chiches et poivrons",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 270,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["monde", "proteines"],
+    "famille_proteine": "agneau",
+    "ingredients": [
+      { "slug": "merguez", "quantite_g": 200 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "tomates-concassees", "quantite_g": 200 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les poivrons en larges lanières et étale-les au fond de la cuve.",
+      "Pose les merguez entières et crues dessus, puis verse les tomates concassées et le cumin.",
+      "Referme et lance quatre heures en position basse.",
+      "Ajoute les pois chiches égouttés et rincés, sale, mélange et poursuis trente minutes.",
+      "Coupe les merguez en tronçons, remélange, et sers quand la sauce est rouge sombre et brillante de gras."
+    ],
+    "astuce": "Les merguez rendent beaucoup de gras : retire-en une cuillère en surface si le plat te paraît trop riche."
+  },
+  {
+    "slug": "mijoteuse-soupe-lentilles-vertes-carottes-poireaux",
+    "titre": "Soupe épaisse de lentilles vertes aux carottes",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 240,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-vertes", "quantite_g": 240 },
+      { "slug": "carotte", "quantite_g": 300 },
+      { "slug": "poireau", "quantite_g": 200 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 12 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les lentilles vertes à l'eau froide et verse-les dans la cuve.",
+      "Coupe les carottes en rondelles fines et les poireaux en tronçons d'un centimètre, blanc et vert compris, puis ajoute-les.",
+      "Émiette le bouillon cube, ajoute le thym, le poivre et l'huile, puis verse 1,2 litre d'eau.",
+      "Referme et lance quatre heures en position basse.",
+      "Écrase une partie des lentilles contre la paroi de la cuve avec le dos d'une cuillère : c'est ce qui épaissit la soupe sans farine."
+    ],
+    "astuce": "Elle épaissit encore en refroidissant : garde un peu d'eau chaude de côté pour la détendre."
+  },
+  {
+    "slug": "mijoteuse-dahl-lentilles-corail-coco-curcuma",
+    "titre": "Dahl de lentilles corail et carottes au curcuma",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 240,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 200 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "curcuma", "quantite_g": 4 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Rince les lentilles corail jusqu'à ce que l'eau qui s'écoule soit claire, puis verse-les dans la cuve.",
+      "Coupe les carottes en tout petits dés et ajoute-les avec le curcuma, le cumin, l'huile et le sel.",
+      "Verse le lait de coco et 40 cl d'eau : les lentilles corail boivent énormément et un dahl trop sec attache au fond.",
+      "Mélange, referme et lance quatre heures en position basse.",
+      "Remue à la fin : les lentilles doivent avoir complètement fondu et le dahl tenir sur la cuillère comme une purée souple."
+    ],
+    "astuce": "Trop épais à l'arrivée ? Détends avec un peu d'eau chaude et remélange, ça revient tout de suite."
+  },
+  {
+    "slug": "mijoteuse-curry-pois-chiches-patate-douce",
+    "titre": "Curry de pois chiches à la patate douce",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 270,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "patate-douce", "quantite_g": 400 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "curry", "quantite_g": 6 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la patate douce en cubes de trois centimètres, sans l'éplucher si la peau est lisse, et mets-les dans la cuve.",
+      "Ajoute l'oignon émincé, le curry, le sel et le poivre.",
+      "Verse le lait de coco et 10 cl d'eau, puis mélange pour que la poudre de curry soit entièrement mouillée.",
+      "Referme et lance quatre heures en position basse.",
+      "Ajoute les pois chiches égouttés et rincés et poursuis trente minutes : mis plus tôt, ils seraient partis en purée."
+    ],
+    "astuce": "Écrase quelques cubes de patate douce contre la paroi de la cuve pour épaissir la sauce."
+  },
+  {
+    "slug": "mijoteuse-chili-vegetarien-haricots-rouges-pommes-de-terre",
+    "titre": "Chili végétarien aux haricots rouges",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 270,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 450 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "pomme-de-terre", "quantite_g": 300 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres et mets-les au fond de la cuve.",
+      "Verse les tomates concassées, le cumin, le piment, l'huile et le sel, puis mélange.",
+      "Referme et lance quatre heures en position basse.",
+      "Ajoute les haricots rouges et le maïs égouttés et rincés, mélange et poursuis trente minutes.",
+      "Le chili est prêt quand les pommes de terre s'écrasent sous la cuillère et que la sauce est épaisse et brun-rouge."
+    ],
+    "astuce": "Goûte une cuillère de sauce sur un morceau de pain avant de resaler : les haricots absorbent beaucoup de sel."
+  },
+  {
+    "slug": "mijoteuse-lentilles-vertes-navets-carottes",
+    "titre": "Lentilles vertes mijotées aux navets et carottes",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 240,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-vertes", "quantite_g": 250 },
+      { "slug": "navet", "quantite_g": 250 },
+      { "slug": "carotte", "quantite_g": 250 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les lentilles vertes à l'eau froide et verse-les dans la cuve.",
+      "Épluche les navets et coupe-les en quartiers, coupe les carottes en gros tronçons, puis ajoute-les sur les lentilles.",
+      "Émiette le bouillon cube, ajoute le thym, le poivre et l'huile, puis verse 70 cl d'eau.",
+      "Referme et lance quatre heures en position basse, sans remuer pendant la cuisson.",
+      "Les navets doivent se percer sans résistance et les lentilles rester entières : sale seulement à ce moment-là."
+    ],
+    "astuce": "Un navet en trop gros morceaux reste croquant au cœur : ne dépasse pas quatre centimètres."
+  },
+  {
+    "slug": "mijoteuse-curry-butternut-lentilles-corail",
+    "titre": "Curry de butternut aux lentilles corail",
+    "type_repas": "diner",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 240,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "courge-butternut", "quantite_g": 500 },
+      { "slug": "lentilles-corail", "quantite_g": 180 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "curry", "quantite_g": 6 },
+      { "slug": "oignon", "quantite_g": 100 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Épluche la butternut, retire les graines et coupe la chair en cubes de trois centimètres.",
+      "Rince les lentilles corail à l'eau claire et verse-les dans la cuve avec la courge et l'oignon émincé.",
+      "Ajoute le curry, le sel, le poivre, le lait de coco et 30 cl d'eau, puis mélange.",
+      "Referme et lance quatre heures en position basse.",
+      "Écrase la moitié des cubes de courge à la cuillère : le curry devient onctueux sans crème ni farine."
+    ],
+    "astuce": "La butternut se pèle plus facilement si tu la coupes d'abord en deux et que tu la poses à plat sur la planche."
+  },
+  {
+    "slug": "mijoteuse-minestrone-haricots-rouges",
+    "titre": "Minestrone épais aux haricots rouges",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 270,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["famille", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "coquillettes", "quantite_g": 140 },
+      { "slug": "courgette", "quantite_g": 250 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les courgettes en petits dés et mets-les dans la cuve avec les tomates concassées.",
+      "Émiette le bouillon cube, ajoute l'huile, le poivre et 80 cl d'eau, puis referme.",
+      "Lance quatre heures en position basse.",
+      "Verse les coquillettes crues et les haricots rouges égouttés, mélange et poursuis trente minutes couvercle fermé.",
+      "Goûte une coquillette : elle doit être tendre ; sale à ce moment-là et sers dans des bols creux."
+    ],
+    "astuce": "Les pâtes n'entrent qu'à la fin : quatre heures dans le bouillon et elles se seraient dissoutes."
+  },
+  {
+    "slug": "mijoteuse-tofu-coco-epinards",
+    "titre": "Tofu mijoté au lait de coco et aux épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 270,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 300 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "epinards-surgeles", "quantite_g": 300 },
+      { "slug": "patate-douce", "quantite_g": 300 },
+      { "slug": "curry", "quantite_g": 6 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la patate douce en cubes de trois centimètres et le tofu en gros dés, puis mets-les dans la cuve.",
+      "Mélange le curry au lait de coco dans un bol, verse sur le tofu, sale et poivre.",
+      "Referme et lance quatre heures en position basse.",
+      "Ajoute les épinards encore surgelés, mélange et poursuis trente minutes : mis au départ, ils auraient noirci et rendu trop d'eau.",
+      "Le plat est prêt quand la sauce est vert foncé et épaisse et que la patate douce se coupe à la cuillère."
+    ],
+    "astuce": "Presse le tofu entre deux feuilles de papier absorbant avant de le couper : moins d'eau, plus de goût de curry."
+  },
+  {
+    "slug": "mijoteuse-oeufs-poches-tomate-poivrons",
+    "titre": "Œufs pochés à la tomate et aux poivrons",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 270,
+    "portions_base": 2,
+    "materiel": ["mijoteuse"],
+    "tags": ["famille", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "tomates-concassees", "quantite_g": 500 },
+      { "slug": "poivron-rouge", "quantite_g": 200 },
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 420 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 18 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres et les poivrons en lanières, puis mets-les dans la cuve.",
+      "Verse les tomates concassées, le cumin, l'huile, le sel et le poivre, et mélange.",
+      "Referme et lance quatre heures en position basse : la sauce doit bouillonner doucement sur les bords.",
+      "Creuse cinq puits dans la sauce avec le dos d'une cuillère et casse un œuf dans chacun, sans les mélanger.",
+      "Referme et poursuis trente minutes : les blancs doivent être opaques et les jaunes encore souples au centre."
+    ],
+    "astuce": "Casse chaque œuf dans une tasse avant de le glisser dans son puits : un jaune crevé se mélange à la sauce et se perd."
+  }
+]

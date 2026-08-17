@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { use, useEffect, useState } from "react";
 import { Choix, EcranQuestion, NB_ETAPES } from "@/components/EcranQuestion";
+import { Icone } from "@/components/Icones";
 import { bascule, useReponses } from "@/lib/reponses";
 import { suivre } from "@/lib/suivi";
 import {
@@ -328,6 +329,49 @@ function EcranBudget() {
           <span>150 €</span>
         </div>
       </div>
+
+      {/* Le raccourci étudiant.
+          Pas une question de plus — le tunnel en compte sept, et la huitième
+          coûterait plus d'abandons qu'elle ne rapporterait. La puce règle d'un geste
+          le budget au plancher et le prix comme objectif, et elle autorise les plats
+          ordinaires : pâtes au steak haché, jambon-purée.
+
+          Elle ne touche **pas** au matériel, et c'était une erreur de le faire.
+          Présumer « plaque et micro-ondes » supprimait d'un coup les 110 dîners au
+          four : mesuré, le panier montait de 53,96 € à 58,18 €. Le raccourci censé
+          faire baisser le prix le faisait monter. Le matériel se demande à l'écran
+          suivant, et c'est à la personne de répondre. */}
+      <button
+        type="button"
+        onClick={() =>
+          modifier(
+            reponses.etudiant
+              ? { etudiant: false }
+              : { etudiant: true, budget: min, objectif: "petit_budget" }
+          )
+        }
+        aria-pressed={reponses.etudiant}
+        className={`mt-4 flex w-full items-center gap-3 rounded-carte border px-4 py-3.5 text-left transition-colors ${
+          reponses.etudiant
+            ? "border-vert-vif bg-menthe"
+            : "border-trait bg-carte shadow-carte"
+        }`}
+      >
+        <span className="text-2xl" aria-hidden>
+          🎓
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-semibold text-texte">Je suis étudiant</span>
+          <span className="block text-[0.9375rem] leading-snug text-texte-doux">
+            {reponses.etudiant
+              ? `Budget au minimum (${min} €) et plats simples et pas chers.`
+              : "On descend au prix le plus bas qu'on sache faire."}
+          </span>
+        </span>
+        {reponses.etudiant && (
+          <Icone nom="coche" className="h-5 w-5 shrink-0 text-vert-vif" />
+        )}
+      </button>
 
       {plancher !== null && plancher > 30 && (
         <p className="mt-4 text-[0.9375rem] leading-snug text-texte-doux">

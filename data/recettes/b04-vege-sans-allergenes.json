@@ -1,0 +1,1681 @@
+[
+  {
+    "slug": "salade-pois-chiches-concombre-tournesol",
+    "titre": "Salade de pois chiches, concombre et graines de tournesol",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "proteines", "rapide"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 480 },
+      { "slug": "concombre", "quantite_g": 300 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse les pois chiches dans une passoire et rince-les une bonne minute sous l'eau froide : l'eau de conserve a un goût métallique qui gâche tout le reste.",
+      "Secoue la passoire pour égoutter à fond, puis étale les pois chiches sur un torchon deux minutes — mouillés, ils diluent la sauce.",
+      "Coupe le concombre en deux dans la longueur, racle les graines avec une petite cuillère et taille le reste en demi-lunes : ce sont les graines qui rendent de l'eau au frigo.",
+      "Presse le citron sur les pois chiches, ajoute l'huile, le sel et le poivre, et mélange bien avant d'ajouter les légumes.",
+      "Ajoute le concombre et les graines de tournesol, mélange, et garde l'avocat pour le dernier moment : coupe-le en cubes et pose-le dessus juste avant de fermer la boîte."
+    ],
+    "astuce": "Si tu prépares la veille, laisse l'avocat entier avec son noyau et coupe-le le matin : il noircit en quelques heures une fois tranché."
+  },
+  {
+    "slug": "salade-pois-chiches-curry-raisins",
+    "titre": "Salade de pois chiches au curry et raisins secs",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "monde", "rapide"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 500 },
+      { "slug": "carotte", "quantite_g": 250 },
+      { "slug": "raisins-secs", "quantite_g": 50 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 22 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince et égoutte les pois chiches à fond : c'est la seule étape que les gens sautent, et c'est celle qui change le goût.",
+      "Râpe les carottes au gros trou de la râpe — au petit trou elles rendent leur jus et la salade devient une soupe.",
+      "Dans un bol, mélange l'huile, le curry, le sel et le poivre jusqu'à obtenir une pâte lisse : le curry a besoin de gras pour libérer son parfum, jamais d'eau.",
+      "Verse cette pâte sur les pois chiches, mélange, puis ajoute la carotte, les raisins secs et les amandes concassées.",
+      "Goûte et resale si besoin : les carottes râpées absorbent le sel et la salade paraît fade au bout d'une heure."
+    ],
+    "astuce": "Trempe les raisins secs cinq minutes dans de l'eau chaude avant de les ajouter : ils redeviennent moelleux au lieu de rester caoutchouteux."
+  },
+  {
+    "slug": "salade-pois-chiches-poivron-olives",
+    "titre": "Salade de pois chiches, poivron et olives",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "monde", "rapide"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 520 },
+      { "slug": "poivron-rouge", "quantite_g": 160 },
+      { "slug": "olives-vertes", "quantite_g": 90 },
+      { "slug": "tomate", "quantite_g": 180 },
+      { "slug": "huile-d-olive", "quantite_g": 35 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les pois chiches sous l'eau froide et égoutte-les complètement dans la passoire.",
+      "Coupe le poivron en deux, retire les graines et la partie blanche à l'intérieur, puis taille-le en lanières fines.",
+      "Épépine les tomates au-dessus de l'évier en pressant chaque moitié dans ta main : sans les graines et le jus, la boîte ne se détrempe pas.",
+      "Mélange l'huile, l'origan, le sel et le poivre, verse sur les pois chiches et remue trente secondes.",
+      "Ajoute le poivron, la tomate et les olives coupées en rondelles, mélange une dernière fois et tasse dans la boîte."
+    ],
+    "astuce": "Les olives sont déjà salées : goûte avant de rajouter du sel, sinon la salade devient impossible à finir."
+  },
+  {
+    "slug": "ecrase-pois-chiches-cumin-courge",
+    "titre": "Écrasé de pois chiches au cumin et graines de courge",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "healthy", "rapide"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 500 },
+      { "slug": "carotte", "quantite_g": 250 },
+      { "slug": "graines-de-courge", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "ail", "quantite_g": 6 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Rince et égoutte les pois chiches, garde-en deux grosses cuillères entières de côté pour le croquant.",
+      "Écrase le reste à la fourchette dans un bol : vise une texture grumeleuse, pas une purée lisse, sinon ça colle au palais.",
+      "Ajoute l'huile, le jus du citron, le cumin, le sel et l'ail écrasé très finement, puis mélange jusqu'à ce que l'écrasé devienne crémeux.",
+      "Taille les carottes en bâtonnets de la longueur d'un doigt : ils restent croquants toute la journée, contrairement à la carotte râpée.",
+      "Mets l'écrasé au fond de la boîte, les pois chiches entiers et les graines de courge par-dessus, et les bâtonnets à côté."
+    ],
+    "astuce": "Si l'écrasé est trop épais le lendemain, deux cuillères d'eau froide et un tour de fourchette le rendent tartinable."
+  },
+  {
+    "slug": "salade-pois-chiches-betterave-noix",
+    "titre": "Salade de pois chiches, betterave et noix",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "healthy", "rapide"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 480 },
+      { "slug": "betterave-cuite", "quantite_g": 250 },
+      { "slug": "noix", "quantite_g": 40 },
+      { "slug": "salade-verte", "quantite_g": 120 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince et égoutte les pois chiches, puis verse-les dans un saladier.",
+      "Coupe la betterave en cubes et éponge-les dans du papier absorbant : elle rend un jus violet qui teint toute la boîte en rose.",
+      "Fouette l'huile, le vinaigre, le sel et le poivre dans un verre jusqu'à ce que le mélange épaississe et devienne opaque.",
+      "Verse la vinaigrette sur les pois chiches seulement, mélange, puis ajoute la betterave et les noix concassées.",
+      "Mets la salade verte lavée et bien essorée dans une petite boîte à part : mélangée la veille, elle est cuite par le vinaigre le lendemain."
+    ],
+    "astuce": "Achète la betterave sous vide, pas en bocal au vinaigre : le bocal domine tout le plat et masque les noix."
+  },
+  {
+    "slug": "salade-pois-chiches-paprika-mais",
+    "titre": "Salade de pois chiches au paprika et maïs",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "rapide", "famille"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 500 },
+      { "slug": "mais-en-conserve", "quantite_g": 200 },
+      { "slug": "poivron-vert", "quantite_g": 150 },
+      { "slug": "oignon-rouge", "quantite_g": 55 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince ensemble les pois chiches et le maïs dans la même passoire, puis laisse-les s'égoutter pendant que tu coupes les légumes.",
+      "Émince l'oignon rouge le plus fin possible et passe-le trente secondes sous l'eau froide : ça enlève le côté piquant qui monte au nez.",
+      "Coupe le poivron vert en petits dés de la taille d'un grain de maïs, pour que chaque bouchée ait de tout.",
+      "Mélange l'huile, le paprika, le sel et le poivre en pâte, verse sur les pois chiches et le maïs, et remue bien.",
+      "Ajoute le poivron et l'oignon, mélange, et tasse dans la boîte : cette salade est meilleure le lendemain qu'à la minute."
+    ],
+    "astuce": "Une pointe de piment en poudre à la place du poivre transforme cette salade sans changer la liste de courses."
+  },
+  {
+    "slug": "salade-haricots-rouges-mais-coriandre",
+    "titre": "Salade de haricots rouges, maïs et coriandre",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "monde", "rapide"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 500 },
+      { "slug": "mais-en-conserve", "quantite_g": 200 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "citron-vert", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "coriandre-fraiche", "quantite_g": 10 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Rince les haricots rouges très longuement : leur jus de conserve est épais et amer, et il ne part qu'au bout d'une bonne minute d'eau froide.",
+      "Égoutte le maïs et mélange-le aux haricots dans un saladier.",
+      "Presse le citron vert par-dessus, ajoute l'huile, le piment, le sel, et mélange : l'acide du citron vert est ce qui empêche l'ensemble d'être lourd.",
+      "Cisèle la coriandre au couteau, tiges comprises, et ajoute-la — c'est elle qui fait le goût mexicain, pas le piment.",
+      "Coupe l'avocat en cubes juste avant de fermer la boîte et pose-le sur le dessus sans mélanger, pour qu'il ne s'écrase pas dans le sac."
+    ],
+    "astuce": "Si tu n'aimes pas la coriandre, remplace-la par du persil : le plat reste bon, il change simplement de pays."
+  },
+  {
+    "slug": "salade-haricots-rouges-tomate-olives",
+    "titre": "Salade de haricots rouges, tomate et olives",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "healthy", "rapide"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 500 },
+      { "slug": "tomate", "quantite_g": 240 },
+      { "slug": "olives-vertes", "quantite_g": 100 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Rince et égoutte les haricots rouges jusqu'à ce que l'eau qui s'écoule soit claire.",
+      "Coupe les tomates en quartiers, retire les graines et le jus en pressant chaque quartier : c'est ce jus qui noie la boîte au bout de quelques heures.",
+      "Mélange l'huile, l'origan et le sel, verse sur les haricots et remue pour les enrober un par un.",
+      "Ajoute la tomate, les olives coupées en deux et les graines de tournesol, puis mélange délicatement pour ne pas écraser les haricots.",
+      "Tasse dans la boîte et garde-la au frais jusqu'au moment de partir : les haricots en conserve tournent vite à température ambiante."
+    ],
+    "astuce": "Ajoute les graines de tournesol le matin plutôt que la veille si tu veux qu'elles restent croquantes."
+  },
+  {
+    "slug": "salade-haricots-rouges-cumin-carotte",
+    "titre": "Salade de haricots rouges au cumin et carotte râpée",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "monde", "rapide"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 500 },
+      { "slug": "carotte", "quantite_g": 250 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "raisins-secs", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Rince et égoutte longuement les haricots rouges, puis verse-les dans un grand bol.",
+      "Râpe les carottes au gros trou et presse-les une seconde dans tes mains au-dessus de l'évier pour retirer l'excès de jus.",
+      "Fais chauffer le cumin trente secondes dans l'huile froide en frottant entre tes doigts au fond du bol : il devient parfumé au contact du gras, même à froid.",
+      "Ajoute le jus de citron et le sel, verse sur les haricots, mélange, puis incorpore carotte, amandes concassées et raisins secs.",
+      "Laisse reposer dix minutes avant de fermer : les épices ont besoin de ce temps pour se répartir dans toute la salade."
+    ],
+    "astuce": "Double la dose de cumin si tu trouves ça fade : c'est l'épice qui supporte le mieux le froid du frigo."
+  },
+  {
+    "slug": "haricots-rouges-ecrases-poivron-paprika",
+    "titre": "Haricots rouges écrasés, poivron et paprika",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "gourmand", "rapide"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 520 },
+      { "slug": "poivron-rouge", "quantite_g": 160 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "graines-de-courge", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince et égoutte les haricots rouges, garde-en un tiers entiers et écrase le reste à la fourchette.",
+      "Ajoute l'huile, le paprika, le sel et le poivre à la partie écrasée et travaille au dos de la fourchette jusqu'à obtenir une pâte souple.",
+      "Coupe le poivron en tout petits dés : crus, ils gardent leur croquant jusqu'au lendemain midi, et c'est tout l'intérêt du plat.",
+      "Mélange la pâte avec les haricots entiers, le poivron et le maïs égoutté, sans trop remuer.",
+      "Répands les graines de courge sur le dessus au moment de fermer la boîte, pour qu'elles ne ramollissent pas dans la pâte."
+    ],
+    "astuce": "Trop épais ? Une cuillère d'eau de conserve du maïs redonne du liant sans diluer le goût."
+  },
+  {
+    "slug": "salade-haricots-rouges-chou-citron-vert",
+    "titre": "Salade de haricots rouges, chou blanc et citron vert",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "gourmand", "rapide"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 500 },
+      { "slug": "chou-blanc", "quantite_g": 250 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "mayonnaise", "quantite_g": 40 },
+      { "slug": "huile-de-tournesol", "quantite_g": 30 },
+      { "slug": "citron-vert", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le chou blanc en quatre, retire le trognon dur du centre, puis émince chaque quart en lanières les plus fines possible.",
+      "Sale le chou, mélange et laisse-le dégorger dix minutes dans une passoire : il rend son eau maintenant plutôt que dans ta boîte.",
+      "Rince et égoutte les haricots rouges pendant que le chou dégorge.",
+      "Mélange la mayonnaise, l'huile, le jus de citron vert et le poivre pour obtenir une sauce fluide qui nappe sans coller.",
+      "Presse le chou entre tes mains pour l'essorer, puis mélange-le aux haricots, à la sauce et aux graines de tournesol."
+    ],
+    "astuce": "Le chou dégorgé et essoré tient trois jours au frigo sans mollir : prépare-en le double dimanche soir."
+  },
+  {
+    "slug": "salade-tofu-concombre-cacahuete",
+    "titre": "Salade de tofu, concombre et cacahuète",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "monde", "rapide"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 250 },
+      { "slug": "concombre", "quantite_g": 300 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 80 },
+      { "slug": "carotte", "quantite_g": 200 },
+      { "slug": "citron-vert", "quantite_g": 40 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "gingembre-frais", "quantite_g": 8 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Sors le tofu de son emballage, pose-le sur du papier absorbant avec une assiette lourde dessus et laisse-le s'égoutter dix minutes : gorgé d'eau, il ne prend aucun goût.",
+      "Pendant ce temps, délaye le beurre de cacahuète avec le jus de citron vert, l'huile, le gingembre râpé et le sel, en ajoutant trois cuillères d'eau tiède petit à petit jusqu'à obtenir une sauce nappante.",
+      "Coupe le tofu en cubes de deux centimètres et mélange-les tout de suite à la moitié de la sauce, pour qu'ils marinent.",
+      "Râpe la carotte au gros trou et taille le concombre épépiné en demi-lunes.",
+      "Mets le tofu mariné au fond de la boîte, les légumes par-dessus, et le reste de sauce dans un petit pot séparé à verser au dernier moment."
+    ],
+    "astuce": "Le tofu nature se mange froid tel quel, mais il ne pardonne pas la chaleur : cette boîte doit rester au frais jusqu'au repas."
+  },
+  {
+    "slug": "tofu-marine-curry-chou-raisins",
+    "titre": "Tofu mariné au curry, chou blanc et raisins secs",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "monde", "rapide"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 300 },
+      { "slug": "chou-blanc", "quantite_g": 250 },
+      { "slug": "raisins-secs", "quantite_g": 50 },
+      { "slug": "mayonnaise", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Presse le tofu dix minutes sous une assiette lestée, posé sur du papier absorbant, puis coupe-le en cubes.",
+      "Mélange l'huile, le curry, le jus de citron et le sel, verse sur les cubes de tofu et remue doucement : laisse-les prendre la couleur pendant que tu prépares le chou.",
+      "Émince le chou blanc très finement après avoir retiré le trognon, sale-le légèrement et laisse-le dégorger dix minutes dans une passoire.",
+      "Essore le chou entre tes mains, puis mélange-le à la mayonnaise et aux raisins secs.",
+      "Assemble le chou au fond de la boîte et le tofu doré par-dessus : posé dessous, il détremperait le chou."
+    ],
+    "astuce": "Le tofu est encore meilleur s'il marine toute une nuit : prépare la marinade la veille et assemble le matin."
+  },
+  {
+    "slug": "tofu-avocat-tomate-basilic",
+    "titre": "Tofu, avocat et tomate au basilic",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "healthy", "rapide"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 300 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "tomate", "quantite_g": 240 },
+      { "slug": "basilic-frais", "quantite_g": 8 },
+      { "slug": "huile-d-olive", "quantite_g": 35 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte le tofu dix minutes sous une assiette lestée : chaque cuillère d'eau retirée est une cuillère de vinaigrette absorbée à la place.",
+      "Coupe le tofu en tranches épaisses, puis en gros cubes, et sale-les directement — le tofu nature n'a aucun goût sans sel.",
+      "Épépine les tomates et coupe-les en quartiers, puis éponge-les rapidement dans du papier absorbant.",
+      "Mélange l'huile, le vinaigre balsamique et le poivre, verse sur le tofu et laisse reposer cinq minutes.",
+      "Ajoute la tomate, le basilic déchiré à la main et les cubes d'avocat au tout dernier moment, puis referme sans mélanger."
+    ],
+    "astuce": "Déchire le basilic, ne le coupe pas au couteau : la lame l'oxyde et il noircit en une heure."
+  },
+  {
+    "slug": "salade-tofu-fume-chou-pomme",
+    "titre": "Salade de tofu fumé, chou blanc et pomme",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "gourmand", "rapide"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-fume", "quantite_g": 300 },
+      { "slug": "chou-blanc", "quantite_g": 250 },
+      { "slug": "pomme", "quantite_g": 150 },
+      { "slug": "graines-de-tournesol", "quantite_g": 30 },
+      { "slug": "huile-de-tournesol", "quantite_g": 35 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "vinaigre-de-vin", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Émince le chou blanc en lanières fines après avoir ôté le trognon, sale-le et laisse-le dégorger dix minutes dans une passoire.",
+      "Coupe le tofu fumé en bâtonnets de la taille d'une allumette épaisse : le tofu fumé est déjà assaisonné, il n'a pas besoin de mariner.",
+      "Fouette la moutarde, le vinaigre et l'huile dans un bol jusqu'à ce que la sauce épaississe et devienne pâle — c'est la moutarde qui fait tenir l'ensemble.",
+      "Coupe la pomme en fines lamelles avec la peau et arrose-les d'une goutte de vinaigre pour qu'elles ne brunissent pas.",
+      "Essore le chou, mélange-le à la sauce, puis ajoute tofu, pomme et graines de tournesol et tasse dans la boîte."
+    ],
+    "astuce": "Une pomme un peu acide, du type verte, tient mieux le froid qu'une pomme sucrée qui devient farineuse."
+  },
+  {
+    "slug": "tofu-fume-mais-graines-courge",
+    "titre": "Tofu fumé, maïs et graines de courge",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "healthy", "rapide"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-fume", "quantite_g": 250 },
+      { "slug": "concombre", "quantite_g": 250 },
+      { "slug": "mais-en-conserve", "quantite_g": 200 },
+      { "slug": "graines-de-courge", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le tofu fumé en cubes : il se mange tel quel, sans cuisson, et c'est ce qui rend cette boîte faisable un dimanche soir fatigué.",
+      "Égoutte le maïs et rince-le rapidement pour retirer le sirop de conserve qui sucre inutilement la salade.",
+      "Coupe le concombre en deux, racle les graines à la cuillère et taille-le en cubes de la taille du tofu.",
+      "Mélange l'huile, le jus de citron, le sel et le poivre, verse sur le tofu et le maïs, et remue.",
+      "Ajoute le concombre et les graines de courge juste avant de fermer, pour que le concombre ne trempe pas dans la sauce toute la nuit."
+    ],
+    "astuce": "Si tu ne trouves que du tofu fumé en gros bloc, coupe tout d'un coup et congèle la moitié en cubes : ils se décongèlent en une nuit au frigo."
+  },
+  {
+    "slug": "salade-tofu-fume-radis-avocat",
+    "titre": "Salade de tofu fumé, radis et avocat",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "healthy", "rapide"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-fume", "quantite_g": 280 },
+      { "slug": "radis", "quantite_g": 200 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "graines-de-tournesol", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les fanes des radis, lave-les bien et taille-les en rondelles fines : elles restent croquantes une journée entière, c'est leur force en boîte.",
+      "Coupe le tofu fumé en cubes et mets-les dans le saladier avec les radis.",
+      "Presse le citron, ajoute l'huile, le sel et le poivre, et mélange pour enrober le tofu.",
+      "Coupe l'avocat en deux, retire le noyau, détaille la chair en cubes dans sa peau puis récupère-les à la cuillère.",
+      "Pose l'avocat sur le dessus avec les graines de tournesol, sans mélanger : il s'écrase dès qu'on remue et devient une purée grise."
+    ],
+    "astuce": "Un avocat mûr cède sous le pouce près de la queue : s'il est dur, laisse-le deux jours dans un sac papier avec une banane."
+  },
+  {
+    "slug": "tofu-fume-poivron-olives-paprika",
+    "titre": "Tofu fumé, poivron et olives au paprika",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "monde", "rapide"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-fume", "quantite_g": 280 },
+      { "slug": "poivron-rouge", "quantite_g": 160 },
+      { "slug": "olives-vertes", "quantite_g": 100 },
+      { "slug": "mais-en-conserve", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le tofu fumé en cubes et le poivron rouge en lanières fines, après avoir retiré graines et cloisons blanches.",
+      "Mélange l'huile et le paprika dans un bol jusqu'à obtenir une huile rouge : versée directement sur les aliments, l'épice reste en grumeaux.",
+      "Verse cette huile sur le tofu, mélange, sale très peu — le tofu fumé et les olives apportent déjà du sel.",
+      "Ajoute le maïs égoutté, le poivron et les olives coupées en rondelles, puis poivre.",
+      "Tasse dans la boîte et garde au frais : cette salade se mange froide, sans réchauffage, et c'est fait pour."
+    ],
+    "astuce": "Ajoute une cuillère de vinaigre de vin si tu trouves ça trop rond : l'acidité réveille le fumé du tofu."
+  },
+  {
+    "slug": "salade-avocat-mais-graines-courge",
+    "titre": "Salade d'avocat, maïs et graines de courge",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "healthy", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "mais-en-conserve", "quantite_g": 250 },
+      { "slug": "graines-de-courge", "quantite_g": 80 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte le maïs et rince-le sous l'eau froide pour enlever le sirop de conservation.",
+      "Verse les graines de courge et de tournesol dans un bol et écrase-les grossièrement sous le plat d'un couteau : entières, elles roulent et on ne les sent pas.",
+      "Mélange le maïs, les graines, l'huile, le sel et le poivre.",
+      "Coupe l'avocat en cubes et écrase-en la moitié à la fourchette dans la salade : ça remplace la crème et lie tout l'ensemble.",
+      "Pose les cubes d'avocat restants sur le dessus et referme la boîte sans mélanger davantage."
+    ],
+    "astuce": "Ce sont les graines qui font les protéines de cette boîte : ne réduis pas la dose, c'est ce qui en fait un repas et pas un accompagnement."
+  },
+  {
+    "slug": "chou-blanc-pomme-graines-courge",
+    "titre": "Chou blanc, pomme et graines de courge",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "gourmand", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "chou-blanc", "quantite_g": 300 },
+      { "slug": "pomme", "quantite_g": 300 },
+      { "slug": "graines-de-courge", "quantite_g": 90 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "mayonnaise", "quantite_g": 60 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Retire le trognon du chou et émince-le en lanières les plus fines que tu peux, puis sale et laisse dégorger dix minutes dans une passoire.",
+      "Presse le citron dans un grand bol et coupe les pommes en fines lamelles avec la peau, directement dedans, pour qu'elles ne brunissent pas.",
+      "Ajoute la mayonnaise et la moutarde aux pommes et mélange : la moutarde casse le gras de la mayonnaise et rend la sauce moins lourde.",
+      "Essore le chou entre tes mains — tu dois voir couler un vrai filet d'eau — puis ajoute-le au bol.",
+      "Écrase les graines de courge et de tournesol sous un couteau, ajoute-les et mélange une dernière fois."
+    ],
+    "astuce": "Cette salade tient deux jours sans mollir, à condition d'avoir vraiment fait dégorger le chou."
+  },
+  {
+    "slug": "chou-blanc-carotte-sauce-cacahuete",
+    "titre": "Chou blanc, carotte et sauce cacahuète",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "monde", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "chou-blanc", "quantite_g": 300 },
+      { "slug": "carotte", "quantite_g": 250 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 120 },
+      { "slug": "mais-en-conserve", "quantite_g": 200 },
+      { "slug": "citron-vert", "quantite_g": 50 },
+      { "slug": "gingembre-frais", "quantite_g": 10 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Émince le chou en lanières fines, sale-le et laisse-le dégorger dix minutes dans une passoire pendant que tu fais la sauce.",
+      "Mets le beurre de cacahuète dans un bol, presse le citron vert dessus, ajoute le gingembre râpé, le piment, et mélange : il va d'abord durcir, c'est normal.",
+      "Ajoute de l'eau tiède cuillère par cuillère en fouettant, jusqu'à obtenir une sauce de la texture d'une crème liquide épaisse.",
+      "Râpe les carottes au gros trou et égoutte le maïs.",
+      "Essore le chou, mélange-le aux carottes et au maïs, puis verse la sauce et remue jusqu'à ce que tout soit enrobé."
+    ],
+    "astuce": "Prends du beurre de cacahuète sans sucre ajouté : les versions sucrées transforment la sauce en dessert."
+  },
+  {
+    "slug": "salade-lentilles-tomate-oignon-rouge",
+    "titre": "Salade de lentilles, tomate et oignon rouge",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-vertes", "quantite_g": 160 },
+      { "slug": "riz-blanc", "quantite_g": 100 },
+      { "slug": "tomate", "quantite_g": 240 },
+      { "slug": "oignon-rouge", "quantite_g": 55 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "vinaigre-de-vin", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les lentilles dans une casserole avec trois fois leur volume d'eau froide non salée et porte à frémissement : le sel en début de cuisson les garde dures.",
+      "Ajoute le riz dans une seconde casserole d'eau bouillante salée et compte le temps indiqué sur le paquet, en général douze minutes.",
+      "Laisse cuire les lentilles vingt minutes puis goûte-en une : elle doit céder sous la dent sans s'écraser, sinon la salade tourne en purée.",
+      "Égoutte lentilles et riz, étale-les sur une grande assiette et laisse-les tiédir dix minutes — assaisonnés tièdes, ils boivent la vinaigrette.",
+      "Ajoute l'huile, le vinaigre, le sel, le poivre, la tomate épépinée en dés et l'oignon rouge émincé, puis mélange et laisse refroidir avant de fermer la boîte."
+    ],
+    "astuce": "Une boîte fermée sur des lentilles encore chaudes transpire et devient aigre : attends qu'elle soit froide au toucher."
+  },
+  {
+    "slug": "lentilles-curry-carotte-raisins",
+    "titre": "Lentilles au curry, carotte et raisins secs",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-vertes", "quantite_g": 160 },
+      { "slug": "carotte", "quantite_g": 250 },
+      { "slug": "raisins-secs", "quantite_g": 50 },
+      { "slug": "amandes", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 35 },
+      { "slug": "curry", "quantite_g": 6 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire les lentilles vingt minutes dans une grande casserole d'eau froide non salée, à petits bouillons.",
+      "Pendant ce temps, coupe les carottes en petits dés et fais-les revenir cinq minutes dans une poêle avec un tiers de l'huile, à feu moyen, juste pour les attendrir.",
+      "Ajoute le curry dans la poêle et remue trente secondes : chauffée dans le gras, l'épice perd son goût de poudre et devient parfumée.",
+      "Égoutte les lentilles, verse-les dans la poêle hors du feu avec les raisins secs, le reste d'huile, le sel et le poivre, et mélange.",
+      "Laisse refroidir complètement, puis ajoute les amandes concassées et referme la boîte."
+    ],
+    "astuce": "Ne mets les amandes qu'une fois le mélange froid : dans le chaud, elles ramollissent et perdent tout leur intérêt."
+  },
+  {
+    "slug": "salade-lentilles-betterave-noix",
+    "titre": "Salade de lentilles, betterave et noix",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-vertes", "quantite_g": 160 },
+      { "slug": "betterave-cuite", "quantite_g": 250 },
+      { "slug": "noix", "quantite_g": 40 },
+      { "slug": "echalote", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Cuis les lentilles vingt minutes dans de l'eau froide non salée, à frémissement, et goûte avant d'égoutter : elles doivent être fermes.",
+      "Égoutte-les et étale-les sur une assiette pour qu'elles refroidissent vite sans continuer à cuire dans leur chaleur.",
+      "Émince l'échalote très finement et laisse-la cinq minutes dans le vinaigre balsamique : le vinaigre la dompte et enlève son piquant.",
+      "Coupe la betterave en cubes et éponge-les dans du papier absorbant, sinon tout le plat devient rose et humide.",
+      "Mélange les lentilles avec l'échalote vinaigrée, l'huile, le sel et le poivre, ajoute la betterave et les noix, et referme une fois froid."
+    ],
+    "astuce": "Garde les noix dans un coin de la boîte plutôt que mélangées : elles restent croquantes au lieu de se gorger de vinaigrette."
+  },
+  {
+    "slug": "lentilles-courgette-grillee-citron",
+    "titre": "Lentilles, courgette grillée et citron",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-vertes", "quantite_g": 160 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "riz-blanc", "quantite_g": 80 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les lentilles à cuire vingt minutes dans l'eau froide non salée et le riz douze minutes dans l'eau bouillante salée, dans deux casseroles.",
+      "Coupe la courgette en rondelles d'un demi-centimètre et fais-les griller dans une poêle très chaude avec un filet d'huile, sans les remuer pendant trois minutes.",
+      "Retourne les rondelles quand elles sont marquées de brun : c'est cette coloration qui donne le goût, une courgette pâle n'a aucun intérêt froide.",
+      "Égoutte lentilles et riz, mélange-les avec le reste d'huile, le jus de citron, le sel et le poivre pendant qu'ils sont tièdes.",
+      "Ajoute les courgettes grillées et les graines de tournesol, laisse refroidir à découvert, puis ferme la boîte."
+    ],
+    "astuce": "Sale les courgettes seulement après la cuisson : salées avant, elles rendent leur eau et bouillent au lieu de griller."
+  },
+  {
+    "slug": "lentilles-corail-lait-coco-curcuma",
+    "titre": "Lentilles corail au lait de coco et curcuma",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 150 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "carotte", "quantite_g": 250 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "curcuma", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais revenir l'oignon émincé et les carottes en petits dés cinq minutes dans l'huile, à feu moyen, jusqu'à ce que l'oignon devienne translucide.",
+      "Ajoute le curcuma et remue trente secondes dans l'huile chaude, puis verse les lentilles corail rincées.",
+      "Couvre d'eau à hauteur d'un doigt au-dessus des lentilles et laisse cuire douze minutes à couvert : les lentilles corail se défont, c'est voulu, on veut un écrasé épais.",
+      "Verse le lait de coco, sale, poivre, et laisse réduire trois minutes sans couvercle jusqu'à ce que la cuillère laisse une trace au fond de la casserole.",
+      "Laisse refroidir à découvert avant de mettre en boîte : ce plat se mange froid à la cuillère, et il épaissit encore au frigo."
+    ],
+    "astuce": "S'il est trop épais le lendemain, deux cuillères d'eau et un coup de fourchette lui rendent sa texture, même froid."
+  },
+  {
+    "slug": "lentilles-corail-epinards-citron",
+    "titre": "Lentilles corail, épinards et citron",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 150 },
+      { "slug": "epinards-surgeles", "quantite_g": 300 },
+      { "slug": "riz-basmati", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les lentilles corail à l'eau froide jusqu'à ce que l'eau ne soit plus trouble, puis mets-les à cuire dix minutes dans deux fois leur volume d'eau.",
+      "Fais cuire le riz basmati douze minutes dans une autre casserole d'eau bouillante salée.",
+      "Mets les épinards surgelés dans une poêle avec l'huile et le cumin, à feu vif, et laisse-les rendre toute leur eau puis l'évaporer : compte huit minutes, jusqu'à ce que la poêle grésille au lieu de bouillir.",
+      "Mélange lentilles, riz et épinards hors du feu, ajoute le jus de citron, le sel et le poivre, et goûte : ce plat froid a besoin de plus de citron que tu ne le penses.",
+      "Étale le mélange dans un plat pour qu'il refroidisse vite, puis remplis la boîte."
+    ],
+    "astuce": "Si les épinards restent trop humides, la boîte devient une soupe : continue à les faire sécher à la poêle jusqu'à ce qu'ils se détachent en tas compact."
+  },
+  {
+    "slug": "salade-pommes-de-terre-oeufs-cornichons",
+    "titre": "Salade de pommes de terre, œufs durs et cornichons",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand", "famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "cornichons", "quantite_g": 80 },
+      { "slug": "mayonnaise", "quantite_g": 60 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres sans les éplucher et mets-les dans une casserole d'eau froide salée.",
+      "Porte à ébullition et compte quinze minutes : la pointe du couteau doit entrer sans résistance mais le cube doit garder sa forme.",
+      "Dans une deuxième casserole, plonge les œufs dans l'eau bouillante et compte neuf minutes exactement, puis passe-les sous l'eau froide pour arrêter la cuisson et faciliter l'écalage.",
+      "Égoutte les pommes de terre et laisse-les tiédir dix minutes : mélangées brûlantes à la mayonnaise, elles la font tourner.",
+      "Mélange mayonnaise, moutarde, sel et poivre, ajoute les pommes de terre, les œufs coupés en quartiers, les cornichons en rondelles et la ciboulette ciselée."
+    ],
+    "astuce": "Neuf minutes donnent un jaune juste pris qui ne s'effrite pas ; à sept minutes il coule et salit toute la boîte."
+  },
+  {
+    "slug": "oeufs-durs-riz-petits-pois",
+    "titre": "Œufs durs, riz et petits pois",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "riz-blanc", "quantite_g": 120 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 250 },
+      { "slug": "mayonnaise", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais bouillir une grande casserole d'eau salée, mets le riz et compte douze minutes.",
+      "Ajoute les petits pois surgelés dans la même eau les trois dernières minutes : ça évite une casserole de plus à laver.",
+      "Pendant ce temps, cuis les œufs neuf minutes dans une petite casserole d'eau bouillante, puis refroidis-les sous le robinet avant de les écaler.",
+      "Égoutte riz et petits pois, rince-les à l'eau froide pour arrêter la cuisson et enlever l'amidon qui collerait tout en bloc, puis égoutte à fond.",
+      "Mélange avec la mayonnaise, l'huile, le sel, le poivre et le persil ciselé, et ajoute les œufs coupés en quartiers en dernier."
+    ],
+    "astuce": "Rincer le riz à l'eau froide est ce qui fait la différence entre une salade de riz et un bloc compact."
+  },
+  {
+    "slug": "oeufs-durs-haricots-verts-pommes-de-terre",
+    "titre": "Œufs durs, haricots verts et pommes de terre",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "haricots-verts-surgeles", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 450 },
+      { "slug": "huile-d-olive", "quantite_g": 35 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "vinaigre-de-vin", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les pommes de terre coupées en cubes dans une casserole d'eau froide salée et fais-les cuire quinze minutes à partir de l'ébullition.",
+      "Ajoute les haricots verts surgelés dans la même casserole les six dernières minutes : ils doivent rester vifs et un peu fermes, pas gris et mous.",
+      "Cuis les œufs neuf minutes à part, refroidis-les sous l'eau froide, écale-les et coupe-les en quartiers.",
+      "Fouette la moutarde avec le vinaigre puis ajoute l'huile en filet en continuant de battre : la sauce doit devenir crémeuse et tenir sur la cuillère.",
+      "Assaisonne les légumes encore tièdes pour qu'ils absorbent la sauce, laisse refroidir, puis pose les œufs par-dessus."
+    ],
+    "astuce": "Si les haricots verts ont trop cuit, plonge-les trente secondes dans un bol d'eau glacée : ils reprennent de la tenue et de la couleur."
+  },
+  {
+    "slug": "oeufs-durs-quinoa-tomate-basilic",
+    "titre": "Œufs durs, quinoa et tomate au basilic",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "quinoa", "quantite_g": 120 },
+      { "slug": "tomate", "quantite_g": 240 },
+      { "slug": "basilic-frais", "quantite_g": 8 },
+      { "slug": "huile-d-olive", "quantite_g": 40 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince le quinoa dans une passoire fine sous l'eau froide en le frottant entre tes doigts : sans ce rinçage il garde un goût amer de savon.",
+      "Fais-le cuire quinze minutes dans deux fois son volume d'eau bouillante salée, puis laisse-le gonfler cinq minutes hors du feu, couvert.",
+      "Cuis les œufs neuf minutes dans l'eau bouillante, refroidis-les sous l'eau froide et écale-les.",
+      "Épépine les tomates et coupe-les en dés, puis mélange-les au quinoa tiède avec l'huile, le jus de citron, le sel et le poivre.",
+      "Ajoute le basilic déchiré à la main et les œufs en quartiers une fois le quinoa complètement froid."
+    ],
+    "astuce": "Le quinoa est cuit quand chaque grain montre un petit germe blanc en spirale : avant ça, il craque sous la dent."
+  },
+  {
+    "slug": "omelette-froide-courgettes-curcuma",
+    "titre": "Omelette froide aux courgettes et au curcuma",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 360 },
+      { "slug": "courgette", "quantite_g": 350 },
+      { "slug": "pomme-de-terre", "quantite_g": 350 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "curcuma", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en tranches fines et la courgette en rondelles, puis fais-les cuire douze minutes à couvert dans la poêle avec l'huile et l'oignon émincé, à feu moyen.",
+      "Remue de temps en temps : les légumes doivent être fondants et légèrement dorés, pas croquants, sinon l'omelette sera dure à couper froide.",
+      "Bats les œufs avec le curcuma, le sel et le poivre, puis verse-les dans la poêle et baisse le feu au minimum.",
+      "Laisse prendre huit minutes sans y toucher : le dessus doit rester juste humide et les bords se décoller tout seuls de la poêle.",
+      "Retourne l'omelette sur une assiette, laisse-la refroidir complètement, puis coupe-la en parts épaisses et empile-les dans la boîte."
+    ],
+    "astuce": "Une omelette froide se coupe net et se mange à la main : c'est la seule boîte de cette liste qui n'a même pas besoin de fourchette."
+  },
+  {
+    "slug": "salade-quinoa-courgette-tournesol",
+    "titre": "Salade de quinoa, courgette et graines de tournesol",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 180 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince le quinoa sous l'eau froide en le frottant entre tes doigts, puis fais-le cuire quinze minutes dans deux fois son volume d'eau salée.",
+      "Coupe la courgette en petits dés et fais-les sauter cinq minutes dans une poêle chaude avec un tiers de l'huile, sans couvercle, pour qu'ils dorent au lieu de bouillir.",
+      "Égoutte le quinoa, étale-le sur une assiette et laisse-le tiédir : c'est tiède qu'il absorbe le citron et l'huile.",
+      "Mélange le quinoa avec le reste d'huile, le jus de citron, le sel et le poivre, puis ajoute la courgette.",
+      "Coupe les tomates cerises en deux, ajoute-les avec les graines de tournesol, et attends le refroidissement complet pour fermer."
+    ],
+    "astuce": "Le quinoa double de volume à la cuisson : si ta boîte paraît trop pleine, c'est normal, il ne gonflera plus."
+  },
+  {
+    "slug": "salade-quinoa-mangue-graines-courge",
+    "titre": "Salade de quinoa, mangue et graines de courge",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 180 },
+      { "slug": "mangue", "quantite_g": 250 },
+      { "slug": "graines-de-courge", "quantite_g": 50 },
+      { "slug": "citron-vert", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "coriandre-fraiche", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince le quinoa longuement, puis fais-le cuire quinze minutes dans deux fois son volume d'eau bouillante salée et laisse-le reposer cinq minutes couvert.",
+      "Pèle la mangue, coupe-la en deux de part et d'autre du noyau plat, puis taille la chair en cubes d'un centimètre.",
+      "Étale le quinoa sur une assiette pour qu'il refroidisse vite sans coller, puis mélange-le à l'huile, au jus de citron vert, au sel et au poivre.",
+      "Ajoute la mangue, les graines de courge et la coriandre ciselée, tiges comprises.",
+      "Ferme la boîte une fois le quinoa froid : sur du quinoa chaud, la mangue cuit et devient filandreuse."
+    ],
+    "astuce": "Une mangue mûre cède légèrement sous le pouce ; trop ferme, elle reste acide et ne sucrera pas la salade."
+  },
+  {
+    "slug": "salade-quinoa-brocoli-amandes",
+    "titre": "Salade de quinoa, brocoli et amandes",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 180 },
+      { "slug": "brocoli-surgele", "quantite_g": 350 },
+      { "slug": "amandes", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "citron", "quantite_g": 50 },
+      { "slug": "ail-en-poudre", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince le quinoa et fais-le cuire quinze minutes dans deux fois son volume d'eau bouillante salée.",
+      "Ajoute le brocoli surgelé dans la même casserole les cinq dernières minutes : il doit rester vert vif et croquer un peu sous la dent.",
+      "Égoutte le tout et passe-le trente secondes sous l'eau froide pour figer la couleur du brocoli, puis laisse égoutter à fond.",
+      "Mélange l'huile, le jus de citron, l'ail en poudre, le sel et le poivre, verse sur le quinoa et le brocoli encore tièdes.",
+      "Ajoute les amandes grossièrement concassées quand le mélange est froid, et tasse dans la boîte."
+    ],
+    "astuce": "Un brocoli trop cuit devient kaki et sent le chou dans la boîte fermée : cinq minutes suffisent, pas plus."
+  },
+  {
+    "slug": "oeufs-brouilles-poivron-paprika-matin",
+    "titre": "Œufs brouillés au poivron et au paprika",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 4,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "poivron-rouge", "quantite_g": 160 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "graines-de-courge", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe le poivron en tout petits dés et mets-les dans un grand bol avec l'huile et le paprika, puis passe-les deux minutes au micro-ondes.",
+      "Casse les œufs dans le bol chaud, sale et bats à la fourchette jusqu'à ce que le blanc et le jaune soient complètement mélangés.",
+      "Remets au micro-ondes une minute, sors le bol et remue vigoureusement : c'est ce brassage à mi-cuisson qui fait des œufs crémeux plutôt qu'un bloc caoutchouteux.",
+      "Remets trente secondes à une minute selon la puissance, en t'arrêtant quand les œufs sont encore un peu brillants — ils finissent de cuire dans le bol.",
+      "Coupe l'avocat en tranches, pose-le à côté et parsème les graines de courge sur les œufs."
+    ],
+    "astuce": "Utilise un bol deux fois plus grand que nécessaire : les œufs gonflent beaucoup et débordent dans un bol juste."
+  },
+  {
+    "slug": "oeufs-brouilles-champignons-persil-matin",
+    "titre": "Œufs brouillés aux champignons et persil",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "champignon-de-paris", "quantite_g": 200 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Essuie les champignons avec un papier humide au lieu de les laver : lavés, ils se gorgent d'eau et détrempent les œufs.",
+      "Coupe-les en lamelles, mets-les dans un grand bol avec l'huile et passe-les deux minutes au micro-ondes, puis jette l'eau rendue au fond du bol.",
+      "Casse les œufs dessus, sale, poivre et bats à la fourchette avant de remettre une minute au micro-ondes.",
+      "Remue à fond, remets une minute, et arrête dès que les œufs sont pris mais encore luisants.",
+      "Ajoute le persil ciselé et les amandes concassées au moment de servir, pour garder leur croquant."
+    ],
+    "astuce": "Jeter l'eau des champignons avant d'ajouter les œufs est la seule chose qui sépare des œufs brouillés d'une soupe grise."
+  },
+  {
+    "slug": "omelette-micro-ondes-courgette-curcuma",
+    "titre": "Omelette au micro-ondes, courgette et curcuma",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "courgette", "quantite_g": 250 },
+      { "slug": "pomme-de-terre", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "curcuma", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la pomme de terre en dés d'un centimètre maximum et la courgette en petits dés, puis mets tout dans un plat avec l'huile.",
+      "Couvre d'une assiette et passe quatre minutes au micro-ondes : les dés doivent s'écraser sous la fourchette, sinon remets une minute.",
+      "Bats les œufs avec le curcuma, le sel et le poivre, puis verse-les sur les légumes chauds et mélange une fois.",
+      "Remets au micro-ondes deux minutes à couvert, jusqu'à ce que le centre ne soit plus liquide quand tu inclines le plat.",
+      "Laisse reposer une minute avant de couper en deux : l'omelette raffermit en refroidissant légèrement."
+    ],
+    "astuce": "Des dés de pomme de terre plus gros qu'un centimètre restent crus au cœur, même après six minutes."
+  },
+  {
+    "slug": "oeufs-poches-micro-ondes-avocat-tomate",
+    "titre": "Œufs pochés au micro-ondes, avocat et tomate",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 3,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["proteines", "rapide", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "avocat", "quantite_g": 200 },
+      { "slug": "graines-de-tournesol", "quantite_g": 30 },
+      { "slug": "tomate", "quantite_g": 240 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Remplis quatre bols ou tasses d'eau à mi-hauteur et casse un œuf dans chacun : l'œuf doit être entièrement recouvert d'eau, sinon le jaune éclate.",
+      "Perce le jaune d'un coup de pointe de couteau — c'est ce qui empêche la pression de le faire exploser au micro-ondes.",
+      "Passe une minute à une minute trente : le blanc doit être opaque et le jaune encore mou au toucher.",
+      "Sors les œufs à l'écumoire ou à la cuillère, pose-les sur du papier absorbant quelques secondes pour retirer l'eau.",
+      "Écrase l'avocat sur les assiettes avec l'huile, le sel et le poivre, pose les œufs et la tomate en tranches, puis parsème les graines de tournesol."
+    ],
+    "astuce": "Chaque micro-ondes est différent : fais un test à une minute la première fois, tu ajusteras de dix secondes les fois suivantes."
+  },
+  {
+    "slug": "oeufs-brouilles-epinards-graines-courge",
+    "titre": "Œufs brouillés aux épinards et graines de courge",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["proteines", "healthy", "rapide"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "epinards-surgeles", "quantite_g": 250 },
+      { "slug": "graines-de-courge", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "ail-en-poudre", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les épinards surgelés dans un grand bol avec l'huile et l'ail en poudre, couvre et passe trois minutes au micro-ondes.",
+      "Verse l'eau rendue par les épinards dans l'évier en retenant les feuilles à la fourchette : c'est l'étape qui décide de la texture finale.",
+      "Casse les œufs dessus, sale, poivre et bats à la fourchette.",
+      "Remets deux minutes, remue à fond, puis remets trente secondes à une minute jusqu'à ce que les œufs soient pris mais encore brillants.",
+      "Parsème les graines de courge par-dessus juste avant de manger."
+    ],
+    "astuce": "Les épinards surgelés en portions individuelles se dosent à l'œil : compte trois palets par personne."
+  },
+  {
+    "slug": "tofu-brouille-poivrons-paprika",
+    "titre": "Tofu brouillé aux poivrons et paprika",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["proteines", "rapide", "healthy"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 300 },
+      { "slug": "poivron-rouge", "quantite_g": 160 },
+      { "slug": "graines-de-tournesol", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "paprika", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Presse le tofu entre deux feuilles de papier absorbant en appuyant fort avec la paume : l'eau qui part, c'est de la place pour le goût.",
+      "Émiette-le à la main dans un bol, en morceaux irréguliers de la taille d'un pois — c'est cette irrégularité qui imite les œufs brouillés.",
+      "Coupe le poivron en petits dés, ajoute-les avec l'huile, le paprika, le sel et le poivre, et mélange bien pour colorer tout le tofu.",
+      "Passe trois minutes au micro-ondes à couvert, remue, puis remets deux minutes : le tofu doit être chaud à cœur et le poivron encore un peu ferme.",
+      "Parsème les graines de tournesol et sers tout de suite, avant que le tofu ne rende de l'eau."
+    ],
+    "astuce": "Le tofu n'a aucun goût propre : s'il te semble fade, c'est presque toujours qu'il manque du sel, pas du paprika."
+  },
+  {
+    "slug": "tofu-brouille-champignons-ciboulette",
+    "titre": "Tofu brouillé aux champignons et ciboulette",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["proteines", "healthy", "rapide"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 300 },
+      { "slug": "champignon-de-paris", "quantite_g": 200 },
+      { "slug": "amandes", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Essuie les champignons au papier humide, coupe-les en lamelles et mets-les dans un bol avec l'huile pour trois minutes au micro-ondes.",
+      "Vide l'eau rendue au fond du bol : sans ça, le tofu va bouillir dedans au lieu de se colorer.",
+      "Presse le tofu dans du papier absorbant, émiette-le à la main et ajoute-le aux champignons avec le sel et le poivre.",
+      "Passe trois minutes à couvert en remuant à mi-parcours, jusqu'à ce que l'ensemble soit chaud et sec au toucher de la fourchette.",
+      "Cisèle la ciboulette, ajoute-la hors du micro-ondes avec les amandes concassées, et mélange une dernière fois."
+    ],
+    "astuce": "Si tu es pressé, remplace les champignons frais par des champignons en conserve bien égouttés : deux minutes de gagnées."
+  },
+  {
+    "slug": "bol-banane-cacahuete-chia",
+    "titre": "Bol de banane, cacahuète et graines de chia",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 70 },
+      { "slug": "graines-de-chia", "quantite_g": 25 },
+      { "slug": "lait-de-coco", "quantite_g": 100 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Écrase les bananes à la fourchette dans un bol jusqu'à obtenir une purée avec encore quelques morceaux : totalement lisse, c'est de la compote.",
+      "Ajoute le lait de coco et les graines de chia, mélange, et laisse reposer dix minutes le temps que les graines gonflent et épaississent le tout.",
+      "Réchauffe le beurre de cacahuète dix secondes entre tes mains autour du pot pour qu'il coule plus facilement, puis verse-le en filet.",
+      "Termine par le miel et mélange à peine, pour garder des veines de cacahuète visibles dans le bol.",
+      "Mange tout de suite ou garde-le au frais : au-delà d'une heure, la banane brunit mais le goût ne change pas."
+    ],
+    "astuce": "Prépare-le la veille dans un bocal : les graines de chia auront tout absorbé et la texture sera celle d'un flan."
+  },
+  {
+    "slug": "pomme-rapee-cacahuete-raisins",
+    "titre": "Pomme râpée, cacahuète et raisins secs",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pomme", "quantite_g": 300 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 80 },
+      { "slug": "raisins-secs", "quantite_g": 50 },
+      { "slug": "graines-de-tournesol", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Râpe les pommes avec la peau au gros trou de la râpe, directement dans le bol : la peau tient à la râpe et apporte de la texture.",
+      "Mélange tout de suite avec le beurre de cacahuète, qui empêche la pomme de brunir en l'enrobant.",
+      "Ajoute les raisins secs et remue : ils vont absorber un peu du jus de pomme et devenir moelleux en quelques minutes.",
+      "Parsème les graines de tournesol au dernier moment pour qu'elles restent croquantes.",
+      "Sers dans deux bols, et racle bien le fond où se concentre le jus sucré de la pomme."
+    ],
+    "astuce": "Une pomme un peu acide contrebalance le gras de la cacahuète ; une pomme très sucrée rend le bol écœurant."
+  },
+  {
+    "slug": "bol-poire-cacahuete-noisettes",
+    "titre": "Bol de poire, cacahuète et noisettes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "poire", "quantite_g": 320 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 80 },
+      { "slug": "noisettes", "quantite_g": 30 },
+      { "slug": "miel", "quantite_g": 25 },
+      { "slug": "graines-de-chia", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "Coupe les poires en deux, enlève le cœur à la pointe du couteau et taille la chair en cubes, sans éplucher.",
+      "Mets le beurre de cacahuète et le miel dans un bol et travaille-les ensemble à la cuillère jusqu'à obtenir une pâte homogène et souple.",
+      "Ajoute les cubes de poire et mélange délicatement pour les enrober sans les écraser.",
+      "Concasse les noisettes en appuyant dessus avec le plat d'un couteau, d'une seule pression franche pour qu'elles ne sautent pas partout.",
+      "Répartis dans deux bols, parsème noisettes et graines de chia, et mange dans les minutes qui suivent."
+    ],
+    "astuce": "Si les poires sont dures, écrase-en la moitié à la fourchette avec le miel : ça fait une purée qui parfume tout le bol."
+  },
+  {
+    "slug": "compote-cacahuete-graines-tournesol",
+    "titre": "Compote, cacahuète et graines de tournesol",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "compote-de-pomme-sans-sucre", "quantite_g": 300 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 80 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "banane", "quantite_g": 120 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 8 }
+    ],
+    "etapes": [
+      "Verse la compote dans un bol et ajoute le cacao en le tamisant entre tes doigts : versé en tas, il fait des grumeaux qui ne partent plus.",
+      "Mélange jusqu'à ce que la compote soit uniformément brune, sans traces claires.",
+      "Ajoute le beurre de cacahuète et remue seulement trois ou quatre fois, pour laisser des marbrures.",
+      "Coupe la banane en rondelles et pose-les sur le dessus.",
+      "Termine par les graines de tournesol et sers immédiatement, avant que le cacao ne se dépose au fond."
+    ],
+    "astuce": "Le cacao non sucré est amer : si le résultat te paraît sévère, une cuillère de miel suffit à l'équilibrer."
+  },
+  {
+    "slug": "bol-mangue-cacahuete-coco",
+    "titre": "Bol de mangue, cacahuète et coco",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "monde", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "mangue", "quantite_g": 300 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 80 },
+      { "slug": "lait-de-coco", "quantite_g": 120 },
+      { "slug": "graines-de-courge", "quantite_g": 25 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Pose la mangue debout et tranche de chaque côté du noyau plat, puis quadrille la chair et récupère les cubes à la cuillère.",
+      "Secoue la boîte de lait de coco avant de l'ouvrir : la partie solide remonte toujours en haut et il faut la remélanger.",
+      "Fouette le lait de coco avec le beurre de cacahuète et le miel jusqu'à obtenir une crème lisse, en ajoutant une cuillère d'eau si c'est trop épais.",
+      "Répartis cette crème au fond de deux bols et pose les cubes de mangue par-dessus.",
+      "Parsème les graines de courge et mange sans attendre, tant que la mangue est froide et la crème encore fluide."
+    ],
+    "astuce": "Le reste de lait de coco se congèle en glaçons : tu les réutilises un par un pour les prochains bols."
+  },
+  {
+    "slug": "pudding-chia-lait-coco-banane",
+    "titre": "Pudding de chia au lait de coco et banane",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "graines-de-chia", "quantite_g": 60 },
+      { "slug": "lait-de-coco", "quantite_g": 250 },
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "miel", "quantite_g": 30 },
+      { "slug": "noisettes", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Mélange les graines de chia, le lait de coco, le miel et dix centilitres d'eau dans un bocal, en fouettant vraiment fort trente secondes.",
+      "Attends cinq minutes puis fouette une seconde fois : les graines se collent en paquets si on ne casse pas les grumeaux à ce moment-là.",
+      "Ferme le bocal et laisse-le au frigo au moins quatre heures, idéalement toute la nuit — c'est le temps qu'il faut aux graines pour gonfler.",
+      "Le matin, remue une fois et vérifie la texture : elle doit être celle d'un flan souple, pas d'une soupe.",
+      "Coupe les bananes en rondelles, pose-les dessus avec les noisettes concassées, et mange à la cuillère."
+    ],
+    "astuce": "Trop liquide au réveil ? Une cuillère de chia en plus et quinze minutes de patience rattrapent tout."
+  },
+  {
+    "slug": "pudding-chia-cacao-dattes",
+    "titre": "Pudding de chia au cacao et dattes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "gourmand", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "graines-de-chia", "quantite_g": 60 },
+      { "slug": "lait-de-coco", "quantite_g": 250 },
+      { "slug": "dattes", "quantite_g": 80 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 10 },
+      { "slug": "noix", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "Dénoyaute les dattes et coupe-les en petits morceaux : elles sucrent le pudding sans une cuillère de sucre ajouté.",
+      "Tamise le cacao entre tes doigts au-dessus du bocal, ajoute le lait de coco et dix centilitres d'eau, et fouette jusqu'à ce qu'il n'y ait plus de poudre sèche en surface.",
+      "Ajoute les graines de chia et les dattes, fouette fort, attends cinq minutes et fouette une seconde fois pour casser les paquets.",
+      "Laisse au frigo toute la nuit : au bout de quatre heures le pudding est pris, mais les dattes ont besoin de plus de temps pour fondre.",
+      "Le matin, remue, répartis dans deux bols et parsème les noix concassées."
+    ],
+    "astuce": "Des dattes trop sèches restent dures : trempe-les dix minutes dans de l'eau chaude avant de les couper."
+  },
+  {
+    "slug": "chia-fruits-rouges-tournesol",
+    "titre": "Chia, fruits rouges et graines de tournesol",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "graines-de-chia", "quantite_g": 60 },
+      { "slug": "lait-de-coco", "quantite_g": 220 },
+      { "slug": "fruits-rouges-surgeles", "quantite_g": 250 },
+      { "slug": "graines-de-tournesol", "quantite_g": 30 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Sors les fruits rouges du congélateur et mets-les dans un bol au frigo la veille : ils décongèlent lentement en rendant un jus sirupeux qu'on garde.",
+      "Fouette les graines de chia avec le lait de coco, le miel et dix centilitres d'eau, attends cinq minutes, puis fouette une seconde fois.",
+      "Laisse prendre au frigo toute la nuit à côté des fruits.",
+      "Le matin, remue le pudding et verse les fruits rouges avec leur jus par-dessus, sans mélanger, pour garder les deux couches visibles.",
+      "Parsème les graines de tournesol et mange à la cuillère en descendant dans les couches."
+    ],
+    "astuce": "Ne décongèle pas les fruits au micro-ondes : ils s'écrasent et deviennent une purée tiède au lieu de fruits entiers."
+  },
+  {
+    "slug": "bol-banane-amandes-cacao",
+    "titre": "Bol de banane, amandes et cacao",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "banane", "quantite_g": 360 },
+      { "slug": "amandes", "quantite_g": 70 },
+      { "slug": "lait-de-coco", "quantite_g": 150 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 10 },
+      { "slug": "miel", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "Écrase deux bananes à la fourchette dans un bol et garde la troisième pour la couper en rondelles.",
+      "Tamise le cacao au-dessus de la purée de banane, ajoute le lait de coco et le miel, et mélange jusqu'à obtenir une crème brune uniforme.",
+      "Concasse les amandes sous le plat d'un couteau : des éclats de tailles différentes donnent plus de mâche que des amandes en poudre.",
+      "Répartis la crème dans deux bols et pose les rondelles de banane dessus.",
+      "Termine par les amandes concassées et mange tout de suite, avant que la banane ne noircisse."
+    ],
+    "astuce": "Plus la banane est tachetée, plus elle est sucrée : avec des bananes très mûres, tu peux enlever le miel."
+  },
+  {
+    "slug": "polenta-lait-coco-amandes",
+    "titre": "Polenta au lait de coco et aux amandes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "polenta", "quantite_g": 80 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "amandes", "quantite_g": 50 },
+      { "slug": "pomme", "quantite_g": 150 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Verse la polenta dans un grand bol avec le lait de coco et trente centilitres d'eau, et fouette avant de chauffer : versée dans du liquide chaud, elle fait des grumeaux immédiats.",
+      "Passe deux minutes au micro-ondes, sors le bol et fouette énergiquement, puis remets deux minutes.",
+      "Fouette une dernière fois : la polenta est prête quand la cuillère laisse un sillon qui se referme lentement.",
+      "Coupe la pomme en petits dés avec la peau et mélange-les à la polenta encore chaude, pour qu'ils s'attendrissent légèrement.",
+      "Verse dans deux bols, arrose de miel et parsème les amandes concassées."
+    ],
+    "astuce": "Prends de la polenta précuite, celle qui annonce cinq minutes sur le paquet : la polenta classique demande quarante minutes."
+  },
+  {
+    "slug": "bol-pomme-rapee-amandes-dattes",
+    "titre": "Bol de pomme râpée, amandes et dattes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pomme", "quantite_g": 300 },
+      { "slug": "amandes", "quantite_g": 70 },
+      { "slug": "dattes", "quantite_g": 80 },
+      { "slug": "graines-de-chia", "quantite_g": 20 },
+      { "slug": "jus-orange", "quantite_g": 150 }
+    ],
+    "etapes": [
+      "Verse le jus d'orange dans un bol et râpe les pommes avec la peau directement dedans : le jus les empêche de brunir.",
+      "Ajoute les graines de chia, mélange et laisse reposer cinq minutes le temps qu'elles absorbent le jus et lient le tout.",
+      "Dénoyaute les dattes et coupe-les en petits morceaux à l'aide de ciseaux, plus faciles qu'un couteau sur quelque chose de collant.",
+      "Concasse les amandes en éclats grossiers sous le plat d'un couteau.",
+      "Mélange dattes et amandes à la pomme râpée et sers dans deux bols."
+    ],
+    "astuce": "Passe la lame des ciseaux sous l'eau froide entre deux dattes : elles cessent de coller instantanément."
+  },
+  {
+    "slug": "bol-abricots-secs-amandes-coco",
+    "titre": "Bol d'abricots secs, amandes et coco",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "abricots-secs", "quantite_g": 100 },
+      { "slug": "amandes", "quantite_g": 70 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "banane", "quantite_g": 120 }
+    ],
+    "etapes": [
+      "Coupe les abricots secs en lamelles aux ciseaux et mets-les dans un bol avec le lait de coco.",
+      "Laisse-les tremper dix minutes : ils se gonflent de lait de coco et deviennent fondants au lieu de coriaces.",
+      "Écrase la banane à la fourchette et incorpore-la au mélange pour lui donner du corps et un goût sucré naturel.",
+      "Concasse les amandes en éclats et garde-les de côté jusqu'au service.",
+      "Répartis dans deux bols et ajoute les amandes au dernier moment pour le croquant."
+    ],
+    "astuce": "Si tu veux gagner les dix minutes de trempage, prépare le bol la veille au soir et laisse-le au frigo."
+  },
+  {
+    "slug": "bol-compote-tournesol-dattes",
+    "titre": "Bol de compote, graines de tournesol et dattes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "compote-de-pomme-sans-sucre", "quantite_g": 350 },
+      { "slug": "graines-de-tournesol", "quantite_g": 70 },
+      { "slug": "dattes", "quantite_g": 80 },
+      { "slug": "banane", "quantite_g": 120 }
+    ],
+    "etapes": [
+      "Verse la compote dans un bol et écrase la banane par-dessus à la fourchette, puis mélange les deux.",
+      "Dénoyaute les dattes et coupe-les en petits morceaux aux ciseaux, en rinçant la lame quand elle colle.",
+      "Écrase les graines de tournesol sous le plat d'un couteau, sans les réduire en poudre : on veut des éclats qui craquent.",
+      "Mélange la moitié des graines et toutes les dattes dans la compote.",
+      "Répartis dans deux bols et parsème le reste des graines sur le dessus."
+    ],
+    "astuce": "Prends une compote sans sucre ajouté : les dattes et la banane sucrent déjà largement ce bol."
+  },
+  {
+    "slug": "assiette-avocat-radis-tournesol",
+    "titre": "Assiette d'avocat, radis et graines de tournesol",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "avocat", "quantite_g": 300 },
+      { "slug": "radis", "quantite_g": 150 },
+      { "slug": "graines-de-tournesol", "quantite_g": 60 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les avocats en deux, retire les noyaux et écrase la chair directement dans les moitiés de peau, à la fourchette.",
+      "Presse le citron dessus tout de suite, sale et poivre : l'acide fixe la couleur et réveille le gras de l'avocat.",
+      "Lave les radis, coupe les fanes et taille-les en rondelles fines à l'économe si tu n'as pas la main sûre au couteau.",
+      "Pose les rondelles de radis sur l'avocat écrasé en les faisant se chevaucher.",
+      "Arrose d'un filet d'huile, parsème les graines de tournesol et mange à la petite cuillère, directement dans la peau."
+    ],
+    "astuce": "Les radis piquent moins si tu les laisses cinq minutes dans de l'eau glacée avant de les couper."
+  },
+  {
+    "slug": "assiette-tomate-avocat-graines-courge",
+    "titre": "Assiette de tomate, avocat et graines de courge",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["healthy", "rapide", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "avocat", "quantite_g": 300 },
+      { "slug": "tomate", "quantite_g": 240 },
+      { "slug": "graines-de-courge", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les tomates en tranches d'un demi-centimètre et étale-les sur deux assiettes, en une seule couche.",
+      "Sale les tomates dès maintenant et laisse-les deux minutes : le sel fait sortir leur jus et concentre leur goût.",
+      "Coupe les avocats en deux, retire le noyau, détaille la chair en lamelles dans la peau et récupère-les à la cuillère.",
+      "Dispose les lamelles d'avocat sur les tomates, arrose d'huile, poivre et parsème l'origan entre tes doigts.",
+      "Écrase grossièrement les graines de courge sous un couteau et répartis-les sur le dessus."
+    ],
+    "astuce": "Ce sont les graines de courge qui font tenir ce petit-déjeuner jusqu'à midi : sans elles, ce n'est qu'une salade."
+  },
+  {
+    "slug": "bol-poire-noisettes-cacao",
+    "titre": "Bol de poire, noisettes et cacao",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["gourmand", "rapide"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "poire", "quantite_g": 320 },
+      { "slug": "noisettes", "quantite_g": 80 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 10 },
+      { "slug": "miel", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "Tamise le cacao entre tes doigts au-dessus d'un bol, ajoute le lait de coco et le miel, puis fouette jusqu'à ce qu'il ne reste aucune poudre sèche.",
+      "Coupe les poires en deux, retire le cœur à la pointe du couteau et taille-les en cubes sans les éplucher.",
+      "Concasse les noisettes sous le plat d'un couteau, d'une pression franche : elles doivent se casser en deux ou trois, pas se pulvériser.",
+      "Répartis la crème au cacao dans deux bols et pose les cubes de poire dessus.",
+      "Parsème les noisettes et mange tout de suite, tant qu'elles sont sèches et croquantes."
+    ],
+    "astuce": "Frotte les noisettes concassées entre tes mains pour enlever les peaux : elles sont amères et gâchent le cacao."
+  },
+  {
+    "slug": "bol-banane-noix-miel",
+    "titre": "Bol de banane, noix et miel",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "banane", "quantite_g": 360 },
+      { "slug": "noix", "quantite_g": 70 },
+      { "slug": "lait-de-coco", "quantite_g": 120 },
+      { "slug": "miel", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "Coupe les bananes en rondelles épaisses et répartis-les dans deux bols.",
+      "Secoue la boîte de lait de coco avant de l'ouvrir, puis verse-le sur les bananes : il fige un peu au contact du fruit froid, c'est normal.",
+      "Concasse les cerneaux de noix entre tes doigts, en gros morceaux, et parsème-les.",
+      "Fais couler le miel en filet au tout dernier moment, sinon il descend au fond du bol et tu ne le sens plus.",
+      "Mange dans les cinq minutes : les bananes coupées noircissent vite au contact de l'air."
+    ],
+    "astuce": "Une pincée de cacao non sucré sur le dessus change complètement ce bol sans rien ajouter à la liste de courses."
+  },
+  {
+    "slug": "pois-chiches-ecrases-tomate-cumin",
+    "titre": "Pois chiches écrasés, tomate et cumin",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["proteines", "healthy", "rapide"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "tomate", "quantite_g": 240 },
+      { "slug": "huile-d-olive", "quantite_g": 35 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les pois chiches sous l'eau froide une bonne minute et égoutte-les à fond dans la passoire.",
+      "Écrase-les à la fourchette dans un bol avec l'huile, le cumin, le jus de citron, le sel et le poivre : garde une texture grumeleuse, pas une purée.",
+      "Goûte et ajuste le sel maintenant : les pois chiches en absorbent beaucoup et paraissent fades autrement.",
+      "Coupe les tomates en tranches et sale-les légèrement à part.",
+      "Répartis l'écrasé dans deux assiettes, pose les tranches de tomate à côté et mange à la cuillère."
+    ],
+    "astuce": "Si tu prépares le double la veille, l'écrasé se tartine encore mieux froid le lendemain matin."
+  }
+]

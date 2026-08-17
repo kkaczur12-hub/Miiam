@@ -162,7 +162,25 @@ export type FamilleProteine =
   | "oeuf"
   | "legumineuse"
   | "fromage"
-  | "tofu";
+  | "tofu"
+  /**
+   * Trois familles ajoutées après mesure, et c'est le correctif qui débloque
+   * réellement les profils végétariens.
+   *
+   * Le moteur interdit deux fois la même famille d'affilée et deux par semaine au
+   * maximum. Or l'énumération n'offrait que quatre familles sans viande ni poisson —
+   * `oeuf`, `legumineuse`, `fromage`, `tofu` — ce qui plafonne mécaniquement une
+   * semaine végétarienne à huit dîners possibles, quel que soit le nombre de recettes
+   * en base. Ajouter des recettes ne pouvait donc pas résoudre le problème ; ajouter
+   * des familles, oui.
+   *
+   * Au passage, les fromages à pâte dure, les laitages, les céréales et les graines
+   * n'avaient aucune famille du tout : parmesan, comté, emmental, skyr, quinoa,
+   * amandes tombaient tous dans le même panier indifférencié.
+   */
+  | "laitier"
+  | "cereale"
+  | "graines";
 
 export interface Magasin {
   id: string;
@@ -221,6 +239,12 @@ export interface Recipe {
   image_url: string | null;
   etapes: Etape[];
   astuce: string | null;
+  /**
+   * Plat du registre ordinaire et très bon marché — pâtes au steak haché,
+   * jambon-purée. Combiné à l'absence de légume, réserve la recette aux profils
+   * « petit budget » et « étudiant ». Voir `src/lib/ordinaire.ts`.
+   */
+  ordinaire: boolean;
 }
 
 export interface RecipeIngredient {
@@ -246,6 +270,20 @@ export interface Reponses {
   plats_bannis: string[];
   /** Slugs mis en favori : ils reviennent plus souvent. */
   favoris: string[];
+  /**
+   * Le raccourci « je suis étudiant ».
+   *
+   * Ce n'est pas une huitième question — le PRD en plafonne le tunnel à sept, et
+   * une question de plus coûterait plus d'abandons qu'elle ne rapporte. C'est une
+   * puce sur l'écran du budget qui règle d'un geste les trois réponses qu'un
+   * étudiant donnerait de toute façon : le budget au plancher, une plaque et un
+   * micro-ondes pour tout matériel, et le prix comme objectif.
+   *
+   * Il sert aussi de clé au moteur : les plats ordinaires sans légume — pâtes au
+   * steak haché, jambon-purée — ne sont proposés qu'ici et au profil « petit
+   * budget ». Ailleurs, ils feraient passer le produit pour négligent.
+   */
+  etudiant: boolean;
 }
 
 export const REPONSES_DEFAUT: Reponses = {
@@ -262,6 +300,7 @@ export const REPONSES_DEFAUT: Reponses = {
   appetit: "normale",
   plats_bannis: [],
   favoris: [],
+  etudiant: false,
 };
 
 /** Un repas placé dans la semaine. `origine` explique d'où il vient (reste de la veille ou non). */

@@ -1,0 +1,2084 @@
+[
+  {
+    "slug": "steak-hache-pates-ketchup",
+    "titre": "Steak haché, pâtes et ketchup",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      {
+        "slug": "steak-hache-surgele",
+        "quantite_g": 250
+      },
+      {
+        "slug": "coquillettes",
+        "quantite_g": 160
+      },
+      {
+        "slug": "ketchup",
+        "quantite_g": 40
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Mets une grande casserole d'eau à bouillir, et sale-la seulement quand elle bout à gros bouillons : le sel jeté dans l'eau froide met plus longtemps à fondre et ne parfume pas les pâtes.",
+      "Verse les coquillettes dans l'eau bouillante et compte 9 minutes en remuant une fois au début pour qu'elles ne collent pas au fond.",
+      "Pendant ce temps, fais chauffer l'huile dans une poêle à feu vif et pose les steaks encore surgelés dedans.",
+      "Laisse-les 5 minutes sans y toucher, puis retourne-les et compte encore 5 minutes : n'appuie jamais dessus avec la spatule, tu ferais sortir tout le jus et la viande deviendrait sèche.",
+      "Égoutte les pâtes, poivre la viande, sale, et sers avec le ketchup à côté plutôt que mélangé."
+    ],
+    "astuce": "Si les steaks rendent beaucoup d'eau, monte le feu et incline la poêle pour que le liquide s'évapore d'un côté : sinon la viande bout au lieu de dorer.",
+    "ordinaire": true
+  },
+  {
+    "slug": "steak-hache-puree-haricots-verts",
+    "titre": "Steak haché, purée et haricots verts",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      {
+        "slug": "steak-hache-surgele",
+        "quantite_g": 240
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 450
+      },
+      {
+        "slug": "haricots-verts-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 80
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 5
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Épluche les pommes de terre, coupe-les en morceaux de la taille d'une noix et mets-les dans une casserole d'eau froide salée : partir de l'eau froide les cuit régulièrement jusqu'au cœur.",
+      "Porte à ébullition et compte 15 minutes, jusqu'à ce qu'un couteau les traverse sans résistance.",
+      "Dans une autre casserole d'eau bouillante salée, fais cuire les haricots verts surgelés 8 minutes, puis égoutte-les.",
+      "Fais chauffer une poêle sèche à feu vif, pose les steaks et laisse 5 minutes par face sans les écraser avec la spatule.",
+      "Égoutte les pommes de terre, écrase-les à la fourchette avec le beurre et le lait chaud, sale et poivre : écrase, ne fouette pas, la purée fouettée devient élastique et collante."
+    ],
+    "astuce": "Réchauffe le lait 30 secondes dans la casserole vide avant de l'ajouter : du lait froid refroidit la purée et t'oblige à la retravailler.",
+    "ordinaire": true
+  },
+  {
+    "slug": "jambon-puree-maison",
+    "titre": "Jambon et purée maison",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "famille",
+      "proteines"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 150
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 600
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 100
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 5
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Épluche les pommes de terre et coupe-les en morceaux réguliers, tous de la même taille, sinon les petits se défont avant que les gros soient cuits.",
+      "Mets-les dans une casserole, couvre d'eau froide, sale et compte 15 minutes à partir de l'ébullition.",
+      "Fais tiédir le lait dans une petite casserole, sans le faire bouillir.",
+      "Égoutte les pommes de terre, remets-les dans la casserole chaude 30 secondes pour que l'eau s'évapore, puis écrase-les à la fourchette avec le beurre.",
+      "Ajoute le lait tiède petit à petit en mélangeant doucement, sale, poivre, et sers avec les tranches de jambon posées à côté."
+    ],
+    "astuce": "Si tu aimes le jambon chaud, pose les tranches sur la purée brûlante et couvre l'assiette une minute : ça suffit à les réchauffer sans les dessécher.",
+    "ordinaire": true
+  },
+  {
+    "slug": "saucisses-toulouse-penne-beurre",
+    "titre": "Saucisses de Toulouse et penne au beurre",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "saucisse-de-toulouse",
+        "quantite_g": 200
+      },
+      {
+        "slug": "penne",
+        "quantite_g": 160
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais bouillir une grande casserole d'eau et sale-la une fois qu'elle bout.",
+      "Pose la saucisse dans une poêle froide sans matière grasse, allume à feu moyen et laisse-la 15 minutes en la retournant toutes les 4 minutes : à feu moyen elle rend sa graisse et cuit à cœur, à feu vif elle brûle dehors et reste crue dedans.",
+      "Ne pique jamais la saucisse avec une fourchette pour la retourner, utilise une pince : chaque trou laisse partir le jus.",
+      "Fais cuire les penne 10 minutes dans l'eau bouillante salée, puis égoutte-les en gardant une cuillère d'eau de cuisson.",
+      "Remets les pâtes dans la casserole, ajoute le beurre et l'eau réservée, mélange jusqu'à ce que ce soit brillant, poivre et sers avec la saucisse coupée en deux."
+    ],
+    "astuce": "Verse le jus de cuisson de la saucisse sur les pâtes plutôt que de le jeter : c'est gratuit et ça fait toute la différence.",
+    "ordinaire": true
+  },
+  {
+    "slug": "coquillettes-jambon-creme",
+    "titre": "Coquillettes au jambon et à la crème",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "coquillettes",
+        "quantite_g": 180
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 130
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 80
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Porte une grande casserole d'eau à ébullition et sale-la quand elle bout à gros bouillons.",
+      "Jette les coquillettes et compte 9 minutes en remuant les premières secondes pour décoller celles du fond.",
+      "Pendant ce temps, coupe le jambon en lanières d'un centimètre avec des ciseaux, c'est plus rapide qu'au couteau.",
+      "Égoutte les pâtes, remets-les dans la casserole hors du feu et ajoute la crème et le jambon.",
+      "Mélange 1 minute sur feu très doux, juste le temps que la crème enrobe les pâtes sans bouillir, poivre généreusement et sers."
+    ],
+    "astuce": "Garde deux cuillères d'eau de cuisson à côté : si la sauce épaissit trop en refroidissant, elle la détend en une seconde.",
+    "ordinaire": true
+  },
+  {
+    "slug": "sandwich-chaud-jambon-cheddar",
+    "titre": "Sandwich chaud au jambon et cheddar",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "pain-de-mie",
+        "quantite_g": 160
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 100
+      },
+      {
+        "slug": "cheddar-en-tranches",
+        "quantite_g": 60
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Beurre les tranches de pain de mie sur la face extérieure uniquement, c'est ce beurre-là qui dore le pain dans la poêle.",
+      "Garnis deux sandwichs avec le cheddar, le jambon plié en deux, un tour de poivre, puis un peu de cheddar par-dessus pour coller le tout.",
+      "Fais chauffer une poêle à feu moyen-doux : trop chaude, le pain noircit avant que le fromage ait fondu.",
+      "Pose les sandwichs, écrase-les légèrement avec une spatule et laisse 3 minutes, jusqu'à ce que le dessous soit brun doré.",
+      "Retourne-les, compte encore 3 minutes, et coupe-les en deux en diagonale avant de servir."
+    ],
+    "astuce": "Si le fromage ne fond pas assez vite, couvre la poêle avec une assiette pendant une minute : la vapeur emprisonnée finit le travail.",
+    "ordinaire": true
+  },
+  {
+    "slug": "spaghetti-beurre-jambon",
+    "titre": "Spaghetti au beurre et jambon",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "spaghetti",
+        "quantite_g": 180
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 130
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 25
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais bouillir une grande casserole d'eau, puis sale-la : il faut vraiment beaucoup d'eau pour que les spaghetti ne se soudent pas entre eux.",
+      "Plonge les spaghetti et appuie doucement dessus avec une cuillère au bout de 20 secondes, quand ils ramollissent, pour les immerger entièrement.",
+      "Compte 9 minutes, et goûte un brin avant d'égoutter : il doit rester une résistance sous la dent.",
+      "Coupe le jambon en petits dés pendant la cuisson.",
+      "Égoutte, remets dans la casserole avec le beurre coupé en morceaux et le jambon, mélange 30 secondes hors du feu, poivre et sers aussitôt."
+    ],
+    "astuce": "Ne rince jamais les pâtes à l'eau froide : tu enlèves l'amidon qui fait accrocher le beurre, et le plat devient fade et glissant.",
+    "ordinaire": true
+  },
+  {
+    "slug": "riz-jambon-petits-pois-beurre",
+    "titre": "Riz au jambon et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "famille"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 170
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 130
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais bouillir une grande casserole d'eau salée et verse le riz.",
+      "Compte 12 minutes, puis ajoute les petits pois encore surgelés directement dans la même casserole pour les 3 dernières minutes.",
+      "Pendant ce temps, coupe le jambon en dés d'un centimètre.",
+      "Égoutte le riz et les petits pois dans une passoire, laisse-les s'égoutter 30 secondes : du riz mouillé rend le plat pâteux.",
+      "Remets tout dans la casserole chaude, ajoute le beurre et le jambon, mélange, poivre et sers."
+    ],
+    "astuce": "Goûte le riz à 11 minutes plutôt qu'à 12 : selon la marque il peut être prêt avant, et un riz trop cuit ne se rattrape pas.",
+    "ordinaire": true
+  },
+  {
+    "slug": "penne-tomate-steak-hache",
+    "titre": "Penne à la tomate et steak haché",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      {
+        "slug": "steak-hache-surgele",
+        "quantite_g": 240
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 400
+      },
+      {
+        "slug": "penne",
+        "quantite_g": 160
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 2
+      }
+    ],
+    "etapes": [
+      "Épluche et hache l'oignon finement, puis fais-le revenir 4 minutes dans l'huile à feu moyen, jusqu'à ce qu'il devienne translucide et non brun.",
+      "Ajoute les steaks surgelés, écrase-les à la spatule pour les émietter au fur et à mesure qu'ils décongèlent et laisse 5 minutes.",
+      "Verse les tomates concassées et l'origan, sale, poivre, et laisse mijoter 10 minutes à découvert pour que la sauce réduise et perde son goût acide.",
+      "En parallèle, fais cuire les penne 10 minutes dans une grande casserole d'eau bouillante salée.",
+      "Égoutte les pâtes, verse la sauce dessus dans la casserole et mélange avant de servir, pour que chaque penne soit enrobée."
+    ],
+    "astuce": "Si la sauce reste acide, ajoute une pincée de sucre en poudre ou une noisette de beurre en fin de cuisson : les deux arrondissent la tomate.",
+    "ordinaire": true
+  },
+  {
+    "slug": "nuggets-poulet-maison-coquillettes",
+    "titre": "Nuggets de poulet maison et coquillettes",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      {
+        "slug": "blanc-de-poulet",
+        "quantite_g": 220
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 40
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 60
+      },
+      {
+        "slug": "coquillettes",
+        "quantite_g": 160
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe le blanc de poulet en morceaux de la taille d'une bouchée, tous de la même épaisseur pour qu'ils cuisent en même temps.",
+      "Bats l'œuf dans un bol avec le sel et le poivre, verse la chapelure dans une assiette, puis passe chaque morceau dans l'œuf et roule-le dans la chapelure en appuyant bien.",
+      "Fais chauffer l'huile dans une poêle à feu moyen-vif : jette une miette de chapelure dedans, si elle grésille tout de suite c'est prêt.",
+      "Pose les nuggets sans qu'ils se touchent et laisse 3 minutes par face sans les bouger, c'est ce temps immobile qui fait la croûte dorée.",
+      "Pendant ce temps, fais cuire les coquillettes 9 minutes dans l'eau bouillante salée, égoutte-les et sers-les avec les nuggets."
+    ],
+    "astuce": "Si la poêle est trop petite, fais-les en deux fois : entassés, ils rendent de l'eau et la panure se décolle au lieu de croustiller.",
+    "ordinaire": true
+  },
+  {
+    "slug": "saucisses-toulouse-riz-petits-pois",
+    "titre": "Saucisses de Toulouse, riz et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "saucisse-de-toulouse",
+        "quantite_g": 200
+      },
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 170
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Pose la saucisse dans une poêle froide, allume à feu moyen et laisse-la cuire 18 minutes en la retournant toutes les 4 minutes avec une pince.",
+      "Fais bouillir une grande casserole d'eau salée et verse le riz.",
+      "Au bout de 9 minutes, ajoute les petits pois surgelés dans la casserole du riz et compte encore 3 minutes.",
+      "Égoutte le riz et les petits pois, remets-les dans la casserole avec le beurre, sale et poivre.",
+      "Vérifie que la saucisse est cuite en la coupant en deux : la chair doit être uniformément grise-rose, sans zone rouge vif au centre."
+    ],
+    "astuce": "Deux cuillères du gras rendu par la saucisse versées sur le riz remplacent le beurre et donnent un plat bien plus parfumé.",
+    "ordinaire": true
+  },
+  {
+    "slug": "colin-pane-puree",
+    "titre": "Colin pané et purée",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "filet-de-colin-surgele",
+        "quantite_g": 220
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 40
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 60
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 500
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 80
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 20
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Sors le colin du congélateur 20 minutes avant et éponge-le avec du papier absorbant : une panure sur du poisson mouillé se décolle systématiquement.",
+      "Épluche les pommes de terre, coupe-les en morceaux et fais-les cuire 15 minutes dans une casserole d'eau froide salée portée à ébullition.",
+      "Bats l'œuf dans une assiette creuse, étale la chapelure dans une autre, passe le poisson dans l'œuf puis dans la chapelure en pressant des deux mains.",
+      "Fais chauffer l'huile à feu moyen et cuis le colin 4 minutes par face, en le retournant une seule fois avec une spatule large pour ne pas le casser.",
+      "Égoutte les pommes de terre, écrase-les à la fourchette avec le beurre et le lait tiède, sale, et sers avec le poisson."
+    ],
+    "astuce": "Si la panure dore trop vite, baisse le feu et couvre : le poisson finit de cuire à la vapeur sans que la croûte brûle.",
+    "ordinaire": true
+  },
+  {
+    "slug": "boulettes-boeuf-coquillettes-tomate",
+    "titre": "Boulettes de bœuf et coquillettes à la tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      {
+        "slug": "steak-hache-15",
+        "quantite_g": 230
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 30
+      },
+      {
+        "slug": "coquillettes",
+        "quantite_g": 160
+      },
+      {
+        "slug": "coulis-de-tomate",
+        "quantite_g": 300
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Mélange la viande hachée avec la chapelure, le sel et le poivre, puis façonne des boulettes de la taille d'une noix en les roulant entre tes paumes humides pour que ça ne colle pas.",
+      "Fais chauffer l'huile à feu moyen-vif et fais dorer les boulettes 4 minutes en les faisant rouler dans la poêle plutôt qu'en les retournant une par une.",
+      "Ajoute l'oignon haché, laisse 2 minutes, puis verse le coulis de tomate et laisse mijoter 8 minutes à couvert.",
+      "Pendant ce temps, fais cuire les coquillettes 9 minutes dans une grande casserole d'eau bouillante salée.",
+      "Égoutte les pâtes, verse les boulettes et leur sauce dessus, et sers sans mélanger pour garder les boulettes entières."
+    ],
+    "astuce": "La chapelure n'est pas là pour faire du volume : elle retient l'eau de la viande et empêche les boulettes de devenir sèches.",
+    "ordinaire": true
+  },
+  {
+    "slug": "coquillettes-thon-mais",
+    "titre": "Coquillettes au thon et maïs",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "coquillettes",
+        "quantite_g": 180
+      },
+      {
+        "slug": "thon-au-naturel",
+        "quantite_g": 140
+      },
+      {
+        "slug": "mais-en-conserve",
+        "quantite_g": 150
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 60
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais bouillir une grande casserole d'eau, sale-la quand elle bout, et fais cuire les coquillettes 9 minutes.",
+      "Égoutte le thon et le maïs dans une passoire, et presse le thon avec le dos d'une cuillère pour chasser l'eau de la boîte.",
+      "Émiette le thon grossièrement à la fourchette, en gros morceaux : réduit en bouillie il disparaît dans le plat.",
+      "Égoutte les pâtes et remets-les dans la casserole hors du feu avec la crème, le thon et le maïs.",
+      "Mélange, poivre, goûte avant de saler car le thon en boîte est déjà salé, et sers tout de suite."
+    ],
+    "astuce": "Ce plat se mange aussi froid le lendemain : ajoute alors une cuillère de crème, les pâtes ayant absorbé la sauce au frigo.",
+    "ordinaire": true
+  },
+  {
+    "slug": "riz-thon-petits-pois",
+    "titre": "Riz au thon et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 170
+      },
+      {
+        "slug": "thon-au-naturel",
+        "quantite_g": 140
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Porte une grande casserole d'eau salée à ébullition et verse le riz.",
+      "Au bout de 9 minutes, ajoute les petits pois surgelés dans la même casserole et compte encore 3 minutes.",
+      "Pendant ce temps, égoutte le thon et écrase-le à la fourchette en gros morceaux.",
+      "Égoutte le riz et les petits pois et laisse-les 30 secondes dans la passoire pour que la vapeur s'échappe.",
+      "Remets tout dans la casserole, ajoute le thon et l'huile d'olive, poivre, mélange délicatement et sers."
+    ],
+    "astuce": "Un filet de jus de citron au moment de servir réveille complètement ce plat, si tu en as un qui traîne.",
+    "ordinaire": true
+  },
+  {
+    "slug": "chipolatas-coquillettes-tomate",
+    "titre": "Chipolatas et coquillettes à la tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "chipolata",
+        "quantite_g": 250
+      },
+      {
+        "slug": "coquillettes",
+        "quantite_g": 180
+      },
+      {
+        "slug": "coulis-de-tomate",
+        "quantite_g": 250
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Pose les chipolatas dans une poêle froide, allume à feu moyen et laisse-les 12 minutes en les retournant régulièrement avec une pince, jamais avec une fourchette.",
+      "Sors-les de la poêle, coupe-les en tronçons de trois centimètres et réserve-les sur une assiette.",
+      "Dans la même poêle et sa graisse, fais revenir l'oignon haché 3 minutes, puis verse le coulis de tomate et laisse réduire 5 minutes.",
+      "Fais cuire les coquillettes 9 minutes dans une grande casserole d'eau bouillante salée, puis égoutte-les.",
+      "Remets les chipolatas dans la sauce, poivre, verse sur les pâtes et sers bien chaud."
+    ],
+    "astuce": "Couper les chipolatas après cuisson et non avant garde le jus à l'intérieur : coupées crues, elles se vident dans la poêle.",
+    "ordinaire": true
+  },
+  {
+    "slug": "coquillettes-carbonara-creme",
+    "titre": "Coquillettes carbonara à la crème",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "coquillettes",
+        "quantite_g": 180
+      },
+      {
+        "slug": "lardons",
+        "quantite_g": 120
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 100
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 60
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais bouillir une grande casserole d'eau salée et fais cuire les coquillettes 9 minutes.",
+      "Pendant ce temps, fais rissoler les lardons dans une poêle sans matière grasse à feu moyen pendant 6 minutes, jusqu'à ce qu'ils soient dorés sur les bords.",
+      "Bats l'œuf avec la crème et beaucoup de poivre dans un bol.",
+      "Égoutte les pâtes, verse-les dans la poêle avec les lardons et coupe le feu complètement.",
+      "Ajoute le mélange œuf-crème et remue vite pendant 30 secondes : c'est la chaleur résiduelle qui lie la sauce, sur le feu l'œuf coagule et tu obtiens des pâtes à l'omelette."
+    ],
+    "astuce": "Si la sauce a tourné en grains malgré tout, ajoute une cuillère d'eau de cuisson chaude et remue énergiquement, ça la rattrape souvent.",
+    "ordinaire": true
+  },
+  {
+    "slug": "oeufs-au-plat-riz-soja",
+    "titre": "Œufs au plat et riz au soja",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 170
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 20
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais cuire le riz 12 minutes dans une grande casserole d'eau bouillante salée, puis égoutte-le.",
+      "Fais chauffer l'huile dans une poêle à feu moyen, pas vif : à feu trop fort le blanc brunit et durcit avant que le jaune soit chaud.",
+      "Casse les quatre œufs dans la poêle en les espaçant, et laisse-les 3 minutes sans y toucher.",
+      "Arrête la cuisson dès que le blanc est entièrement opaque mais que le jaune tremble encore quand tu bouges la poêle.",
+      "Répartis le riz dans deux assiettes, arrose de sauce soja, pose deux œufs par assiette, poivre et sers."
+    ],
+    "astuce": "Casse les œufs dans un bol avant de les verser dans la poêle : tu repères une coquille ou un œuf douteux avant qu'il soit trop tard.",
+    "ordinaire": true
+  },
+  {
+    "slug": "semoule-chipolatas-beurre",
+    "titre": "Semoule et chipolatas au beurre",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "chipolata",
+        "quantite_g": 250
+      },
+      {
+        "slug": "semoule-de-couscous",
+        "quantite_g": 160
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Pose les chipolatas dans une poêle froide, allume à feu moyen et compte 12 minutes en les retournant toutes les 3 minutes.",
+      "Fais bouillir 200 millilitres d'eau dans une casserole avec le sel et le beurre.",
+      "Verse la semoule dans l'eau bouillante, coupe le feu immédiatement, couvre et ne touche plus à rien pendant 5 minutes.",
+      "Sépare les grains à la fourchette et non à la cuillère : la fourchette aère la semoule, la cuillère l'écrase en pâte.",
+      "Poivre, et sers la semoule avec les chipolatas et le jus de la poêle versé dessus."
+    ],
+    "astuce": "La règle est un volume d'eau pour un volume de semoule : avec trop d'eau elle devient une bouillie qu'on ne rattrape pas.",
+    "ordinaire": true
+  },
+  {
+    "slug": "lentilles-vertes-saucisses-toulouse",
+    "titre": "Lentilles vertes et saucisses de Toulouse",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "lentilles-vertes",
+        "quantite_g": 140
+      },
+      {
+        "slug": "saucisse-de-toulouse",
+        "quantite_g": 200
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      },
+      {
+        "slug": "thym",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Rince les lentilles à l'eau froide dans une passoire, puis mets-les dans une casserole avec trois fois leur volume d'eau froide et le thym, sans sel.",
+      "Porte à ébullition, baisse à petits frémissements et laisse 20 minutes : ne sale qu'à la fin, le sel en début de cuisson durcit la peau des lentilles.",
+      "Pendant ce temps, fais revenir l'oignon haché dans l'huile 4 minutes à feu moyen dans une poêle.",
+      "Pousse l'oignon sur le côté, pose la saucisse et laisse-la 15 minutes à feu moyen en la retournant avec une pince.",
+      "Égoutte les lentilles, mélange-les avec l'oignon, sale, poivre, et sers avec la saucisse coupée en tronçons."
+    ],
+    "astuce": "Goûte une lentille avant d'égoutter : si elle croque encore, remets 5 minutes avec un fond d'eau, il n'y a pas de honte à dépasser le temps.",
+    "ordinaire": true
+  },
+  {
+    "slug": "puree-oeuf-au-plat",
+    "titre": "Purée et œuf au plat",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "famille",
+      "proteines"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 600
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 100
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 20
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 5
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Épluche les pommes de terre, coupe-les en morceaux égaux et fais-les cuire 15 minutes dans une casserole d'eau froide salée portée à ébullition.",
+      "Égoutte-les, remets-les dans la casserole chaude 30 secondes pour évaporer l'eau, puis écrase-les à la fourchette avec le beurre.",
+      "Ajoute le lait tiède en trois fois en mélangeant à la fourchette sans fouetter, sale et poivre.",
+      "Fais chauffer l'huile dans une poêle à feu moyen et casse les quatre œufs dedans, espacés.",
+      "Laisse 3 minutes jusqu'à ce que le blanc soit opaque et le jaune encore coulant, puis pose les œufs sur la purée et sers."
+    ],
+    "astuce": "Un jaune crevé dans la purée est un accident heureux : mélange-le, ça fait une sauce. Mais casse les œufs doucement au bord de la poêle.",
+    "ordinaire": true
+  },
+  {
+    "slug": "penne-fromage-rape-lardons",
+    "titre": "Penne au fromage râpé et lardons",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "penne",
+        "quantite_g": 180
+      },
+      {
+        "slug": "lardons",
+        "quantite_g": 120
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 60
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais bouillir une grande casserole d'eau, sale-la à l'ébullition et fais cuire les penne 10 minutes.",
+      "Fais rissoler les lardons dans une poêle sans matière grasse à feu moyen 6 minutes, jusqu'à ce que le gras devienne translucide et les bords dorés.",
+      "Égoutte les pâtes en gardant deux cuillères à soupe d'eau de cuisson dans un verre.",
+      "Verse les pâtes dans la poêle avec les lardons, coupe le feu, ajoute le fromage râpé et l'eau réservée.",
+      "Mélange 30 secondes hors du feu : l'eau amidonnée transforme le fromage en sauce crémeuse au lieu de le laisser faire des fils collants."
+    ],
+    "astuce": "Ne sale pas ce plat à table sans goûter : les lardons et l'emmental apportent déjà beaucoup de sel.",
+    "ordinaire": true
+  },
+  {
+    "slug": "riz-cantonais-express-oeuf",
+    "titre": "Riz cantonais express à l'œuf",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "monde"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 170
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 180
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 80
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 150
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 15
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais cuire le riz 12 minutes dans une grande casserole d'eau bouillante salée, en ajoutant les petits pois surgelés les 3 dernières minutes, puis égoutte bien.",
+      "Bats les œufs dans un bol, coupe le jambon en petits dés.",
+      "Fais chauffer l'huile dans une grande poêle à feu vif, verse les œufs battus et remue 30 secondes pour obtenir de gros morceaux d'omelette, puis réserve-les dans une assiette.",
+      "Dans la même poêle, fais sauter le riz et les petits pois 3 minutes en remuant, jusqu'à ce que les grains se détachent et grésillent.",
+      "Remets les œufs, ajoute le jambon et la sauce soja, mélange 1 minute, poivre et sers."
+    ],
+    "astuce": "Du riz de la veille sorti du frigo est encore meilleur ici : sec et froid, il saute sans s'agglomérer en pâte.",
+    "ordinaire": true
+  },
+  {
+    "slug": "omelette-fromage-pain-grille",
+    "titre": "Omelette au fromage et pain grillé",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "oeufs",
+        "quantite_g": 300
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 60
+      },
+      {
+        "slug": "pain-de-mie",
+        "quantite_g": 120
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Casse les cinq œufs dans un bol, sale, poivre et bats à la fourchette juste 15 secondes : trop battus, ils rendent une omelette caoutchouteuse.",
+      "Fais fondre le beurre dans une poêle à feu moyen-doux et verse les œufs quand le beurre mousse mais ne brunit pas.",
+      "Laisse prendre 2 minutes, puis ramène les bords vers le centre avec une spatule pour que l'œuf liquide coule sous les parties cuites.",
+      "Parsème le fromage râpé sur la moitié de l'omelette quand le dessus est encore un peu brillant, plie-la en deux et coupe le feu.",
+      "Fais griller le pain de mie dans une seconde poêle sèche 1 minute par face et sers-le avec l'omelette."
+    ],
+    "astuce": "Une omelette se sort de la poêle légèrement baveuse : elle continue de cuire dans l'assiette pendant que tu la portes à table.",
+    "ordinaire": true
+  },
+  {
+    "slug": "pommes-de-terre-poelees-lardons-oignon",
+    "titre": "Pommes de terre poêlées aux lardons et à l'oignon",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "gourmand",
+      "proteines"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 600
+      },
+      {
+        "slug": "lardons",
+        "quantite_g": 140
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres sans les éplucher, puis sèche-les dans un torchon : mouillées, elles cuisent à la vapeur au lieu de dorer.",
+      "Fais chauffer l'huile dans une grande poêle à feu moyen-vif, verse les cubes en une seule couche et laisse-les 5 minutes sans les remuer.",
+      "Remue, couvre et laisse 10 minutes à feu moyen pour qu'ils cuisent à cœur, en secouant la poêle deux ou trois fois.",
+      "Découvre, ajoute les lardons et l'oignon émincé, monte le feu et laisse 5 minutes en remuant pour tout faire dorer ensemble.",
+      "Sale légèrement, poivre, et sers directement dans la poêle si tu veux garder le croustillant."
+    ],
+    "astuce": "Ne remplis la poêle qu'à moitié : entassées, les pommes de terre relâchent leur eau et tu obtiens une purée grise au lieu de cubes dorés.",
+    "ordinaire": true
+  },
+  {
+    "slug": "penne-ketchup-lardons",
+    "titre": "Penne au ketchup et aux lardons",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "penne",
+        "quantite_g": 180
+      },
+      {
+        "slug": "lardons",
+        "quantite_g": 120
+      },
+      {
+        "slug": "ketchup",
+        "quantite_g": 50
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais bouillir une grande casserole d'eau, sale-la quand elle bout et fais cuire les penne 10 minutes.",
+      "Fais revenir l'oignon émincé dans l'huile 4 minutes à feu moyen, puis ajoute les lardons et laisse 5 minutes de plus.",
+      "Coupe le feu sous la poêle et verse le ketchup dessus : chauffé fort, le ketchup caramélise et devient amer, il ne doit que tiédir.",
+      "Égoutte les pâtes en gardant deux cuillères d'eau de cuisson, et verse-les dans la poêle.",
+      "Mélange avec l'eau réservée pour rendre la sauce nappante, poivre et sers."
+    ],
+    "astuce": "Une pointe de moutarde dans le ketchup casse son goût sucré et fait beaucoup plus adulte, si tu en as.",
+    "ordinaire": true
+  },
+  {
+    "slug": "riz-jambon-mais",
+    "titre": "Riz au jambon et au maïs",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "famille"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 170
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 130
+      },
+      {
+        "slug": "mais-en-conserve",
+        "quantite_g": 150
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais cuire le riz 12 minutes dans une grande casserole d'eau bouillante salée.",
+      "Pendant ce temps, égoutte le maïs et coupe le jambon en dés d'un centimètre.",
+      "Égoutte le riz et laisse-le s'égoutter 30 secondes dans la passoire, sans le rincer.",
+      "Remets-le dans la casserole encore chaude avec le beurre, le maïs et le jambon, et mélange hors du feu.",
+      "Couvre 2 minutes pour que le jambon et le maïs se réchauffent doucement, poivre et sers."
+    ],
+    "astuce": "Réchauffer le maïs dans le riz chaud plutôt que dans une poêle évite qu'il se dessèche et devienne farineux.",
+    "ordinaire": true
+  },
+  {
+    "slug": "boulettes-boeuf-riz-ketchup",
+    "titre": "Boulettes de bœuf, riz et ketchup",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      {
+        "slug": "steak-hache-15",
+        "quantite_g": 230
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 30
+      },
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 170
+      },
+      {
+        "slug": "ketchup",
+        "quantite_g": 40
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Mélange la viande, la chapelure, le sel et le poivre du bout des doigts, sans pétrir : plus tu travailles la viande, plus les boulettes deviennent compactes.",
+      "Roule des boulettes de la taille d'une noix entre tes paumes légèrement mouillées.",
+      "Fais cuire le riz 12 minutes dans une grande casserole d'eau bouillante salée.",
+      "Fais chauffer l'huile à feu moyen-vif et cuis les boulettes 8 minutes en les faisant rouler dans la poêle pour qu'elles dorent de tous les côtés.",
+      "Égoutte le riz, dresse avec les boulettes, et sers le ketchup à part pour que chacun se serve."
+    ],
+    "astuce": "Coupe une boulette en deux avant de servir : si l'intérieur est encore rouge, remets tout 2 minutes à couvert.",
+    "ordinaire": true
+  },
+  {
+    "slug": "oeufs-au-plat-pommes-de-terre-sautees",
+    "titre": "Œufs au plat et pommes de terre sautées",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "gourmand",
+      "proteines"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 600
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 5
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres et sèche-les bien dans un torchon avant de les mettre dans la poêle.",
+      "Fais chauffer la moitié de l'huile à feu moyen-vif, verse les cubes, laisse 5 minutes sans toucher puis remue, couvre et compte 10 minutes.",
+      "Ajoute l'ail écrasé les 2 dernières minutes seulement : mis plus tôt il brûle et rend tout le plat amer.",
+      "Sale, poivre, et pousse les pommes de terre sur un bord de la poêle.",
+      "Verse le reste d'huile sur la place libre, casse les quatre œufs dedans et laisse 3 minutes à feu moyen, jusqu'à ce que le blanc soit opaque et le jaune coulant."
+    ],
+    "astuce": "Si ta poêle est trop petite pour tout, cuis les œufs à part dans une petite poêle : mieux vaut deux poêles que des pommes de terre molles.",
+    "ordinaire": true
+  },
+  {
+    "slug": "semoule-jambon-petits-pois",
+    "titre": "Semoule au jambon et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "famille"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "semoule-de-couscous",
+        "quantite_g": 160
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 130
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais cuire les petits pois surgelés 5 minutes dans une casserole d'eau bouillante salée, puis égoutte-les en gardant 200 millilitres de l'eau de cuisson.",
+      "Remets cette eau dans la casserole avec le beurre et porte à ébullition.",
+      "Verse la semoule d'un coup, coupe le feu, couvre et attends 5 minutes sans lever le couvercle : c'est la vapeur enfermée qui la gonfle.",
+      "Coupe le jambon en dés pendant l'attente.",
+      "Sépare les grains à la fourchette, ajoute les petits pois et le jambon, poivre et sers."
+    ],
+    "astuce": "Utiliser l'eau des petits pois pour la semoule au lieu d'eau claire donne du goût sans rien coûter.",
+    "ordinaire": true
+  },
+  {
+    "slug": "chipolatas-puree",
+    "titre": "Chipolatas et purée",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "famille",
+      "proteines"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "chipolata",
+        "quantite_g": 230
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 550
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 90
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 5
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Épluche les pommes de terre, coupe-les en morceaux égaux, couvre d'eau froide salée et compte 15 minutes à partir de l'ébullition.",
+      "Pose les chipolatas dans une poêle froide, allume à feu moyen et laisse 12 minutes en les retournant à la pince toutes les 3 minutes.",
+      "Fais tiédir le lait dans une petite casserole, sans ébullition.",
+      "Égoutte les pommes de terre, écrase-les à la fourchette avec le beurre puis le lait tiède ajouté en trois fois, sale et poivre.",
+      "Sers la purée avec les chipolatas et une cuillère de leur jus de cuisson par assiette."
+    ],
+    "astuce": "N'utilise jamais un mixeur plongeant pour la purée : les lames libèrent l'amidon et tu obtiens une colle impossible à manger.",
+    "ordinaire": true
+  },
+  {
+    "slug": "steak-hache-coquillettes-creme",
+    "titre": "Steak haché et coquillettes à la crème",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      {
+        "slug": "steak-hache-surgele",
+        "quantite_g": 250
+      },
+      {
+        "slug": "coquillettes",
+        "quantite_g": 180
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 100
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais bouillir une grande casserole d'eau, sale-la à l'ébullition et fais cuire les coquillettes 9 minutes.",
+      "Fais revenir l'oignon émincé dans l'huile 4 minutes à feu moyen, jusqu'à ce qu'il devienne translucide.",
+      "Ajoute les steaks surgelés, monte le feu et émiette-les à la spatule au fur et à mesure qu'ils décongèlent, pendant 6 minutes.",
+      "Baisse le feu, verse la crème, sale, poivre et laisse 2 minutes : la crème ne doit pas bouillir fort, sinon elle se sépare en grains.",
+      "Égoutte les pâtes, verse-les dans la poêle et mélange une minute avant de servir."
+    ],
+    "astuce": "Si la sauce est trop épaisse, une cuillère d'eau de cuisson des pâtes la détend mieux que du lait ou de l'eau claire.",
+    "ordinaire": true
+  },
+  {
+    "slug": "omelette-jambon-pommes-de-terre",
+    "titre": "Omelette au jambon et pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 400
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 100
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en rondelles fines de trois millimètres : plus elles sont fines, plus elles cuisent vite et régulièrement.",
+      "Fais chauffer l'huile à feu moyen dans une poêle et cuis les rondelles 14 minutes à couvert, en remuant deux ou trois fois.",
+      "Bats les œufs à la fourchette avec le sel et le poivre, sans excès, puis ajoute le jambon coupé en dés.",
+      "Verse le mélange sur les pommes de terre, baisse à feu doux et laisse 5 minutes sans y toucher : à feu doux le dessous ne brûle pas pendant que le dessus prend.",
+      "Quand le dessus n'est presque plus liquide, glisse une spatule sous l'omelette, retourne-la sur une assiette et remets-la 1 minute dans la poêle."
+    ],
+    "astuce": "Si tu redoutes le retournement, couvre la poêle 3 minutes de plus : la vapeur cuit le dessus et tu la sers directement de la poêle.",
+    "ordinaire": true
+  },
+  {
+    "slug": "puree-jambon-emmental-fondu",
+    "titre": "Purée au jambon et emmental fondu",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "gourmand",
+      "famille"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 600
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 120
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 60
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 100
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 5
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Épluche et coupe les pommes de terre en morceaux égaux, couvre d'eau froide salée et fais cuire 15 minutes à partir de l'ébullition.",
+      "Coupe le jambon en petits dés pendant la cuisson et fais tiédir le lait.",
+      "Égoutte les pommes de terre, remets-les 30 secondes dans la casserole chaude pour évaporer l'eau, puis écrase-les à la fourchette avec le beurre.",
+      "Incorpore le lait tiède en trois fois en mélangeant sans fouetter, sale et poivre.",
+      "Ajoute le jambon et le fromage râpé hors du feu, mélange 30 secondes : la chaleur de la purée suffit à faire filer l'emmental, sur le feu il deviendrait élastique."
+    ],
+    "astuce": "Sers immédiatement : réchauffée, la purée au fromage se raidit et il faut y remettre du lait chaud pour la ramollir.",
+    "ordinaire": true
+  },
+  {
+    "slug": "oeufs-au-four-frites",
+    "titre": "Œufs au four et frites",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "gourmand",
+      "proteines"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "frites-surgelees",
+        "quantite_g": 450
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "ketchup",
+        "quantite_g": 40
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 5
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 220 degrés et laisse-le monter en température au moins 10 minutes : enfournées dans un four froid, les frites ramollissent au lieu de croustiller.",
+      "Étale les frites encore surgelées sur la lèchefrite du four en une seule couche, sans qu'elles se chevauchent, et enfourne 20 minutes.",
+      "Huile légèrement un petit plat allant au four et casse les quatre œufs dedans, espacés les uns des autres.",
+      "Au bout de 20 minutes, remue les frites, glisse le plat d'œufs dans le four et laisse 5 minutes de plus.",
+      "Sors tout quand le blanc des œufs est opaque et le jaune encore brillant, sale les frites à la sortie et sers avec le ketchup."
+    ],
+    "astuce": "Sale les frites seulement en sortant du four : salées avant, elles rendent leur eau et restent molles.",
+    "ordinaire": true
+  },
+  {
+    "slug": "omelette-au-four-frites",
+    "titre": "Omelette au four et frites",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "frites-surgelees",
+        "quantite_g": 450
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 300
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 40
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 60
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 210 degrés, étale les frites surgelées sur la lèchefrite du four en une couche et enfourne 25 minutes.",
+      "Bats les cinq œufs avec le lait, le sel et le poivre juste le temps que ce soit homogène.",
+      "Verse le mélange dans un plat à gratin beurré ou huilé, parsème le fromage râpé dessus.",
+      "Enfourne le plat à côté des frites pour les 15 dernières minutes de cuisson.",
+      "L'omelette est prête quand elle a gonflé et qu'elle ne tremble plus au centre quand tu secoues légèrement le plat."
+    ],
+    "astuce": "Une omelette au four retombe en refroidissant, c'est normal : sers-la dans les cinq minutes pour qu'elle reste haute.",
+    "ordinaire": true
+  },
+  {
+    "slug": "frites-four-steak-hache",
+    "titre": "Frites au four et steak haché",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      {
+        "slug": "frites-surgelees",
+        "quantite_g": 450
+      },
+      {
+        "slug": "steak-hache-surgele",
+        "quantite_g": 250
+      },
+      {
+        "slug": "ketchup",
+        "quantite_g": 40
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 5
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 220 degrés et attends qu'il soit vraiment chaud avant d'enfourner quoi que ce soit.",
+      "Étale les frites surgelées sur la lèchefrite du four en laissant un espace libre pour la viande, et enfourne 15 minutes.",
+      "Sors la lèchefrite, remue les frites, pose les steaks surgelés sur l'espace libre, badigeonne-les d'un peu d'huile, sale et poivre.",
+      "Remets au four 10 minutes en retournant les steaks à mi-cuisson avec une spatule.",
+      "Vérifie la viande en la coupant au centre : elle doit être grise à cœur, sans rouge vif, puis sers avec le ketchup."
+    ],
+    "astuce": "Pose la viande sans la mettre au contact des frites : le jus qu'elle rend détremperait celles qui la touchent.",
+    "ordinaire": true
+  },
+  {
+    "slug": "gratin-coquillettes-jambon",
+    "titre": "Gratin de coquillettes au jambon",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 32,
+    "portions_base": 2,
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "gourmand",
+      "famille"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "coquillettes",
+        "quantite_g": 180
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 130
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 70
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 550
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 degrés : ici les pâtes cuisent crues dans le lait, tu n'as rien à faire bouillir avant.",
+      "Verse les coquillettes crues dans un plat à gratin, ajoute le jambon coupé en dés, le sel, le poivre et la moitié du fromage râpé.",
+      "Verse le lait par-dessus : il doit recouvrir les pâtes d'un demi-centimètre, sinon celles qui dépassent resteront dures et sèches.",
+      "Couvre le plat d'une feuille d'aluminium bien serrée et enfourne 25 minutes, la vapeur emprisonnée est ce qui cuit les pâtes.",
+      "Retire l'aluminium, parsème le reste du fromage et remets 7 minutes pour dorer le dessus.",
+      "Goûte une pâte au bord du plat avant de servir : si elle croque encore, remets 5 minutes recouvert d'aluminium."
+    ],
+    "astuce": "Attends cinq minutes avant de servir : le lait encore liquide en sortie de four est absorbé par les pâtes et le gratin se tient.",
+    "ordinaire": true
+  },
+  {
+    "slug": "gratin-penne-lardons",
+    "titre": "Gratin de penne aux lardons",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 32,
+    "portions_base": 2,
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "gourmand",
+      "proteines"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "penne",
+        "quantite_g": 180
+      },
+      {
+        "slug": "lardons",
+        "quantite_g": 140
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 70
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 550
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 degrés : les penne cuisent crues dans le lait, il n'y a pas d'eau à faire bouillir.",
+      "Étale les lardons crus au fond d'un plat à gratin, ils vont cuire dedans et parfumer tout le lait.",
+      "Ajoute les penne crues, le sel, le poivre et la moitié du fromage, puis verse le lait de façon à recouvrir les pâtes d'un demi-centimètre.",
+      "Couvre d'une feuille d'aluminium bien serrée sur les bords et enfourne 25 minutes sans regarder dedans, c'est la vapeur retenue qui cuit les pâtes.",
+      "Retire l'aluminium, ajoute le reste du fromage et remets 7 minutes pour faire dorer le dessus.",
+      "Goûte une penne du bord avant de servir : si elle résiste trop, recouvre et remets 5 minutes."
+    ],
+    "astuce": "Sale d'une main légère : les lardons relâchent beaucoup de sel dans le lait pendant les trente minutes de cuisson.",
+    "ordinaire": true
+  },
+  {
+    "slug": "croque-monsieur-gratine-four",
+    "titre": "Croque-monsieur gratiné au four",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "pain-de-mie",
+        "quantite_g": 160
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 100
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 70
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 210 degrés et beurre légèrement les faces extérieures des tranches de pain de mie.",
+      "Monte deux croques : une tranche, un peu de fromage, le jambon plié, un tour de poivre, encore du fromage, la seconde tranche.",
+      "Garde une bonne poignée de fromage pour le dessus, c'est elle qui fera la croûte dorée.",
+      "Pose les croques sur une feuille de papier cuisson dans la lèchefrite du four et enfourne 12 minutes.",
+      "Sors-les quand le fromage du dessus est doré et bouillonnant, et attends deux minutes avant de mordre dedans."
+    ],
+    "astuce": "Trop de fromage à l'intérieur fait couler le croque sur la plaque : mieux vaut en mettre davantage dessus et moins dedans.",
+    "ordinaire": true
+  }
+]

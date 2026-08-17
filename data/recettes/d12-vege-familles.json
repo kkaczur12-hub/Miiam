@@ -1,0 +1,1127 @@
+[
+  {
+    "slug": "vege-lentilles-vertes-comte-oignon",
+    "titre": "Lentilles vertes au comté et à l'oignon",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-vertes", "quantite_g": 150 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "comte", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince les lentilles sous l'eau froide dans une passoire : ça enlève la poussière et évite la mousse à la cuisson.",
+      "Émince l'oignon finement et fais-le blondir 4 minutes dans l'huile, à feu moyen, jusqu'à ce qu'il devienne translucide.",
+      "Verse les lentilles et trois fois leur volume d'eau froide, sans sel pour l'instant : le sel trop tôt durcit la peau.",
+      "Laisse frémir 22 minutes sans couvercle ; goûte une lentille, elle doit s'écraser sous la langue sans être en purée.",
+      "Égoutte le reste d'eau, sale, poivre, puis râpe le comté par-dessus hors du feu et mélange pour qu'il fonde en filaments."
+    ],
+    "astuce": "Si les lentilles boivent toute l'eau avant d'être tendres, rajoute un demi-verre d'eau bouillante et continue."
+  },
+  {
+    "slug": "vege-lentilles-vertes-moutarde-echalotes",
+    "titre": "Lentilles vertes à la moutarde et aux échalotes",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-vertes", "quantite_g": 150 },
+      { "slug": "echalote", "quantite_g": 100 },
+      { "slug": "moutarde", "quantite_g": 20 },
+      { "slug": "creme-liquide-legere", "quantite_g": 60 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Pèle les échalotes et coupe-les en fines rondelles ; elles sont plus douces que l'oignon et fondront complètement.",
+      "Fais-les suer 3 minutes dans l'huile à feu doux, sans les colorer : dès qu'elles brunissent, elles deviennent amères.",
+      "Ajoute les lentilles rincées et de l'eau froide à hauteur plus deux centimètres, puis laisse frémir 22 minutes.",
+      "Quand les lentilles sont tendres, égoutte l'eau restante et remets la casserole sur feu très doux.",
+      "Mélange la moutarde et la crème hors du feu pour que la crème ne tranche pas, sale, poivre et parsème le persil ciselé."
+    ],
+    "astuce": "Une moutarde forte suffit à assaisonner : goûte avant de saler, tu en auras besoin de moins que tu crois."
+  },
+  {
+    "slug": "vege-lentilles-vertes-feta-tomates-cerises",
+    "titre": "Lentilles vertes tièdes à la feta et aux tomates cerises",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-vertes", "quantite_g": 150 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "feta", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "vinaigre-de-vin", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les lentilles rincées dans une casserole avec trois fois leur volume d'eau froide et porte à petits bouillons.",
+      "Compte 22 minutes à découvert ; une lentille cuite s'écrase entre deux doigts mais garde sa forme dans l'assiette.",
+      "Pendant ce temps, coupe les tomates cerises en deux et émiette la feta grossièrement avec les doigts.",
+      "Égoutte les lentilles et laisse-les tiédir 3 minutes : trop chaudes, elles feraient fondre la feta en pâte.",
+      "Mélange l'huile et le vinaigre dans le fond du plat, verse les lentilles, ajoute tomates et feta, poivre et sale peu."
+    ],
+    "astuce": "La feta est déjà très salée : commence par n'en mettre aucune pincée de sel et rectifie seulement à la fin."
+  },
+  {
+    "slug": "vege-lentilles-vertes-poireaux-curry",
+    "titre": "Lentilles vertes aux poireaux et au curry",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-vertes", "quantite_g": 150 },
+      { "slug": "poireau", "quantite_g": 250 },
+      { "slug": "lait-de-coco", "quantite_g": 100 },
+      { "slug": "curry", "quantite_g": 6 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Fends le poireau en deux dans la longueur et rince l'intérieur sous l'eau : c'est là que la terre se cache.",
+      "Coupe-le en demi-rondelles d'un centimètre et fais-le fondre 5 minutes dans l'huile à feu moyen, à couvert.",
+      "Ajoute le curry et remue 30 secondes dans l'huile chaude : c'est ce passage dans le gras qui réveille les épices.",
+      "Verse les lentilles rincées et de l'eau froide à hauteur plus trois centimètres, puis laisse frémir 18 minutes.",
+      "Ajoute le lait de coco, poursuis 4 minutes à feu doux jusqu'à ce que la sauce nappe la cuillère, puis sale."
+    ],
+    "astuce": "Garde le vert du poireau : coupé fin, il cuit aussi bien que le blanc et t'évite de jeter la moitié du légume."
+  },
+  {
+    "slug": "vege-veloute-lentilles-corail-carotte-gingembre",
+    "titre": "Velouté de lentilles corail, carotte et gingembre",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 170 },
+      { "slug": "carotte", "quantite_g": 300 },
+      { "slug": "gingembre-frais", "quantite_g": 12 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les carottes en rondelles fines, d'un demi-centimètre : plus elles sont fines, plus vite le velouté sera prêt.",
+      "Râpe le gingembre sans l'éplucher et fais-le chauffer 30 secondes dans l'huile, juste pour qu'il embaume.",
+      "Ajoute carottes, lentilles corail rincées, le bouillon cube émietté et 700 ml d'eau froide.",
+      "Laisse frémir 15 minutes à couvert : les lentilles corail se défont d'elles-mêmes et épaississent le bouillon.",
+      "Écrase le tout au presse-purée ou à la fourchette contre le fond de la casserole, sale, poivre et sers très chaud."
+    ],
+    "astuce": "Trop épais après repos ? Rallonge avec de l'eau bouillante, cuillère par cuillère, en remuant hors du feu."
+  },
+  {
+    "slug": "vege-lentilles-corail-epinards-citron",
+    "titre": "Lentilles corail aux épinards et au citron",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 160 },
+      { "slug": "epinards-surgeles", "quantite_g": 350 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Écrase les gousses d'ail du plat du couteau et fais-les chauffer avec le cumin dans l'huile, 40 secondes à feu moyen.",
+      "Verse les lentilles corail rincées et 500 ml d'eau froide, puis laisse frémir 10 minutes sans couvercle.",
+      "Ajoute les épinards encore congelés directement dans la casserole et remue : ils rendent de l'eau, c'est normal.",
+      "Poursuis 5 minutes à feu vif pour évaporer cette eau, jusqu'à obtenir une texture de purée souple.",
+      "Coupe le feu, presse le citron par-dessus, sale et poivre : l'acidité ajoutée hors du feu reste vive."
+    ],
+    "astuce": "Sans citron sous la main, une cuillère de vinaigre de vin fait le même travail de réveil sur les lentilles."
+  },
+  {
+    "slug": "vege-lentilles-corail-butternut",
+    "titre": "Lentilles corail à la courge butternut",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 160 },
+      { "slug": "courge-butternut", "quantite_g": 400 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "curcuma", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la butternut en cubes de deux centimètres ; garde la peau si elle est fine, elle devient tendre à la cuisson.",
+      "Fais revenir l'oignon émincé 3 minutes dans l'huile, ajoute le curcuma et remue une demi-minute.",
+      "Mets les cubes de courge, remue pour les enrober, puis verse les lentilles rincées et 600 ml d'eau froide.",
+      "Couvre et laisse frémir 18 minutes : la courge est prête quand la pointe du couteau entre sans résistance.",
+      "Écrase un tiers des cubes à la fourchette pour épaissir, sale, poivre et remue une dernière fois."
+    ],
+    "astuce": "La butternut se coupe plus facilement si tu la passes 2 minutes sous l'eau très chaude avant de l'attaquer."
+  },
+  {
+    "slug": "vege-lentilles-corail-yaourt-coriandre",
+    "titre": "Lentilles corail au yaourt et à la coriandre",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "lentilles-corail", "quantite_g": 160 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "yaourt-grec", "quantite_g": 80 },
+      { "slug": "coriandre-fraiche", "quantite_g": 10 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais chauffer l'huile avec le cumin 30 secondes à feu moyen, jusqu'à ce que les graines sentent le grillé.",
+      "Ajoute les tomates concassées et laisse-les réduire 4 minutes à feu vif pour perdre leur goût de conserve.",
+      "Verse les lentilles corail rincées et 400 ml d'eau, puis laisse frémir 11 minutes en remuant de temps en temps.",
+      "Coupe le feu quand la texture est celle d'une purée coulante, puis sale et poivre.",
+      "Dépose le yaourt en cuillères par-dessus sans mélanger et parsème la coriandre ciselée juste avant de servir."
+    ],
+    "astuce": "Le yaourt ajouté hors du feu reste onctueux ; dans la casserole bouillante, il se sépare en grains."
+  },
+  {
+    "slug": "vege-pois-chiches-croustillants-paprika-yaourt",
+    "titre": "Pois chiches croustillants au paprika et yaourt",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 500 },
+      { "slug": "yaourt-grec", "quantite_g": 100 },
+      { "slug": "paprika", "quantite_g": 5 },
+      { "slug": "ail-en-poudre", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte les pois chiches et sèche-les dans un torchon : l'eau qui reste les fait bouillir au lieu de dorer.",
+      "Chauffe l'huile dans une grande poêle à feu vif, verse les pois chiches en une seule couche et ne touche plus.",
+      "Attends 5 minutes sans remuer : c'est ce contact immobile avec le métal chaud qui fait la croûte dorée.",
+      "Remue, ajoute paprika et ail en poudre, et poursuis 8 minutes en secouant la poêle toutes les deux minutes.",
+      "Sale, poivre, puis sers avec le yaourt à part, dans lequel tu tremperas les pois chiches encore chauds."
+    ],
+    "astuce": "Si tes pois chiches restent mous, c'est que la poêle était trop petite : fais-les en deux fois plutôt qu'entassés."
+  },
+  {
+    "slug": "vege-ragout-pois-chiches-poivrons-cumin",
+    "titre": "Ragoût de pois chiches aux poivrons et au cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 500 },
+      { "slug": "poivron-rouge", "quantite_g": 160 },
+      { "slug": "tomates-concassees", "quantite_g": 200 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le poivron en lanières d'un centimètre et l'oignon en demi-lunes, sans chercher la précision.",
+      "Fais-les revenir ensemble 6 minutes dans l'huile à feu moyen-vif : le poivron doit s'assouplir et marquer un peu.",
+      "Ajoute le cumin, remue 30 secondes, puis verse les tomates concassées et laisse réduire 4 minutes.",
+      "Mets les pois chiches égouttés avec 100 ml d'eau, couvre et laisse mijoter 8 minutes à feu doux.",
+      "Écrase une louche de pois chiches contre le fond pour lier la sauce, sale, poivre et sers dans des assiettes creuses."
+    ],
+    "astuce": "Ce ragoût est meilleur réchauffé : les épices ont eu le temps de descendre dans les pois chiches."
+  },
+  {
+    "slug": "vege-pois-chiches-feta-tomates-cerises",
+    "titre": "Pois chiches à la feta et aux tomates cerises",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 480 },
+      { "slug": "feta", "quantite_g": 80 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les tomates cerises en deux et fais-les fondre 5 minutes dans l'huile chaude, face coupée vers le bas.",
+      "Écrase-les à la fourchette dès qu'elles s'affaissent : elles deviennent la sauce, tu n'as rien d'autre à ajouter.",
+      "Verse les pois chiches égouttés avec l'origan et remue pour les enrober de ce jus rouge.",
+      "Laisse chauffer 8 minutes à feu doux, à couvert, pour que les pois chiches s'imprègnent.",
+      "Émiette la feta hors du feu, poivre généreusement et sale seulement si tu trouves ça fade."
+    ],
+    "astuce": "Hors saison, remplace les tomates cerises par 200 g de tomates concassées : c'est moins sucré mais ça marche."
+  },
+  {
+    "slug": "vege-pois-chiches-coco-haricots-verts",
+    "titre": "Pois chiches au lait de coco et haricots verts",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 500 },
+      { "slug": "haricots-verts-surgeles", "quantite_g": 300 },
+      { "slug": "lait-de-coco", "quantite_g": 100 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Fais chauffer l'huile avec le curry dans une sauteuse, 30 secondes, le temps que l'odeur monte.",
+      "Ajoute les haricots verts encore congelés et remue 5 minutes à feu vif pour évaporer leur glace.",
+      "Verse les pois chiches égouttés et le lait de coco, puis baisse à feu doux.",
+      "Laisse mijoter 9 minutes sans couvercle : la sauce doit réduire jusqu'à napper les haricots.",
+      "Goûte un haricot, il doit rester ferme sous la dent, puis sale et sers aussitôt."
+    ],
+    "astuce": "Secoue bien la brique de lait de coco avant d'ouvrir, sinon tu ne verses que la partie grasse du dessus."
+  },
+  {
+    "slug": "vege-pois-chiches-rotis-aubergine-yaourt",
+    "titre": "Pois chiches rôtis à l'aubergine et au yaourt",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 480 },
+      { "slug": "aubergine", "quantite_g": 300 },
+      { "slug": "yaourt-grec", "quantite_g": 80 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 220 °C : en dessous, l'aubergine cuit à la vapeur au lieu de rôtir.",
+      "Coupe l'aubergine en cubes de trois centimètres, mélange-les avec les pois chiches égouttés, l'huile et le cumin.",
+      "Étale le tout sur la plaque en une seule couche, bien espacé, et enfourne 25 minutes.",
+      "À mi-cuisson, secoue la plaque : les cubes doivent être dorés d'un côté et fondants au centre.",
+      "Écrase l'ail dans le yaourt avec une pincée de sel, verse-le sur les légumes chauds, poivre et sers."
+    ],
+    "astuce": "Ne sale pas l'aubergine avant d'enfourner : elle rendrait son eau et ne dorerait jamais."
+  },
+  {
+    "slug": "vege-haricots-rouges-riz-piment",
+    "titre": "Haricots rouges au riz et au piment",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
+      { "slug": "riz-blanc", "quantite_g": 140 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais revenir l'oignon émincé 4 minutes dans l'huile à feu moyen, jusqu'à ce qu'il devienne doré sur les bords.",
+      "Ajoute le riz sec et remue une minute : les grains doivent devenir translucides et briller d'huile.",
+      "Verse 320 ml d'eau et le piment, porte à ébullition, puis couvre et baisse au minimum.",
+      "Compte 12 minutes sans jamais soulever le couvercle : chaque coup d'œil fait perdre la vapeur qui cuit le riz.",
+      "Ajoute les haricots rouges égouttés, couvre encore 3 minutes pour les réchauffer, puis sale, poivre et sers."
+    ],
+    "astuce": "Si le riz colle au fond, laisse la casserole couverte hors du feu 5 minutes : la croûte se décollera seule."
+  },
+  {
+    "slug": "vege-haricots-rouges-poivron-emmental",
+    "titre": "Haricots rouges au poivron et à l'emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
+      { "slug": "poivron-vert", "quantite_g": 150 },
+      { "slug": "emmental-rape", "quantite_g": 60 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe le poivron vert en dés d'un centimètre et l'oignon en petits morceaux de la même taille.",
+      "Fais-les revenir 7 minutes dans l'huile à feu moyen-vif, en remuant peu, pour qu'ils prennent des marques brunes.",
+      "Ajoute le paprika, remue 30 secondes, puis verse les haricots rouges égouttés et 80 ml d'eau.",
+      "Laisse réduire 6 minutes à découvert, en écrasant quelques haricots pour épaissir le jus.",
+      "Coupe le feu, répartis l'emmental sur le dessus, couvre 2 minutes et sers dès que le fromage a fondu."
+    ],
+    "astuce": "Le fromage ajouté hors du feu et sous couvercle fond sans filer ni graisser le fond de la poêle."
+  },
+  {
+    "slug": "vege-haricots-rouges-champignons-thym",
+    "titre": "Haricots rouges aux champignons et au thym",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 420 },
+      { "slug": "champignon-de-paris", "quantite_g": 250 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 60 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Essuie les champignons avec un papier au lieu de les laver, puis coupe-les en quatre.",
+      "Jette-les dans la poêle très chaude avec l'huile, sans sel, et laisse-les 6 minutes en remuant à peine.",
+      "Attends qu'ils aient rendu puis réabsorbé leur eau : c'est à ce moment-là qu'ils commencent vraiment à dorer.",
+      "Ajoute l'oignon émincé et le thym, poursuis 5 minutes, puis verse les haricots rouges égouttés.",
+      "Mélange la crème hors du feu pour qu'elle reste lisse, sale, poivre et sers immédiatement."
+    ],
+    "astuce": "Champignons trop mouillés et gris ? La poêle n'était pas assez chaude au départ : monte le feu avant de les mettre."
+  },
+  {
+    "slug": "vege-galettes-haricots-rouges-paprika",
+    "titre": "Galettes de haricots rouges au paprika",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "chapelure", "quantite_g": 50 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte les haricots et écrase-les à la fourchette en laissant un tiers entier, pour que les galettes tiennent.",
+      "Ajoute l'œuf, la chapelure, l'oignon râpé très fin, le paprika, le sel et le poivre, puis mélange à la main.",
+      "Forme quatre galettes d'un centimètre et demi d'épaisseur et laisse-les reposer 5 minutes : elles se raffermissent.",
+      "Chauffe l'huile à feu moyen et pose les galettes ; ne les touche pas pendant 6 minutes, sinon elles se cassent.",
+      "Retourne-les à la spatule, compte encore 6 minutes, et sers-les quand les deux faces sont brunes et fermes."
+    ],
+    "astuce": "Si le mélange colle aux mains, ajoute une cuillère de chapelure ; s'il s'effrite, une cuillère d'eau."
+  },
+  {
+    "slug": "vege-tofu-grille-soja-riz",
+    "titre": "Tofu grillé au soja et riz nature",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 300 },
+      { "slug": "riz-blanc", "quantite_g": 140 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "gingembre-frais", "quantite_g": 10 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets le riz à cuire dans deux fois son volume d'eau, à couvert et à feu très doux, pendant 12 minutes.",
+      "Presse le tofu entre deux assiettes avec un poids dessus pendant 5 minutes : sans ça, il ne dorera jamais.",
+      "Coupe-le en tranches d'un centimètre et pose-les dans l'huile bien chaude sans les faire se toucher.",
+      "Laisse 4 minutes par face sans bouger : le tofu se décolle tout seul quand la croûte est formée.",
+      "Râpe le gingembre par-dessus, verse la sauce soja qui va grésiller, poivre et sers sur le riz."
+    ],
+    "astuce": "La sauce soja arrive en dernier : versée trop tôt, elle brûle et devient amère au fond de la poêle."
+  },
+  {
+    "slug": "vege-tofu-tomate-polenta",
+    "titre": "Tofu à la tomate et polenta crémeuse",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 250 },
+      { "slug": "polenta", "quantite_g": 100 },
+      { "slug": "tomates-concassees", "quantite_g": 400 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le tofu en cubes de deux centimètres et fais-les dorer 6 minutes dans l'huile chaude, en les retournant une fois.",
+      "Ajoute l'oignon émincé, remue 3 minutes, puis verse les tomates concassées et l'origan.",
+      "Laisse mijoter 6 minutes à feu doux, le temps que la sauce épaississe et que le tofu s'en imprègne.",
+      "En parallèle, porte 400 ml d'eau salée à ébullition et verse la polenta en pluie en fouettant sans arrêt.",
+      "Remue 5 minutes jusqu'à ce que la polenta se décolle des parois, poivre, et sers le tofu par-dessus."
+    ],
+    "astuce": "Polenta grumeleuse ? C'est qu'elle est tombée d'un coup : la prochaine fois, verse-la en filet très mince."
+  },
+  {
+    "slug": "vege-tofu-saute-poivron-paprika",
+    "titre": "Tofu sauté au poivron rouge et au paprika",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 250 },
+      { "slug": "poivron-rouge", "quantite_g": 160 },
+      { "slug": "riz-blanc", "quantite_g": 120 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "paprika", "quantite_g": 5 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Lance le riz dans deux fois son volume d'eau, couvercle fermé, feu au minimum, pour 12 minutes.",
+      "Coupe le tofu en bâtonnets et le poivron en lanières fines ; l'oignon en demi-lunes.",
+      "Fais dorer le tofu 5 minutes à feu vif dans l'huile, sans le remuer plus de deux fois.",
+      "Pousse-le sur le bord de la poêle, jette poivron et oignon au centre et saisis-les 5 minutes à feu vif.",
+      "Saupoudre le paprika, mélange tout 2 minutes, sale et sers sur le riz encore fumant."
+    ],
+    "astuce": "Le paprika brûle très vite : ajoute-le toujours en fin de cuisson, jamais dans l'huile froide du départ."
+  },
+  {
+    "slug": "vege-tofu-pane-four-haricots-verts",
+    "titre": "Tofu pané au four et haricots verts",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 250 },
+      { "slug": "chapelure", "quantite_g": 60 },
+      { "slug": "haricots-verts-surgeles", "quantite_g": 300 },
+      { "slug": "ail-en-poudre", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 210 °C et presse le tofu 5 minutes sous une assiette lestée pour en chasser l'eau.",
+      "Coupe-le en gros bâtonnets, badigeonne-les de la moitié de l'huile puis roule-les dans la chapelure et l'ail en poudre.",
+      "Étale-les sur la plaque sans qu'ils se touchent : collés, ils se ramollissent au lieu de croustiller.",
+      "Ajoute les haricots verts congelés à côté, arrose-les du reste d'huile, sale et poivre le tout.",
+      "Enfourne 25 minutes et retourne les bâtonnets à mi-cuisson pour que la panure dore des deux côtés."
+    ],
+    "astuce": "Pas de chapelure ? Mixe deux tranches de pain rassis, le résultat croustille encore mieux."
+  },
+  {
+    "slug": "vege-tofu-coco-epinards",
+    "titre": "Tofu au lait de coco et aux épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 250 },
+      { "slug": "epinards-surgeles", "quantite_g": 300 },
+      { "slug": "lait-de-coco", "quantite_g": 120 },
+      { "slug": "riz-blanc", "quantite_g": 100 },
+      { "slug": "curcuma", "quantite_g": 4 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets le riz à cuire dans deux fois son volume d'eau, couvert, feu minimum, 12 minutes.",
+      "Coupe le tofu en cubes et fais-les dorer 5 minutes à feu vif dans l'huile avec le curcuma.",
+      "Ajoute les épinards congelés et remue 4 minutes pour évaporer leur eau de décongélation.",
+      "Verse le lait de coco, baisse le feu et laisse réduire 8 minutes jusqu'à une sauce qui nappe la cuillère.",
+      "Sale, poivre, goûte et sers sur le riz : la sauce doit être franchement jaune et parfumée."
+    ],
+    "astuce": "Si la sauce reste liquide, monte le feu 2 minutes sans couvercle plutôt que d'ajouter de la farine."
+  },
+  {
+    "slug": "vege-tofu-moutarde-pommes-de-terre",
+    "titre": "Tofu à la moutarde et pommes de terre au four",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-fume", "quantite_g": 250 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "moutarde", "quantite_g": 25 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 220 °C et coupe les pommes de terre en quartiers fins, sans les éplucher.",
+      "Mélange-les avec la moitié de l'huile, le thym, le sel et le poivre, puis étale-les sur la plaque.",
+      "Enfourne-les seules 10 minutes : elles ont besoin d'une avance, le tofu cuit deux fois plus vite.",
+      "Pendant ce temps, coupe le tofu en tranches épaisses et enrobe-les de moutarde et du reste d'huile.",
+      "Glisse le tofu entre les pommes de terre et poursuis 15 minutes, jusqu'à ce que les bords soient bruns."
+    ],
+    "astuce": "Le tofu fumé se passe de marinade : sa fumée fait tout le travail que ferait un bouillon."
+  },
+  {
+    "slug": "vege-omelette-comte-petits-pois",
+    "titre": "Omelette au comté, petits pois et ciboulette",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "comte", "quantite_g": 70 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Plonge les petits pois congelés 3 minutes dans l'eau bouillante, puis égoutte-les soigneusement.",
+      "Bats les œufs à la fourchette une trentaine de secondes, juste assez pour que blancs et jaunes soient unis.",
+      "Fais fondre le beurre à feu moyen-doux et verse les œufs ; ramène les bords vers le centre avec une spatule.",
+      "Quand le dessus est encore brillant et un peu liquide, répartis les petits pois et le comté râpé sur une moitié.",
+      "Replie l'omelette en deux, coupe le feu, attends une minute que le fromage fonde, puis sale, poivre et parsème la ciboulette."
+    ],
+    "astuce": "Une omelette se sort du feu quand elle a l'air pas tout à fait cuite : la chaleur résiduelle finit le travail."
+  },
+  {
+    "slug": "vege-curry-oeufs-durs-coco",
+    "titre": "Curry d'œufs durs au lait de coco",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "lait-de-coco", "quantite_g": 120 },
+      { "slug": "riz-blanc", "quantite_g": 120 },
+      { "slug": "oignon", "quantite_g": 110 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Plonge les œufs dans l'eau bouillante et compte exactement 9 minutes pour un jaune juste pris, pas crayeux.",
+      "Mets le riz à cuire à part, dans deux fois son volume d'eau, couvert et à feu minimum, 12 minutes.",
+      "Fais blondir l'oignon émincé 4 minutes dans l'huile, ajoute le curry et remue 30 secondes.",
+      "Verse le lait de coco et 80 ml d'eau, puis laisse réduire 6 minutes à feu doux jusqu'à une sauce nappante.",
+      "Refroidis les œufs sous l'eau froide, écale-les, coupe-les en deux et pose-les dans la sauce, jaune vers le haut."
+    ],
+    "astuce": "Les œufs s'écalent sans arracher le blanc si tu les refroidis franchement sous l'eau avant de les toucher."
+  },
+  {
+    "slug": "vege-oeufs-cocotte-epinards-emmental",
+    "titre": "Œufs cocotte aux épinards et à l'emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "epinards-surgeles", "quantite_g": 350 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 80 },
+      { "slug": "emmental-rape", "quantite_g": 50 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 180 °C et fais décongeler les épinards 5 minutes dans une casserole à feu moyen.",
+      "Presse-les fortement dans une passoire : l'eau qu'ils gardent noierait les œufs et allongerait la cuisson.",
+      "Mélange-les à la crème, sale, poivre, puis répartis dans deux petits plats à four ou deux ramequins larges.",
+      "Creuse deux nids par plat avec le dos d'une cuillère et casse un œuf dans chacun, sans crever le jaune.",
+      "Parsème l'emmental et enfourne 20 minutes : le blanc doit être opaque et le jaune encore tremblotant au centre."
+    ],
+    "astuce": "Pour des jaunes bien coulants, sors les plats dès que les blancs cessent d'être transparents, même si ça paraît tôt."
+  },
+  {
+    "slug": "vege-oeufs-plat-ecrase-pommes-de-terre",
+    "titre": "Œufs au plat sur écrasé de pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 60 },
+      { "slug": "emmental-rape", "quantite_g": 40 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de trois centimètres et fais-les cuire 18 minutes dans l'eau salée bouillante.",
+      "Vérifie avec un couteau : la lame doit traverser sans effort, sinon donne-leur 3 minutes de plus.",
+      "Égoutte, remets dans la casserole chaude 30 secondes pour évaporer l'humidité, puis écrase à la fourchette.",
+      "Incorpore le lait chaud, l'emmental, le sel et le poivre : garde des morceaux, ce n'est pas une purée lisse.",
+      "Fais cuire les œufs au plat dans le beurre 3 minutes à feu doux, pose-les sur l'écrasé et parsème la ciboulette."
+    ],
+    "astuce": "Un fond de couvercle sur les œufs au plat cuit le dessus du blanc sans dessécher le jaune."
+  },
+  {
+    "slug": "vege-frittata-poireaux-chevre",
+    "titre": "Frittata aux poireaux et au chèvre",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "poireau", "quantite_g": 250 },
+      { "slug": "chevre-buche", "quantite_g": 70 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fends les poireaux en deux, rince l'intérieur et coupe-les en demi-rondelles fines.",
+      "Fais-les fondre 8 minutes à couvert dans l'huile, à feu doux : ils doivent devenir translucides et sucrés.",
+      "Bats les œufs avec le sel et le poivre, puis verse-les sur les poireaux étalés en couche régulière.",
+      "Pose des rondelles de chèvre dessus, baisse au minimum et couvre pendant 10 minutes sans y toucher.",
+      "La frittata est prête quand le centre ne tremble plus ; glisse-la sur une planche et coupe-la en parts."
+    ],
+    "astuce": "Feu trop fort et la frittata brûle dessous avant d'être prise dessus : le minimum, avec un couvercle, est la bonne voie."
+  },
+  {
+    "slug": "vege-gnocchis-courgettes-oeufs",
+    "titre": "Gnocchis poêlés aux courgettes et aux œufs",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "gnocchis", "quantite_g": 300 },
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse les gnocchis crus directement dans la poêle avec l'huile chaude, sans les faire bouillir avant.",
+      "Laisse-les 5 minutes sans remuer à feu moyen-vif : ils gonflent et prennent une face dorée et croustillante.",
+      "Ajoute la courgette coupée en demi-rondelles et l'ail écrasé, puis remue 6 minutes à feu vif.",
+      "Creuse deux puits dans la poêlée et casse un œuf dans chacun, sale et poivre le tout.",
+      "Couvre 4 minutes : les blancs doivent être pris et les jaunes encore souples quand tu sers."
+    ],
+    "astuce": "Les gnocchis sous vide poêlés sans eau sont bien meilleurs que bouillis, et ça t'économise une casserole."
+  },
+  {
+    "slug": "vege-polenta-comte-champignons",
+    "titre": "Polenta crémeuse au comté et aux champignons",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "polenta", "quantite_g": 160 },
+      { "slug": "comte", "quantite_g": 80 },
+      { "slug": "champignon-de-paris", "quantite_g": 250 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 200 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les champignons en lamelles et fais-les sauter 7 minutes dans le beurre à feu vif, sans les saler.",
+      "Réserve-les dans une assiette dès qu'ils sont dorés ; s'ils restent, ils rendront de l'eau dans la polenta.",
+      "Porte le lait et 400 ml d'eau salée à ébullition, puis verse la polenta en pluie fine en fouettant.",
+      "Remue 5 minutes sans arrêt à feu doux : la polenta est prête quand elle se décolle des parois de la casserole.",
+      "Hors du feu, incorpore le comté râpé, poivre, et couronne chaque assiette de champignons chauds."
+    ],
+    "astuce": "Trop épaisse ? Détends-la avec un fond de lait chaud hors du feu, elle redeviendra crémeuse en 20 secondes."
+  },
+  {
+    "slug": "vege-chou-fleur-gratine-cheddar",
+    "titre": "Chou-fleur gratiné au cheddar",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["plaque", "four"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "chou-fleur", "quantite_g": 600 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 100 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 150 },
+      { "slug": "farine", "quantite_g": 20 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "ail-en-poudre", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 210 °C et détache le chou-fleur en petits bouquets de la taille d'une bouchée.",
+      "Fais-les cuire 8 minutes dans l'eau bouillante salée : la pointe du couteau doit entrer avec une légère résistance.",
+      "Dans une casserole, fais fondre le beurre, ajoute la farine et remue 1 minute pour cuire le goût de cru.",
+      "Verse le lait petit à petit en fouettant, ajoute l'ail en poudre et la moitié du cheddar coupé en morceaux.",
+      "Égoutte le chou-fleur, nappe-le de sauce dans un plat, couvre du reste de cheddar et enfourne 17 minutes."
+    ],
+    "astuce": "Une sauce qui fait des grumeaux se répare au fouet hors du feu : insiste 30 secondes, elle redevient lisse."
+  },
+  {
+    "slug": "vege-endives-gratinees-comte",
+    "titre": "Endives gratinées au comté",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["plaque", "four"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "endive", "quantite_g": 500 },
+      { "slug": "comte", "quantite_g": 100 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 200 },
+      { "slug": "farine", "quantite_g": 20 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C, coupe le pied des endives et retire le cône dur du centre, qui est le plus amer.",
+      "Fais-les cuire 10 minutes à l'eau bouillante, puis presse-les entre tes mains pour en sortir toute l'eau.",
+      "Fais fondre le beurre, ajoute la farine, remue 1 minute, puis verse le lait en fouettant jusqu'à épaississement.",
+      "Ajoute les deux tiers du comté râpé, sale, poivre, et mélange hors du feu jusqu'à ce que ce soit lisse.",
+      "Range les endives dans un plat, nappe de sauce, couvre du comté restant et enfourne 15 minutes jusqu'à coloration."
+    ],
+    "astuce": "Des endives mal essorées rendent leur eau au four et diluent la sauce : presse-les vraiment, sans pitié."
+  },
+  {
+    "slug": "vege-feta-rotie-poivron-polenta",
+    "titre": "Feta rôtie au poivron et polenta",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": ["plaque", "four"],
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "feta", "quantite_g": 160 },
+      { "slug": "polenta", "quantite_g": 100 },
+      { "slug": "poivron-rouge", "quantite_g": 160 },
+      { "slug": "oignon-rouge", "quantite_g": 110 },
+      { "slug": "origan", "quantite_g": 3 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C, coupe le poivron en lanières et l'oignon rouge en pétales épais.",
+      "Étale-les dans un plat, pose le bloc de feta entier au milieu, arrose d'huile et saupoudre l'origan.",
+      "Enfourne 22 minutes : la feta ne fond pas vraiment, elle devient crémeuse et se colore sur les bords.",
+      "Dix minutes avant la fin, porte 400 ml d'eau salée à ébullition et verse la polenta en pluie en fouettant.",
+      "Remue 5 minutes jusqu'à ce qu'elle épaississe, dresse-la dans les assiettes et pose la feta et les légumes dessus."
+    ],
+    "astuce": "Écrase la feta rôtie à la fourchette dans les légumes : elle se transforme en sauce sans rien ajouter."
+  },
+  {
+    "slug": "vege-croque-tomate-emmental",
+    "titre": "Croque-tomate à l'emmental à la poêle",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 200 },
+      { "slug": "emmental-rape", "quantite_g": 100 },
+      { "slug": "tomate", "quantite_g": 120 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la tomate en rondelles fines et pose-les sur du papier absorbant : l'eau détremperait le pain.",
+      "Tartine l'intérieur de quatre tranches de pain d'un voile de moutarde, répartis l'emmental et les tomates.",
+      "Referme, puis beurre la face extérieure de chaque tranche : c'est ce beurre-là qui fait la croûte dorée.",
+      "Pose les croques dans une poêle froide, allume à feu moyen-doux et laisse 4 minutes sans bouger.",
+      "Retourne-les, appuie une seconde avec la spatule, compte 4 minutes de plus, poivre et coupe en deux."
+    ],
+    "astuce": "Poêle froide au départ, feu doux ensuite : le fromage a le temps de fondre avant que le pain brûle."
+  },
+  {
+    "slug": "vege-penne-ricotta-epinards",
+    "titre": "Penne à la ricotta et aux épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "penne", "quantite_g": 200 },
+      { "slug": "ricotta", "quantite_g": 180 },
+      { "slug": "epinards-surgeles", "quantite_g": 200 },
+      { "slug": "parmesan", "quantite_g": 30 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire les penne dans un grand volume d'eau bouillante salée, une minute de moins que le paquet indique.",
+      "Pendant ce temps, fais chauffer l'huile avec l'ail écrasé, ajoute les épinards congelés et remue 5 minutes.",
+      "Garde une tasse d'eau de cuisson avant d'égoutter : cette eau farineuse est ce qui liera la sauce.",
+      "Hors du feu, mélange la ricotta aux épinards avec deux cuillères d'eau de cuisson pour obtenir une crème.",
+      "Verse les penne, remue vivement en ajoutant de l'eau si c'est trop épais, puis râpe le parmesan et poivre."
+    ],
+    "astuce": "Jamais de ricotta sur le feu vif : elle grainerait. Elle se réchauffe très bien avec la chaleur des pâtes."
+  },
+  {
+    "slug": "vege-quinoa-petits-pois-citron",
+    "titre": "Quinoa aux petits pois et au citron",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 200 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 250 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince le quinoa 30 secondes sous l'eau froide : sa pellicule naturelle est amère et part au rinçage.",
+      "Verse-le dans une casserole avec 400 ml d'eau salée, couvre et laisse frémir 12 minutes à feu doux.",
+      "Ajoute les petits pois congelés directement sur le quinoa, referme et poursuis 3 minutes.",
+      "Coupe le feu et laisse gonfler 3 minutes à couvert : les grains s'ouvrent et libèrent leur petit germe blanc.",
+      "Aère à la fourchette, verse l'huile et le jus du citron, ajoute le persil ciselé, sale et poivre."
+    ],
+    "astuce": "Le quinoa est cuit quand chaque grain montre une virgule blanche autour de lui : c'est le seul repère fiable."
+  },
+  {
+    "slug": "vege-quinoa-courgettes-graines-tournesol",
+    "titre": "Quinoa aux courgettes et aux graines de tournesol",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 200 },
+      { "slug": "courgette", "quantite_g": 400 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince le quinoa, mets-le dans 400 ml d'eau salée, couvre et laisse frémir 13 minutes à feu doux.",
+      "Coupe les courgettes en dés d'un centimètre et fais-les sauter 7 minutes à feu vif dans l'huile avec l'ail écrasé.",
+      "Ne les remue que deux ou trois fois : c'est en restant posées qu'elles dorent au lieu de rendre leur eau.",
+      "Fais griller les graines de tournesol à sec 2 minutes dans une petite poêle, jusqu'à ce qu'elles sentent la noisette.",
+      "Mélange quinoa et courgettes, sale, poivre, et parsème les graines juste avant de servir pour garder le croquant."
+    ],
+    "astuce": "Les graines grillées se brûlent en 20 secondes : sors-les de la poêle dès que la première change de couleur."
+  },
+  {
+    "slug": "vege-quinoa-butternut-rotie-curcuma",
+    "titre": "Quinoa à la butternut rôtie et au curcuma",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": ["plaque", "four"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 200 },
+      { "slug": "courge-butternut", "quantite_g": 400 },
+      { "slug": "graines-de-courge", "quantite_g": 30 },
+      { "slug": "oignon-rouge", "quantite_g": 110 },
+      { "slug": "curcuma", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe le four à 220 °C et coupe la butternut en cubes de deux centimètres, l'oignon rouge en pétales.",
+      "Mélange-les avec l'huile, le curcuma, le sel et le poivre, puis étale-les bien espacés sur la plaque.",
+      "Enfourne 25 minutes en secouant la plaque à mi-cuisson : les cubes doivent être bruns aux angles.",
+      "Pendant ce temps, rince le quinoa et fais-le cuire 13 minutes dans 400 ml d'eau salée, à couvert.",
+      "Aère le quinoa à la fourchette, verse les légumes rôtis dessus et parsème les graines de courge."
+    ],
+    "astuce": "Serrés sur la plaque, les cubes cuisent à la vapeur et restent pâles : prends deux plaques plutôt qu'une seule."
+  },
+  {
+    "slug": "vege-nouilles-cacahuete-brocoli",
+    "titre": "Nouilles au beurre de cacahuète et brocoli",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "beurre-de-cacahuete", "quantite_g": 100 },
+      { "slug": "nouilles-chinoises", "quantite_g": 120 },
+      { "slug": "brocoli", "quantite_g": 300 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 }
+    ],
+    "etapes": [
+      "Détache le brocoli en petits bouquets et coupe la tige en rondelles : elle est aussi bonne que les fleurs.",
+      "Fais bouillir une casserole d'eau, jette le brocoli 3 minutes, puis les nouilles pour les 3 dernières minutes.",
+      "Garde une louche d'eau de cuisson avant d'égoutter, tu vas t'en servir pour la sauce.",
+      "Dans la poêle, fais chauffer l'huile puis délaye le beurre de cacahuète, la sauce soja et le piment avec l'eau réservée.",
+      "Verse nouilles et brocoli dans cette sauce, remue 2 minutes à feu doux jusqu'à ce que tout soit enrobé."
+    ],
+    "astuce": "La sauce épaissit en refroidissant : garde un peu d'eau de cuisson de côté pour la détendre dans l'assiette."
+  },
+  {
+    "slug": "vege-riz-saute-graines-de-courge",
+    "titre": "Riz sauté aux graines de courge et légumes",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "graines-de-courge", "quantite_g": 80 },
+      { "slug": "riz-blanc", "quantite_g": 130 },
+      { "slug": "melange-wok-surgele", "quantite_g": 300 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais cuire le riz 12 minutes dans deux fois son volume d'eau, à couvert et à feu minimum.",
+      "Pendant ce temps, fais griller les graines de courge à sec 2 minutes dans la poêle, puis réserve-les.",
+      "Monte le feu au maximum, verse l'huile et jette le mélange wok encore congelé : il doit grésiller fort.",
+      "Remue 6 minutes sans baisser le feu, le temps que l'eau s'évapore et que les légumes marquent.",
+      "Ajoute le riz cuit, la sauce soja et les graines, mélange 2 minutes, poivre et sers tout de suite."
+    ],
+    "astuce": "Le riz sauté est meilleur avec du riz de la veille, plus sec : il se détache au lieu de coller en masse."
+  }
+]

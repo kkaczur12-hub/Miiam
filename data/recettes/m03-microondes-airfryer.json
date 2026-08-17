@@ -1,0 +1,1090 @@
+[
+  {
+    "slug": "microondes-risotto-parmesan-petits-pois",
+    "titre": "Riz crémeux au parmesan et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 180 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
+      { "slug": "parmesan", "quantite_g": 60 },
+      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets le riz dans un grand bol avec 45 cl d'eau et le bouillon cube émietté : prends un bol deux fois plus haut que son contenu, l'eau monte et déborde sinon.",
+      "Couvre d'une assiette posée sans la coincer et lance 12 minutes à pleine puissance (800 W).",
+      "Ajoute les petits pois encore surgelés, remue, recouvre et poursuis 4 minutes à pleine puissance.",
+      "Sors le bol avec un torchon, ajoute le beurre, le parmesan râpé et le poivre, puis mélange énergiquement pour rendre le riz crémeux.",
+      "Recouvre et laisse reposer 2 minutes : c'est ce repos qui finit de cuire le riz et lie la sauce."
+    ],
+    "astuce": "Si le riz reste ferme au centre, ajoute deux cuillères d'eau et remets 2 minutes, toujours couvert."
+  },
+  {
+    "slug": "microondes-polenta-comte-champignons",
+    "titre": "Polenta crémeuse au comté et champignons",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "polenta", "quantite_g": 150 },
+      { "slug": "comte", "quantite_g": 80 },
+      { "slug": "champignons-en-conserve", "quantite_g": 200 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 200 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse la polenta dans un grand bol avec le lait et 30 cl d'eau, sale et remue à la fourchette.",
+      "Lance 4 minutes à pleine puissance (800 W) sans couvrir, puis remue : la polenta déposée au fond doit se décoller entièrement.",
+      "Ajoute les champignons égouttés et poursuis 4 minutes à pleine puissance, en remuant à mi-parcours pour casser les grumeaux.",
+      "Ajoute le comté en petits dés, le beurre et le poivre, et mélange jusqu'à ce que le fromage ait complètement disparu.",
+      "Laisse reposer 2 minutes couvert d'une assiette : la polenta épaissit en tiédissant et devient crémeuse."
+    ],
+    "astuce": "Contre les grumeaux, remue plus souvent, toutes les deux minutes, plutôt que de cuire plus longtemps."
+  },
+  {
+    "slug": "microondes-oeufs-mug-cheddar-tomates-cerises",
+    "titre": "Œufs en mug au cheddar et tomates cerises",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 80 },
+      { "slug": "pain-de-mie", "quantite_g": 80 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le pain de mie en cubes, les tomates cerises en deux et le cheddar en lanières.",
+      "Casse les cinq œufs dans deux grands mugs, sale, poivre et bats à la fourchette une bonne demi-minute.",
+      "Répartis le pain, les tomates, le cheddar et l'huile dans les mugs : ils ne doivent être remplis qu'à moitié, l'œuf gonfle énormément.",
+      "Lance 1 minute 30 à pleine puissance (800 W) sans couvrir hermétiquement, pour que la vapeur puisse s'échapper.",
+      "Remue à la fourchette, remets 1 minute, puis laisse reposer 2 minutes : le centre finit de prendre dans le mug chaud."
+    ],
+    "astuce": "Arrête dès que le dessus est juste figé et encore brillant : trente secondes de trop et l'œuf devient caoutchouteux."
+  },
+  {
+    "slug": "microondes-puree-comte-petits-pois",
+    "titre": "Purée de pommes de terre au comté et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "comte", "quantite_g": 80 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 100 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Épluche les pommes de terre et coupe-les en cubes de deux centimètres : plus gros, ils resteraient crus au cœur.",
+      "Mets-les dans un plat avec trois cuillères d'eau, couvre d'une assiette et lance 10 minutes à pleine puissance (800 W).",
+      "Ajoute les petits pois encore surgelés, recouvre et poursuis 3 minutes à pleine puissance.",
+      "Vérifie avec la pointe d'un couteau : elle doit traverser un cube sans effort, sinon remets 2 minutes.",
+      "Écrase à la fourchette avec le lait, le beurre, le comté en dés, le sel et le poivre, puis laisse reposer 1 minute couvert."
+    ],
+    "astuce": "Couvrir n'est pas optionnel : sans assiette, les pommes de terre se dessèchent au lieu de cuire à la vapeur."
+  },
+  {
+    "slug": "microondes-riz-oeuf-petits-pois-soja",
+    "titre": "Riz sauté à l'œuf et aux petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 180 },
+      { "slug": "oeufs", "quantite_g": 180 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets le riz dans un grand bol avec 45 cl d'eau, couvre d'une assiette et lance 12 minutes à pleine puissance (800 W).",
+      "Ajoute les petits pois encore surgelés, remue, recouvre et poursuis 3 minutes.",
+      "Bats les œufs dans un autre bol avec la sauce soja, l'huile et le poivre.",
+      "Verse les œufs battus sur le riz brûlant, mélange vite, puis lance 2 minutes à pleine puissance en remuant à la moitié.",
+      "Laisse reposer 1 minute couvert : l'œuf finit de prendre en petits grains accrochés au riz."
+    ],
+    "astuce": "Si le riz a bu toute l'eau avant la fin, ajoute deux cuillères d'eau chaude avant de le remettre en marche."
+  },
+  {
+    "slug": "microondes-semoule-pois-chiches-cumin",
+    "titre": "Semoule aux pois chiches et au cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 9,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "semoule-de-couscous", "quantite_g": 160 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 300 },
+      { "slug": "tomate", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 18 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets la semoule dans un grand bol avec 20 cl d'eau, le sel, le cumin et l'huile, puis mélange.",
+      "Couvre d'une assiette et chauffe 2 minutes à pleine puissance (800 W) : l'eau doit frémir autour des grains.",
+      "Laisse reposer 5 minutes couvert sans y toucher : c'est le repos, et non la cuisson, qui gonfle la semoule.",
+      "Ajoute les pois chiches égouttés et rincés et les tomates en dés, puis remets 2 minutes à pleine puissance.",
+      "Égraine à la fourchette, poivre et sers tant que c'est chaud."
+    ],
+    "astuce": "Semoule encore croquante ? Deux cuillères d'eau chaude, on recouvre, et cinq minutes de repos de plus suffisent."
+  },
+  {
+    "slug": "microondes-colin-coco-pommes-de-terre",
+    "titre": "Colin au lait de coco et pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "filet-de-colin-surgele", "quantite_g": 280 },
+      { "slug": "pomme-de-terre", "quantite_g": 450 },
+      { "slug": "lait-de-coco", "quantite_g": 200 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en rondelles de cinq millimètres et étale-les dans un plat avec deux cuillères d'eau et l'huile.",
+      "Couvre d'une assiette et lance 9 minutes à pleine puissance (800 W).",
+      "Pose les filets de colin encore surgelés dessus, la partie la plus épaisse vers l'extérieur du plat, là où ça chauffe le plus.",
+      "Mélange le curry au lait de coco, verse sur le poisson, sale, poivre, recouvre et cuis 5 minutes à mi-puissance (400 W).",
+      "Laisse reposer 2 minutes couvert : la chair doit se séparer en gros flocons opaques sous la fourchette."
+    ],
+    "astuce": "À pleine puissance, le colin se rétracte et rend toute son eau : la mi-puissance est ce qui le garde moelleux."
+  },
+  {
+    "slug": "microondes-nouilles-crevettes-gingembre",
+    "titre": "Nouilles aux crevettes et au gingembre",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "monde"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "nouilles-chinoises", "quantite_g": 160 },
+      { "slug": "crevettes-surgelees", "quantite_g": 200 },
+      { "slug": "melange-wok-surgele", "quantite_g": 250 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "gingembre-frais", "quantite_g": 10 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "Mets le mélange wok encore surgelé dans un grand plat avec trois cuillères d'eau, couvre d'une assiette et lance 6 minutes à pleine puissance (800 W).",
+      "Ajoute les crevettes surgelées, la sauce soja, l'huile et le gingembre râpé, recouvre et poursuis 3 minutes.",
+      "Pousse les légumes sur un côté, glisse les nouilles au centre avec 15 cl d'eau très chaude et recouvre.",
+      "Cuis 3 minutes à pleine puissance, puis laisse reposer 2 minutes couvert : les nouilles s'assouplissent dans la vapeur.",
+      "Mélange le tout et goûte avant de saler : la sauce soja sale déjà beaucoup le plat."
+    ],
+    "astuce": "Les crevettes sont cuites dès qu'elles sont roses et fermes : une minute de trop les rend élastiques."
+  },
+  {
+    "slug": "microondes-gratin-coquillettes-jambon",
+    "titre": "Gratin express de coquillettes au jambon",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "coquillettes", "quantite_g": 180 },
+      { "slug": "jambon-blanc", "quantite_g": 150 },
+      { "slug": "emmental-rape", "quantite_g": 80 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 150 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les coquillettes dans un grand bol avec 50 cl d'eau et le sel, et lance 10 minutes à pleine puissance (800 W) sans couvrir.",
+      "Remue à mi-cuisson pour décoller les pâtes du fond, là où elles collent toujours.",
+      "Égoutte, remets les pâtes dans le bol avec le lait, le jambon en lanières et la moitié de l'emmental.",
+      "Poivre, couvre du reste d'emmental et lance 3 minutes à pleine puissance : le fromage doit fondre en nappe brillante.",
+      "Laisse reposer 2 minutes : le lait finit d'être absorbé et le gratin se tient à la cuillère."
+    ],
+    "astuce": "Le micro-ondes ne dore pas : le dessus restera fondant et pâle, jamais gratiné, et c'est normal."
+  },
+  {
+    "slug": "microondes-coquillettes-fromage-frais-petits-pois",
+    "titre": "Coquillettes au fromage frais et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "coquillettes", "quantite_g": 190 },
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 100 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les coquillettes dans un grand bol avec 55 cl d'eau et le sel, sans couvrir : la mousse déborderait sous une assiette.",
+      "Lance 10 minutes à pleine puissance (800 W) en remuant à la moitié du temps.",
+      "Ajoute les petits pois encore surgelés et poursuis 3 minutes à pleine puissance.",
+      "Égoutte en gardant deux cuillères d'eau de cuisson, puis ajoute le fromage ail et fines herbes et le poivre.",
+      "Mélange une minute hors marche : le fromage fond dans la chaleur des pâtes et devient une sauce lisse."
+    ],
+    "astuce": "Garde toujours un peu d'eau de cuisson : c'est elle qui empêche la sauce au fromage de se figer en pâte."
+  },
+  {
+    "slug": "microondes-quinoa-pois-chiches-feta",
+    "titre": "Bol de quinoa aux pois chiches et feta",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 160 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "feta", "quantite_g": 80 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince le quinoa à l'eau froide dans une passoire fine : sans ce rinçage, il garde une amertume tenace.",
+      "Verse-le dans un grand bol avec 40 cl d'eau et le sel, couvre d'une assiette et lance 12 minutes à pleine puissance (800 W).",
+      "Ajoute les pois chiches égouttés et rincés, recouvre et poursuis 2 minutes.",
+      "Laisse reposer 2 minutes couvert, égoutte l'eau restante et égraine à la fourchette : chaque grain doit montrer un petit germe blanc.",
+      "Ajoute les tomates cerises coupées en deux, la feta écrasée, l'huile et le poivre, puis mélange."
+    ],
+    "astuce": "Le quinoa continue de boire l'eau en refroidissant : ne t'inquiète pas s'il paraît un peu humide à la sortie."
+  },
+  {
+    "slug": "microondes-omelette-champignons-comte",
+    "titre": "Omelette au bol aux champignons et comté",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "champignons-en-conserve", "quantite_g": 200 },
+      { "slug": "comte", "quantite_g": 70 },
+      { "slug": "pain-de-mie", "quantite_g": 120 },
+      { "slug": "huile-de-tournesol", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte les champignons et presse-les dans du papier absorbant : mouillés, ils rendraient l'omelette liquide.",
+      "Casse les cinq œufs dans un bol large et bas, sale, poivre et bats à la fourchette une bonne demi-minute.",
+      "Ajoute les champignons, le comté en petits dés, le pain de mie en cubes et l'huile, puis mélange.",
+      "Cuis 2 minutes à pleine puissance (800 W) sans couvrir hermétiquement : la vapeur doit pouvoir sortir, sinon l'œuf explose.",
+      "Ramène les bords pris vers le centre à la fourchette, remets 2 minutes, puis laisse reposer 2 minutes couvert."
+    ],
+    "astuce": "Un bol large donne une omelette fine qui cuit vite ; un mug étroit donne un bloc caoutchouteux."
+  },
+  {
+    "slug": "microondes-riz-thon-petits-pois",
+    "titre": "Bol de riz au thon et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 180 },
+      { "slug": "thon-au-naturel", "quantite_g": 200 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
+      { "slug": "mayonnaise", "quantite_g": 30 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets le riz dans un grand bol avec 45 cl d'eau et le sel, couvre d'une assiette posée sans la coincer.",
+      "Lance 12 minutes à pleine puissance (800 W) : prends un bol deux fois plus haut que son contenu, l'eau de cuisson monte beaucoup.",
+      "Ajoute les petits pois encore surgelés, remue, recouvre et poursuis 3 minutes.",
+      "Laisse reposer 2 minutes couvert, puis égoutte s'il reste de l'eau au fond du bol.",
+      "Ajoute le thon égoutté et émietté, la mayonnaise et le poivre, mélange et sers tiède."
+    ],
+    "astuce": "Un riz encore ferme se rattrape avec deux cuillères d'eau et 2 minutes de plus, toujours couvert."
+  },
+  {
+    "slug": "microondes-gratin-pommes-de-terre-jambon",
+    "titre": "Gratin fondant de pommes de terre au jambon",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "jambon-blanc", "quantite_g": 130 },
+      { "slug": "emmental-rape", "quantite_g": 70 },
+      { "slug": "creme-liquide-legere", "quantite_g": 150 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en rondelles de trois millimètres, les plus régulières possible : c'est l'épaisseur qui décide du temps de cuisson.",
+      "Range-les en couches dans un plat avec le jambon en lanières entre chaque couche, sale et poivre.",
+      "Verse la crème, couvre d'une assiette et lance 12 minutes à pleine puissance (800 W).",
+      "Plante la pointe d'un couteau au centre du plat : elle doit s'enfoncer sans résistance, sinon remets 3 minutes.",
+      "Répartis l'emmental, recouvre et laisse 3 minutes hors marche : il fond dans la chaleur du plat et la crème se resserre."
+    ],
+    "astuce": "Ce gratin est fondant, pas croustillant : le micro-ondes ne dore rien, inutile de prolonger la cuisson."
+  },
+  {
+    "slug": "microondes-haricots-rouges-patate-douce",
+    "titre": "Bol de haricots rouges à la patate douce",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 420 },
+      { "slug": "patate-douce", "quantite_g": 450 },
+      { "slug": "mais-en-conserve", "quantite_g": 100 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe la patate douce en cubes de deux centimètres, sans l'éplucher si la peau est lisse.",
+      "Mets-les dans un plat avec trois cuillères d'eau, couvre d'une assiette et lance 9 minutes à pleine puissance (800 W).",
+      "Ajoute les haricots rouges et le maïs égouttés et rincés, le cumin, le sel, le poivre et l'huile.",
+      "Recouvre et poursuis 3 minutes à pleine puissance, puis laisse reposer 2 minutes couvert.",
+      "Écrase quelques cubes de patate douce à la fourchette : le bol devient crémeux sans rien ajouter."
+    ],
+    "astuce": "Des cubes de tailles différentes cuisent mal : coupe-les tous pareil, quitte à y passer une minute de plus."
+  },
+  {
+    "slug": "microondes-boulgour-tofu-fume-courgettes",
+    "titre": "Bol de boulgour au tofu fumé et courgettes",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["healthy", "rapide"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "boulgour", "quantite_g": 170 },
+      { "slug": "tofu-fume", "quantite_g": 200 },
+      { "slug": "courgette", "quantite_g": 250 },
+      { "slug": "sauce-soja", "quantite_g": 20 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets le boulgour dans un grand bol avec 35 cl d'eau, couvre d'une assiette et lance 6 minutes à pleine puissance (800 W).",
+      "Coupe les courgettes en petits dés et le tofu fumé en cubes d'un centimètre.",
+      "Ajoute les courgettes sur le boulgour, recouvre et poursuis 4 minutes.",
+      "Ajoute le tofu, la sauce soja, l'huile et le poivre, recouvre et remets 2 minutes.",
+      "Laisse reposer 2 minutes couvert : le boulgour boit l'eau restante et devient moelleux."
+    ],
+    "astuce": "Le tofu fumé n'a pas besoin de cuire, seulement de chauffer : ajoute-le en dernier pour qu'il reste ferme."
+  },
+  {
+    "slug": "microondes-nouilles-poulet-soja",
+    "titre": "Nouilles au poulet et à la sauce soja",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "nouilles-chinoises", "quantite_g": 160 },
+      { "slug": "emince-de-poulet-surgele", "quantite_g": 300 },
+      { "slug": "melange-wok-surgele", "quantite_g": 200 },
+      { "slug": "sauce-soja", "quantite_g": 25 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 }
+    ],
+    "etapes": [
+      "Mets l'émincé de poulet encore surgelé dans un plat avec deux cuillères d'eau, couvre d'une assiette et lance 6 minutes à pleine puissance (800 W).",
+      "Remue, ajoute le mélange wok surgelé, recouvre et poursuis 4 minutes.",
+      "Coupe le plus gros morceau de poulet en deux : la chair doit être blanche jusqu'au centre, sinon remets 2 minutes.",
+      "Ajoute les nouilles, 15 cl d'eau très chaude, la sauce soja et l'huile, recouvre et cuis 3 minutes.",
+      "Laisse reposer 2 minutes couvert, mélange, et sers dès que les nouilles sont souples."
+    ],
+    "astuce": "Le poulet surgelé rend beaucoup d'eau : si le fond du plat baigne, égoutte avant d'ajouter les nouilles."
+  },
+  {
+    "slug": "microondes-pommes-de-terre-camembert-fondu",
+    "titre": "Pommes de terre vapeur au camembert fondu",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "camembert", "quantite_g": 180 },
+      { "slug": "oignon-rouge", "quantite_g": 100 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres, sans les éplucher, et mets-les dans un plat avec trois cuillères d'eau.",
+      "Couvre d'une assiette et lance 11 minutes à pleine puissance (800 W), en remuant une fois à mi-cuisson.",
+      "Vérifie qu'une pointe de couteau s'enfonce sans résistance dans un cube, sinon remets 2 minutes.",
+      "Ajoute l'oignon rouge émincé, l'huile, le sel et le poivre, puis pose le camembert en tranches épaisses sur le dessus.",
+      "Recouvre et lance 2 minutes à mi-puissance (400 W), puis laisse reposer 2 minutes : le fromage doit couler sans avoir bouilli."
+    ],
+    "astuce": "À pleine puissance, le camembert se sépare en huile et en filaments : la mi-puissance est ce qui le garde crémeux."
+  },
+  {
+    "slug": "microondes-gnocchis-tomate-mozzarella",
+    "titre": "Gnocchis à la tomate et à la mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "gnocchis", "quantite_g": 400 },
+      { "slug": "sauce-tomate-cuisinee", "quantite_g": 200 },
+      { "slug": "mozzarella", "quantite_g": 125 },
+      { "slug": "basilic-frais", "quantite_g": 5 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Mets les gnocchis dans un plat large avec 20 cl d'eau et le sel, étalés en une seule couche pour qu'ils ne collent pas entre eux.",
+      "Couvre d'une assiette et lance 4 minutes à pleine puissance (800 W) : les gnocchis gonflent et deviennent souples.",
+      "Égoutte l'eau restante, verse la sauce tomate et l'huile, et mélange délicatement.",
+      "Pose la mozzarella en tranches sur le dessus, recouvre et lance 3 minutes à mi-puissance (400 W).",
+      "Laisse reposer 3 minutes couvert, parsème de basilic déchiré à la main et sers dans le plat."
+    ],
+    "astuce": "Ne dépasse pas cinq minutes de cuisson pour les gnocchis : au-delà, ils se délitent en bouillie."
+  },
+  {
+    "slug": "microondes-coquillettes-bolognaise",
+    "titre": "Coquillettes à la bolognaise au bol",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "coulis-de-tomate", "quantite_g": 200 },
+      { "slug": "coquillettes", "quantite_g": 160 },
+      { "slug": "emmental-rape", "quantite_g": 40 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Émiette la viande hachée crue dans un plat, en petits morceaux séparés, et lance 4 minutes à pleine puissance (800 W) en remuant à la moitié.",
+      "Ajoute le coulis de tomate, l'origan et le sel, couvre d'une assiette et poursuis 3 minutes.",
+      "Pendant ce temps, mets les coquillettes dans un grand bol avec 50 cl d'eau.",
+      "Cuis les pâtes 10 minutes à pleine puissance sans couvrir, en remuant à mi-cuisson pour qu'elles ne collent pas au fond, puis égoutte.",
+      "Mélange les pâtes à la sauce, parsème d'emmental et laisse reposer 2 minutes couvert pour qu'il fonde."
+    ],
+    "astuce": "La viande hachée ne dore pas au micro-ondes, elle grise : le goût vient du coulis et de l'origan, pas de la coloration."
+  },
+  {
+    "slug": "airfryer-falafels-pois-chiches-feta",
+    "titre": "Falafels de pois chiches à la feta",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "farine", "quantite_g": 40 },
+      { "slug": "feta", "quantite_g": 120 },
+      { "slug": "coriandre-fraiche", "quantite_g": 10 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte et rince les pois chiches, sèche-les dans un torchon, puis écrase-les à la fourchette en pâte grossière : quelques morceaux entiers donnent du mordant.",
+      "Mélange-les avec la farine, la feta émiettée, le cumin, le sel et la coriandre ciselée, puis forme douze boulettes bien tassées entre tes paumes.",
+      "Préchauffe l'air fryer 3 minutes à 190 °C : un panier déjà chaud saisit la surface au lieu de sécher les boulettes.",
+      "Badigeonne les falafels d'huile sur toutes leurs faces et dépose-les dans le panier sans qu'ils se touchent.",
+      "Lance 12 minutes à 190 °C en secouant le panier à 6 minutes : ils sont prêts quand la croûte est dorée et craque sous la pince."
+    ],
+    "astuce": "Si la pâte s'effrite quand tu roules les boulettes, ajoute une cuillère de farine et écrase davantage de pois chiches."
+  },
+  {
+    "slug": "airfryer-boulettes-chair-a-saucisse-pommes-de-terre",
+    "titre": "Boulettes de chair à saucisse et pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "chair-a-saucisse", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 400 },
+      { "slug": "chapelure", "quantite_g": 30 },
+      { "slug": "herbes-de-provence", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes d'un centimètre et demi, sans les éplucher, et mélange-les avec l'huile, le sel et le poivre.",
+      "Mélange la chair à saucisse avec la chapelure et les herbes, puis forme dix boulettes de la taille d'une balle de golf.",
+      "Préchauffe l'air fryer 3 minutes à 200 °C, verse les pommes de terre seules en une seule couche et lance 7 minutes.",
+      "Secoue le panier, pose les boulettes entre les pommes de terre et poursuis 7 minutes à 190 °C.",
+      "Coupe une boulette en deux : la chair doit être grise-rosée de façon uniforme, sans zone rouge translucide au centre."
+    ],
+    "astuce": "Des boulettes trop grosses restent crues au cœur : ne dépasse pas quatre centimètres de diamètre."
+  },
+  {
+    "slug": "airfryer-emince-poulet-pommes-de-terre-emmental",
+    "titre": "Émincé de poulet, pommes de terre et emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "emince-de-poulet-surgele", "quantite_g": 300 },
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "emmental-rape", "quantite_g": 60 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres et mélange-les avec l'huile, le paprika, le sel et le poivre.",
+      "Préchauffe l'air fryer 3 minutes à 200 °C, verse les pommes de terre en une seule couche et lance 9 minutes.",
+      "Secoue le panier, ajoute l'émincé de poulet encore surgelé par-dessus et poursuis 5 minutes à 190 °C.",
+      "Secoue de nouveau, parsème d'emmental et remets 1 minute, le temps qu'il fonde sur le poulet.",
+      "Coupe le plus gros morceau de poulet : la chair doit être blanche jusqu'au centre et le jus parfaitement clair."
+    ],
+    "astuce": "N'empile pas les cubes : sur deux couches, les pommes de terre cuisent à la vapeur et rien ne croustille."
+  },
+  {
+    "slug": "airfryer-escalope-poulet-panee-pommes-de-terre",
+    "titre": "Escalope de poulet panée et pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "blanc-de-poulet", "quantite_g": 280 },
+      { "slug": "chapelure", "quantite_g": 50 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "huile-de-tournesol", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les blancs de poulet en deux dans l'épaisseur pour obtenir quatre escalopes fines, qui cuiront en douze minutes.",
+      "Bats l'œuf dans une assiette creuse, mélange la chapelure avec le paprika et le sel dans une autre, puis passe chaque escalope dans l'œuf puis dans la chapelure en pressant bien.",
+      "Coupe les pommes de terre en cubes de deux centimètres, mélange-les avec l'huile et verse-les dans le panier préchauffé 3 minutes à 200 °C.",
+      "Lance 6 minutes, secoue le panier, pose les escalopes panées dessus et poursuis 6 minutes à 190 °C en les retournant à mi-parcours.",
+      "La panure doit être dorée et sèche au toucher, et la chair blanche au centre quand tu coupes l'escalope la plus épaisse."
+    ],
+    "astuce": "Badigeonne la panure d'un peu d'huile avant de lancer : sans matière grasse, elle reste pâle et farineuse."
+  },
+  {
+    "slug": "airfryer-boulettes-boeuf-mozzarella",
+    "titre": "Boulettes de bœuf à la mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 250 },
+      { "slug": "chapelure", "quantite_g": 60 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "mozzarella", "quantite_g": 80 },
+      { "slug": "sauce-tomate-cuisinee", "quantite_g": 150 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Mélange la viande hachée avec la chapelure, l'œuf, l'origan et le sel, puis forme dix boulettes en les tassant bien pour qu'elles ne s'ouvrent pas.",
+      "Préchauffe l'air fryer 3 minutes à 190 °C et dépose les boulettes dans le panier sans qu'elles se touchent.",
+      "Lance 8 minutes à 190 °C en secouant le panier à 4 minutes, pour qu'elles dorent de tous les côtés.",
+      "Verse la sauce tomate sur les boulettes, pose la mozzarella en tranches par-dessus et poursuis 4 minutes à 180 °C.",
+      "C'est prêt quand la mozzarella est fondue et que le jus qui sort d'une boulette coupée est clair, pas rosé."
+    ],
+    "astuce": "Un panier tassé cuit les boulettes à la vapeur : fais deux tournées plutôt qu'une seule serrée."
+  },
+  {
+    "slug": "airfryer-galettes-boeuf-frites",
+    "titre": "Galettes de bœuf et frites maison",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      { "slug": "steak-hache-15", "quantite_g": 300 },
+      { "slug": "frites-surgelees", "quantite_g": 400 },
+      { "slug": "ketchup", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Divise la viande en quatre et forme des galettes d'un centimètre et demi d'épaisseur, avec un creux au centre pour qu'elles ne gonflent pas en boule.",
+      "Préchauffe l'air fryer 3 minutes à 200 °C, verse les frites encore surgelées et lance 8 minutes.",
+      "Secoue le panier, pousse les frites sur un côté et pose les galettes salées et poivrées à côté.",
+      "Poursuis 8 minutes à 190 °C en retournant les galettes à mi-parcours.",
+      "Une galette est cuite quand le jus qui perle sur le dessus est clair ; sers avec le ketchup à part."
+    ],
+    "astuce": "Les frites croustillent mieux si tu les secoues deux fois : sans ça, la face posée reste molle."
+  },
+  {
+    "slug": "airfryer-cotes-de-porc-pommes-de-terre-thym",
+    "titre": "Côtes de porc et pommes de terre au thym",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "cote-de-porc", "quantite_g": 350 },
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres et mélange-les avec les deux tiers de l'huile, le sel et le poivre.",
+      "Frotte les côtes de porc avec le reste d'huile et le thym, sur leurs deux faces.",
+      "Préchauffe l'air fryer 3 minutes à 200 °C, verse les pommes de terre en une couche et lance 8 minutes.",
+      "Secoue le panier, pose les côtes de porc dessus et poursuis 8 minutes à 190 °C en les retournant à la moitié.",
+      "La viande est cuite quand elle est ferme sous le doigt et que le jus est clair ; laisse-la reposer 2 minutes avant de couper."
+    ],
+    "astuce": "Une côte de plus de deux centimètres d'épaisseur demande 4 minutes de plus : fie-toi au toucher, pas au chronomètre."
+  },
+  {
+    "slug": "airfryer-gnocchis-lardons-creme",
+    "titre": "Gnocchis croustillants aux lardons",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 13,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "gnocchis", "quantite_g": 400 },
+      { "slug": "lardons", "quantite_g": 120 },
+      { "slug": "creme-liquide-legere", "quantite_g": 100 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 5 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse les gnocchis crus dans le panier de l'air fryer, en une seule couche, et répartis les lardons par-dessus.",
+      "Lance 13 minutes à 200 °C : le gras des lardons suffit à faire croustiller les gnocchis, n'ajoute aucune matière grasse.",
+      "Secoue le panier à 5 minutes puis à 9 minutes, pour que les gnocchis dorent sur toutes leurs faces.",
+      "Verse le tout dans un saladier, ajoute la crème et le poivre, et mélange : la chaleur des gnocchis suffit à la réchauffer.",
+      "Parsème de ciboulette ciselée et sers tout de suite, avant que les gnocchis ne ramollissent dans la sauce."
+    ],
+    "astuce": "Les gnocchis doivent être secs en entrant dans le panier : s'ils sont collés en paquet, sépare-les à la main."
+  },
+  {
+    "slug": "airfryer-colin-pane-frites",
+    "titre": "Colin pané et frites maison",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "filet-de-colin-surgele", "quantite_g": 300 },
+      { "slug": "chapelure", "quantite_g": 50 },
+      { "slug": "mayonnaise", "quantite_g": 30 },
+      { "slug": "frites-surgelees", "quantite_g": 350 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sors les filets de colin du congélateur et tartine-les de mayonnaise sur toutes leurs faces : c'est la colle qui fera tenir la chapelure sur un poisson encore glacé.",
+      "Presse la chapelure salée et poivrée sur les filets, en appuyant bien pour obtenir une couche régulière.",
+      "Préchauffe l'air fryer 3 minutes à 200 °C, verse les frites encore surgelées et lance 6 minutes.",
+      "Secoue le panier, pose les filets panés sur les frites et poursuis 9 minutes à 190 °C, sans les retourner pour ne pas casser la panure.",
+      "Le poisson est cuit quand la chair se sépare en gros flocons opaques sous la fourchette et que la panure est dorée."
+    ],
+    "astuce": "Ne retourne jamais un poisson pané : arrose-le plutôt d'un filet d'huile à mi-cuisson si la panure reste pâle."
+  },
+  {
+    "slug": "airfryer-tofu-pane-paprika-pommes-de-terre",
+    "titre": "Tofu pané au paprika et pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      { "slug": "tofu-nature", "quantite_g": 300 },
+      { "slug": "chapelure", "quantite_g": 40 },
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Presse le tofu entre deux feuilles de papier absorbant pendant 2 minutes, puis coupe-le en gros dés : moins il est humide, mieux la panure tient.",
+      "Mélange la chapelure, le paprika et le sel dans une assiette, badigeonne les dés de tofu de la moitié de l'huile et roule-les dedans.",
+      "Coupe les pommes de terre en cubes de deux centimètres et mélange-les avec le reste d'huile.",
+      "Préchauffe l'air fryer 3 minutes à 200 °C, verse les pommes de terre et lance 8 minutes, puis secoue le panier.",
+      "Ajoute le tofu pané et poursuis 6 minutes à 190 °C en secouant une fois : la panure doit être dorée et craquante."
+    ],
+    "astuce": "Le tofu non pressé rend son eau dans le panier et la panure se décolle : ces 2 minutes ne sont pas facultatives."
+  },
+  {
+    "slug": "airfryer-camembert-roti-pommes-de-terre",
+    "titre": "Camembert rôti et pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "camembert", "quantite_g": 200 },
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "thym", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres et mélange-les avec l'huile, le thym, le sel et le poivre.",
+      "Préchauffe l'air fryer 3 minutes à 200 °C, verse les pommes de terre en une seule couche et lance 14 minutes.",
+      "Secoue le panier à 7 minutes, puis vérifie qu'une pointe de couteau traverse un cube sans effort.",
+      "Retire les pommes de terre, pose le camembert dans sa boîte en bois ouverte au centre du panier et entaille le dessus en croix.",
+      "Lance 2 minutes à 180 °C : le fromage doit être coulant au centre, et les pommes de terre se trempent dedans."
+    ],
+    "astuce": "Sans sa boîte en bois, le camembert s'étale et coule dans le panier : garde-la, ou pose-le dans un petit plat qui rentre."
+  },
+  {
+    "slug": "airfryer-courgettes-gratinees-mozzarella",
+    "titre": "Courgettes gratinées à la mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["famille", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "courgette", "quantite_g": 500 },
+      { "slug": "mozzarella", "quantite_g": 150 },
+      { "slug": "sauce-tomate-cuisinee", "quantite_g": 200 },
+      { "slug": "chapelure", "quantite_g": 60 },
+      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les courgettes en rondelles d'un centimètre : plus fines, elles se dessècheraient dans le panier.",
+      "Bats l'œuf dans une assiette, mélange la chapelure, l'origan et le sel dans une autre, puis passe chaque rondelle dans l'œuf puis dans la chapelure.",
+      "Badigeonne les rondelles d'huile et dépose-les en une seule couche dans le panier préchauffé 3 minutes à 190 °C.",
+      "Lance 9 minutes à 190 °C en retournant les rondelles à 5 minutes, quand la panure a pris.",
+      "Nappe de sauce tomate, pose la mozzarella en tranches et poursuis 3 minutes à 180 °C, le temps qu'elle fonde."
+    ],
+    "astuce": "Deux tournées valent mieux qu'un panier tassé : empilées, les courgettes rendent leur eau et la panure ramollit."
+  },
+  {
+    "slug": "airfryer-quesadillas-cheddar-mais",
+    "titre": "Quesadillas au cheddar et au maïs",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["rapide", "monde"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "tortillas-de-ble", "quantite_g": 160 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 120 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 10 }
+    ],
+    "etapes": [
+      "Coupe le poivron en très petits dés : en gros morceaux, il resterait cru en huit minutes de cuisson.",
+      "Garnis la moitié de chaque tortilla de cheddar, de maïs égoutté et de poivron, puis replie-la en demi-lune.",
+      "Badigeonne les deux faces d'un peu d'huile : c'est ce qui donne la surface dorée et croustillante.",
+      "Dépose les demi-lunes dans le panier préchauffé 3 minutes à 190 °C, sans les superposer, et lance 8 minutes.",
+      "Retourne-les à 5 minutes ; elles sont prêtes quand elles sont fermes, dorées, et que le fromage file à la découpe."
+    ],
+    "astuce": "Plante une pique en bois dans chaque quesadilla : le souffle de l'air fryer les ouvre sinon en pleine cuisson."
+  },
+  {
+    "slug": "airfryer-sardines-citron-pommes-de-terre",
+    "titre": "Sardines rôties au citron et pommes de terre",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "sardines-fraiches", "quantite_g": 350 },
+      { "slug": "pomme-de-terre", "quantite_g": 500 },
+      { "slug": "citron", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en rondelles de cinq millimètres et mélange-les avec la moitié de l'huile, le sel et le poivre.",
+      "Préchauffe l'air fryer 3 minutes à 200 °C, verse les pommes de terre et lance 9 minutes en secouant à la moitié.",
+      "Pendant ce temps, frotte les sardines vidées avec le reste d'huile et un peu de sel, à l'intérieur comme à l'extérieur.",
+      "Pose les sardines sur les pommes de terre, côte à côte et jamais empilées, et poursuis 5 minutes à 200 °C.",
+      "Elles sont cuites quand la peau se fend et que la chair se détache de l'arête centrale ; presse le citron au moment de servir."
+    ],
+    "astuce": "Demande au poissonnier de les vider : c'est gratuit, et c'est cinq minutes de travail en moins pour toi."
+  },
+  {
+    "slug": "airfryer-pommes-de-terre-lardons-oeufs",
+    "titre": "Pommes de terre, lardons et œufs",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["famille", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "lardons", "quantite_g": 80 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres et mélange-les avec l'huile, le sel et le poivre.",
+      "Préchauffe l'air fryer 3 minutes à 200 °C, verse les pommes de terre en une couche et lance 9 minutes.",
+      "Secoue le panier, ajoute les lardons et poursuis 3 minutes : ils dorent et parfument les pommes de terre.",
+      "Casse les quatre œufs dans un petit plat qui rentre dans le panier, pose-le sur les pommes de terre et remets 3 minutes à 180 °C.",
+      "Les blancs doivent être opaques et les jaunes encore souples : répartis le tout dans deux assiettes et sers aussitôt."
+    ],
+    "astuce": "Un plat en métal ou en verre résistant fait l'affaire ; sans plat, l'œuf coule à travers le panier."
+  },
+  {
+    "slug": "airfryer-galettes-courgette-feta",
+    "titre": "Galettes de courgette à la feta",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "courgette", "quantite_g": 400 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "farine", "quantite_g": 80 },
+      { "slug": "feta", "quantite_g": 160 },
+      { "slug": "huile-d-olive", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Râpe les courgettes, sale-les et presse-les fort dans un torchon : sans cette étape, la pâte sera trop liquide pour tenir.",
+      "Mélange les courgettes pressées avec les œufs battus, la farine et la feta écrasée, jusqu'à obtenir une pâte épaisse.",
+      "Découpe un disque de papier cuisson percé de quelques trous, pose-le au fond du panier et badigeonne-le d'huile.",
+      "Dépose six tas de pâte aplatis à la cuillère, arrose-les d'un filet d'huile, et lance 10 minutes à 190 °C.",
+      "Retourne les galettes à 6 minutes : elles sont prêtes quand les bords sont dorés et qu'elles ne plient plus sous la spatule."
+    ],
+    "astuce": "Pas de papier cuisson ? Les galettes collent au panier : c'est le seul point où tu ne peux pas improviser."
+  },
+  {
+    "slug": "airfryer-chou-fleur-cheddar-graines-de-courge",
+    "titre": "Chou-fleur rôti au cheddar et graines de courge",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["healthy", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "chou-fleur", "quantite_g": 600 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 120 },
+      { "slug": "graines-de-courge", "quantite_g": 45 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Détache le chou-fleur en petits bouquets de trois centimètres et mélange-les avec l'huile, le paprika et le sel.",
+      "Préchauffe l'air fryer 3 minutes à 200 °C, verse les bouquets en une seule couche et lance 12 minutes.",
+      "Secoue le panier à 6 minutes : les pointes doivent commencer à brunir, c'est là que le chou-fleur devient sucré.",
+      "Parsème le cheddar en lanières et les graines de courge, puis poursuis 2 minutes à 180 °C.",
+      "C'est prêt quand le fromage a fondu en nappe et que les graines ont pris une couleur dorée."
+    ],
+    "astuce": "Un bouquet doit se percer à la pointe du couteau sans résistance : s'il croque encore, redonne-lui 3 minutes avant le fromage."
+  },
+  {
+    "slug": "airfryer-croque-monsieur",
+    "titre": "Croque-monsieur à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "jambon-blanc", "quantite_g": 150 },
+      { "slug": "emmental-rape", "quantite_g": 80 },
+      { "slug": "beurre", "quantite_g": 25 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Beurre les quatre tranches de pain de mie sur une seule face, celle qui sera à l'extérieur : c'est le beurre qui dore.",
+      "Garnis deux tranches, face non beurrée vers le haut, de jambon et des deux tiers de l'emmental, poivre, et referme.",
+      "Dépose les croque-monsieur dans le panier préchauffé 3 minutes à 180 °C, sans les superposer.",
+      "Lance 5 minutes, retourne-les, parsème du reste d'emmental et poursuis 3 minutes à 180 °C.",
+      "Ils sont prêts quand le pain est doré et croustillant sur les deux faces et que le fromage déborde légèrement sur les côtés."
+    ],
+    "astuce": "Plante une pique en bois dans chaque croque : le souffle de l'air fryer soulève sinon la tranche du dessus."
+  },
+  {
+    "slug": "airfryer-pizza-tomate-mozzarella",
+    "titre": "Pizza tomate-mozzarella à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["gourmand", "famille"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pate-a-pizza", "quantite_g": 300 },
+      { "slug": "sauce-tomate-cuisinee", "quantite_g": 150 },
+      { "slug": "mozzarella", "quantite_g": 125 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "huile-d-olive", "quantite_g": 10 }
+    ],
+    "etapes": [
+      "Étale la pâte et découpe deux disques à la taille du fond de ton panier : trop grands, ils remonteraient sur les parois.",
+      "Pose un disque sur un papier cuisson percé de trous dans le panier préchauffé 3 minutes à 180 °C, et lance 4 minutes à nu.",
+      "Sors le fond précuit, nappe-le de sauce tomate, pose la mozzarella en tranches, l'origan et un filet d'huile.",
+      "Remets 4 minutes à 180 °C : le fromage doit bouillonner et les bords être dorés.",
+      "Recommence avec le deuxième disque et mange la première pizza pendant que la seconde cuit."
+    ],
+    "astuce": "Précuire le fond seul est ce qui évite la pizza molle au centre : quatre minutes suffisent."
+  },
+  {
+    "slug": "airfryer-fajitas-poulet-poivrons",
+    "titre": "Poulet et poivrons en fajitas à l'air fryer",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 13,
+    "portions_base": 2,
+    "materiel": ["air_fryer"],
+    "tags": ["rapide", "monde"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "emince-de-poulet-surgele", "quantite_g": 250 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "tortillas-de-ble", "quantite_g": 170 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les poivrons en lanières fines et mélange-les avec l'huile, le paprika et le sel.",
+      "Préchauffe l'air fryer 3 minutes à 200 °C, verse les poivrons et l'émincé de poulet encore surgelé, puis lance 10 minutes.",
+      "Secoue le panier à 5 minutes pour séparer les morceaux de poulet collés entre eux.",
+      "Coupe le plus gros morceau : la chair doit être blanche jusqu'au centre, sinon remets 2 minutes.",
+      "Pose les tortillas sur la garniture 1 minute pour les assouplir, puis garnis-les et roule-les serré."
+    ],
+    "astuce": "Le poulet surgelé rend de l'eau : si le fond du panier baigne à mi-cuisson, verse-la avant de continuer."
+  }
+]

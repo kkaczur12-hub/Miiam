@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
+import { BandeauHorsLigne, BarreActivite } from "@/components/BarreActivite";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { ComparateurMagasins } from "@/components/ComparateurMagasins";
 import { Icone } from "@/components/Icones";
@@ -32,7 +33,7 @@ import { LIBELLE_RAYON, ORDRE_RAYONS, type LigneCourses, type Rayon } from "@/li
  * Elle n'existe que pour un menu déjà généré : sans recettes, il n'y a rien à acheter.
  */
 export default function Courses() {
-  const { data, chargement, recharger } = useMenu();
+  const { data, erreur, chargement, occupe, horsLigne, recharger } = useMenu();
   const router = useRouter();
   const [semaine, setSemaine] = useState<string | null>(null);
   const [coches, setCoches] = useState<Record<string, boolean>>({});
@@ -74,6 +75,28 @@ export default function Courses() {
     }
     return map;
   }, [data]);
+
+  // Rien à afficher et le réseau est tombé sans qu'on ait jamais rien enregistré.
+  // C'est le seul cas où cet écran ne peut rien faire — et il faut le dire, plutôt
+  // que de rester crème et vide comme avant, ce qui se lisait comme une panne.
+  if (erreur && !data) {
+    return (
+      <main className="flex min-h-dvh flex-col items-center justify-center gap-4 bg-creme px-8 text-center">
+        <p className="text-texte-doux">
+          Ta liste n&apos;a pas pu être chargée, et aucune version n&apos;était enregistrée
+          sur ce téléphone.
+        </p>
+        <button
+          type="button"
+          onClick={recharger}
+          disabled={occupe}
+          className="action rounded-full px-6 py-3 font-semibold text-creme"
+        >
+          Réessayer
+        </button>
+      </main>
+    );
+  }
 
   if (chargement || !data || autorise !== true || !semaine) {
     return <main className="min-h-dvh bg-creme" />;
@@ -144,6 +167,8 @@ export default function Courses() {
 
   return (
     <>
+      <BarreActivite actif={occupe} />
+      <BandeauHorsLigne actif={horsLigne} />
       <main className="mx-auto w-full max-w-md px-5 pb-56 pt-6">
         <h1 className="text-[2rem] leading-tight text-sapin">Ta liste de courses</h1>
         <p className="mt-2 text-texte-doux">

@@ -121,6 +121,16 @@ function ecrireRemplacements(r: Record<string, Remplacement>) {
   window.localStorage.setItem(CLE_REMPLACEMENTS, JSON.stringify(r));
 }
 
+/**
+ * Remet les remplacements dans l'état où ils étaient. Sert à l'annulation : on
+ * photographie la réserve avant « tout échanger », et le bouton « annuler » repose
+ * la photo. C'est la seule façon honnête d'annuler un geste qui a touché cinq plats
+ * d'un coup — revenir en arrière plat par plat serait faux.
+ */
+export function restaurerRemplacements(r: Record<string, Remplacement>) {
+  ecrireRemplacements(r);
+}
+
 export function ajouterRemplacement(recipeId: string) {
   const actuels = lireRemplacements();
   const courant = actuels[recipeId];
@@ -371,33 +381,97 @@ function lundiCourant(): string {
   return d.toISOString().slice(0, 10);
 }
 
+const CLE_CACHE = "miam.menu_cache";
+
+/** Ce qu'on envoie à l'API. Extrait pour servir aussi de signature du cache. */
+function entreesMenu() {
+  return {
+    // Les favoris et les refus vivent dans leurs propres réserves, pas dans le
+    // questionnaire : ils se collectent au fil de l'usage, pas à l'inscription.
+    // On les fond ici plutôt que de les dupliquer dans les réponses.
+    reponses: { ...lireReponses(), favoris: lireFavoris(), plats_bannis: lirePlatsBannis() },
+    semaine: lireSemaine(),
+    stock: stockComplet(),
+    remplacements: lireRemplacements(),
+    economie: modeEconomie(),
+  };
+}
+
+interface CacheMenu {
+  signature: string;
+  quand: number;
+  reponse: ReponseMenu;
+}
+
+/**
+ * Le dernier menu obtenu, gardé en clair dans le navigateur.
+ *
+ * C'est la pièce qui rend la liste de courses utilisable **là où on l'utilise** :
+ * au sous-sol d'un supermarché, sur une 4G saturée, un samedi matin. Sans ce
+ * cache, `/courses` refait un appel réseau à chaque ouverture et n'affiche qu'un
+ * écran crème vide — le produit tombe en panne précisément à l'endroit qui
+ * justifie son prix.
+ *
+ * La signature est l'ensemble des entrées du calcul. Si elle correspond, le
+ * contenu est exact et on peut peindre l'écran immédiatement, sans attendre le
+ * réseau. Si elle diffère, le cache est périmé : on ne l'affiche que si le réseau
+ * est vraiment tombé, et l'écran le dit alors franchement.
+ */
+function lireCacheMenu(): CacheMenu | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const brut = window.localStorage.getItem(CLE_CACHE);
+    if (!brut) return null;
+    const c = JSON.parse(brut) as CacheMenu;
+    return c?.reponse?.menu ? c : null;
+  } catch {
+    return null;
+  }
+}
+
+function ecrireCacheMenu(signature: string, reponse: ReponseMenu) {
+  try {
+    window.localStorage.setItem(
+      CLE_CACHE,
+      JSON.stringify({ signature, quand: Date.now(), reponse } satisfies CacheMenu)
+    );
+  } catch {
+    // Quota dépassé : le cache est un confort, jamais une condition. On continue.
+  }
+}
+
 export function useMenu() {
   const [data, setData] = useState<ReponseMenu | null>(null);
   const [erreur, setErreur] = useState<string | null>(null);
   const [chargement, setChargement] = useState(true);
+  /**
+   * Une requête est en vol, premier chargement compris. Les écrans s'en servent
+   * pour désactiver les boutons et montrer que quelque chose se passe : sans ce
+   * drapeau, « changer » ou « plus jamais » ne produisaient aucun retour visuel
+   * pendant la regénération, et le bouton restait cliquable — donc cliqué deux fois.
+   */
+  const [occupe, setOccupe] = useState(true);
+  /** On affiche un menu de cache faute de réseau. L'écran doit le dire. */
+  const [horsLigne, setHorsLigne] = useState(false);
 
-  const charger = useCallback(async () => {
-    setChargement(true);
+  const charger = useCallback(async (silencieux = false) => {
+    const entrees = entreesMenu();
+    const signature = JSON.stringify(entrees);
+    setOccupe(true);
+    if (!silencieux) setChargement(true);
     try {
       const r = await fetch("/api/menu", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          // Les favoris et les refus vivent dans leurs propres réserves, pas dans le
-          // questionnaire : ils se collectent au fil de l'usage, pas à l'inscription.
-          // On les fond ici plutôt que de les dupliquer dans les réponses.
-          reponses: { ...lireReponses(), favoris: lireFavoris(), plats_bannis: lirePlatsBannis() },
-          semaine: lireSemaine(),
-          stock: stockComplet(),
-          remplacements: lireRemplacements(),
-          economie: modeEconomie(),
-        }),
+        body: signature,
       });
       const json = await r.json();
       if (!r.ok) throw new Error(json.erreur ?? "Génération impossible");
       const reponse = json as ReponseMenu;
       setData(reponse);
       setErreur(null);
+      setHorsLigne(false);
+      ecrireCacheMenu(signature, reponse);
 
       // On note la semaine au passage : l'historique n'a besoin que de sa date,
       // le moteur étant déterministe.
@@ -409,17 +483,35 @@ export function useMenu() {
         Object.values(reponse.recettes).map((r) => r.titre)
       );
     } catch (e) {
-      setErreur((e as Error).message);
+      // Réseau tombé. Un menu de la veille vaut infiniment mieux qu'un écran vide
+      // quand on est devant le rayon : on le montre, et on le signale.
+      const cache = lireCacheMenu();
+      if (cache) {
+        setData(cache.reponse);
+        setHorsLigne(true);
+        setErreur(null);
+      } else {
+        setErreur((e as Error).message);
+      }
     } finally {
       setChargement(false);
+      setOccupe(false);
     }
   }, []);
 
   useEffect(() => {
-    charger();
+    // Le cache d'abord, s'il correspond exactement : l'écran est peint avant même
+    // que la requête ne parte, et le réseau ne fait plus que confirmer.
+    const cache = lireCacheMenu();
+    const exact = cache?.signature === JSON.stringify(entreesMenu());
+    if (cache && exact) {
+      setData(cache.reponse);
+      setChargement(false);
+    }
+    charger(Boolean(cache && exact));
   }, [charger]);
 
-  return { data, erreur, chargement, recharger: charger };
+  return { data, erreur, chargement, occupe, horsLigne, recharger: () => charger(true) };
 }
 
 export { NOMS_JOURS as JOURS } from "./types";

@@ -1,0 +1,637 @@
+[
+  {
+    "slug": "bol-cereales-lait-sucre",
+    "titre": "Bol de céréales au lait et au sucre",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "corn-flakes", "quantite_g": 120 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 300 },
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "sucre-en-poudre", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "Verse les corn flakes dans deux grands bols, sans tasser : ils doivent rester légers.",
+      "Coupe les bananes en rondelles de cinq millimètres et répartis-les par-dessus.",
+      "Saupoudre le sucre maintenant, avant le lait : il va coller aux pétales au lieu de tomber au fond du bol.",
+      "Verse le lait bien froid au dernier moment, juste avant de manger, sinon les pétales ramollissent en deux minutes.",
+      "Mélange une seule fois et mange tout de suite, tant que ça craque."
+    ],
+    "astuce": "Si tu préfères tes céréales molles, verse le lait et attends trois minutes avant de toucher au bol."
+  },
+  {
+    "slug": "muesli-lait-raisins-secs",
+    "titre": "Muesli au lait et aux raisins secs",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "muesli", "quantite_g": 140 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 300 },
+      { "slug": "raisins-secs", "quantite_g": 40 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Répartis le muesli dans deux bols et ajoute les raisins secs par-dessus.",
+      "Verse le lait, mélange, puis laisse reposer deux minutes : les flocons boivent le lait et deviennent moelleux au lieu de râper la langue.",
+      "Pendant ce temps, sors une cuillère et passe-la sous l'eau chaude, le miel glissera au lieu de rester collé.",
+      "Ajoute le miel en filet et mélange une dernière fois.",
+      "Goûte avant d'en rajouter : le muesli est déjà sucré par les fruits secs."
+    ],
+    "astuce": "Trop épais après deux minutes ? Rallonge avec deux cuillères de lait, c'est normal, tous les mueslis n'absorbent pas pareil."
+  },
+  {
+    "slug": "tartines-beurre-confiture-fraise",
+    "titre": "Tartines beurre et confiture de fraise",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "beurre", "quantite_g": 30 },
+      { "slug": "confiture-de-fraise", "quantite_g": 60 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 250 }
+    ],
+    "etapes": [
+      "Sors le beurre cinq minutes avant, ou écrase-le à la fourchette dans une petite assiette : du beurre froid déchire la mie.",
+      "Étale une couche fine de beurre sur chaque tranche, jusqu'aux bords, en une seule passe.",
+      "Pose la confiture par petits tas puis étale-la doucement, sans appuyer, pour ne pas racler le beurre.",
+      "Coupe chaque tartine en deux en diagonale, ça tient mieux en main.",
+      "Sers avec le lait, froid ou tiède selon ton humeur."
+    ],
+    "astuce": "Le beurre doit rester visible en transparence sous la confiture : c'est la bonne épaisseur, ni gras ni sec."
+  },
+  {
+    "slug": "pain-pate-a-tartiner-du-matin",
+    "titre": "Pain et pâte à tartiner du matin",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "pate-a-tartiner-chocolat-noisette", "quantite_g": 70 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 250 },
+      { "slug": "banane", "quantite_g": 120 }
+    ],
+    "etapes": [
+      "Remue la pâte à tartiner dans le pot avant de la prélever : le dessus est toujours plus dur que le fond.",
+      "Prends une petite cuillère de pâte par tranche et étale du centre vers les bords, la mie se déchire moins qu'en partant du bord.",
+      "Coupe la banane en rondelles fines et pose-les à plat sur deux des tartines.",
+      "Referme ces deux tartines avec les autres pour faire des sandwichs, ou laisse-les ouvertes si tu préfères.",
+      "Sers avec un verre de lait, qui fait passer le sucre du chocolat."
+    ],
+    "astuce": "Une pâte à tartiner sortie du frigo est intartinable : garde le pot dans un placard, jamais au froid."
+  },
+  {
+    "slug": "oeufs-au-plat-jambon-pain-grille",
+    "titre": "Œufs au plat au jambon et pain grillé",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "jambon-blanc", "quantite_g": 80 },
+      { "slug": "pain-de-mie", "quantite_g": 120 },
+      { "slug": "huile-de-tournesol", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais dorer les tranches de pain à sec dans la poêle, une minute par face, puis mets-les de côté sur une assiette.",
+      "Verse l'huile dans la poêle et pose les tranches de jambon trente secondes par face, juste pour les réchauffer.",
+      "Baisse le feu à doux, casse les œufs un par un au ras de la poêle pour que le jaune ne se perce pas.",
+      "Couvre et laisse trois à quatre minutes : le blanc est prêt quand il est complètement opaque et que le jaune tremble encore quand tu secoues la poêle.",
+      "Sale le blanc seulement, jamais le jaune qui se tache, poivre, et fais glisser sur le pain et le jambon."
+    ],
+    "astuce": "Feu doux et couvercle, c'est tout le secret : à feu vif le dessous brûle avant que le blanc du dessus soit pris."
+  },
+  {
+    "slug": "oeufs-brouilles-beurre-tartines",
+    "titre": "Œufs brouillés au beurre et tartines",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "pain-de-mie", "quantite_g": 140 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 30 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Casse les œufs dans un bol, ajoute le lait et bats à la fourchette trente secondes, jusqu'à ce qu'il n'y ait plus de traînée blanche.",
+      "Fais fondre le beurre à feu doux dans une poêle : il doit mousser sans jamais brunir.",
+      "Verse les œufs et attends dix secondes sans toucher, puis ramène l'extérieur vers le centre avec une spatule, lentement.",
+      "Coupe le feu quand les œufs sont encore brillants et un peu coulants : ils finissent de cuire dans la poêle chaude et resteraient secs sinon.",
+      "Sale, poivre, et sers sur les tranches de pain que tu as fait dorer à sec dans la poêle avant de commencer."
+    ],
+    "astuce": "Des œufs granuleux ou qui rendent de l'eau, c'est un feu trop fort : recommence à feu vraiment doux, ça prend deux minutes de plus."
+  },
+  {
+    "slug": "omelette-jambon-tartines-beurrees",
+    "titre": "Omelette au jambon et tartines beurrées",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "jambon-blanc", "quantite_g": 80 },
+      { "slug": "pain-de-mie", "quantite_g": 100 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe le jambon en lanières d'un centimètre et bats les œufs à la fourchette avec le sel et le poivre.",
+      "Fais fondre la moitié du beurre à feu moyen dans une poêle, puis verse les œufs d'un coup.",
+      "Laisse prendre une minute sans bouger, puis soulève les bords avec une spatule et penche la poêle pour que l'œuf liquide file dessous.",
+      "Répartis le jambon sur une moitié quand le dessus est encore un peu humide, puis replie l'omelette en deux et coupe le feu.",
+      "Beurre les tranches de pain avec le reste du beurre et sers l'omelette dessus, coupée en deux."
+    ],
+    "astuce": "Une omelette se sort de la poêle un peu trop tôt : elle continue de cuire dans l'assiette et sèche en trente secondes."
+  },
+  {
+    "slug": "oeufs-durs-tartines-de-beurre",
+    "titre": "Œufs durs et tartines de beurre",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 1,
+    "temps_cuisson_min": 9,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "beurre", "quantite_g": 30 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais bouillir de l'eau dans une petite casserole, puis dépose les œufs dedans à la cuillère pour ne pas les fêler.",
+      "Compte neuf minutes à partir de la reprise du bouillon, feu moyen, sans couvrir.",
+      "Pendant ce temps, beurre les tranches de pain en couche fine et coupe-les en bâtonnets.",
+      "Passe les œufs sous l'eau froide trente secondes : le choc décolle la coquille et tu ne perdras pas la moitié du blanc en les écalant.",
+      "Écale, coupe les œufs en deux, sale et poivre le jaune et mange avec les tartines."
+    ],
+    "astuce": "Un œuf qui refuse de s'écaler est un œuf trop frais : roule-le sous ta paume pour craqueler toute la coquille d'un coup."
+  },
+  {
+    "slug": "yaourt-nature-miel-flocons-avoine",
+    "titre": "Yaourt nature au miel et aux flocons d'avoine",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "yaourt-nature", "quantite_g": 250 },
+      { "slug": "flocons-avoine", "quantite_g": 130 },
+      { "slug": "miel", "quantite_g": 40 },
+      { "slug": "banane", "quantite_g": 240 }
+    ],
+    "etapes": [
+      "Vide les yaourts dans deux bols et remue-les dix secondes : ils passent de compacts à crémeux, sans rien ajouter.",
+      "Ajoute les flocons d'avoine et mélange bien pour qu'aucun flocon ne reste sec.",
+      "Verse le miel en filet et mélange encore une fois.",
+      "Coupe les bananes en rondelles et pose-les sur le dessus au dernier moment, sinon elles noircissent.",
+      "Laisse reposer deux minutes avant de manger, le temps que les flocons s'attendrissent."
+    ],
+    "astuce": "Prépare le mélange yaourt-flocons-miel la veille au soir dans un bocal : au matin, tu n'ajoutes que la banane."
+  },
+  {
+    "slug": "yaourt-banane-biscuits-petit-beurre",
+    "titre": "Yaourt, banane et biscuits petit-beurre",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "yaourt-nature", "quantite_g": 250 },
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "biscuits-petit-beurre", "quantite_g": 100 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Mets les biscuits dans un sachet et écrase-les au fond d'un verre pour obtenir des morceaux, pas de la poudre.",
+      "Écrase une banane à la fourchette dans un bol et coupe l'autre en rondelles.",
+      "Mélange les yaourts avec la banane écrasée et le miel, ça sucre le yaourt sans sucre ajouté.",
+      "Répartis dans deux bols, puis alterne une couche de biscuits écrasés et une couche de rondelles.",
+      "Mange tout de suite : passé cinq minutes, les biscuits ramollissent complètement."
+    ],
+    "astuce": "Garde une poignée de biscuits entiers à côté du bol pour tremper, c'est ce qui fait la différence."
+  },
+  {
+    "slug": "fromage-blanc-confiture-de-fraise",
+    "titre": "Fromage blanc à la confiture de fraise",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 400 },
+      { "slug": "confiture-de-fraise", "quantite_g": 80 },
+      { "slug": "flocons-avoine", "quantite_g": 60 },
+      { "slug": "pain-de-mie", "quantite_g": 80 }
+    ],
+    "etapes": [
+      "Si du liquide s'est séparé en surface du fromage blanc, remue-le dedans plutôt que de le jeter : c'est là qu'est le crémeux.",
+      "Répartis le fromage blanc dans deux bols et ajoute les flocons d'avoine.",
+      "Dépose la confiture au centre sans mélanger, en un seul tas, pour avoir des cuillères sucrées et des cuillères nature.",
+      "Coupe le pain en bâtonnets et pose-les sur le bord du bol pour tremper.",
+      "Mélange au fur et à mesure dans ta cuillère, pas dans le bol."
+    ],
+    "astuce": "Fromage blanc trop acide à ton goût ? Une pincée de sucre en poudre suffit, inutile de doubler la confiture."
+  },
+  {
+    "slug": "tartines-cheddar-fondu-poele",
+    "titre": "Tartines de cheddar fondu à la poêle",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 80 },
+      { "slug": "beurre", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Fais fondre le beurre à feu moyen dans une poêle et pose les tranches de pain dedans.",
+      "Laisse deux minutes sans toucher : soulève un coin au bout d'une minute trente, tu veux du blond, pas du brun.",
+      "Retourne les tranches, pose le cheddar dessus et couvre la poêle avec un couvercle ou une assiette.",
+      "Coupe le feu et laisse deux minutes : la chaleur retenue fait fondre le fromage sans brûler le dessous du pain.",
+      "Poivre généreusement et mange à la main, tant que le fromage file."
+    ],
+    "astuce": "Sans couvercle, le fromage ne fond jamais et le pain crame : c'est la vapeur enfermée qui fait tout le travail."
+  },
+  {
+    "slug": "croque-madame-du-matin",
+    "titre": "Croque-madame du matin",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 7,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "oeufs", "quantite_g": 120 },
+      { "slug": "jambon-blanc", "quantite_g": 50 },
+      { "slug": "emmental-rape", "quantite_g": 40 },
+      { "slug": "beurre", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "Monte deux sandwichs avec le jambon plié à l'intérieur et l'emmental de part et d'autre du jambon : le fromage fait la colle et le croque ne s'ouvre pas.",
+      "Beurre la face extérieure du dessus et du dessous, c'est ce beurre-là qui dore, pas celui de l'intérieur.",
+      "Pose les croques dans une poêle froide, allume à feu moyen-doux et laisse trois minutes sans y toucher, puis retourne et compte trois minutes de plus.",
+      "Pendant ce temps, casse les deux œufs dans une seconde petite poêle antiadhésive, à feu doux, et couvre-la.",
+      "Sors les croques quand le fromage coule sur les côtés, pose un œuf sur chacun dès que le blanc est opaque et le jaune encore mou, et mange à la fourchette."
+    ],
+    "astuce": "Pas deux poêles ? Fais les croques d'abord, garde-les dans une assiette couverte, puis cuis les œufs dans la même poêle : ils ne prennent que trois minutes."
+  },
+  {
+    "slug": "sandwich-cacahuete-confiture",
+    "titre": "Sandwich au beurre de cacahuète et à la confiture",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 50 },
+      { "slug": "confiture-de-fraise", "quantite_g": 40 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 200 }
+    ],
+    "etapes": [
+      "Remue le beurre de cacahuète dans le pot jusqu'à ce que l'huile remontée en surface soit réincorporée.",
+      "Étale-le sur deux tranches de pain en appuyant très peu : il est lourd et arrache la mie si tu forces.",
+      "Étale la confiture sur les deux autres tranches, c'est plus facile que de la poser sur la cacahuète qui glisse.",
+      "Assemble les deux faces l'une contre l'autre et coupe en deux.",
+      "Sers avec le lait : le beurre de cacahuète assèche la bouche et le lait règle ça."
+    ],
+    "astuce": "Si le beurre de cacahuète est trop dur, une cuillère de lait mélangée dedans le rend tartinable en dix secondes."
+  },
+  {
+    "slug": "compote-pomme-tartines-beurrees",
+    "titre": "Compote de pomme et tartines beurrées",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "beurre", "quantite_g": 25 },
+      { "slug": "compote-de-pomme-sans-sucre", "quantite_g": 200 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 200 }
+    ],
+    "etapes": [
+      "Sors le beurre du frigo en premier et laisse-le s'assouplir pendant que tu prépares le reste.",
+      "Verse la compote dans deux bols et remue-la à la cuillère, elle est toujours plus dense au fond du pot.",
+      "Beurre les tranches de pain en couche fine et régulière, bord à bord.",
+      "Coupe les tartines en bâtonnets et pose-les à côté de la compote pour tremper.",
+      "Bois le lait à côté, froid ou juste tiède."
+    ],
+    "astuce": "Une pincée de sucre vanillé sur la compote suffit à la rendre plus gourmande sans en faire un dessert."
+  },
+  {
+    "slug": "chocolat-chaud-maison-tartines",
+    "titre": "Chocolat chaud maison et tartines beurrées",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 3,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "gourmand", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "lait-demi-ecreme", "quantite_g": 500 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 20 },
+      { "slug": "sucre-en-poudre", "quantite_g": 25 },
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "beurre", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "Mélange le cacao et le sucre à sec au fond de deux grands mugs : c'est ce qui évite les grumeaux, pas la force du poignet.",
+      "Ajoute deux cuillères de lait froid dans chaque mug et remue jusqu'à obtenir une pâte lisse et brillante.",
+      "Complète avec le reste du lait, remue, puis chauffe au micro-ondes une minute trente par mug.",
+      "Sors les mugs et remue à nouveau : la poudre retombe toujours au fond pendant la chauffe.",
+      "Beurre les tranches de pain, coupe-les en deux et trempe-les dans le chocolat encore chaud."
+    ],
+    "astuce": "Ne chauffe jamais plus de deux minutes d'affilée : le lait monte d'un coup et déborde dans le micro-ondes."
+  },
+  {
+    "slug": "pain-beurre-jus-orange",
+    "titre": "Pain beurré et jus d'orange",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 180 },
+      { "slug": "beurre", "quantite_g": 35 },
+      { "slug": "jus-orange", "quantite_g": 400 },
+      { "slug": "banane", "quantite_g": 120 }
+    ],
+    "etapes": [
+      "Écrase le beurre à la fourchette dans une petite assiette pour le rendre souple sans le faire fondre.",
+      "Étale-le en couche franche sur chaque tranche : ici le beurre est l'ingrédient principal, ne fais pas semblant.",
+      "Coupe la banane en rondelles et pose-les sur les tartines, elles remplacent la confiture.",
+      "Secoue la bouteille de jus d'orange avant de servir, la pulpe et le sucre sont au fond.",
+      "Remplis deux verres et mange les tartines en alternant avec le jus."
+    ],
+    "astuce": "Bois le jus après la première bouchée, pas avant : son acidité éteint le goût du beurre si tu commences par lui."
+  },
+  {
+    "slug": "bol-lait-biscuits-petit-beurre",
+    "titre": "Bol de lait et biscuits petit-beurre",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "lait-demi-ecreme", "quantite_g": 400 },
+      { "slug": "biscuits-petit-beurre", "quantite_g": 140 },
+      { "slug": "banane", "quantite_g": 120 },
+      { "slug": "miel", "quantite_g": 15 }
+    ],
+    "etapes": [
+      "Verse le lait dans deux bols larges, assez larges pour qu'un biscuit entier tienne à plat.",
+      "Ajoute le miel dans le lait et remue jusqu'à ce qu'il ne reste rien au fond.",
+      "Coupe la banane en rondelles et laisse-la flotter sur le lait.",
+      "Trempe les biscuits un par un, trois secondes maximum : au-delà ils se cassent et coulent au fond.",
+      "Termine en buvant le lait, devenu sucré et parfumé par les biscuits."
+    ],
+    "astuce": "Lait tiède plutôt que froid : le biscuit s'imbibe deux fois plus vite, compte une seconde de trempage seulement."
+  },
+  {
+    "slug": "flocons-avoine-lait-froid-sucre",
+    "titre": "Flocons d'avoine au lait froid et au sucre",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "flocons-avoine", "quantite_g": 120 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 400 },
+      { "slug": "sucre-en-poudre", "quantite_g": 20 },
+      { "slug": "banane", "quantite_g": 120 }
+    ],
+    "etapes": [
+      "Répartis les flocons dans deux bols et ajoute le sucre par-dessus.",
+      "Verse le lait froid, mélange, et laisse reposer trois minutes montre en main : c'est le seul moyen d'avoir des flocons tendres sans cuisson.",
+      "Pendant ces trois minutes, coupe la banane en rondelles.",
+      "Remue une deuxième fois, ajoute la banane et goûte.",
+      "Rajoute un fond de lait si l'ensemble a trop épaissi, ça arrive selon la finesse des flocons."
+    ],
+    "astuce": "Plus les flocons sont épais, plus il faut attendre : cinq minutes pour des gros flocons, deux pour des fins."
+  },
+  {
+    "slug": "semoule-au-lait-vanille-express",
+    "titre": "Semoule au lait à la vanille",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["micro_ondes"],
+    "tags": ["rapide", "gourmand", "famille"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "semoule-de-couscous", "quantite_g": 120 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 500 },
+      { "slug": "sucre-en-poudre", "quantite_g": 30 },
+      { "slug": "sucre-vanille", "quantite_g": 8 }
+    ],
+    "etapes": [
+      "Verse le lait et les deux sucres dans un grand saladier qui passe au micro-ondes, en le remplissant à moitié maximum.",
+      "Chauffe trois minutes, remue, puis chauffe encore deux minutes : le lait doit fumer et frémir sur les bords.",
+      "Sors le saladier, verse la semoule d'un coup en pluie et remue cinq secondes.",
+      "Couvre avec une assiette et ne touche plus à rien pendant cinq minutes : la semoule gonfle toute seule dans le lait chaud.",
+      "Écrase les grumeaux à la fourchette, répartis dans deux bols et mange tiède."
+    ],
+    "astuce": "Trop liquide au bout des cinq minutes ? Remets une minute au micro-ondes, la semoule finira d'absorber le lait."
+  },
+  {
+    "slug": "tartines-beurre-miel",
+    "titre": "Tartines de beurre et de miel",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 170 },
+      { "slug": "beurre", "quantite_g": 30 },
+      { "slug": "miel", "quantite_g": 45 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 250 }
+    ],
+    "etapes": [
+      "Assouplis le beurre à la fourchette et étale-le en couche fine sur chaque tranche, jusqu'aux bords.",
+      "Trempe la cuillère dans l'eau chaude avant de prendre le miel, il se détachera d'un seul coup.",
+      "Fais couler le miel en zigzag sur les tartines plutôt que de l'étaler : étalé, il traverse le pain et détrempe la mie.",
+      "Attends dix secondes que le miel se répande tout seul sur le beurre.",
+      "Mange à plat, sans incliner la tartine, sinon tout le miel finit sur tes doigts."
+    ],
+    "astuce": "Un miel cristallisé se rattrape en posant le pot cinq minutes dans un bol d'eau très chaude."
+  },
+  {
+    "slug": "oeufs-coque-mouillettes-beurrees",
+    "titre": "Œufs à la coque et mouillettes beurrées",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 4,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "pain-de-mie", "quantite_g": 140 },
+      { "slug": "beurre", "quantite_g": 25 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Porte une petite casserole d'eau à ébullition et sors les œufs du frigo pendant ce temps.",
+      "Descends les œufs dans l'eau bouillante à la cuillère et compte exactement trois minutes trente pour un jaune coulant et un blanc juste pris.",
+      "Beurre les tranches de pain et coupe-les en bandes d'un centimètre et demi de large, les mouillettes.",
+      "Sors les œufs, pose-les dans des coquetiers ou dans deux petits verres, et décalotte le sommet d'un coup sec avec le dos d'un couteau.",
+      "Sale, poivre, et trempe les mouillettes dans le jaune avant qu'il refroidisse et épaississe."
+    ],
+    "astuce": "Trois minutes trente vaut pour des œufs moyens : ajoute trente secondes s'ils sortent tout juste du frigo."
+  },
+  {
+    "slug": "yaourt-muesli-banane-du-matin",
+    "titre": "Yaourt nature, muesli et banane",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "yaourt-nature", "quantite_g": 250 },
+      { "slug": "muesli", "quantite_g": 110 },
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "miel", "quantite_g": 20 }
+    ],
+    "etapes": [
+      "Vide les yaourts dans deux bols et lisse-les à la cuillère avec le miel.",
+      "Coupe les bananes en rondelles et mélange-les au yaourt.",
+      "Verse le muesli seulement maintenant, sur le dessus, et ne mélange pas : c'est ce qui garde le croquant.",
+      "Mange en attrapant du yaourt et du muesli dans la même cuillère.",
+      "Ne prépare pas ce bol à l'avance, le muesli devient pâteux en un quart d'heure."
+    ],
+    "astuce": "Si tu n'as que des bananes très mûres, écrase-les dans le yaourt : tu peux alors supprimer le miel."
+  },
+  {
+    "slug": "fromage-blanc-corn-flakes-miel",
+    "titre": "Fromage blanc aux corn flakes et au miel",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 400 },
+      { "slug": "corn-flakes", "quantite_g": 90 },
+      { "slug": "miel", "quantite_g": 30 },
+      { "slug": "banane", "quantite_g": 120 }
+    ],
+    "etapes": [
+      "Bats le fromage blanc trente secondes à la fourchette avec le miel, il devient lisse et mousseux.",
+      "Répartis-le dans deux bols et coupe la banane en rondelles par-dessus.",
+      "Ajoute les corn flakes juste avant de manger, en couche sur le dessus, jamais mélangés dedans.",
+      "Appuie très légèrement avec le dos de la cuillère pour qu'ils tiennent sans s'écraser.",
+      "Mange dans les cinq minutes, le fromage blanc ramollit les pétales encore plus vite que le lait."
+    ],
+    "astuce": "Écrase quelques pétales entre tes doigts au-dessus du bol : les miettes se mélangent au fromage blanc et le parfument."
+  },
+  {
+    "slug": "pain-banane-ecrasee-miel",
+    "titre": "Pain, banane écrasée et miel",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 160 },
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "miel", "quantite_g": 40 },
+      { "slug": "beurre", "quantite_g": 25 }
+    ],
+    "etapes": [
+      "Écrase les bananes à la fourchette dans un bol, en laissant quelques morceaux pour la texture.",
+      "Beurre les tranches de pain : le beurre fait barrière et empêche la banane de détremper la mie.",
+      "Étale la banane écrasée sur le beurre, en couche épaisse, jusqu'aux bords.",
+      "Arrose de miel en filet et laisse-le couler dix secondes.",
+      "Coupe en deux et mange tout de suite, avant que la banane écrasée ne brunisse."
+    ],
+    "astuce": "Plus la banane est tachetée de noir, meilleure elle est écrasée : garde les bananes trop mûres pour ce petit-déjeuner."
+  }
+]

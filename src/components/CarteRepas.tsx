@@ -30,6 +30,7 @@ export function CarteRepas({
   proposition,
   onEchanger,
   onRefuser,
+  occupe = false,
 }: {
   recette: Recipe;
   creneau: Creneau;
@@ -40,6 +41,12 @@ export function CarteRepas({
   proposition?: { titre: string; economie: number };
   onEchanger?: () => void;
   onRefuser?: () => void;
+  /**
+   * Un menu est en train de se recalculer. Les trois boutons de la carte se
+   * désactivent : sans cela, le geste ne donne aucun signe et se fait deux fois —
+   * deux plats bannis au lieu d'un, deux crans d'un coup dans les équivalents.
+   */
+  occupe?: boolean;
 }) {
   const temps = recette.temps_prep_min + recette.temps_cuisson_min;
   // Un plat repris de la veille ne s'échange pas seul : on toucherait au dîner d'hier.
@@ -103,6 +110,7 @@ export function CarteRepas({
         <button
           type="button"
           onClick={onEchanger}
+          disabled={occupe}
           className="flex w-full items-center gap-2 border-t border-menthe-trait bg-menthe/70 px-3.5 py-2.5 text-left transition-colors active:bg-menthe"
         >
           <Icone nom="flecheBas" className="h-4 w-4 shrink-0 text-vert-vif" />
@@ -124,6 +132,7 @@ export function CarteRepas({
           <button
             type="button"
             onClick={onChanger}
+            disabled={occupe}
             className="flex flex-1 items-center justify-center gap-1.5 py-2.5 text-[0.8125rem] font-medium text-texte-doux transition-colors active:bg-creme"
           >
             <Icone nom="recharger" className="h-3.5 w-3.5" />
@@ -133,6 +142,7 @@ export function CarteRepas({
             <button
               type="button"
               onClick={onRefuser}
+              disabled={occupe}
               // Un refus est définitif : on le dit au survol comme au lecteur d'écran,
               // pour que personne ne le découvre après coup.
               title="Ce plat ne te sera plus jamais proposé"
@@ -160,6 +170,10 @@ function Vignette({ recette }: { recette: Recipe }) {
         src={recette.image_url}
         alt={recette.titre}
         loading="lazy"
+        // Les dimensions réelles du fichier : sans elles, le navigateur réserve
+        // zéro pixel et toute la liste sursaute à mesure que les photos arrivent.
+        width={768}
+        height={1024}
         className="h-full min-h-[112px] w-[104px] object-cover"
       />
     );

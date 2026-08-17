@@ -30,7 +30,10 @@ export function EcranQuestion({
   peutContinuer?: boolean;
   libelleSuivant?: string;
 }) {
-  const precedent = etape === 1 ? "/" : `/q/${etape - 1}`;
+  // Avant la première question, il y a le choix du magasin — sur `/commencer`,
+  // pas sur `/`, qui est devenu la page de présentation. Renvoyer vers `/` ferait
+  // sortir du tunnel quelqu'un qui voulait juste corriger son enseigne.
+  const precedent = etape === 1 ? "/commencer" : `/q/${etape - 1}`;
 
   return (
     <div className="flex min-h-dvh flex-col">

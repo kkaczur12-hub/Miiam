@@ -14,9 +14,13 @@
     "proteines_100g": 11.5,
     "glucides_100g": 65.8,
     "lipides_100g": 1.79,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -34,9 +38,13 @@
     "proteines_100g": 11.5,
     "glucides_100g": 65.8,
     "lipides_100g": 1.79,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -54,9 +62,13 @@
     "proteines_100g": 11.5,
     "glucides_100g": 65.8,
     "lipides_100g": 1.79,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -76,7 +88,7 @@
     "lipides_100g": 0.91,
     "allergenes": [],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -96,7 +108,7 @@
     "lipides_100g": 0.84,
     "allergenes": [],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -114,9 +126,13 @@
     "proteines_100g": 10.9,
     "glucides_100g": 71.6,
     "lipides_100g": 1.25,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -134,9 +150,13 @@
     "proteines_100g": 11.5,
     "glucides_100g": 66.8,
     "lipides_100g": 1.71,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -156,7 +176,7 @@
     "lipides_100g": 6.07,
     "allergenes": [],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -254,9 +274,13 @@
     "proteines_100g": 12.0,
     "glucides_100g": 70.0,
     "lipides_100g": 1.5,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -276,7 +300,7 @@
     "lipides_100g": 1.0,
     "allergenes": [],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -296,7 +320,7 @@
     "lipides_100g": 1.8,
     "allergenes": [],
     "regimes_exclus": [],
-    "famille_proteine": null,
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -314,9 +338,13 @@
     "proteines_100g": 4.66,
     "glucides_100g": 35.0,
     "lipides_100g": 1.42,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -334,8 +362,12 @@
     "proteines_100g": 26.8,
     "glucides_100g": 0,
     "lipides_100g": 0.4,
-    "allergenes": ["poisson"],
-    "regimes_exclus": ["vegetarien"],
+    "allergenes": [
+      "poisson"
+    ],
+    "regimes_exclus": [
+      "vegetarien"
+    ],
     "famille_proteine": "poisson_blanc",
     "placard": false
   },
@@ -354,8 +386,12 @@
     "proteines_100g": 24.3,
     "glucides_100g": 1.06,
     "lipides_100g": 11.2,
-    "allergenes": ["poisson"],
-    "regimes_exclus": ["vegetarien"],
+    "allergenes": [
+      "poisson"
+    ],
+    "regimes_exclus": [
+      "vegetarien"
+    ],
     "famille_proteine": "poisson_gras",
     "placard": false
   },
@@ -574,7 +610,9 @@
     "proteines_100g": 0.69,
     "glucides_100g": 25.8,
     "lipides_100g": 0.6,
-    "allergenes": ["sulfites"],
+    "allergenes": [
+      "sulfites"
+    ],
     "regimes_exclus": [],
     "famille_proteine": null,
     "placard": true
@@ -594,7 +632,9 @@
     "proteines_100g": 0.04,
     "glucides_100g": 0.62,
     "lipides_100g": 0.1,
-    "allergenes": ["sulfites"],
+    "allergenes": [
+      "sulfites"
+    ],
     "regimes_exclus": [],
     "famille_proteine": null,
     "placard": true
@@ -614,7 +654,10 @@
     "proteines_100g": 6.92,
     "glucides_100g": 4.33,
     "lipides_100g": 11.2,
-    "allergenes": ["moutarde", "sulfites"],
+    "allergenes": [
+      "moutarde",
+      "sulfites"
+    ],
     "regimes_exclus": [],
     "famille_proteine": null,
     "placard": false
@@ -634,7 +677,10 @@
     "proteines_100g": 1.36,
     "glucides_100g": 2.62,
     "lipides_100g": 75.2,
-    "allergenes": ["oeuf", "moutarde"],
+    "allergenes": [
+      "oeuf",
+      "moutarde"
+    ],
     "regimes_exclus": [],
     "famille_proteine": null,
     "placard": false
@@ -674,8 +720,13 @@
     "proteines_100g": 7.08,
     "glucides_100g": 3.64,
     "lipides_100g": 0.1,
-    "allergenes": ["soja", "gluten"],
-    "regimes_exclus": ["sans_gluten"],
+    "allergenes": [
+      "soja",
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
     "famille_proteine": null,
     "placard": false
   },
@@ -714,8 +765,13 @@
     "proteines_100g": 11.3,
     "glucides_100g": 20.8,
     "lipides_100g": 11.5,
-    "allergenes": ["celeri"],
-    "regimes_exclus": ["vegetarien", "pescetarien"],
+    "allergenes": [
+      "celeri"
+    ],
+    "regimes_exclus": [
+      "vegetarien",
+      "pescetarien"
+    ],
     "famille_proteine": null,
     "placard": true
   },
@@ -734,7 +790,9 @@
     "proteines_100g": 9.0,
     "glucides_100g": 25.0,
     "lipides_100g": 6.5,
-    "allergenes": ["celeri"],
+    "allergenes": [
+      "celeri"
+    ],
     "regimes_exclus": [],
     "famille_proteine": null,
     "placard": true
@@ -974,8 +1032,12 @@
     "proteines_100g": 9.03,
     "glucides_100g": 73.7,
     "lipides_100g": 1.0,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
     "famille_proteine": null,
     "placard": true
   },
@@ -994,8 +1056,12 @@
     "proteines_100g": 11.6,
     "glucides_100g": 70.0,
     "lipides_100g": 3.77,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
     "famille_proteine": null,
     "placard": false
   },
@@ -1014,9 +1080,13 @@
     "proteines_100g": 7.13,
     "glucides_100g": 52.3,
     "lipides_100g": 3.6,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
-    "famille_proteine": null,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
     "placard": false
   },
   {
@@ -1034,8 +1104,12 @@
     "proteines_100g": 8.34,
     "glucides_100g": 52.1,
     "lipides_100g": 8.2,
-    "allergenes": ["gluten"],
-    "regimes_exclus": ["sans_gluten"],
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
     "famille_proteine": null,
     "placard": false
   },
@@ -1094,8 +1168,13 @@
     "proteines_100g": 3.94,
     "glucides_100g": 6.6,
     "lipides_100g": 35.4,
-    "allergenes": ["lactose", "fruits_a_coque"],
-    "regimes_exclus": ["sans_lactose"],
+    "allergenes": [
+      "lactose",
+      "fruits_a_coque"
+    ],
+    "regimes_exclus": [
+      "sans_lactose"
+    ],
     "famille_proteine": null,
     "placard": false
   }

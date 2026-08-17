@@ -164,6 +164,43 @@ h3 {
   user-select: text;
 }
 
+/* Le fil d'activité en haut de l'écran pendant qu'un menu se recalcule.
+   Il va-et-vient plutôt que de progresser : on ne connaît pas la durée, et une
+   barre de progression qui prétend la connaître mentirait. */
+@keyframes glisse {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(400%);
+  }
+}
+
+/* Le focus clavier. Tailwind retire les contours par défaut du navigateur et rien
+   ne les remplaçait : le produit était inutilisable au clavier, et invisible pour
+   qui navigue au Tab. On ne le montre qu'au clavier — `:focus-visible`, pas
+   `:focus` — pour ne pas cercler un bouton qu'on vient de toucher du doigt. */
+:focus-visible {
+  outline: 2px solid var(--color-vert-vif);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Sur les surfaces sombres, le vert ne ressort pas : on passe en crème. */
+.action:focus-visible,
+[class*="bg-sapin"]:focus-visible,
+[class*="bg-vert-vif"]:focus-visible {
+  outline-color: var(--color-creme);
+}
+
+/* Un bouton dont l'action est en cours : on le montre inerte plutôt que de le
+   laisser cliquable, sans quoi le geste est fait deux fois. */
+button:disabled,
+button[aria-busy="true"] {
+  opacity: 0.55;
+  cursor: default;
+}
+
 /* Barre du bas fixe : on garde la place pour l'encoche iPhone. */
 .zone-sure {
   padding-bottom: max(1rem, env(safe-area-inset-bottom));

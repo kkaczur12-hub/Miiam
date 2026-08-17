@@ -36,6 +36,9 @@ const REGIMES = ["vegetarien", "pescetarien", "sans_gluten", "sans_lactose"] as 
 const FAMILLES = [
   "poulet", "dinde", "boeuf", "porc", "agneau", "poisson_blanc", "poisson_gras",
   "fruits_de_mer", "oeuf", "legumineuse", "fromage", "tofu",
+  // Ajoutées après mesure : sans elles, fromages à pâte dure, laitages, céréales
+  // et graines n\'avaient aucune famille et tombaient dans un panier indifférencié.
+  "laitier", "cereale", "graines",
 ] as const;
 
 const Ingredient = z.object({

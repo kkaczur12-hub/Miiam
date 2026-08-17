@@ -1,0 +1,522 @@
+[
+  {
+    "slug": "sg-matin-fromage-blanc-poire-graines-courge",
+    "titre": "Bol de fromage blanc, poire et graines de courge",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 400 },
+      { "slug": "poire", "quantite_g": 320 },
+      { "slug": "graines-de-courge", "quantite_g": 50 },
+      { "slug": "miel", "quantite_g": 40 }
+    ],
+    "etapes": [
+      "Répartis le fromage blanc dans deux bols larges et lisse-le à la cuillère pour faire une base plate.",
+      "Coupe les poires en huit quartiers sans les éplucher : la peau tient à la dent et évite la bouillie.",
+      "Range les quartiers en éventail sur le fromage blanc plutôt que de les mélanger, tu garderas les textures séparées.",
+      "Parsème les graines de courge, puis verse le miel en filet en partant du centre vers l'extérieur."
+    ],
+    "astuce": "Une poire trop dure devient parfaite si tu la coupes en dés plus petits : elle libère alors tout son jus."
+  },
+  {
+    "slug": "sg-matin-yaourt-mangue-chia",
+    "titre": "Bol de yaourt, mangue et graines de chia",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "yaourt-nature", "quantite_g": 500 },
+      { "slug": "mangue", "quantite_g": 350 },
+      { "slug": "graines-de-chia", "quantite_g": 40 },
+      { "slug": "amandes", "quantite_g": 30 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Vide les yaourts dans un saladier, ajoute les graines de chia et le miel, puis mélange bien.",
+      "Laisse gonfler 5 minutes : les graines absorbent le petit-lait et le yaourt devient épais comme une crème.",
+      "Pendant ce temps, pèle la mangue et coupe-la en cubes le long du noyau, qui est plat et large.",
+      "Concasse les amandes sous la lame du couteau posée à plat, en appuyant avec la paume.",
+      "Répartis le yaourt dans deux bols, couvre de mangue et d'amandes concassées."
+    ],
+    "astuce": "Prépare le yaourt aux graines la veille au soir : au matin, il ne reste que la mangue à couper."
+  },
+  {
+    "slug": "sg-matin-pudding-chia-chocolat-banane",
+    "titre": "Pudding de chia au chocolat et à la banane",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "graines-de-chia", "quantite_g": 60 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 350 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 15 },
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Délaye le cacao avec deux cuillères de lait dans le fond du bol, en pâte lisse, avant d'ajouter le reste.",
+      "Verse le lait restant, le miel et les graines de chia, puis fouette 20 secondes à la fourchette.",
+      "Attends 2 minutes, refouette une fois : les graines tombent au fond et il faut les remettre en suspension.",
+      "Laisse épaissir au frais au moins 15 minutes, ou toute la nuit, jusqu'à une texture de flan souple.",
+      "Coupe les bananes en rondelles et pose-les sur le pudding au moment de servir."
+    ],
+    "astuce": "Le second coup de fouette est ce qui empêche le bloc de graines au fond : ne le saute pas."
+  },
+  {
+    "slug": "sg-matin-pudding-chia-vanille-fruits-rouges",
+    "titre": "Pudding de chia vanille et fruits rouges",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "graines-de-chia", "quantite_g": 60 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 350 },
+      { "slug": "fruits-rouges-surgeles", "quantite_g": 250 },
+      { "slug": "vanille-liquide", "quantite_g": 5 },
+      { "slug": "miel", "quantite_g": 40 },
+      { "slug": "amandes", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Sors les fruits rouges du congélateur et laisse-les décongeler dans un bol : ils rendront un jus rouge très parfumé.",
+      "Mélange le lait, la vanille, le miel et les graines de chia, puis fouette et attends 2 minutes avant de refouetter.",
+      "Laisse prendre au frais 15 minutes minimum, le temps que les graines forment un gel autour d'elles.",
+      "Verse les fruits et leur jus sur le pudding, sans mélanger, pour garder deux couches nettes.",
+      "Termine par les amandes concassées, qui apportent le seul élément croquant du bol."
+    ],
+    "astuce": "Ne jette pas le jus de décongélation : c'est là que sont le sucre et l'acidité des fruits."
+  },
+  {
+    "slug": "sg-matin-ricotta-orange-amandes",
+    "titre": "Bol de ricotta, orange et amandes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "ricotta", "quantite_g": 250 },
+      { "slug": "orange", "quantite_g": 180 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "miel", "quantite_g": 40 }
+    ],
+    "etapes": [
+      "Fouette la ricotta 30 secondes à la fourchette avec la moitié du miel : elle passe de granuleuse à crémeuse.",
+      "Pèle l'orange à vif, c'est-à-dire en retirant aussi la peau blanche, qui est amère.",
+      "Coupe-la en rondelles épaisses au-dessus du bol pour récupérer le jus qui coule.",
+      "Étale la ricotta fouettée dans deux bols et pose les rondelles d'orange dessus.",
+      "Concasse les amandes, parsème-les et finis par le reste de miel en filet."
+    ],
+    "astuce": "Deux clémentines remplacent l'orange sans rien changer, et elles se pèlent à la main en dix secondes."
+  },
+  {
+    "slug": "sg-matin-petits-suisses-dattes-noix",
+    "titre": "Bol de petits-suisses, dattes et noix",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "petit-suisse", "quantite_g": 300 },
+      { "slug": "dattes", "quantite_g": 80 },
+      { "slug": "noix", "quantite_g": 40 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 10 }
+    ],
+    "etapes": [
+      "Vide les petits-suisses dans un saladier et bats-les à la fourchette pour les rendre lisses.",
+      "Ouvre les dattes en deux, retire le noyau et coupe la chair en petits morceaux avec un couteau humide.",
+      "Un couteau mouillé ne colle pas aux dattes : rince la lame dès qu'elle devient poisseuse.",
+      "Mélange les dattes et le cacao dans les petits-suisses ; le cacao seul suffit à sucrer avec les dattes.",
+      "Répartis dans deux bols et casse les noix en morceaux grossiers par-dessus."
+    ],
+    "astuce": "Si les dattes sont sèches, trempe-les 3 minutes dans un fond d'eau chaude, elles redeviennent moelleuses."
+  },
+  {
+    "slug": "sg-matin-fromage-blanc-kiwi-tournesol",
+    "titre": "Bol de fromage blanc, kiwi et graines de tournesol",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 400 },
+      { "slug": "kiwi", "quantite_g": 270 },
+      { "slug": "graines-de-tournesol", "quantite_g": 50 },
+      { "slug": "miel", "quantite_g": 40 }
+    ],
+    "etapes": [
+      "Coupe les kiwis en deux et creuse la chair à la petite cuillère : c'est plus rapide que de les peler.",
+      "Écrase la moitié des kiwis à la fourchette et garde l'autre moitié en rondelles, pour deux textures.",
+      "Mélange la purée de kiwi au fromage blanc avec le miel, jusqu'à ce que la couleur soit uniforme.",
+      "Répartis dans deux bols, pose les rondelles réservées sur le dessus.",
+      "Parsème les graines de tournesol au dernier moment pour qu'elles restent croquantes."
+    ],
+    "astuce": "Le kiwi ne s'écrase bien que s'il est mûr : s'il résiste au pouce, laisse-le deux jours près d'une banane."
+  },
+  {
+    "slug": "sg-matin-yaourt-grec-raisins-noisettes",
+    "titre": "Yaourt à la grecque, raisins secs et noisettes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "yaourt-grec", "quantite_g": 350 },
+      { "slug": "raisins-secs", "quantite_g": 60 },
+      { "slug": "noisettes", "quantite_g": 40 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Couvre les raisins secs d'eau très chaude et laisse-les 3 minutes : ils gonflent et redeviennent tendres.",
+      "Égoutte-les et sèche-les rapidement dans un torchon pour qu'ils ne détrempent pas le yaourt.",
+      "Concasse les noisettes en gros morceaux en appuyant dessus avec le plat d'un couteau.",
+      "Répartis le yaourt dans deux bols, ajoute les raisins et mélange à peine, en deux tours de cuillère.",
+      "Termine par les noisettes et le miel versé en spirale sur le dessus."
+    ],
+    "astuce": "Le trempage des raisins change tout : sans lui, ils restent durs et volent le liquide du yaourt."
+  },
+  {
+    "slug": "sg-matin-fromage-frais-tomate-graines-courge",
+    "titre": "Assiette de fromage frais, tomate et graines de courge",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "fromage-ail-et-fines-herbes", "quantite_g": 150 },
+      { "slug": "tomate", "quantite_g": 240 },
+      { "slug": "graines-de-courge", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 2 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les tomates en rondelles épaisses et sale-les tout de suite : le sel fait sortir leur jus et leur goût.",
+      "Laisse-les reposer 3 minutes sur l'assiette pendant que tu prépares le reste.",
+      "Étale le fromage frais en grosses cuillerées entre les rondelles, sans chercher à lisser.",
+      "Parsème les graines de courge, arrose d'un filet d'huile d'olive et poivre.",
+      "Sers tel quel, sans pain : les graines apportent déjà tout le croquant nécessaire."
+    ],
+    "astuce": "Sors le fromage frais du frigo cinq minutes avant : froid, il se travaille mal et reste en bloc."
+  },
+  {
+    "slug": "sg-matin-fromage-blanc-chocolat-noisettes",
+    "titre": "Bol de fromage blanc au chocolat noir et aux noisettes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 400 },
+      { "slug": "chocolat-noir", "quantite_g": 50 },
+      { "slug": "noisettes", "quantite_g": 40 },
+      { "slug": "banane", "quantite_g": 240 }
+    ],
+    "etapes": [
+      "Hache le chocolat noir au couteau en copeaux irréguliers : fondus par la bouche, ils sont meilleurs que du sucre.",
+      "Écrase une banane à la fourchette et mélange-la au fromage blanc pour le sucrer sans rien ajouter.",
+      "Coupe la seconde banane en rondelles et garde-les pour le dessus.",
+      "Répartis la crème dans deux bols, dispose les rondelles, puis les copeaux de chocolat.",
+      "Finis par les noisettes concassées et sers sans attendre, avant que le chocolat fonde."
+    ],
+    "astuce": "Une banane bien tachetée sucre deux fois plus qu'une banane verte : garde les plus mûres pour ça."
+  },
+  {
+    "slug": "sg-matin-yaourt-dattes-cacahuete",
+    "titre": "Bol de yaourt, dattes et beurre de cacahuète",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "gourmand", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "yaourt-nature", "quantite_g": 500 },
+      { "slug": "dattes", "quantite_g": 80 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 60 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 10 }
+    ],
+    "etapes": [
+      "Vide les yaourts dans un saladier et incorpore le cacao en trois fois, en fouettant pour éviter les grumeaux.",
+      "Dénoyaute les dattes et hache-les grossièrement avec un couteau que tu rinces dès qu'il colle.",
+      "Mélange les dattes au yaourt cacaoté : elles apportent tout le sucre du bol.",
+      "Détends le beurre de cacahuète avec deux cuillères d'eau chaude pour qu'il devienne versable.",
+      "Répartis le yaourt dans deux bols et dessine des rubans de beurre de cacahuète sur le dessus."
+    ],
+    "astuce": "Si le beurre de cacahuète reste en pâte, ajoute l'eau chaude cuillère par cuillère : d'un coup, il se sépare."
+  },
+  {
+    "slug": "sg-matin-compote-petit-suisse-noisettes",
+    "titre": "Bol de compote, petit-suisse et noisettes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "compote-de-pomme-sans-sucre", "quantite_g": 400 },
+      { "slug": "petit-suisse", "quantite_g": 240 },
+      { "slug": "noisettes", "quantite_g": 45 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Bats les petits-suisses avec le miel jusqu'à obtenir une crème blanche et homogène.",
+      "Verse la compote au fond des deux bols, en couche épaisse et régulière.",
+      "Dépose la crème de petits-suisses par-dessus sans mélanger : les deux couches se voient et c'est meilleur.",
+      "Concasse les noisettes au couteau et parsème-les généreusement sur le dessus.",
+      "Sers frais, en donnant un coup de cuillère verticale pour attraper les deux couches à la fois."
+    ],
+    "astuce": "Une compote de poire ou de pomme-fraise marche aussi bien, tant qu'elle est sans sucre ajouté."
+  },
+  {
+    "slug": "sg-matin-fromage-blanc-clementines-chia",
+    "titre": "Bol de fromage blanc, clémentines et graines de chia",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "healthy", "proteines"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "fromage-blanc", "quantite_g": 400 },
+      { "slug": "clementine", "quantite_g": 320 },
+      { "slug": "graines-de-chia", "quantite_g": 40 },
+      { "slug": "amandes", "quantite_g": 20 },
+      { "slug": "miel", "quantite_g": 40 }
+    ],
+    "etapes": [
+      "Mélange les graines de chia et le miel au fromage blanc, puis laisse reposer 5 minutes pour qu'il épaississe.",
+      "Pèle les clémentines et sépare les quartiers en retirant les fils blancs, qui sont amers.",
+      "Coupe la moitié des quartiers en deux pour qu'ils libèrent leur jus dans le bol.",
+      "Répartis le fromage blanc épaissi dans deux bols et couronne-le de quartiers de clémentine.",
+      "Ajoute les amandes concassées et un dernier filet de miel si tu aimes plus sucré."
+    ],
+    "astuce": "Hors saison, deux oranges pelées à vif remplacent les clémentines pour le même prix au kilo."
+  },
+  {
+    "slug": "sg-matin-polenta-lait-banane-cacao",
+    "titre": "Polenta au lait, banane et cacao",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 7,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "polenta", "quantite_g": 120 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 500 },
+      { "slug": "banane", "quantite_g": 240 },
+      { "slug": "cacao-en-poudre-non-sucre", "quantite_g": 15 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Porte le lait à frémissement à feu moyen, en surveillant : le lait déborde en trois secondes si tu t'éloignes.",
+      "Verse la polenta en pluie très fine d'une main en fouettant de l'autre, c'est le seul moyen d'éviter les grumeaux.",
+      "Remue sans arrêt 5 minutes à feu doux : la polenta épaissit d'un coup, comme une crème.",
+      "Coupe le feu, incorpore le cacao et le miel, et goûte pour ajuster le sucre.",
+      "Verse dans deux bols et dispose les rondelles de banane sur la surface encore chaude."
+    ],
+    "astuce": "Si ça devient trop épais, un fond de lait froid hors du feu la rend crémeuse en vingt secondes."
+  },
+  {
+    "slug": "sg-matin-polenta-lait-fruits-rouges",
+    "titre": "Polenta au lait et aux fruits rouges",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 7,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "polenta", "quantite_g": 120 },
+      { "slug": "lait-demi-ecreme", "quantite_g": 500 },
+      { "slug": "fruits-rouges-surgeles", "quantite_g": 250 },
+      { "slug": "miel", "quantite_g": 40 },
+      { "slug": "amandes", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Mets les fruits rouges congelés dans une petite casserole avec la moitié du miel, à feu doux, pour 5 minutes.",
+      "Ils vont rendre un sirop rouge foncé : c'est ça qu'on veut, pas une compote lisse.",
+      "En parallèle, porte le lait à frémissement et verse la polenta en pluie fine en fouettant.",
+      "Remue 5 minutes jusqu'à ce que la polenta épaississe et se décolle des bords de la casserole.",
+      "Répartis-la dans deux bols, verse les fruits chauds dessus et parsème les amandes concassées."
+    ],
+    "astuce": "Ne fais pas bouillir les fruits rouges : au-delà du frémissement, ils perdent leur parfum et se délitent."
+  },
+  {
+    "slug": "sg-matin-oeufs-brouilles-ricotta-graines-courge",
+    "titre": "Œufs brouillés à la ricotta et aux graines de courge",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "ricotta", "quantite_g": 120 },
+      { "slug": "graines-de-courge", "quantite_g": 30 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Bats les œufs à la fourchette avec une pincée de sel, sans chercher à les faire mousser.",
+      "Fais fondre le beurre à feu doux : si le beurre chante et mousse fort, ta poêle est déjà trop chaude.",
+      "Verse les œufs et remue lentement avec une spatule, en ramenant sans cesse les bords vers le centre.",
+      "Coupe le feu quand ils sont encore brillants et à peine liquides, puis ajoute la ricotta en petits tas.",
+      "Mélange deux fois pour laisser des poches de ricotta blanche, poivre, et parsème ciboulette et graines de courge."
+    ],
+    "astuce": "Des œufs brouillés secs veulent dire feu trop vif : le doux et le lent sont les seuls réglages qui marchent."
+  },
+  {
+    "slug": "sg-matin-omelette-comte-tomate",
+    "titre": "Omelette au comté et à la tomate",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "comte", "quantite_g": 60 },
+      { "slug": "tomate", "quantite_g": 240 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les tomates en dés et fais-les revenir 2 minutes dans l'huile chaude pour évaporer un peu d'eau.",
+      "Bats les œufs avec le sel et le poivre pendant trente secondes, jusqu'à ce que la couleur soit uniforme.",
+      "Verse-les sur les tomates et baisse à feu moyen-doux, puis ramène les bords vers le centre à la spatule.",
+      "Quand la surface est presque prise, répartis le comté râpé sur une moitié de l'omelette.",
+      "Replie-la en deux, coupe le feu et attends une minute que le fromage devienne filant avant de servir."
+    ],
+    "astuce": "Une omelette pliée trop tard se casse : plie-la quand le dessus brille encore, elle finira de cuire seule."
+  },
+  {
+    "slug": "sg-matin-oeufs-brouilles-mais-cheddar",
+    "titre": "Œufs brouillés au maïs et au cheddar",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 7,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "mais-en-conserve", "quantite_g": 200 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte le maïs et sèche-le dans un torchon : l'eau de conserve rendrait les œufs liquides.",
+      "Fais-le sauter 3 minutes à feu vif dans l'huile, jusqu'à ce que quelques grains éclatent et dorent.",
+      "Baisse le feu au minimum, verse les œufs battus et salés, puis remue lentement à la spatule.",
+      "Ajoute le cheddar coupé en lanières quand les œufs sont encore crémeux, et mélange deux fois.",
+      "Coupe le feu dès que le fromage commence à filer, poivre et sers immédiatement."
+    ],
+    "astuce": "Le maïs grillé change tout : cru sorti de la boîte, il reste fade et humide dans les œufs."
+  },
+  {
+    "slug": "sg-matin-pommes-poelees-yaourt-amandes",
+    "titre": "Pommes poêlées au yaourt et aux amandes",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "gourmand"],
+    "famille_proteine": null,
+    "ingredients": [
+      { "slug": "pomme", "quantite_g": 450 },
+      { "slug": "beurre", "quantite_g": 20 },
+      { "slug": "yaourt-grec", "quantite_g": 250 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "miel", "quantite_g": 30 }
+    ],
+    "etapes": [
+      "Coupe les pommes en quartiers d'un centimètre d'épaisseur, sans les éplucher, et retire le cœur.",
+      "Fais mousser le beurre à feu moyen-vif et pose les quartiers à plat, sans les empiler.",
+      "Laisse-les 4 minutes sans y toucher : c'est ce contact immobile qui les caramélise sur une face.",
+      "Retourne-les, verse le miel qui va bouillonner, et poursuis 4 minutes en secouant la poêle.",
+      "Répartis le yaourt froid dans deux bols, pose les pommes chaudes dessus et parsème les amandes."
+    ],
+    "astuce": "Le contraste chaud-froid fait tout le plat : ne mélange pas les pommes au yaourt, pose-les dessus."
+  },
+  {
+    "slug": "sg-matin-oeufs-durs-fromage-blanc-radis",
+    "titre": "Œufs durs au fromage blanc et aux radis",
+    "type_repas": "petit_dejeuner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "fromage-blanc", "quantite_g": 250 },
+      { "slug": "radis", "quantite_g": 150 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "huile-d-olive", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Plonge les œufs dans l'eau déjà bouillante et compte 9 minutes : le jaune sera pris mais encore tendre.",
+      "Passe-les ensuite sous l'eau froide une minute entière, sinon la coquille arrachera le blanc.",
+      "Coupe les radis en fines rondelles et mélange-les au fromage blanc avec l'huile, le sel et la ciboulette.",
+      "Écale les œufs, coupe-les en deux dans la longueur et pose-les sur le fromage blanc aux radis.",
+      "Poivre les jaunes, parsème les graines de tournesol et sers tant que les œufs sont tièdes."
+    ],
+    "astuce": "Un œuf qui craque à la cuisson se rattrape : baisse le feu, le blanc qui s'échappe coagule autour."
+  }
+]

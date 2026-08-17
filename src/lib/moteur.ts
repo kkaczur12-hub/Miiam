@@ -88,6 +88,20 @@ export function filtresDurs<T extends Recipe>(recettes: T[], r: Reponses): T[] {
  */
 function score(rec: Recipe, kcalVisees: number, r: Reponses, pression = 0): number {
   let s = 100;
+
+  // L'écart à la cible calorique reste **symétrique**, et c'est délibéré.
+  //
+  // On a essayé de pénaliser le manque deux fois et demie plus que l'excès, pour
+  // empêcher le moteur d'acheter de la baisse de prix en rétrécissant les assiettes.
+  // Mesuré, ça règle un problème en créant deux pires : la cible d'un dîner est à
+  // 903 kcal (2 258 × 0,40) alors que la bibliothèque a été écrite entre 430 et
+  // 800 kcal la portion. Presque tout le catalogue est donc « en manque », et une
+  // pénalité asymétrique fait courir le moteur après les rares plats les plus
+  // caloriques — donc les plus chers. Le prix montait de 4 € et les quarante plats
+  // ordinaires disparaissaient entièrement du tirage.
+  //
+  // Le vrai garde-fou n'est pas ici, plat par plat, mais sur la semaine entière :
+  // voir le plancher calorique de la boucle de budget dans `planifier.ts`.
   s -= Math.abs(rec.kcal_portion - kcalVisees) / 10;
 
   if (r.objectif === "prendre_muscle") s += rec.proteines_portion * 0.5;
@@ -150,6 +164,77 @@ function ingredientsAAcheter(rec: Recipe): string[] {
   return avec.ingredients.filter((i) => !i.ingredient.placard).map((i) => i.ingredient.slug);
 }
 
+/**
+ * Le poids du coût marginal dans la note, à pression maximale.
+ *
+ * **Calibré, pas choisi.** Balayage sur trois tailles de foyer et dix semaines, en
+ * surveillant les trois choses ensemble — le prix, la variété et les calories — parce
+ * qu'optimiser le prix seul se paie toujours sur l'une des deux autres :
+ *
+ * | poids | solo | à deux | à quatre | familles / 5 dîners | kcal/jour |
+ * | --- | --- | --- | --- | --- | --- |
+ * | 0 | 48,56 € | 63,12 € | 91,69 € | 3,2 – 3,9 | 2 145 – 2 195 |
+ * | **4** | **42,68 €** | **61,15 €** | **86,14 €** | **3,0 – 3,6** | **2 074 – 2 151** |
+ * | 6 | 42,40 € | 60,28 € | 86,55 € | 3,0 – 3,6 | 2 073 – 2 146 |
+ * | 9 | 43,42 € | 60,62 € | 86,39 € | 3,1 – 3,6 | 2 059 – 2 139 |
+ * | 12 | 42,94 € | 61,75 € | 90,35 € | 3,4 – 3,7 | 2 094 – 2 157 |
+ *
+ * Au-delà de 4 le prix ne baisse plus — il oscille dans le bruit du tirage — mais la
+ * variété continue de se dégrader. On s'arrête donc au premier palier qui prend tout
+ * le gain : **−5,88 € pour une personne seule, −1,97 € à deux, −5,55 € à quatre**.
+ *
+ * Le coût : 3,2 → 3,0 familles de protéines et 4,1 → 3,2 formes de plats distinctes
+ * par semaine. C'est un vrai renoncement, assumé, et il ne concerne que les gens dont
+ * le budget est réellement serré : à pression nulle le terme vaut zéro, donc un budget
+ * confortable garde exactement la variété d'avant.
+ */
+const POIDS_MARGINAL = 4;
+
+interface IngredientPourCout {
+  quantite_g: number;
+  ingredient: { slug: string; placard: boolean; prix_kg: number; pas_achat_g: number };
+}
+
+/**
+ * Ce que ce plat ajoute vraiment à la note, sachant ce qui est déjà dans le panier.
+ *
+ * C'est la correction d'un écart de modèle qui coûtait de l'argent aux gens.
+ * `score()` raisonne en coût **par portion** ; l'utilisateur paie le **panier**. Les
+ * deux divergent à cause de l'arrondi au conditionnement : un plat à 1,35 € la
+ * portion qui ouvre un paquet de chipolatas de 300 g pour en utiliser 100 coûte, en
+ * caisse, plus qu'un plat à 1,80 € qui ne réutilise que ce qu'on a déjà.
+ *
+ * On chiffre donc les deux cas séparément :
+ *  - un ingrédient **déjà au panier** ne coûte que les grammes consommés, puisque le
+ *    paquet est acheté ;
+ *  - un ingrédient **nouveau** coûte au moins un conditionnement entier, même si la
+ *    recette n'en utilise qu'un tiers.
+ *
+ * Le coefficient d'enseigne est volontairement ignoré : c'est un multiplicateur
+ * constant, il ne change aucun classement entre candidats.
+ */
+function coutMarginal(rec: Recipe, panier: Set<string>, foyer: number): number {
+  const avec = rec as Recipe & { ingredients?: IngredientPourCout[] };
+  // Sans les ingrédients — un appelant qui ne passe que des `Recipe` nus — on
+  // retombe sur l'estimation par portion, qui est ce qu'on savait faire avant.
+  if (!avec.ingredients) return rec.cout_portion * foyer;
+
+  let total = 0;
+  for (const i of avec.ingredients) {
+    const ing = i.ingredient;
+    if (ing.placard) continue;
+    const grammes = (i.quantite_g / Math.max(1, rec.portions_base)) * foyer;
+    const prixParGramme = ing.prix_kg / 1000;
+    if (panier.has(ing.slug)) {
+      total += grammes * prixParGramme;
+    } else {
+      const pas = ing.pas_achat_g > 0 ? ing.pas_achat_g : grammes;
+      total += Math.ceil(grammes / pas) * pas * prixParGramme;
+    }
+  }
+  return total;
+}
+
 // ---------------------------------------------------------------------------
 // Étape 4 — Variété
 // ---------------------------------------------------------------------------
@@ -198,8 +283,39 @@ function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Re
       if (forme === formePrecedente) continue;
       if (forme && (compteForme.get(forme) ?? 0) >= 2) continue;
 
+      // Le poids du partage n'est pas constant, et c'est le correctif le plus
+      // important du moteur.
+      //
+      // `score()` raisonne en coût **par portion** ; l'utilisateur paie le
+      // **panier**. Les deux divergent à cause de l'arrondi au conditionnement : un
+      // plat à 1,35 € la portion qui introduit un paquet de chipolatas de 300 g
+      // pour en utiliser 100 coûte, en caisse, plus cher qu'un plat à 1,80 € qui ne
+      // réutilise que ce qu'on a déjà.
+      //
+      // Mesuré : avec un poids fixe, ajouter quarante plats ordinaires — les moins
+      // chers de la bibliothèque au portion — faisait **monter** le panier d'une
+      // personne seule de 2,64 €. C'est exactement l'inverse de la promesse.
+      //
+      // Le poids monte donc avec la pression sur le prix, et il monte d'autant plus
+      // que le foyer est petit : à quatre, un paquet se termine et le coût au
+      // portion dit vrai ; seul, le reste du paquet est perdu et c'est le partage
+      // qui décide de la note.
       const partages = ingredientsAAcheter(rec).filter((s) => panier.has(s)).length;
-      const avecBonus = note + Math.min(partages, 4) * 2.5;
+      const poidsPartage = 2.5 + (pression * 9) / Math.max(1, r.foyer);
+
+      // Et le coût marginal réel, qui ne pèse que sous pression : hors budget serré
+      // on préfère le meilleur plat, pas le moins encombrant pour le panier.
+      // Ramené **par personne**. `coutMarginal` chiffre le foyer entier, donc à
+      // quatre il valait quatre fois plus que tous les autres termes du score, qui
+      // sont par portion : mesuré, il écrasait le reste et faisait monter la note de
+      // 8 € à quatre. Divisé par le foyer, il reste comparable — et l'effet de
+      // l'arrondi au paquet, plus lourd pour une personne seule, subsiste puisqu'il
+      // est réellement plus lourd par personne.
+      const marginal =
+        pression > 0 ? coutMarginal(rec, panier, r.foyer) / Math.max(1, r.foyer) : 0;
+
+      const avecBonus =
+        note + Math.min(partages, 4) * poidsPartage - marginal * pression * POIDS_MARGINAL;
       if (avecBonus > meilleureNote) {
         meilleureNote = avecBonus;
         meilleurIndex = i;

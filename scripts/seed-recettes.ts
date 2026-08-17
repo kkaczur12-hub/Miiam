@@ -28,6 +28,9 @@ const REGIMES = ["vegetarien", "pescetarien", "sans_gluten", "sans_lactose"] as 
 const FAMILLES = [
   "poulet", "dinde", "boeuf", "porc", "agneau", "poisson_blanc", "poisson_gras",
   "fruits_de_mer", "oeuf", "legumineuse", "fromage", "tofu",
+  // Ajoutées après mesure : quatre familles végétariennes seulement plafonnaient une
+  // semaine sans viande à huit dîners, quel que soit le nombre de recettes en base.
+  "laitier", "cereale", "graines",
 ] as const;
 
 const Recette = z.object({
@@ -46,6 +49,12 @@ const Recette = z.object({
     .max(12),
   etapes: z.array(z.string().min(15)).min(3).max(8),
   astuce: z.string().min(10).nullable().optional(),
+  /**
+   * Registre ordinaire et très bon marché — pâtes au steak haché, jambon-purée.
+   * Combiné à l'absence de légume, ce drapeau réserve la recette aux profils
+   * « petit budget » et « étudiant ». Voir `db/migrations/0003_ordinaire.sql`.
+   */
+  ordinaire: z.boolean().optional(),
 });
 
 type Recette = z.infer<typeof Recette>;
@@ -60,6 +69,7 @@ interface IngredientBase {
   prix_kg: number;
   allergenes: string[];
   regimes_exclus: string[];
+  famille_proteine: string | null;
 }
 
 const MOTS_INTERDITS = [
@@ -81,7 +91,8 @@ async function main() {
 
   const { rows: ingRows } = await client.query<IngredientBase>(
     `select id, slug, kcal_100g::float, proteines_100g::float, glucides_100g::float,
-            lipides_100g::float, prix_kg::float, allergenes::text[], regimes_exclus::text[]
+            lipides_100g::float, prix_kg::float, allergenes::text[], regimes_exclus::text[],
+            famille_proteine
      from ingredients`
   );
   const parSlug = new Map(ingRows.map((i) => [i.slug, i]));
@@ -248,10 +259,10 @@ async function main() {
          slug, titre, type_repas, temps_prep_min, temps_cuisson_min, portions_base,
          materiel, tags, regime, allergenes, famille_proteine,
          kcal_portion, proteines_portion, glucides_portion, lipides_portion, cout_portion,
-         etapes, astuce
+         etapes, astuce, ordinaire
        ) values ($1,$2,$3::type_repas,$4,$5,$6,
                  $7::materiel[],$8::ambiance[],$9::regime[],$10::allergene[],$11,
-                 $12,$13,$14,$15,$16,$17::jsonb,$18)
+                 $12,$13,$14,$15,$16,$17::jsonb,$18,$19)
        on conflict (slug) do update set
          titre = excluded.titre, type_repas = excluded.type_repas,
          temps_prep_min = excluded.temps_prep_min, temps_cuisson_min = excluded.temps_cuisson_min,
@@ -260,13 +271,15 @@ async function main() {
          famille_proteine = excluded.famille_proteine,
          kcal_portion = excluded.kcal_portion, proteines_portion = excluded.proteines_portion,
          glucides_portion = excluded.glucides_portion, lipides_portion = excluded.lipides_portion,
-         cout_portion = excluded.cout_portion, etapes = excluded.etapes, astuce = excluded.astuce
+         cout_portion = excluded.cout_portion, etapes = excluded.etapes, astuce = excluded.astuce,
+         ordinaire = excluded.ordinaire
        returning id`,
       [
         r.slug, r.titre, r.type_repas, r.temps_prep_min, r.temps_cuisson_min, r.portions_base,
-        r.materiel, r.tags, calc.regimes, calc.allergenes, r.famille_proteine,
+        r.materiel, r.tags, calc.regimes, calc.allergenes, r.famille_proteine ?? calc.familleDeduite,
         calc.kcal, calc.proteines, calc.glucides, calc.lipides, calc.cout,
         JSON.stringify(r.etapes.map((texte, i) => ({ n: i + 1, texte }))), r.astuce ?? null,
+        r.ordinaire ?? false,
       ]
     );
 
@@ -294,6 +307,15 @@ interface Calculs {
   cout: number;
   allergenes: string[];
   regimes: string[];
+  /**
+   * La famille déduite de l'ingrédient qui apporte le plus de protéines.
+   *
+   * Elle ne sert que si la recette n'en déclare aucune. Soixante et une recettes
+   * étaient dans ce cas, et le moteur les traitait toutes comme une seule famille —
+   * il n'en servait donc que deux par semaine, alors qu'un bol de skyr, une assiette
+   * de quinoa et un gratin au comté n'ont rien à voir.
+   */
+  familleDeduite: string | null;
 }
 
 /** Le cœur de la crédibilité : macros et coût recalculés depuis les ingrédients. */
@@ -302,9 +324,19 @@ function calculer(r: Recette, parSlug: Map<string, IngredientBase>): Calculs {
   const allergenes = new Set<string>();
   const exclus = new Set<string>();
 
+  let meilleureFamille: string | null = null;
+  let meilleuresProteines = 0;
+
   for (const { slug, quantite_g } of r.ingredients) {
     const i = parSlug.get(slug)!;
     const f = quantite_g / 100;
+    // L'ingrédient qui porte réellement la protéine du plat, en grammes et non en
+    // pourcentage : 30 g de parmesan ne font pas un plat au fromage, 200 g si.
+    const apport = i.proteines_100g * f;
+    if (i.famille_proteine && apport > meilleuresProteines) {
+      meilleuresProteines = apport;
+      meilleureFamille = i.famille_proteine;
+    }
     kcal += i.kcal_100g * f;
     proteines += i.proteines_100g * f;
     glucides += i.glucides_100g * f;
@@ -324,6 +356,7 @@ function calculer(r: Recette, parSlug: Map<string, IngredientBase>): Calculs {
     allergenes: [...allergenes],
     // Un régime est compatible s'il n'est exclu par AUCUN ingrédient.
     regimes: REGIMES.filter((reg) => !exclus.has(reg)),
+    familleDeduite: meilleureFamille,
   };
 }
 

@@ -31,7 +31,7 @@ export async function bibliotheque(): Promise<RecetteAvecIngredients[]> {
             materiel::text[] as materiel, tags::text[] as tags, regime::text[] as regime,
             allergenes::text[] as allergenes, famille_proteine,
             kcal_portion::float, proteines_portion::float, glucides_portion::float,
-            lipides_portion::float, cout_portion::float, image_url, etapes, astuce
+            lipides_portion::float, cout_portion::float, image_url, etapes, astuce, ordinaire
      from recipes
      -- L'ordre doit être stable : le tirage départage les recettes à score voisin
      -- avec un aléa indexé sur leur position. Sans ORDER BY, Postgres renvoie les
