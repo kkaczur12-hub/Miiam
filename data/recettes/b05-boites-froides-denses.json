@@ -1,0 +1,1016 @@
+[
+  {
+    "slug": "boite-pois-chiches-emmental-tournesol",
+    "titre": "Boîte de pois chiches, emmental et graines de tournesol",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 480 },
+      { "slug": "emmental-rape", "quantite_g": 80 },
+      { "slug": "graines-de-tournesol", "quantite_g": 55 },
+      { "slug": "carotte", "quantite_g": 180 },
+      { "slug": "raisins-secs", "quantite_g": 35 },
+      { "slug": "huile-d-olive", "quantite_g": 35 },
+      { "slug": "curry", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte les pois chiches, rince-les à l'eau froide et laisse-les s'essorer cinq minutes dans la passoire : c'est cette eau restante qui délave la sauce dans la boîte.",
+      "Râpe les carottes gros, mélange-les tout de suite avec l'huile, le curry et le sel pour qu'elles s'imprègnent au lieu de rendre leur jus.",
+      "Ajoute les pois chiches et les raisins secs, remue jusqu'à ce que tout soit jaune et brillant.",
+      "Répartis dans deux boîtes et tasse un peu : moins d'air, moins d'oxydation, la carotte reste orange.",
+      "Garde l'emmental et les graines de tournesol dans un coin à part ou dans un petit sachet, et verse-les sur le dessus juste avant de manger, sinon les graines ramollissent et le fromage colle en paquet."
+    ],
+    "astuce": "Si tu n'as pas de raisins secs, une pomme coupée en dés au dernier moment fait le même travail sucré."
+  },
+  {
+    "slug": "boite-haricots-rouges-avocat-cheddar",
+    "titre": "Boîte de haricots rouges, avocat et cheddar",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 500 },
+      { "slug": "avocat", "quantite_g": 150 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 70 },
+      { "slug": "graines-de-tournesol", "quantite_g": 45 },
+      { "slug": "poivron-rouge", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte et rince les haricots rouges : le jus de conserve est épais et il tourne au vinaigre en une nuit.",
+      "Coupe le poivron en petits dés et le cheddar en bâtonnets, mélange-les aux haricots avec l'huile, le cumin et le sel.",
+      "Répartis dans deux boîtes, ferme et mets au frais : ce mélange-là tient deux jours sans bouger.",
+      "Coupe l'avocat le matin du départ, pas la veille, et arrose-le d'un peu du jus de la boîte pour qu'il ne noircisse pas.",
+      "Ajoute les graines de tournesol au moment de manger, elles doivent encore craquer sous la dent."
+    ],
+    "astuce": "Si l'avocat est trop dur, écrase-le à la fourchette avec une pincée de sel : il devient une sauce au lieu d'un morceau."
+  },
+  {
+    "slug": "boite-vermicelles-riz-feta-concombre",
+    "titre": "Boîte de vermicelles de riz, feta et concombre",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "vermicelles-de-riz", "quantite_g": 200 },
+      { "slug": "feta", "quantite_g": 160 },
+      { "slug": "graines-de-courge", "quantite_g": 50 },
+      { "slug": "concombre", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 35 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Porte une casserole d'eau à ébullition, coupe le feu, plonge les vermicelles trois minutes et goûte : ils doivent être souples sans être mous.",
+      "Égoutte-les, passe-les sous l'eau froide pour arrêter la cuisson, puis mélange-les tout de suite avec l'huile et le jus du citron — c'est le gras qui les empêche de se coller en bloc au frigo.",
+      "Coupe le concombre en demi-lunes et sale-le à part cinq minutes, puis jette l'eau qu'il a rendue : sinon c'est cette eau qui noie la boîte.",
+      "Mélange les vermicelles, le concombre essoré, la feta en cubes et le persil ciselé.",
+      "Répartis dans deux boîtes et garde les graines de courge à part, à verser sur le dessus juste avant de manger."
+    ],
+    "astuce": "Si les vermicelles ont durci en un bloc au frigo, écrase-les entre tes mains dans la boîte fermée, ils se détachent tout seuls."
+  },
+  {
+    "slug": "boite-riz-curry-oeufs-durs-petits-pois",
+    "titre": "Boîte de riz au curry, œufs durs et petits pois",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 200 },
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 35 },
+      { "slug": "curry", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les quatre œufs dans une casserole d'eau froide, porte à ébullition et compte neuf minutes à partir des premières grosses bulles : le jaune est pris mais pas crayeux.",
+      "Dans une deuxième casserole, cuis le riz dans de l'eau salée le temps indiqué sur le paquet, et jette les petits pois encore surgelés dans l'eau les deux dernières minutes.",
+      "Égoutte riz et petits pois ensemble, étale-les dans un grand plat et mélange l'huile, le curry, le sel et le poivre dedans pendant que c'est chaud : le riz froid n'absorbe plus rien.",
+      "Laisse tiédir dix minutes à découvert avant de remplir les boîtes — un riz enfermé brûlant transpire et devient collant.",
+      "Écale les œufs, coupe-les en deux, pose-les sur le riz et garde les graines de tournesol dans un coin sec pour les ajouter à la dernière minute."
+    ],
+    "astuce": "Sale bien l'eau du riz : un riz fade au chaud est carrément fade au froid, le goût s'endort en refroidissant."
+  },
+  {
+    "slug": "boite-quinoa-comte-noisettes",
+    "titre": "Boîte de quinoa au comté et aux noisettes",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 200 },
+      { "slug": "comte", "quantite_g": 100 },
+      { "slug": "noisettes", "quantite_g": 35 },
+      { "slug": "courgette", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince le quinoa dans une passoire fine trente secondes, sinon il garde un goût amer qui ressort à froid.",
+      "Cuis-le dans une casserole d'eau salée douze à quinze minutes : il est prêt quand un petit germe blanc se détache de chaque grain.",
+      "Égoutte-le à fond et mélange-lui l'huile, le jus du citron, le sel et le poivre tant qu'il est chaud.",
+      "Râpe la courgette crue, presse-la fort dans tes mains au-dessus de l'évier pour en sortir l'eau, puis mélange-la au quinoa tiède.",
+      "Répartis dans deux boîtes, ajoute le comté coupé en petits dés, et garde les noisettes concassées à part pour les verser au moment de manger."
+    ],
+    "astuce": "Trop d'eau restée dans le quinoa et la boîte rendra du liquide : remets-le deux minutes dans la casserole hors du feu pour qu'il sèche."
+  },
+  {
+    "slug": "boite-pommes-de-terre-oeufs-emmental",
+    "titre": "Boîte de pommes de terre, œufs durs et emmental",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "emmental-rape", "quantite_g": 80 },
+      { "slug": "mayonnaise", "quantite_g": 80 },
+      { "slug": "cornichons", "quantite_g": 60 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre non épluchées en cubes de deux centimètres et mets-les dans une casserole d'eau froide salée avec les quatre œufs.",
+      "Porte à ébullition et compte quinze minutes : les œufs sortent à neuf minutes, les pommes de terre quand la pointe d'un couteau entre sans forcer.",
+      "Égoutte les pommes de terre et laisse-les refroidir à l'air quinze minutes avant de les mélanger : chaudes, elles feraient tourner la mayonnaise en huile.",
+      "Mélange la mayonnaise, les cornichons hachés, la ciboulette ciselée, le sel et le poivre, puis enrobe les pommes de terre sans les écraser.",
+      "Remplis les boîtes, pose les œufs coupés en deux dessus et l'emmental râpé par-dessus, puis referme et garde au frais jusqu'au départ."
+    ],
+    "astuce": "Deux cornichons de plus hachés très fin remplacent une cuillère de mayonnaise : c'est plus léger et ça reste crémeux."
+  },
+  {
+    "slug": "boite-pois-chiches-mais-sauce-cacahuete",
+    "titre": "Boîte de pois chiches, maïs et sauce cacahuète",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "mais-en-conserve", "quantite_g": 200 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 80 },
+      { "slug": "chou-blanc", "quantite_g": 250 },
+      { "slug": "graines-de-courge", "quantite_g": 25 },
+      { "slug": "huile-de-tournesol", "quantite_g": 25 },
+      { "slug": "citron-vert", "quantite_g": 35 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Dans un grand bol, délaie le beurre de cacahuète avec le jus du citron vert, l'huile, le sel et trois cuillères à soupe d'eau du robinet, jusqu'à obtenir une crème qui nappe la cuillère.",
+      "Émince le chou blanc le plus fin possible et mélange-le directement dans la sauce : le chou est le seul légume cru qui gagne à mariner une nuit, il s'attendrit sans se ramollir.",
+      "Égoutte et rince les pois chiches et le maïs, essore-les bien, puis ajoute-les au chou.",
+      "Répartis dans deux boîtes et tasse : la sauce doit remonter entre les ingrédients.",
+      "Garde les graines de courge à part et parsème-les au moment de manger, sinon elles boivent la sauce et deviennent molles."
+    ],
+    "astuce": "Si la sauce épaissit trop au frigo, ajoute une cuillère d'eau dans la boîte et secoue-la fermée, elle redevient lisse."
+  },
+  {
+    "slug": "boite-pois-chiches-betterave-graines-courge",
+    "titre": "Boîte de pois chiches, betterave et graines de courge",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 550 },
+      { "slug": "betterave-cuite", "quantite_g": 250 },
+      { "slug": "graines-de-courge", "quantite_g": 60 },
+      { "slug": "feta", "quantite_g": 90 },
+      { "slug": "huile-d-olive", "quantite_g": 35 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 15 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte et rince les pois chiches, puis étale-les sur un torchon propre et tamponne-les : secs, ils prennent la vinaigrette au lieu de la diluer.",
+      "Coupe la betterave en dés et garde-la dans un coin de la boîte plutôt que mélangée, sinon elle teint tout en rose en quelques heures.",
+      "Fouette l'huile, le vinaigre balsamique et le sel dans un bol, ajoute les pois chiches et le persil ciselé, et remue.",
+      "Répartis les pois chiches dans deux boîtes, pose les dés de betterave d'un côté et la feta émiettée de l'autre.",
+      "Ajoute les graines de courge juste avant de manger et mélange le tout d'un coup de fourchette dans la boîte."
+    ],
+    "astuce": "La betterave sous vide rend beaucoup de jus : ouvre le sachet la veille et laisse-la s'égoutter dix minutes dans une passoire."
+  },
+  {
+    "slug": "boite-chou-fleur-cru-emmental-amandes",
+    "titre": "Boîte de chou-fleur cru, emmental et amandes",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "chou-fleur", "quantite_g": 300 },
+      { "slug": "emmental-rape", "quantite_g": 120 },
+      { "slug": "amandes", "quantite_g": 60 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 350 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "raisins-secs", "quantite_g": 30 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Détache le chou-fleur en tout petits bouquets, puis hache-les au couteau en grains de la taille d'un grain de riz : cru et gros, il est indigeste, cru et fin, il est croquant et doux.",
+      "Fouette la moutarde, l'huile et le sel jusqu'à obtenir une sauce épaisse et jaune pâle, puis verse-la sur le chou-fleur et mélange bien.",
+      "Égoutte et rince les pois chiches, essore-les, et ajoute-les avec les raisins secs.",
+      "Répartis dans deux boîtes : ce mélange ne rend pas d'eau, il est même meilleur le lendemain.",
+      "Garde l'emmental râpé et les amandes concassées à part, et verse-les au moment de manger pour qu'ils restent secs et croquants."
+    ],
+    "astuce": "Les tiges du chou-fleur se hachent aussi bien que les fleurs : ne jette que les feuilles."
+  },
+  {
+    "slug": "boite-patates-douces-roties-pois-chiches-feta",
+    "titre": "Boîte de patates douces rôties, pois chiches et feta",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 7,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "patate-douce", "quantite_g": 500 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "feta", "quantite_g": 100 },
+      { "slug": "graines-de-courge", "quantite_g": 30 },
+      { "slug": "huile-d-olive", "quantite_g": 40 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe à 220 °C et coupe les patates douces non épluchées en cubes de un centimètre et demi, pas plus : c'est la taille qui cuit en dix-huit minutes.",
+      "Égoutte et rince les pois chiches, sèche-les dans un torchon, puis mélange-les aux cubes avec l'huile, le cumin, le sel et le poivre.",
+      "Étale le tout en une seule couche sur la plaque, sans que les morceaux se touchent, et enfourne dix-huit minutes.",
+      "Sors la plaque et laisse refroidir complètement à l'air libre avant de remplir les boîtes : enfermés chauds, les cubes se transforment en purée dans la nuit.",
+      "Émiette la feta et parsème les graines de courge au moment de manger, jamais avant, sinon elles ramollissent au contact des patates douces."
+    ],
+    "astuce": "Si les cubes sont encore fermes à dix-huit minutes, remonte à 240 °C pour quatre minutes de plus plutôt que de rallonger à 220 °C."
+  },
+  {
+    "slug": "boite-polenta-comte-brocoli",
+    "titre": "Boîte de polenta, comté et brocoli",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 8,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "polenta", "quantite_g": 180 },
+      { "slug": "comte", "quantite_g": 100 },
+      { "slug": "brocoli", "quantite_g": 250 },
+      { "slug": "graines-de-tournesol", "quantite_g": 35 },
+      { "slug": "huile-d-olive", "quantite_g": 40 },
+      { "slug": "ail", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Porte sept décilitres d'eau salée à ébullition dans une casserole, verse la polenta en pluie en fouettant sans arrêt, et remue trois minutes jusqu'à ce que la cuillère tienne debout.",
+      "Hors du feu, incorpore la moitié du comté râpé, l'huile, l'ail écrasé et le poivre, puis étale la polenta sur deux centimètres d'épaisseur dans un plat et laisse-la prendre au frais : c'est en durcissant qu'elle devient transportable.",
+      "Dans la même casserole rincée, cuis les bouquets de brocoli cinq minutes dans l'eau bouillante, puis passe-les sous l'eau très froide pour qu'ils gardent leur vert et leur croquant.",
+      "Coupe la polenta refroidie en cubes et range-les dans les boîtes avec le brocoli bien égoutté à côté, pas dessus.",
+      "Ajoute le reste du comté en dés et les graines de tournesol au moment de manger."
+    ],
+    "astuce": "Si la polenta reste molle après une heure au frais, c'est qu'il y avait trop d'eau : étale-la plus fin, elle prendra en vingt minutes."
+  },
+  {
+    "slug": "boite-courgette-crue-mozzarella-amandes",
+    "titre": "Boîte de courgette crue, mozzarella et amandes",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "courgette", "quantite_g": 300 },
+      { "slug": "mozzarella", "quantite_g": 220 },
+      { "slug": "amandes", "quantite_g": 50 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 350 },
+      { "slug": "huile-d-olive", "quantite_g": 48 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les courgettes crues en rubans fins avec un économe, sale-les et laisse-les dégorger dix minutes dans une passoire, puis presse-les : sans cette étape, la boîte est une soupe le lendemain.",
+      "Égoutte et rince les pois chiches, sèche-les dans un torchon.",
+      "Mélange l'huile, le jus du citron et l'origan, puis enrobe les rubans de courgette et les pois chiches.",
+      "Égoutte la mozzarella dix minutes avant de la déchirer en morceaux, et pose-la dans un coin de la boîte plutôt que mélangée : elle continue de rendre du petit-lait toute la nuit.",
+      "Ajoute les amandes concassées juste avant de manger et retourne la boîte deux fois pour tout mélanger."
+    ],
+    "astuce": "Pas d'économe ? Coupe la courgette en rondelles très fines au couteau, ça marche aussi bien une fois dégorgé."
+  },
+  {
+    "slug": "boite-thon-haricots-rouges-mais-mayonnaise",
+    "titre": "Boîte de thon, haricots rouges et maïs à la mayonnaise",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "thon-au-naturel", "quantite_g": 140 },
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 450 },
+      { "slug": "mayonnaise", "quantite_g": 80 },
+      { "slug": "mais-en-conserve", "quantite_g": 200 },
+      { "slug": "graines-de-tournesol", "quantite_g": 45 },
+      { "slug": "oignon-rouge", "quantite_g": 60 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte le thon en pressant le couvercle de la boîte, et égoutte puis rince les haricots rouges et le maïs : tous les jus de conserve réunis rendraient la mayonnaise liquide.",
+      "Mélange la mayonnaise avec le jus du citron et le sel pour l'alléger, elle enrobera mieux et tiendra sans se séparer.",
+      "Émince l'oignon rouge très fin et laisse-le cinq minutes dans le jus de citron restant : il perd son piquant et ne parfume plus toute la boîte.",
+      "Réunis le thon émietté, les haricots, le maïs et l'oignon dans la sauce, remue et répartis dans deux boîtes bien remplies.",
+      "Verse les graines de tournesol au moment de manger, sinon la mayonnaise les détrempe en une heure."
+    ],
+    "astuce": "Une cuillère de moutarde dans la mayonnaise relève tout le mélange et masque le goût de conserve."
+  },
+  {
+    "slug": "boite-sardines-pois-chiches-poivron",
+    "titre": "Boîte de sardines, pois chiches et poivron",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "sardines-a-l-huile", "quantite_g": 120 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 550 },
+      { "slug": "graines-de-tournesol", "quantite_g": 70 },
+      { "slug": "poivron-rouge", "quantite_g": 160 },
+      { "slug": "oignon-rouge", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte les sardines mais garde une cuillère de leur huile : c'est elle qui porte tout le goût du plat.",
+      "Égoutte et rince les pois chiches, sèche-les dans un torchon, puis mélange-les avec l'huile d'olive, l'huile des sardines, le paprika et le sel.",
+      "Coupe le poivron en dés et émince l'oignon rouge très fin, ajoute-les aux pois chiches.",
+      "Pose les sardines entières sur le dessus sans les écraser, referme et garde au frais : elles se détaillent à la fourchette au moment de manger, écrasées la veille elles auraient tout envahi.",
+      "Ajoute les graines de tournesol juste avant de partir ou juste avant de manger, jamais la veille."
+    ],
+    "astuce": "Si le paprika te semble fade, ajoute une pointe de piment en poudre : le froid endort les épices, il faut forcer un peu la dose."
+  },
+  {
+    "slug": "boite-riz-thon-cornichons",
+    "titre": "Boîte de riz au thon et aux cornichons",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 240 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "mayonnaise", "quantite_g": 70 },
+      { "slug": "cornichons", "quantite_g": 50 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Cuis le riz dans une casserole d'eau bien salée le temps du paquet, égoutte-le et étale-le dans un grand plat pour qu'il refroidisse vite.",
+      "Attends qu'il soit à température de la pièce avant d'ajouter la mayonnaise : sur du riz chaud, elle se sépare et devient huileuse.",
+      "Égoutte le thon et le maïs, hache les cornichons, cisèle la ciboulette.",
+      "Mélange tout avec la mayonnaise, le sel et le poivre, en cassant le thon en gros morceaux plutôt qu'en purée.",
+      "Répartis dans deux boîtes en tassant à la cuillère : un riz tassé reste moelleux, un riz aéré sèche sur les bords."
+    ],
+    "astuce": "Un riz de la veille déjà cuit fait le travail en trois minutes : c'est la meilleure façon d'utiliser un reste."
+  },
+  {
+    "slug": "boite-penne-thon-olives",
+    "titre": "Boîte de penne au thon et aux olives",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 11,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "penne", "quantite_g": 280 },
+      { "slug": "thon-au-naturel", "quantite_g": 160 },
+      { "slug": "olives-vertes", "quantite_g": 70 },
+      { "slug": "tomate-cerise", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 40 },
+      { "slug": "ail", "quantite_g": 8 },
+      { "slug": "origan", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Cuis les penne dans une grande casserole d'eau salée une minute de moins que le paquet : elles continuent de s'attendrir en refroidissant et finiraient molles.",
+      "Égoutte-les, passe-les trente secondes sous l'eau froide, puis verse l'huile d'olive dessus et remue tout de suite pour qu'elles ne collent pas.",
+      "Ajoute l'ail écrasé, l'origan et le sel, puis le thon égoutté en gros morceaux et les olives.",
+      "Coupe les tomates cerises en deux, sale-les à part et laisse-les s'égoutter cinq minutes avant de les ajouter : c'est leur jus qui détrempe les pâtes.",
+      "Répartis dans deux boîtes, ferme bien et garde au frais jusqu'au départ."
+    ],
+    "astuce": "Un filet d'huile de plus au moment de manger réveille des pâtes froides mieux que n'importe quelle sauce."
+  },
+  {
+    "slug": "boite-boulgour-oeufs-graines-courge",
+    "titre": "Boîte de boulgour, œufs durs et graines de courge",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "boulgour", "quantite_g": 220 },
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "graines-de-courge", "quantite_g": 50 },
+      { "slug": "tomate", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 40 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "persil-frais", "quantite_g": 10 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Mets les quatre œufs dans une casserole d'eau froide, porte à ébullition et compte neuf minutes, puis passe-les sous l'eau froide pour les écaler facilement.",
+      "Verse le boulgour dans un saladier, couvre-le de trois centimètres d'eau bouillante, pose une assiette dessus et laisse gonfler dix minutes sans y toucher.",
+      "Égrène-le à la fourchette et mélange l'huile, le jus du citron et le sel dedans pendant qu'il est tiède : c'est là qu'il boit l'assaisonnement.",
+      "Épépine les tomates et coupe-les en dés, puis ajoute-les avec le persil ciselé — sans les pépins, elles ne rendent presque plus d'eau.",
+      "Répartis dans deux boîtes, pose les œufs coupés en deux dessus et garde les graines de courge à part pour la dernière minute."
+    ],
+    "astuce": "S'il reste de l'eau au fond du saladier après dix minutes, égoutte le boulgour dans une passoire fine plutôt que de le laisser boire davantage."
+  },
+  {
+    "slug": "boite-quinoa-saumon-fume-concombre",
+    "titre": "Boîte de quinoa au saumon fumé et concombre",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "healthy"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "quinoa", "quantite_g": 240 },
+      { "slug": "saumon-fume", "quantite_g": 100 },
+      { "slug": "concombre", "quantite_g": 200 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 40 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Rince le quinoa trente secondes dans une passoire fine, puis cuis-le douze à quinze minutes dans une casserole d'eau salée jusqu'à ce que le petit germe blanc apparaisse.",
+      "Égoutte-le à fond, étale-le pour qu'il refroidisse vite et mélange l'huile, le jus du citron et le poivre pendant qu'il est encore tiède.",
+      "Coupe le concombre en dés, sale-le légèrement dans une passoire cinq minutes et jette l'eau rendue avant de l'ajouter.",
+      "Remplis les boîtes avec le quinoa, et roule les tranches de saumon fumé posées sur le dessus plutôt que mélangées : au contact du citron toute une nuit, elles cuiraient et deviendraient pâteuses.",
+      "Parsème la ciboulette et les graines de tournesol au moment de manger."
+    ],
+    "astuce": "Le saumon fumé est le poste cher de cette boîte : coupé en lanières plutôt qu'en tranches entières, cent grammes couvrent largement deux boîtes."
+  },
+  {
+    "slug": "boite-pain-sardines-tomate-huile",
+    "titre": "Boîte de pain, sardines et tomate à l'huile",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 260 },
+      { "slug": "sardines-a-l-huile", "quantite_g": 160 },
+      { "slug": "tomate", "quantite_g": 250 },
+      { "slug": "olives-vertes", "quantite_g": 60 },
+      { "slug": "oignon-rouge", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 50 },
+      { "slug": "vinaigre-de-vin", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe le pain de mie en gros cubes de deux centimètres et laisse-les sécher à l'air une heure sur le plan de travail : du pain sec absorbe la vinaigrette, du pain frais se transforme en pâte.",
+      "Épépine les tomates, coupe-les en morceaux et sale-les dans une passoire dix minutes pour récupérer leur jus dans un bol.",
+      "Mélange ce jus de tomate avec l'huile d'olive et le vinaigre : c'est ta vinaigrette, et elle est déjà pleine de goût.",
+      "Réunis les tomates, l'oignon rouge émincé fin, les olives et les sardines égouttées dans les boîtes, et verse la vinaigrette dessus.",
+      "Garde les cubes de pain dans un sachet à part et mélange-les dans la boîte cinq minutes avant de manger : ils doivent boire la sauce, pas dormir dedans."
+    ],
+    "astuce": "Sans une heure devant toi, coupe le pain plus petit et compte dix minutes de trempage seulement au moment de manger."
+  },
+  {
+    "slug": "boite-mexicaine-haricots-rouges-avocat",
+    "titre": "Boîte mexicaine aux haricots rouges et avocat",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "haricots-rouges-en-conserve", "quantite_g": 500 },
+      { "slug": "avocat", "quantite_g": 200 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "graines-de-tournesol", "quantite_g": 50 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "citron-vert", "quantite_g": 35 },
+      { "slug": "piment-en-poudre", "quantite_g": 2 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte et rince les haricots rouges et le maïs, puis laisse-les s'essorer dix minutes dans la passoire.",
+      "Mélange l'huile, le jus du citron vert, le piment et le sel, verse sur les haricots et le maïs et remue franchement.",
+      "Répartis dans deux boîtes : cette base se garde deux jours et gagne en goût la deuxième nuit.",
+      "Écrase l'avocat à la fourchette le matin du départ avec un trait de citron vert et pose-le en couche sur les haricots, sans le mélanger : au contact de l'air il noircirait.",
+      "Ajoute les graines de tournesol au moment de manger et mélange le tout dans la boîte."
+    ],
+    "astuce": "Un avocat trop mûr fait une meilleure couche qu'un avocat ferme : garde le ferme pour le lendemain et écrase le mou aujourd'hui."
+  },
+  {
+    "slug": "boite-crevettes-avocat-mais",
+    "titre": "Boîte de crevettes, avocat et maïs",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      { "slug": "crevettes-cuites", "quantite_g": 200 },
+      { "slug": "avocat", "quantite_g": 200 },
+      { "slug": "mais-en-conserve", "quantite_g": 200 },
+      { "slug": "mayonnaise", "quantite_g": 90 },
+      { "slug": "graines-de-tournesol", "quantite_g": 40 },
+      { "slug": "salade-verte", "quantite_g": 100 },
+      { "slug": "citron-vert", "quantite_g": 35 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Sèche les crevettes cuites dans du papier absorbant : elles sont vendues humides et cette eau salée délayerait la sauce.",
+      "Mélange la mayonnaise avec le jus du citron vert et le poivre jusqu'à obtenir une sauce rose pâle et souple.",
+      "Égoutte et rince le maïs, essore-le, puis mélange-le aux crevettes dans la sauce.",
+      "Tapisse le fond des boîtes de salade verte lavée et bien séchée, et verse le mélange dessus : la salade sous la sauce reste ferme, la salade dedans fond.",
+      "Coupe l'avocat en dés et ajoute-le avec les graines de tournesol au moment de manger."
+    ],
+    "astuce": "Des crevettes surgelées décongelées une nuit au frigo coûtent un tiers de moins et tiennent aussi bien dans la boîte."
+  },
+  {
+    "slug": "boite-pois-chiches-tomate-amandes-cumin",
+    "titre": "Boîte de pois chiches, tomate et amandes au cumin",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "healthy"],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 550 },
+      { "slug": "amandes", "quantite_g": 60 },
+      { "slug": "graines-de-tournesol", "quantite_g": 45 },
+      { "slug": "tomate", "quantite_g": 250 },
+      { "slug": "oignon-rouge", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 40 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte et rince les pois chiches, puis sèche-les dans un torchon en les roulant doucement.",
+      "Mélange l'huile, le cumin et le sel dans un bol, verse sur les pois chiches et écrase-en une poignée à la fourchette : ça épaissit la sauce et la fait tenir.",
+      "Épépine les tomates avant de les couper en dés, c'est dans les pépins et le jus que se cache l'eau qui noierait la boîte.",
+      "Ajoute les tomates et l'oignon rouge émincé fin, remue et répartis dans deux boîtes bien tassées.",
+      "Verse les amandes concassées et les graines de tournesol au moment de manger, pour qu'elles restent sèches et croquantes."
+    ],
+    "astuce": "Fais griller les amandes à sec deux minutes la prochaine fois : le goût change du tout au tout pour zéro euro de plus."
+  },
+  {
+    "slug": "boite-coquillettes-oeufs-cornichons",
+    "titre": "Boîte de coquillettes, œufs durs et cornichons",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "famille"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "coquillettes", "quantite_g": 260 },
+      { "slug": "oeufs", "quantite_g": 240 },
+      { "slug": "mayonnaise", "quantite_g": 55 },
+      { "slug": "cornichons", "quantite_g": 60 },
+      { "slug": "mais-en-conserve", "quantite_g": 150 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Mets les quatre œufs dans une casserole d'eau froide salée, porte à ébullition, compte neuf minutes puis refroidis-les sous le robinet.",
+      "Cuis les coquillettes une minute de moins que le paquet, égoutte-les et rafraîchis-les à l'eau froide pour stopper net la cuisson.",
+      "Laisse-les s'égoutter cinq bonnes minutes : de l'eau restée entre les coquillettes se retrouve au fond de la boîte le lendemain.",
+      "Mélange la mayonnaise, les cornichons hachés, le maïs égoutté, la ciboulette, le sel et le poivre, puis enrobe les coquillettes.",
+      "Répartis dans deux boîtes, pose les œufs coupés en quatre dessus et ferme : ça se mange froid, directement, sans rien ajouter."
+    ],
+    "astuce": "Garde deux cuillères d'eau de cuisson : versée froide dans le mélange, elle rend la mayonnaise plus onctueuse et moins grasse."
+  },
+  {
+    "slug": "boite-pommes-de-terre-colin-olives",
+    "titre": "Boîte de pommes de terre, colin et olives",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines"],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      { "slug": "filet-de-colin-surgele", "quantite_g": 250 },
+      { "slug": "pomme-de-terre", "quantite_g": 700 },
+      { "slug": "olives-vertes", "quantite_g": 70 },
+      { "slug": "graines-de-tournesol", "quantite_g": 45 },
+      { "slug": "huile-d-olive", "quantite_g": 55 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "paprika", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre non épluchées en dés de un centimètre et demi, et fais-les dorer à la poêle dans l'huile à feu moyen quinze minutes en remuant toutes les trois minutes.",
+      "Pousse-les sur le côté, pose les filets de colin encore surgelés dans la place libre, sale, poudre de paprika et couvre cinq minutes : ils cuisent à la vapeur de leur propre eau.",
+      "Vérifie la cuisson du poisson en le poussant du doigt : il doit se détacher en gros flocons blancs, sans transparence au centre.",
+      "Laisse tout refroidir dans la poêle hors du feu vingt minutes, sinon la vapeur enfermée ramollit les pommes de terre dorées.",
+      "Range les pommes de terre dans les boîtes, les flocons de colin et les olives dessus, arrose du jus de citron et garde les graines de tournesol à part."
+    ],
+    "astuce": "Le colin froid est meilleur qu'on ne le croit, mais il lui faut du citron et du sel au dernier moment : ajoute-les dans la boîte avant de manger."
+  },
+  {
+    "slug": "boite-pois-chiches-jambon-comte",
+    "titre": "Boîte de pois chiches, jambon et comté",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 450 },
+      { "slug": "jambon-blanc", "quantite_g": 100 },
+      { "slug": "comte", "quantite_g": 80 },
+      { "slug": "graines-de-tournesol", "quantite_g": 55 },
+      { "slug": "cornichons", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 40 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Égoutte et rince les pois chiches, puis sèche-les dans un torchon : c'est cinq minutes gagnées sur le goût de la boîte.",
+      "Fouette la moutarde avec l'huile et le poivre jusqu'à ce que la sauce devienne épaisse et pâle, comme une mayonnaise ratée mais volontaire.",
+      "Coupe le jambon en lanières épaisses et le comté en dés de la taille d'un dé à coudre, ajoute-les aux pois chiches avec les cornichons hachés.",
+      "Verse la sauce, remue et répartis dans deux boîtes : le comté en dés ne fond pas et ne colle pas, contrairement au râpé.",
+      "Ajoute les graines de tournesol au moment de manger pour garder du croquant dans une boîte qui n'en a pas beaucoup."
+    ],
+    "astuce": "Pas de comté ? L'emmental en dés fait le même travail pour moitié prix, mais coupe-le toi-même plutôt que d'acheter du râpé."
+  },
+  {
+    "slug": "boite-chou-blanc-cheddar-cacahuete",
+    "titre": "Boîte de chou blanc, cheddar et cacahuète",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "chou-blanc", "quantite_g": 300 },
+      { "slug": "cheddar-en-tranches", "quantite_g": 90 },
+      { "slug": "beurre-de-cacahuete", "quantite_g": 70 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "raisins-secs", "quantite_g": 30 },
+      { "slug": "huile-de-tournesol", "quantite_g": 25 },
+      { "slug": "citron", "quantite_g": 40 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Délaie le beurre de cacahuète avec le jus du citron, l'huile, le sel et trois cuillères d'eau du robinet jusqu'à obtenir une sauce qui coule lentement de la cuillère.",
+      "Émince le chou blanc en lanières très fines et masse-le dans la sauce avec les mains une minute : il s'assouplit et gardera son croquant deux jours.",
+      "Égoutte et rince les pois chiches, essore-les, et mélange-les au chou avec les raisins secs.",
+      "Coupe le cheddar en petits bâtonnets et ajoute-le en dernier, sans trop remuer pour qu'il ne se casse pas.",
+      "Répartis dans deux boîtes et tasse bien : cette boîte-là ne rend pas d'eau et n'a besoin de rien au dernier moment."
+    ],
+    "astuce": "Un quart de chou fait deux boîtes : émince le reste en même temps, il se garde trois jours dans un sachet fermé."
+  },
+  {
+    "slug": "boite-riz-poulet-curry",
+    "titre": "Boîte de riz au poulet et au curry",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines"],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      { "slug": "riz-blanc", "quantite_g": 220 },
+      { "slug": "blanc-de-poulet", "quantite_g": 250 },
+      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
+      { "slug": "mayonnaise", "quantite_g": 40 },
+      { "slug": "huile-d-olive", "quantite_g": 35 },
+      { "slug": "curry", "quantite_g": 5 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe le poulet en cubes de deux centimètres, sale-les et poudre-les de curry, puis fais-les dorer à la poêle dans l'huile à feu moyen-vif sans y toucher pendant quatre minutes.",
+      "Retourne les cubes et laisse encore quatre minutes : coupé en deux, le plus gros morceau doit être blanc au centre, sans rose.",
+      "Pendant ce temps, cuis le riz dans une casserole d'eau salée et ajoute les petits pois surgelés dans l'eau les deux dernières minutes.",
+      "Égoutte riz et petits pois, étale-les pour qu'ils refroidissent vite, et laisse le poulet tiédir à part : entassé chaud, il devient caoutchouteux.",
+      "Quand tout est à température de la pièce, mélange avec la mayonnaise et remplis les boîtes."
+    ],
+    "astuce": "Un poulet froid a besoin de plus de sel qu'un poulet chaud : goûte le riz avant de fermer la boîte et resale si c'est plat."
+  },
+  {
+    "slug": "boite-pommes-de-terre-lardons-emmental",
+    "titre": "Boîte de pommes de terre, lardons et emmental",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "pomme-de-terre", "quantite_g": 700 },
+      { "slug": "lardons", "quantite_g": 150 },
+      { "slug": "emmental-rape", "quantite_g": 80 },
+      { "slug": "mayonnaise", "quantite_g": 60 },
+      { "slug": "cornichons", "quantite_g": 60 },
+      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre non épluchées en cubes de deux centimètres et cuis-les quinze minutes dans une casserole d'eau salée, jusqu'à ce qu'un couteau entre sans résistance.",
+      "Pendant ce temps, fais rissoler les lardons à la poêle à feu moyen sans matière grasse jusqu'à ce qu'ils soient bien dorés, puis pose-les sur du papier absorbant.",
+      "Égoutte les pommes de terre et laisse-les refroidir vingt minutes à l'air : chaudes dans la mayonnaise, elles la font tourner en huile.",
+      "Mélange la mayonnaise, les cornichons hachés, la ciboulette, le sel et le poivre, puis enrobe les pommes de terre et ajoute les lardons.",
+      "Répartis dans deux boîtes et parsème l'emmental râpé au moment de manger, sinon il s'agglomère en une seule motte."
+    ],
+    "astuce": "Récupère une cuillère de graisse des lardons dans le mélange : c'est gratuit et ça remplace la moitié de la mayonnaise."
+  },
+  {
+    "slug": "boite-omelette-four-poivron-emmental",
+    "titre": "Boîte d'omelette au four, poivron et emmental",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": ["four"],
+    "tags": ["proteines", "gourmand"],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      { "slug": "oeufs", "quantite_g": 300 },
+      { "slug": "pain-de-mie", "quantite_g": 150 },
+      { "slug": "emmental-rape", "quantite_g": 100 },
+      { "slug": "poivron-rouge", "quantite_g": 160 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Préchauffe à 200 °C et huile un plat à gratin ou un moule à cake avec la moitié de l'huile.",
+      "Coupe le poivron en petits dés et le pain de mie en cubes, répartis-les dans le plat : le pain va boire les œufs et donner de la tenue à la tranche froide.",
+      "Bats les cinq œufs avec la crème, le sel, le poivre, l'emmental et le reste de l'huile, puis verse sur le pain et le poivron.",
+      "Enfourne quinze minutes : c'est cuit quand le centre ne tremble plus et que le dessus est doré par plaques.",
+      "Laisse refroidir complètement hors du plat avant de couper en gros carrés et de les ranger dans les boîtes — coupée chaude, l'omelette s'effondre et suinte."
+    ],
+    "astuce": "Elle se mange froide à la main comme une part de tortilla : emporte-la sans fourchette, avec deux cornichons à côté."
+  },
+  {
+    "slug": "boite-carottes-rapees-jambon-tournesol",
+    "titre": "Boîte de carottes râpées, jambon et graines de tournesol",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "carotte", "quantite_g": 300 },
+      { "slug": "jambon-blanc", "quantite_g": 160 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "graines-de-tournesol", "quantite_g": 60 },
+      { "slug": "raisins-secs", "quantite_g": 45 },
+      { "slug": "huile-d-olive", "quantite_g": 40 },
+      { "slug": "moutarde", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Fouette la moutarde, l'huile et le sel dans le fond du saladier avant de râper quoi que ce soit : les carottes doivent tomber directement dans la sauce.",
+      "Râpe les carottes gros plutôt que fin, elles tiendront la nuit sans s'affaisser, et mélange tout de suite.",
+      "Égoutte et rince les pois chiches, essore-les et ajoute-les avec les raisins secs.",
+      "Coupe le jambon en lanières épaisses et mélange-le en dernier, puis répartis dans deux boîtes bien tassées.",
+      "Verse les graines de tournesol au moment de manger : dans la sauce depuis la veille, elles seraient molles et sans intérêt."
+    ],
+    "astuce": "S'il reste du jus au fond de la boîte le lendemain, ne le jette pas : remue, il est reparti dans les carottes en trois secondes."
+  },
+  {
+    "slug": "boite-pain-mozzarella-tomate-huile",
+    "titre": "Boîte de pain, mozzarella et tomate à l'huile",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "pain-de-mie", "quantite_g": 260 },
+      { "slug": "mozzarella", "quantite_g": 220 },
+      { "slug": "tomate", "quantite_g": 250 },
+      { "slug": "olives-vertes", "quantite_g": 60 },
+      { "slug": "huile-d-olive", "quantite_g": 45 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 15 },
+      { "slug": "basilic-frais", "quantite_g": 8 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Coupe le pain de mie en cubes de deux centimètres et laisse-les sécher à l'air une heure : c'est la différence entre des croûtons et de la mie détrempée.",
+      "Épépine les tomates, coupe-les en morceaux, sale-les dix minutes dans une passoire et récupère le jus qui tombe.",
+      "Mélange ce jus avec l'huile et le vinaigre balsamique pour faire la vinaigrette.",
+      "Égoutte la mozzarella vingt minutes avant de la déchirer en morceaux : c'est le seul moyen qu'elle ne rende pas son eau dans la boîte.",
+      "Range tomates, mozzarella, olives et basilic dans les boîtes avec la vinaigrette, et garde les cubes de pain dans un sachet à part à mélanger cinq minutes avant de manger."
+    ],
+    "astuce": "Le basilic noircit au frigo : ajoute-le déchiré à la main au dernier moment plutôt que coupé au couteau la veille."
+  },
+  {
+    "slug": "boite-betterave-comte-noix",
+    "titre": "Boîte de betterave, comté et noix",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "betterave-cuite", "quantite_g": 300 },
+      { "slug": "comte", "quantite_g": 120 },
+      { "slug": "noix", "quantite_g": 60 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 350 },
+      { "slug": "huile-d-olive", "quantite_g": 25 },
+      { "slug": "vinaigre-balsamique", "quantite_g": 15 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Ouvre le sachet de betterave et laisse-la s'égoutter dix minutes dans une passoire, sinon son jus colore et délave toute la boîte.",
+      "Égoutte et rince les pois chiches, sèche-les, puis mélange-les avec l'huile, le vinaigre balsamique, le sel et le poivre.",
+      "Coupe la betterave en dés et le comté en dés de la même taille.",
+      "Range les pois chiches au fond des deux boîtes, la betterave d'un côté et le comté de l'autre : séparés, le fromage reste jaune et net.",
+      "Ajoute les cerneaux de noix cassés en gros morceaux au moment de manger et mélange le tout dans la boîte."
+    ],
+    "astuce": "C'est la boîte la plus chère du lot : remplace le comté par de l'emmental en dés et tu économises un euro par portion sans rien perdre."
+  },
+  {
+    "slug": "boite-spaghetti-lardons-parmesan",
+    "titre": "Boîte de spaghetti, lardons et parmesan",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "gourmand"],
+    "famille_proteine": "porc",
+    "ingredients": [
+      { "slug": "spaghetti", "quantite_g": 260 },
+      { "slug": "lardons", "quantite_g": 140 },
+      { "slug": "parmesan", "quantite_g": 50 },
+      { "slug": "tomate-cerise", "quantite_g": 150 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "ail", "quantite_g": 8 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Cuis les spaghetti dans une grande casserole d'eau salée une minute de moins que le paquet, puis casse-les en trois avant de les égoutter : des pâtes courtes se mangent à la fourchette dans une boîte, des longues non.",
+      "Rafraîchis-les à l'eau froide, égoutte-les à fond et verse l'huile dessus tout de suite avec l'ail écrasé et le poivre.",
+      "Fais rissoler les lardons à la poêle à feu moyen sans matière grasse jusqu'à ce qu'ils croustillent, puis pose-les sur du papier absorbant.",
+      "Coupe les tomates cerises en deux, sale-les et laisse-les s'égoutter cinq minutes avant de tout mélanger aux pâtes.",
+      "Répartis dans deux boîtes et garde le parmesan râpé à part, à verser au moment de manger pour qu'il reste poudreux."
+    ],
+    "astuce": "La graisse des lardons versée sur les pâtes froides remplace une bonne partie de l'huile : ne la laisse pas dans la poêle."
+  },
+  {
+    "slug": "boite-semoule-merguez-pois-chiches",
+    "titre": "Boîte de semoule, merguez et pois chiches",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": ["plaque"],
+    "tags": ["rapide", "proteines", "monde"],
+    "famille_proteine": "agneau",
+    "ingredients": [
+      { "slug": "semoule-de-couscous", "quantite_g": 200 },
+      { "slug": "merguez", "quantite_g": 150 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
+      { "slug": "courgette", "quantite_g": 200 },
+      { "slug": "huile-d-olive", "quantite_g": 30 },
+      { "slug": "cumin", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "poivre-noir", "quantite_g": 1 }
+    ],
+    "etapes": [
+      "Verse la semoule dans un saladier avec l'huile, le cumin et le sel, mélange à la main pour enrober chaque grain, puis couvre d'eau bouillante à hauteur et pose une assiette dessus cinq minutes.",
+      "Égrène la semoule à la fourchette en cassant bien les grumeaux : une semoule en blocs le soir est une semoule en briques le lendemain.",
+      "Fais cuire les merguez à la poêle à feu moyen huit minutes en les retournant souvent, puis coupe-les en rondelles épaisses une fois tièdes.",
+      "Coupe les courgettes en petits dés crus et mélange-les à la semoule avec les pois chiches égouttés et rincés — crus, ils gardent du croquant que la cuisson leur enlèverait.",
+      "Répartis dans deux boîtes, pose les rondelles de merguez sur le dessus et referme."
+    ],
+    "astuce": "Verse une cuillère de la graisse rouge des merguez sur la semoule : elle colore et parfume tout le plat, et c'est gratuit."
+  },
+  {
+    "slug": "boite-mais-emmental-amandes-curry",
+    "titre": "Boîte de maïs, emmental et amandes au curry",
+    "type_repas": "boite_froide",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 0,
+    "portions_base": 2,
+    "materiel": [],
+    "tags": ["rapide", "proteines"],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      { "slug": "mais-en-conserve", "quantite_g": 200 },
+      { "slug": "emmental-rape", "quantite_g": 110 },
+      { "slug": "amandes", "quantite_g": 40 },
+      { "slug": "pois-chiches-en-conserve", "quantite_g": 400 },
+      { "slug": "raisins-secs", "quantite_g": 30 },
+      { "slug": "huile-de-tournesol", "quantite_g": 25 },
+      { "slug": "curry", "quantite_g": 4 },
+      { "slug": "sel", "quantite_g": 3 }
+    ],
+    "etapes": [
+      "Égoutte et rince le maïs et les pois chiches, puis étale-les sur un torchon et tamponne-les jusqu'à ce qu'ils ne brillent plus d'eau.",
+      "Mélange l'huile, le curry et le sel dans un bol et laisse reposer deux minutes : le curry a besoin de gras pour donner sa couleur et son goût.",
+      "Verse sur le maïs et les pois chiches, ajoute les raisins secs et remue jusqu'à ce que tout soit doré.",
+      "Répartis dans deux boîtes : sans légume qui rend de l'eau, cette base tient trois jours au frais.",
+      "Ajoute l'emmental râpé et les amandes concassées au moment de manger, pour qu'ils restent séparés et croquants."
+    ],
+    "astuce": "Une pomme coupée en dés au dernier moment transforme cette boîte : le sucré et l'acide réveillent le curry froid."
+  }
+]

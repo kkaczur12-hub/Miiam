@@ -11,9 +11,9 @@
     "famille_proteine": "poulet",
     "ingredients": [
       { "slug": "cuisse-de-poulet", "quantite_g": 400 },
-      { "slug": "pomme-de-terre", "quantite_g": 700 },
-      { "slug": "emmental-rape", "quantite_g": 80 },
-      { "slug": "huile-de-tournesol", "quantite_g": 35 },
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "emmental-rape", "quantite_g": 100 },
+      { "slug": "huile-de-tournesol", "quantite_g": 40 },
       { "slug": "sel", "quantite_g": 4 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
@@ -24,7 +24,7 @@
       "Pose les cuisses peau vers le haut sur les pommes de terre et poursuis dix minutes à 190 °C, sans secouer cette fois pour laisser la peau croustiller.",
       "Pique la cuisse la plus épaisse : le jus doit sortir clair, jamais rosé. Répartis alors l'emmental et remets deux minutes à 190 °C, le temps qu'il file."
     ],
-    "astuce": "Si ton panier est petit, fais les pommes de terre en deux fois : entassées, elles cuisent à la vapeur et ne dorent jamais."
+    "astuce": "Il faut un panier de 5 litres pour que tout tienne en une seule couche : avec 4 litres, cuis les pommes de terre en deux tournées et remets la première deux minutes à 190 °C tout à la fin, avec le fromage."
   },
   {
     "slug": "airfryer-dense-poulet-pane-pommes-de-terre",
@@ -40,8 +40,8 @@
       { "slug": "blanc-de-poulet", "quantite_g": 300 },
       { "slug": "chapelure", "quantite_g": 90 },
       { "slug": "oeufs", "quantite_g": 60 },
-      { "slug": "pomme-de-terre", "quantite_g": 800 },
-      { "slug": "huile-de-tournesol", "quantite_g": 45 },
+      { "slug": "pomme-de-terre", "quantite_g": 650 },
+      { "slug": "huile-de-tournesol", "quantite_g": 60 },
       { "slug": "sel", "quantite_g": 4 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
@@ -53,7 +53,7 @@
       "Pousse les bâtonnets sur un côté du panier, pose les escalopes à côté et poursuis huit minutes à 190 °C, en les retournant à mi-cuisson.",
       "Le poulet est cuit quand la panure est brune et que le centre de l'escalope est blanc et opaque au couteau."
     ],
-    "astuce": "Panure qui se décolle ? C'est que le poulet était humide : sèche-le avec du papier absorbant avant de le passer dans l'œuf."
+    "astuce": "Panure qui se décolle ? Sèche le poulet au papier absorbant avant de le passer dans l'œuf. Sous 5 litres de panier, sors les bâtonnets pendant que les escalopes cuisent et remets-les deux minutes à la fin."
   },
   {
     "slug": "airfryer-dense-poulet-cacahuete-pommes-de-terre",
@@ -67,10 +67,10 @@
     "famille_proteine": "poulet",
     "ingredients": [
       { "slug": "emince-de-poulet-surgele", "quantite_g": 330 },
-      { "slug": "pomme-de-terre", "quantite_g": 750 },
+      { "slug": "pomme-de-terre", "quantite_g": 650 },
       { "slug": "beurre-de-cacahuete", "quantite_g": 90 },
       { "slug": "sauce-soja", "quantite_g": 20 },
-      { "slug": "huile-de-tournesol", "quantite_g": 30 },
+      { "slug": "huile-de-tournesol", "quantite_g": 40 },
       { "slug": "sel", "quantite_g": 2 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
@@ -81,7 +81,7 @@
       "Verse tout le contenu du panier dans le saladier, ajoute la sauce cacahuète et mélange hors du panier pour que rien ne brûle.",
       "Sers tout de suite, la sauce épaissit et devient collante en refroidissant."
     ],
-    "astuce": "Si la sauce est trop épaisse, ajoute l'eau chaude cuillère par cuillère : le beurre de cacahuète se détend d'un coup."
+    "astuce": "Si la sauce est trop épaisse, ajoute l'eau chaude cuillère par cuillère. Et dans un panier de 4 litres, cuis les pommes de terre en deux tournées : en tas, elles cuisent à la vapeur au lieu de dorer."
   },
   {
     "slug": "airfryer-dense-poulet-creme-pommes-de-terre",
@@ -95,7 +95,7 @@
     "famille_proteine": "poulet",
     "ingredients": [
       { "slug": "poulet-entier", "quantite_g": 450 },
-      { "slug": "pomme-de-terre", "quantite_g": 700 },
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
       { "slug": "creme-fraiche-epaisse", "quantite_g": 80 },
       { "slug": "huile-de-tournesol", "quantite_g": 15 },
       { "slug": "thym", "quantite_g": 2 },
@@ -110,7 +110,7 @@
       "Verse la crème sur l'ensemble et remets trois minutes à 160 °C : elle doit épaissir et napper, pas bouillonner.",
       "Vérifie près de l'os avec la pointe d'un couteau : la chair doit être blanche et se détacher sans résistance."
     ],
-    "astuce": "Pas de poulet à découper sous la main ? Deux cuisses et deux hauts de cuisse donnent exactement le même résultat."
+    "astuce": "Compte un panier de 5 litres minimum pour que morceaux et quartiers tiennent côte à côte ; en dessous, cuis les pommes de terre d'abord, garde-les de côté et remets-les avec la crème à la fin."
   },
   {
     "slug": "airfryer-dense-cordon-bleu-dinde-frites",
@@ -140,7 +140,7 @@
       "Repousse les frites sur un côté, pose les cordons-bleus à plat et poursuis huit minutes à 185 °C en les retournant à mi-cuisson.",
       "Sors-les dès que le fromage commence à perler sur les bords : au-delà, il s'échappe et brûle au fond du panier."
     ],
-    "astuce": "Ferme les bords avec deux pique-olives en bois si l'escalope est fine, et retire-les avant de servir."
+    "astuce": "Ferme les bords avec deux pique-olives en bois et retire-les avant de servir ; si le panier est petit, sors les frites pendant la cuisson des cordons-bleus et remets-les deux minutes à la fin."
   },
   {
     "slug": "airfryer-dense-pizza-blanche-lardons-emmental",
@@ -168,7 +168,7 @@
       "Au bout de six minutes, ouvre le panier et fais pivoter la pizza d'un demi-tour à la spatule : le flux d'air chauffe toujours un côté plus que l'autre. Ne secoue pas le panier, la garniture partirait.",
       "Cuis la seconde dans les mêmes conditions, dix minutes à 190 °C : le panier est déjà chaud, elle dorera encore mieux."
     ],
-    "astuce": "Perce le papier cuisson de quelques trous à la pointe du couteau : l'air circule sous la pâte et le dessous devient croustillant."
+    "astuce": "Les deux disques ne peuvent pas cuire ensemble : le premier attend pendant que le second cuit, alors remets-le deux minutes à 190 °C au moment de servir, il retrouve tout son croustillant."
   },
   {
     "slug": "airfryer-dense-burgers-boeuf-emmental",
@@ -210,10 +210,10 @@
     "famille_proteine": "boeuf",
     "ingredients": [
       { "slug": "steak-hache-surgele", "quantite_g": 300 },
-      { "slug": "pomme-de-terre", "quantite_g": 700 },
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
       { "slug": "emmental-rape", "quantite_g": 90 },
       { "slug": "coulis-de-tomate", "quantite_g": 150 },
-      { "slug": "huile-de-tournesol", "quantite_g": 30 },
+      { "slug": "huile-de-tournesol", "quantite_g": 40 },
       { "slug": "sel", "quantite_g": 4 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
@@ -224,7 +224,7 @@
       "Répartis la viande et le coulis sur les pommes de terre, sans mélanger, et poursuis six minutes à 190 °C : la viande cuit et le coulis s'épaissit.",
       "Couvre d'emmental et termine par deux minutes à 200 °C, jusqu'à ce que le dessus soit doré par endroits."
     ],
-    "astuce": "Sans mandoline, appuie fort sur l'économe pour tailler les tranches : plus elles sont fines, plus elles fondent."
+    "astuce": "Sans mandoline, appuie fort sur l'économe pour tailler les tranches. Dans un panier de 4 litres, cuis-les en deux tournées avant de tout remettre ensemble avec la viande."
   },
   {
     "slug": "airfryer-dense-pommes-de-terre-raclette-lardons",
@@ -237,9 +237,9 @@
     "tags": ["gourmand", "proteines"],
     "famille_proteine": "porc",
     "ingredients": [
-      { "slug": "pomme-de-terre", "quantite_g": 800 },
+      { "slug": "pomme-de-terre", "quantite_g": 650 },
       { "slug": "lardons", "quantite_g": 130 },
-      { "slug": "fromage-a-raclette", "quantite_g": 140 },
+      { "slug": "fromage-a-raclette", "quantite_g": 160 },
       { "slug": "huile-de-tournesol", "quantite_g": 40 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
@@ -251,7 +251,7 @@
       "Coupe la raclette en lanières, dispose-les sur les pommes de terre chaudes et remets deux minutes à 180 °C.",
       "Sers dès que le fromage est brillant et coulant, avant qu'il ne rende son gras."
     ],
-    "astuce": "Récupère à la cuillère la graisse fondue des lardons au fond du panier et verse-la sur les pommes de terre : c'est le meilleur du plat."
+    "astuce": "Récupère la graisse fondue des lardons au fond du panier et verse-la sur les pommes de terre. Panier de 4 litres : fais-les en deux tournées, entassées elles ne dorent pas."
   },
   {
     "slug": "airfryer-dense-saucisses-toulouse-pommes-de-terre-emmental",
@@ -265,7 +265,7 @@
     "famille_proteine": "porc",
     "ingredients": [
       { "slug": "saucisse-de-toulouse", "quantite_g": 300 },
-      { "slug": "pomme-de-terre", "quantite_g": 700 },
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
       { "slug": "emmental-rape", "quantite_g": 30 },
       { "slug": "moutarde", "quantite_g": 20 },
       { "slug": "huile-de-tournesol", "quantite_g": 25 },
@@ -279,7 +279,7 @@
       "Elle est cuite quand la peau est brune et tendue et que le jus qui perle des trous est clair.",
       "Écrase grossièrement la moitié des pommes de terre à la fourchette avec la moutarde et l'emmental, directement dans le panier chaud, et sers la saucisse dessus."
     ],
-    "astuce": "Un tour de moulin à poivre sur l'écrasé au dernier moment réveille tout le plat : la moutarde chauffée perd de sa force."
+    "astuce": "Un tour de moulin à poivre sur l'écrasé au dernier moment réveille tout le plat. Sous 5 litres de panier, cuis les pommes de terre en deux tournées avant d'ajouter la saucisse."
   },
   {
     "slug": "airfryer-dense-cotes-porc-panees-patate-douce",
@@ -307,7 +307,7 @@
       "Arrose les côtes panées du reste d'huile sur les deux faces, pose-les à côté des patates douces et poursuis huit minutes à 190 °C en les retournant à mi-cuisson.",
       "La panure doit être brun doré et le jus, quand tu piques la viande près de l'os, parfaitement clair."
     ],
-    "astuce": "Les patates douces brunissent plus vite que les pommes de terre : si elles noircissent, baisse à 180 °C et prolonge de deux minutes."
+    "astuce": "Les patates douces brunissent plus vite que les pommes de terre : si elles noircissent, baisse à 180 °C. Les côtes doivent être à plat sans se chevaucher, sinon cuis-les l'une après l'autre."
   },
   {
     "slug": "airfryer-dense-saute-porc-pane-paprika-frites",
@@ -336,7 +336,7 @@
       "Arrose les dés panés d'huile, ajoute-les sur les frites et poursuis dix minutes à 190 °C en secouant le panier deux fois pour dorer toutes les faces.",
       "Coupe le plus gros dé en deux : la chair doit être blanche et juteuse au centre, sans rosé."
     ],
-    "astuce": "Le paprika brûle vite : s'il fonce trop, termine la cuisson à 175 °C, la panure finira de croustiller quand même."
+    "astuce": "Le paprika brûle vite : s'il fonce trop, termine à 175 °C. Dans un panier de 4 litres, mets les frites en deux tournées, les dés panés doivent toucher le fond pour croustiller."
   },
   {
     "slug": "airfryer-dense-merguez-pommes-de-terre-cumin",
@@ -350,9 +350,9 @@
     "famille_proteine": "agneau",
     "ingredients": [
       { "slug": "merguez", "quantite_g": 300 },
-      { "slug": "pomme-de-terre", "quantite_g": 700 },
+      { "slug": "pomme-de-terre", "quantite_g": 650 },
       { "slug": "cumin", "quantite_g": 3 },
-      { "slug": "huile-de-tournesol", "quantite_g": 30 },
+      { "slug": "huile-de-tournesol", "quantite_g": 40 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
@@ -363,7 +363,7 @@
       "Retourne les merguez à mi-parcours en secouant légèrement le panier : leur graisse épicée coule sur les pommes de terre, c'est tout l'intérêt du plat.",
       "Elles sont cuites quand la peau est tendue, brune et légèrement fendue par endroits."
     ],
-    "astuce": "Trop de fumée ? Verse deux cuillères d'eau dans le tiroir sous le panier : la graisse qui tombe ne brûle plus."
+    "astuce": "Trop de fumée ? Verse deux cuillères d'eau dans le tiroir sous le panier. Et cuis les pommes de terre en deux tournées si ton panier fait 4 litres : les merguez ont besoin de toute la surface."
   },
   {
     "slug": "airfryer-dense-colin-gratine-emmental-pommes-de-terre",
@@ -377,10 +377,10 @@
     "famille_proteine": "poisson_blanc",
     "ingredients": [
       { "slug": "filet-de-colin-surgele", "quantite_g": 250 },
-      { "slug": "pomme-de-terre", "quantite_g": 800 },
+      { "slug": "pomme-de-terre", "quantite_g": 650 },
       { "slug": "emmental-rape", "quantite_g": 120 },
-      { "slug": "chapelure", "quantite_g": 40 },
-      { "slug": "huile-de-tournesol", "quantite_g": 45 },
+      { "slug": "chapelure", "quantite_g": 60 },
+      { "slug": "huile-de-tournesol", "quantite_g": 50 },
       { "slug": "sel", "quantite_g": 4 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
@@ -392,7 +392,7 @@
       "Poursuis sept minutes à 190 °C sans secouer le panier, pour ne pas faire tomber la croûte.",
       "Le poisson est cuit quand il s'ouvre en gros feuillets sous la fourchette et que la croûte est dorée."
     ],
-    "astuce": "Filets encore pris en glace ? Passe-les deux minutes seuls dans le panier à 160 °C, jette l'eau rendue, et reprends la recette."
+    "astuce": "Filets encore pris en glace ? Passe-les deux minutes seuls à 160 °C et jette l'eau rendue. Le gratin réclame de la surface : sous 5 litres, cuis les pommes de terre en deux tournées."
   },
   {
     "slug": "airfryer-dense-galettes-thon-pomme-de-terre",
@@ -405,22 +405,22 @@
     "tags": ["proteines", "gourmand"],
     "famille_proteine": "poisson_blanc",
     "ingredients": [
-      { "slug": "pomme-de-terre", "quantite_g": 900 },
+      { "slug": "pomme-de-terre", "quantite_g": 550 },
       { "slug": "thon-au-naturel", "quantite_g": 200 },
       { "slug": "oeufs", "quantite_g": 120 },
-      { "slug": "chapelure", "quantite_g": 70 },
-      { "slug": "huile-de-tournesol", "quantite_g": 50 },
+      { "slug": "chapelure", "quantite_g": 100 },
+      { "slug": "huile-de-tournesol", "quantite_g": 65 },
       { "slug": "sel", "quantite_g": 4 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
       "Râpe les pommes de terre crues à la grosse grille, puis presse-les fort entre tes mains au-dessus de l'évier : c'est cette eau retirée qui fait tenir les galettes.",
       "Mélange-les avec le thon égoutté et émietté, les œufs battus, la chapelure, le sel et le poivre, jusqu'à obtenir une masse qui garde la forme dans la main.",
-      "Façonne six galettes de deux centimètres d'épaisseur, pose-les sur un papier cuisson au fond du panier et badigeonne-les d'huile sur le dessus.",
+      "Façonne quatre galettes épaisses de deux centimètres, pose-les sur un papier cuisson au fond du panier et badigeonne-les d'huile sur le dessus.",
       "Lance neuf minutes à 190 °C, puis retourne chaque galette à la spatule, huile la seconde face et poursuis neuf minutes à 190 °C.",
       "Elles sont prêtes quand les bords sont bruns et croustillants et que le centre ne s'affaisse plus quand tu appuies."
     ],
-    "astuce": "Si la masse reste humide, ajoute une cuillère de chapelure : trop mouillée, la galette se disloque quand tu la retournes."
+    "astuce": "Un panier de 4 litres n'en tient que deux à plat : fais deux tournées et redonne deux minutes aux premières à la fin. Si la masse reste humide, ajoute une cuillère de chapelure."
   },
   {
     "slug": "airfryer-dense-sardines-panees-frites",
@@ -447,7 +447,7 @@
       "Repousse les frites sur un bord, pose les sardines côte à côte sans les empiler et poursuis huit minutes à 190 °C, en les retournant délicatement à mi-cuisson.",
       "Elles sont cuites quand l'arête centrale se retire d'un coup en tirant sur la queue."
     ],
-    "astuce": "Un trait de jus de citron au moment de servir, jamais avant : l'acide ramollirait la panure dans le panier."
+    "astuce": "Un trait de citron au moment de servir, jamais avant. Si le panier est juste, sors les frites pendant que les sardines cuisent et remets-les deux minutes à la fin."
   },
   {
     "slug": "airfryer-dense-saumon-miel-patate-douce-amandes",
@@ -461,10 +461,10 @@
     "famille_proteine": "poisson_gras",
     "ingredients": [
       { "slug": "filet-de-saumon-surgele", "quantite_g": 250 },
-      { "slug": "patate-douce", "quantite_g": 800 },
+      { "slug": "patate-douce", "quantite_g": 600 },
       { "slug": "amandes", "quantite_g": 40 },
       { "slug": "miel", "quantite_g": 30 },
-      { "slug": "huile-de-tournesol", "quantite_g": 45 },
+      { "slug": "huile-de-tournesol", "quantite_g": 55 },
       { "slug": "sel", "quantite_g": 4 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
@@ -476,7 +476,7 @@
       "Parsème les amandes concassées et compte encore trente secondes : au-delà, elles noircissent et deviennent amères.",
       "Le saumon est cuit quand la chair pâlit et se sépare en lamelles à la pointe du couteau, tout en restant brillante au centre."
     ],
-    "astuce": "Filet surgelé ? Laisse-le trente minutes à température ambiante avant de commencer, sinon le miel glisse sur la glace."
+    "astuce": "Sors le filet surgelé trente minutes avant, sinon le miel glisse sur la glace. Et dans un panier de 4 litres, cuis les patates douces en deux tournées avant de poser le poisson."
   },
   {
     "slug": "airfryer-dense-croque-thon-emmental",
@@ -504,7 +504,7 @@
       "Pose deux croques au fond du panier, sans les superposer, et lance cinq minutes à 180 °C en les retournant au bout de trois minutes.",
       "Fais les deux autres de la même façon, cinq minutes à 180 °C : ils sont prêts quand le pain est brun et que le fromage déborde sur les bords."
     ],
-    "astuce": "Pose une petite assiette résistante sur les croques pendant la première moitié de la cuisson : ils restent bien plats et soudés."
+    "astuce": "Pose une petite assiette résistante sur les croques la première moitié de la cuisson pour qu'ils restent soudés, et redonne une minute aux deux premiers quand les autres sortent."
   },
   {
     "slug": "airfryer-dense-crevettes-panees-ail-pommes-de-terre",
@@ -518,11 +518,11 @@
     "famille_proteine": "fruits_de_mer",
     "ingredients": [
       { "slug": "crevettes-surgelees", "quantite_g": 250 },
-      { "slug": "pomme-de-terre", "quantite_g": 800 },
-      { "slug": "chapelure", "quantite_g": 70 },
+      { "slug": "pomme-de-terre", "quantite_g": 650 },
+      { "slug": "chapelure", "quantite_g": 90 },
       { "slug": "oeufs", "quantite_g": 60 },
       { "slug": "ail", "quantite_g": 10 },
-      { "slug": "huile-de-tournesol", "quantite_g": 60 },
+      { "slug": "huile-de-tournesol", "quantite_g": 70 },
       { "slug": "sel", "quantite_g": 4 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
@@ -533,7 +533,7 @@
       "Arrose les crevettes panées du reste d'huile, pose-les sur les pommes de terre et poursuis six minutes à 190 °C en secouant le panier une seule fois, doucement.",
       "Elles sont cuites dès qu'elles sont roses, fermes et enroulées en C : une crevette enroulée en O est déjà trop cuite."
     ],
-    "astuce": "Mélange l'ail à la chapelure et jamais à l'huile seule : dans le flux d'air brûlant, l'ail nu noircit en trois minutes."
+    "astuce": "Mélange l'ail à la chapelure et jamais à l'huile seule, nu il noircit en trois minutes. Les crevettes doivent rester en une seule couche, quitte à cuire les pommes de terre en deux tournées."
   },
   {
     "slug": "airfryer-dense-patates-douces-pois-chiches-cheddar",
@@ -546,11 +546,11 @@
     "tags": ["proteines", "gourmand"],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "patate-douce", "quantite_g": 700 },
+      { "slug": "patate-douce", "quantite_g": 550 },
       { "slug": "pois-chiches-en-conserve", "quantite_g": 250 },
       { "slug": "cheddar-en-tranches", "quantite_g": 100 },
       { "slug": "graines-de-tournesol", "quantite_g": 40 },
-      { "slug": "huile-de-tournesol", "quantite_g": 35 },
+      { "slug": "huile-de-tournesol", "quantite_g": 45 },
       { "slug": "cumin", "quantite_g": 3 },
       { "slug": "sel", "quantite_g": 3 }
     ],
@@ -561,7 +561,7 @@
       "Ils doivent être dorés et craquer légèrement sous la dent, sans être secs à l'intérieur.",
       "Couvre de cheddar coupé en morceaux, remets deux minutes à 190 °C, puis parsème les graines de tournesol au moment de servir."
     ],
-    "astuce": "Ajoute les graines hors du panier : soufflées par la turbine, elles finissent au fond de l'appareil et brûlent."
+    "astuce": "Ajoute les graines hors du panier, soufflées par la turbine elles brûlent au fond. Panier de 4 litres : fais les patates douces en deux tournées avant d'ajouter les pois chiches."
   },
   {
     "slug": "airfryer-dense-gratin-pain-de-mie-oeufs-emmental",
@@ -591,11 +591,11 @@
       "Monte à 190 °C pour trois minutes de plus, le temps que le fromage forme une croûte brune et boursouflée.",
       "Enfonce la pointe d'un couteau au centre : elle doit ressortir sèche, sans œuf liquide."
     ],
-    "astuce": "Pas de moule ? Double un grand rectangle de papier cuisson en repliant les bords vers le haut, ça fait une caissette qui tient très bien."
+    "astuce": "Cette recette demande un récipient : un moule à gâteau de dix-huit centimètres au plus, ou, à défaut, un grand rectangle de papier cuisson dont tu replies les bords pour faire une caissette."
   },
   {
-    "slug": "airfryer-dense-galettes-haricots-rouges-patate-douce",
-    "titre": "Galettes de haricots rouges et patate douce",
+    "slug": "airfryer-dense-boulettes-haricots-rouges-patate-douce",
+    "titre": "Boulettes de haricots rouges et patate douce",
     "type_repas": "diner",
     "temps_prep_min": 12,
     "temps_cuisson_min": 16,
@@ -605,23 +605,23 @@
     "famille_proteine": "legumineuse",
     "ingredients": [
       { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
-      { "slug": "patate-douce", "quantite_g": 500 },
+      { "slug": "patate-douce", "quantite_g": 400 },
       { "slug": "chapelure", "quantite_g": 100 },
       { "slug": "oeufs", "quantite_g": 60 },
-      { "slug": "huile-de-tournesol", "quantite_g": 55 },
+      { "slug": "huile-de-tournesol", "quantite_g": 65 },
       { "slug": "cumin", "quantite_g": 4 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
-      "Égoutte et rince les haricots rouges, puis écrase-les à la fourchette en laissant un tiers des grains entiers, pour que les galettes aient de la mâche.",
+      "Égoutte et rince les haricots rouges, puis écrase-les à la fourchette en laissant un tiers des grains entiers, pour que les boulettes aient de la mâche.",
       "Râpe la patate douce crue à la grosse grille et presse-la entre tes mains pour retirer son eau.",
       "Mélange haricots, patate douce râpée, chapelure, œuf battu, cumin, sel et poivre : la masse doit tenir en boule sans coller aux doigts.",
-      "Façonne six galettes épaisses, pose-les sur un papier cuisson dans le panier et badigeonne-les d'huile sur le dessus.",
-      "Lance huit minutes à 190 °C, retourne-les à la spatule, huile la seconde face et poursuis huit minutes à 190 °C.",
-      "Elles sont prêtes quand la surface est brune, sèche au toucher, et que la galette se soulève d'un bloc."
+      "Roule seize boulettes de la taille d'une balle de golf, arrose-les d'huile dans le saladier et verse-les dans le panier : en boules, elles peuvent se toucher, ce qui n'est pas le cas des galettes.",
+      "Lance seize minutes à 190 °C en secouant le panier doucement toutes les cinq minutes, pour les retourner sans les casser.",
+      "Elles sont prêtes quand la surface est brune et sèche au toucher et qu'une boulette coupée en deux ne colle plus au couteau."
     ],
-    "astuce": "Mets les galettes façonnées cinq minutes au congélateur avant cuisson si elles sont molles : elles se retourneront sans se casser."
+    "astuce": "Masse trop molle pour rouler ? Ajoute une cuillère de chapelure et laisse reposer cinq minutes. Dans un panier de 4 litres, les seize boulettes se tassent en deux couches : secoue alors toutes les quatre minutes."
   },
   {
     "slug": "airfryer-dense-nachos-haricots-rouges-cheddar",
@@ -652,32 +652,34 @@
     "astuce": "Mange directement dans le panier avec deux fourchettes : transvasées, les chips gratinées se brisent et perdent leur garniture."
   },
   {
-    "slug": "airfryer-dense-camembert-pane-pommes-de-terre",
-    "titre": "Camembert pané et pommes de terre rôties",
+    "slug": "airfryer-dense-aubergines-farcies-mozzarella",
+    "titre": "Aubergines farcies gratinées à la mozzarella",
     "type_repas": "diner",
-    "temps_prep_min": 8,
-    "temps_cuisson_min": 22,
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
     "portions_base": 2,
     "materiel": ["air_fryer"],
     "tags": ["gourmand", "proteines"],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "camembert", "quantite_g": 200 },
-      { "slug": "chapelure", "quantite_g": 80 },
-      { "slug": "oeufs", "quantite_g": 60 },
-      { "slug": "pomme-de-terre", "quantite_g": 800 },
-      { "slug": "huile-de-tournesol", "quantite_g": 30 },
+      { "slug": "aubergine", "quantite_g": 400 },
+      { "slug": "mozzarella", "quantite_g": 250 },
+      { "slug": "chapelure", "quantite_g": 110 },
+      { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
+      { "slug": "huile-de-tournesol", "quantite_g": 65 },
+      { "slug": "origan", "quantite_g": 2 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
-      "Coupe les pommes de terre en cubes de deux centimètres, mélange-les avec l'huile, le sel et le poivre, et lance-les seize minutes à 200 °C en secouant le panier trois fois.",
-      "Coupe le camembert en six quartiers, passe chaque quartier dans l'œuf battu puis dans la chapelure, et recommence une seconde fois : c'est la double panure qui retient le fromage fondu.",
-      "Mets les quartiers panés dix minutes au congélateur pendant que les pommes de terre cuisent, pour qu'ils tiennent au choc de chaleur.",
-      "Repousse les pommes de terre sur les bords, pose les quartiers au centre bien espacés et poursuis six minutes à 180 °C, sans les toucher.",
-      "Sers dès que la panure est dorée : le cœur est coulant et attendre le fait sortir par les coutures."
+      "Coupe les aubergines en deux dans la longueur et quadrille la chair à la pointe du couteau sans percer la peau : les entailles laissent entrer l'huile et la chaleur.",
+      "Badigeonne les faces coupées avec les deux tiers de l'huile, sale, et pose les quatre moitiés chair vers le haut dans le panier.",
+      "Lance quatorze minutes à 190 °C sans secouer le panier — les moitiés se retourneraient — jusqu'à ce que la chair s'enfonce sans résistance sous la cuillère.",
+      "Creuse la chair en gardant un demi-centimètre contre la peau, hache-la grossièrement et mélange-la à la crème, à la moitié de la mozzarella, à l'origan et au poivre.",
+      "Remplis les quatre coques de cette farce, couvre du reste de mozzarella puis de la chapelure mélangée au reste d'huile.",
+      "Remets six minutes à 190 °C, jusqu'à ce que la chapelure soit dorée et la mozzarella bouillonnante sur les bords."
     ],
-    "astuce": "Une fuite de fromage ? Colmate le trou avec une pincée de chapelure sèche et remets deux minutes, ça suffit souvent."
+    "astuce": "Chair molle mais peau encore ferme ? Prolonge de trois minutes à 180 °C avant de creuser : une coque crue gâche tout le plat. Sous 5 litres de panier, cuis deux moitiés à la fois."
   },
   {
     "slug": "airfryer-dense-batonnets-mozzarella-panes-frites",
@@ -705,35 +707,36 @@
       "Arrose les bâtonnets d'huile, pose-les à côté des frites en les espaçant bien et poursuis six minutes à 180 °C.",
       "Retourne-les délicatement à mi-cuisson, puis sers immédiatement : refroidis, ils redeviennent élastiques."
     ],
-    "astuce": "Si un bâtonnet s'échappe et coule, pose les autres sur un papier cuisson pour la prochaine fois : le fromage n'accrochera pas au panier."
+    "astuce": "Pose les bâtonnets sur un papier cuisson, le fromage qui fuit n'accrochera pas au panier ; et si la place manque, sors les frites pendant leur cuisson et remets-les deux minutes à la fin."
   },
   {
-    "slug": "airfryer-dense-gnocchis-gratines-creme-emmental",
-    "titre": "Gnocchis gratinés à la crème et à l'emmental",
+    "slug": "airfryer-dense-quesadillas-boeuf-emmental",
+    "titre": "Quesadillas au bœuf haché et à l'emmental",
     "type_repas": "diner",
-    "temps_prep_min": 5,
-    "temps_cuisson_min": 15,
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
     "portions_base": 2,
     "materiel": ["air_fryer"],
-    "tags": ["rapide", "gourmand"],
-    "famille_proteine": "fromage",
+    "tags": ["proteines", "monde"],
+    "famille_proteine": "boeuf",
     "ingredients": [
-      { "slug": "gnocchis", "quantite_g": 500 },
-      { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
-      { "slug": "emmental-rape", "quantite_g": 130 },
-      { "slug": "huile-de-tournesol", "quantite_g": 25 },
-      { "slug": "herbes-de-provence", "quantite_g": 2 },
+      { "slug": "steak-hache-surgele", "quantite_g": 250 },
+      { "slug": "tortillas-de-ble", "quantite_g": 200 },
+      { "slug": "emmental-rape", "quantite_g": 120 },
+      { "slug": "cumin", "quantite_g": 3 },
+      { "slug": "huile-de-tournesol", "quantite_g": 35 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
-      "Mélange les gnocchis crus, sortis directement du paquet, avec l'huile, les herbes, le sel et le poivre : ils n'ont pas besoin d'être cuits à l'eau avant.",
-      "Étale-les en une seule couche dans le panier et lance dix minutes à 200 °C, en secouant vigoureusement toutes les trois minutes pour qu'ils ne se soudent pas.",
-      "Ils sont prêts quand ils ont gonflé, doré, et qu'ils sont croustillants dehors et moelleux dedans.",
-      "Verse la crème sur les gnocchis, mélange directement dans le panier et couvre d'emmental.",
-      "Remets cinq minutes à 190 °C, jusqu'à ce que le dessus soit doré et que la crème bouillonne sur les bords."
+      "Écrase la viande encore surgelée en morceaux grossiers, mélange-la au cumin, au sel et au poivre, et étale-la au fond du panier avec la moitié de l'huile.",
+      "Lance huit minutes à 195 °C en secouant le panier deux fois pour séparer les morceaux : la viande doit être brune partout et ne plus rendre de jus rose.",
+      "Sors la viande, garnis deux tortillas de viande et d'emmental, replie-les en demi-lune et presse le pli avec la paume pour les souder.",
+      "Badigeonne les deux faces du reste d'huile et pose une seule quesadilla à plat dans le panier : superposées, elles ne dorent pas.",
+      "Compte trois minutes par face à 190 °C pour chacune, jusqu'à ce que la tortilla soit tachetée de brun et que le fromage colle les deux moitiés.",
+      "Attends une minute avant de couper en triangles : à la sortie, le fromage fondu s'échappe par le bord ouvert."
     ],
-    "astuce": "Gnocchis qui collent au fond ? Un filet d'huile de plus au départ, et secoue au bout de deux minutes seulement, pas plus tard."
+    "astuce": "Reste de viande cuite ? Garde-la pour garnir des pommes de terre le lendemain, elle se réchauffe deux minutes à 180 °C dans le panier."
   },
   {
     "slug": "airfryer-dense-rosti-comte-ciboulette",
@@ -746,11 +749,11 @@
     "tags": ["gourmand", "proteines"],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "pomme-de-terre", "quantite_g": 800 },
-      { "slug": "comte", "quantite_g": 120 },
+      { "slug": "pomme-de-terre", "quantite_g": 650 },
+      { "slug": "comte", "quantite_g": 140 },
       { "slug": "oeufs", "quantite_g": 120 },
       { "slug": "farine", "quantite_g": 30 },
-      { "slug": "huile-de-tournesol", "quantite_g": 40 },
+      { "slug": "huile-de-tournesol", "quantite_g": 50 },
       { "slug": "ciboulette-fraiche", "quantite_g": 5 },
       { "slug": "sel", "quantite_g": 4 },
       { "slug": "poivre-noir", "quantite_g": 1 }
@@ -762,64 +765,63 @@
       "Lance dix minutes à 190 °C, puis retourne chaque rösti à la spatule, huile la face nue et poursuis huit minutes à 190 °C.",
       "Ils sont cuits quand les deux faces sont dorées et que la lame d'un couteau traverse le centre sans résistance."
     ],
-    "astuce": "Ne râpe pas les pommes de terre à l'avance : elles noircissent en dix minutes à l'air libre."
+    "astuce": "Ne râpe pas les pommes de terre à l'avance, elles noircissent en dix minutes. Dans un panier de 4 litres, cuis les rösti deux par deux et redonne deux minutes aux premiers à la fin."
   },
   {
-    "slug": "airfryer-dense-tofu-pane-curry-patate-douce",
-    "titre": "Tofu pané au curry et patates douces",
+    "slug": "airfryer-dense-brochettes-poulet-curry-pommes-de-terre",
+    "titre": "Brochettes de poulet au curry et pommes de terre",
     "type_repas": "diner",
-    "temps_prep_min": 10,
-    "temps_cuisson_min": 20,
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
     "portions_base": 2,
     "materiel": ["air_fryer"],
     "tags": ["proteines", "monde"],
-    "famille_proteine": "tofu",
+    "famille_proteine": "poulet",
     "ingredients": [
-      { "slug": "tofu-nature", "quantite_g": 300 },
-      { "slug": "patate-douce", "quantite_g": 600 },
-      { "slug": "chapelure", "quantite_g": 80 },
-      { "slug": "oeufs", "quantite_g": 60 },
+      { "slug": "cuisse-de-poulet", "quantite_g": 400 },
+      { "slug": "pomme-de-terre", "quantite_g": 600 },
+      { "slug": "yaourt-grec", "quantite_g": 80 },
       { "slug": "curry", "quantite_g": 5 },
       { "slug": "huile-de-tournesol", "quantite_g": 50 },
-      { "slug": "sel", "quantite_g": 3 },
+      { "slug": "sel", "quantite_g": 4 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
-      "Presse le bloc de tofu dix minutes entre deux assiettes avec un poids dessus, puis coupe-le en gros cubes : sans cette eau retirée, la panure ne colle pas.",
-      "Épluche les patates douces, coupe-les en cubes de deux centimètres, mélange-les avec un tiers de l'huile et du sel, et lance-les douze minutes à 195 °C en secouant deux fois.",
-      "Mélange la chapelure avec le curry et le poivre, passe les cubes de tofu dans l'œuf battu puis dans cette chapelure, en pressant sur chaque face.",
-      "Arrose le tofu pané du reste d'huile, ajoute-le dans le panier sur les patates douces et poursuis huit minutes à 190 °C.",
-      "Secoue le panier une fois à mi-cuisson : le tofu doit être croustillant sur toutes ses faces et le curry sentir le grillé, pas le brûlé."
+      "Désosse les cuisses, coupe la chair en gros cubes et mélange-les au yaourt, au curry, au sel et au poivre : la marinade travaille le temps que les pommes de terre cuisent.",
+      "Coupe les pommes de terre en cubes de deux centimètres, mélange-les à l'huile et lance-les seules douze minutes à 200 °C en secouant le panier deux fois.",
+      "Enfile les cubes de poulet sur des pics en bois courts, sans les serrer : l'air chaud doit passer entre les morceaux, sinon ils cuisent à la vapeur.",
+      "Pose les brochettes sur les pommes de terre et poursuis dix minutes à 190 °C, en les retournant à mi-cuisson.",
+      "Le poulet est cuit quand la marinade a séché en croûte dorée et que le centre d'un cube coupé en deux est blanc et opaque."
     ],
-    "astuce": "Le tofu ne demande aucune cuisson à cœur : dès que la panure est dorée, il est prêt, inutile de prolonger."
+    "astuce": "Pics trop longs pour le panier ? Casse-les à la bonne longueur, ou cuis les cubes en vrac sur les pommes de terre, c'est aussi bon. Sous 5 litres, cuis les pommes de terre en deux tournées avant de poser les brochettes."
   },
   {
-    "slug": "airfryer-dense-frites-oeufs-cheddar",
-    "titre": "Frites, œufs et cheddar fondu",
+    "slug": "airfryer-dense-feta-rotie-tomates-pommes-de-terre",
+    "titre": "Feta rôtie aux tomates et pommes de terre",
     "type_repas": "diner",
-    "temps_prep_min": 5,
+    "temps_prep_min": 6,
     "temps_cuisson_min": 22,
     "portions_base": 2,
     "materiel": ["air_fryer"],
     "tags": ["gourmand", "proteines"],
-    "famille_proteine": "oeuf",
+    "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "frites-surgelees", "quantite_g": 550 },
-      { "slug": "oeufs", "quantite_g": 180 },
-      { "slug": "cheddar-en-tranches", "quantite_g": 100 },
-      { "slug": "huile-de-tournesol", "quantite_g": 40 },
-      { "slug": "ciboulette-fraiche", "quantite_g": 5 },
+      { "slug": "feta", "quantite_g": 250 },
+      { "slug": "tomates-concassees", "quantite_g": 250 },
+      { "slug": "pomme-de-terre", "quantite_g": 650 },
+      { "slug": "huile-de-tournesol", "quantite_g": 60 },
+      { "slug": "origan", "quantite_g": 2 },
       { "slug": "sel", "quantite_g": 3 },
       { "slug": "poivre-noir", "quantite_g": 1 }
     ],
     "etapes": [
-      "Mélange les frites encore surgelées avec l'huile et lance-les quatorze minutes à 200 °C, en secouant le panier toutes les cinq minutes.",
-      "Elles doivent être dorées et fermes avant la suite : molles, elles s'écraseront sous les œufs.",
-      "Creuse trois nids dans les frites avec le dos d'une cuillère, casse un œuf dans chacun, sale et poivre.",
-      "Poursuis six minutes à 170 °C sans secouer le panier : les blancs prennent et les jaunes restent coulants.",
-      "Répartis le cheddar en morceaux entre les nids et remets deux minutes à 180 °C, puis parsème la ciboulette ciselée hors du panier."
+      "Coupe les pommes de terre en cubes de deux centimètres et mélange-les avec les deux tiers de l'huile, le sel et le poivre.",
+      "Lance-les seules quatorze minutes à 200 °C, en secouant le panier toutes les cinq minutes.",
+      "Pousse les pommes de terre en couronne, pose le bloc de feta entier au centre, verse les tomates concassées autour, puis arrose la feta du reste d'huile et de l'origan.",
+      "Poursuis huit minutes à 190 °C sans secouer : la feta doit dorer sur le dessus et s'affaisser quand tu appuies avec une cuillère.",
+      "Écrase la feta dans les tomates chaudes pour faire une sauce épaisse, puis mélange le tout aux pommes de terre directement dans le panier."
     ],
-    "astuce": "Tu préfères les jaunes fermes ? Deux minutes de plus à 170 °C, mais vérifie à travers la vitre ou en ouvrant : ça va vite."
+    "astuce": "Panier de moins de 5 litres : cuis les pommes de terre en deux tournées, garde la première de côté et remets-la deux minutes à la fin avec la feta."
   },
   {
     "slug": "airfryer-dense-chaussons-epinards-ricotta",
