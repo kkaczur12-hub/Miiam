@@ -80,12 +80,38 @@ export default async function Accueil() {
     // que ce produit vend.
     moinsChere = [...listeMagasins].sort((a, b) => a.coef_prix - b.coef_prix)[0];
     const coef = moinsChere?.coef_prix ?? 1;
-    exemple = planifier(
-      biblio.map((r) => ({ ...r, cout_portion: coutPortion(r, coef) })),
-      { ...REPONSES_DEFAUT, magasin: moinsChere?.id ?? "", foyer: 1, objectif: "petit_budget", budget: 200 },
-      lundiProchain(),
-      coef
-    );
+    const catalogue = biblio.map((r) => ({ ...r, cout_portion: coutPortion(r, coef) }));
+    const lundi = lundiProchain();
+
+    // On cherche la semaine la moins chère, on ne prend pas la première venue.
+    //
+    // Le budget demandé était 200 € : le moteur n'avait donc **aucune raison
+    // d'économiser** et rendait son optimum libre, autour de 50 €. L'accroche annonçait
+    // ainsi vingt pour cent de plus que ce que le produit sait faire — la seule promesse
+    // qu'il vend, sous-vendue par le réglage de sa propre vitrine.
+    //
+    // On balaie plusieurs paliers et on garde le panier le plus bas. Le balayage n'est
+    // pas de la coquetterie : la recherche n'est pas monotone. Mesuré sur cette
+    // bibliothèque, demander 25 € rend un panier à 42,70 € là où demander 30 € le rend à
+    // 39,04 € — parce qu'une contrainte intenable fait renoncer le moteur à des paliers
+    // intermédiaires qu'il aurait acceptés. Un seul budget écrit en dur tomberait juste
+    // aujourd'hui et faux au prochain lot de recettes.
+    //
+    // Le chiffre obtenu reste une semaine réelle : quinze repas, la vraie liste avec ses
+    // paquets entiers, et le plancher calorique de `planifier` toujours en vigueur. Rien
+    // n'est arrondi vers le bas, rien n'est promis qu'un visiteur ne puisse obtenir en
+    // posant son curseur au minimum.
+    for (const budget of [30, 35, 40, 45, 50]) {
+      const essai = planifier(
+        catalogue,
+        { ...REPONSES_DEFAUT, magasin: moinsChere?.id ?? "", foyer: 1, objectif: "petit_budget", budget },
+        lundi,
+        coef
+      );
+      if (!exemple || essai.courses.resteAAcheter < exemple.courses.resteAAcheter) {
+        exemple = essai;
+      }
+    }
   } catch (e) {
     console.error(
       "[miiam] la landing s'affiche sans les chiffres : la base est injoignable —",

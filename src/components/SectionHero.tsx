@@ -49,18 +49,46 @@ export function SectionHero({
   return (
     <section className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 px-5 pb-16 pt-4 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:pb-24 lg:pt-6">
       <div>
-        <h1 className="text-[2.75rem] leading-[1.02] text-sapin sm:text-[3.5rem]">
+        {/* Deux tailles, pas une.
+            
+            Les deux phrases avaient la même, 44 px sur mobile. « 15 repas pour la
+            semaine. » fait vingt-cinq caractères : à cette taille, il lui faut plus de
+            500 px et l'écran en offre 350 — la phrase passait donc sur deux lignes, et
+            le prix se retrouvait relégué en troisième position dans un pavé de texte
+            tout aussi gros.
+
+            Le PRD est catégorique sur ce point : l'accroche est le prix. On lui donne
+            donc la taille, et on remet le décompte des repas au rang de ce qu'il est,
+            une précision qui qualifie le prix. Le retour à la ligne disparaît parce que
+            la phrase n'a plus besoin de la place, pas parce qu'on l'a raccourcie. */}
+        <h1 className="text-sapin">
           {prixExemple === null ? (
             <>
-              15 repas pour la semaine.
-              <br />
-              <span className="text-vert-vif">Le prix des courses avant d&apos;acheter.</span>
+              <span className="block text-[1.375rem] leading-tight sm:text-[1.75rem]">
+                15 repas pour la semaine.
+              </span>
+              <span className="mt-1 block text-[2rem] leading-[1.05] text-vert-vif sm:text-[2.75rem]">
+                Le prix des courses avant d&apos;acheter.
+              </span>
             </>
           ) : (
             <>
-              {nbRepas} repas pour la semaine.
-              <br />
-              <span className="text-vert-vif">{euros(prixExemple, 0)} de courses.</span>
+              <span className="block text-[1.375rem] leading-tight sm:text-[1.75rem]">
+                {nbRepas} repas pour la semaine.
+              </span>
+              {/* Le nombre porte tout le poids, et « de courses » le qualifie sans lui
+                  disputer la place.
+
+                  Écrire « 39 € de courses. » en un seul bloc à 52 px demandait seize
+                  caractères, soit plus de 400 px là où le téléphone en offre 350 : on
+                  avait déplacé le retour à la ligne du décompte des repas vers le prix,
+                  ce qui était pire — c'est la ligne que les gens viennent lire. */}
+              <span className="mt-1 flex flex-wrap items-baseline gap-x-2 text-vert-vif">
+                <span className="chiffre text-[3.5rem] leading-none sm:text-[4.5rem]">
+                  {euros(prixExemple, 0)}
+                </span>
+                <span className="text-[1.5rem] leading-none sm:text-[2rem]">de courses.</span>
+              </span>
             </>
           )}
         </h1>
