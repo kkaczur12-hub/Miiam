@@ -306,6 +306,31 @@ async function main() {
     }
   }
 
+  // Les recettes retirées des fichiers doivent quitter la base.
+  //
+  // L'import était un upsert pur : une recette supprimée d'un JSON restait servie
+  // indéfiniment. Ce n'est pas un détail de propreté — c'est ainsi qu'une recette
+  // retirée **parce qu'elle masquait une texture ratée sous sa sauce** est restée
+  // proposée aux utilisateurs après qu'on l'ait remplacée, et que deux plats de moules
+  // aux calories fausses ont survécu à leur correction. Le fichier est la source de
+  // vérité ; la base doit s'y conformer, retraits compris.
+  const slugsFichiers = valides.map(({ r }) => r.slug);
+  const { rows: retirees } = await client.query<{ slug: string; titre: string }>(
+    "select slug, titre from recipes where slug <> all($1::text[]) order by slug",
+    [slugsFichiers]
+  );
+  if (retirees.length) {
+    // On supprime les liens d'abord : `recipe_ingredients` référence `recipes`.
+    await client.query(
+      `delete from recipe_ingredients
+       where recipe_id in (select id from recipes where slug <> all($1::text[]))`,
+      [slugsFichiers]
+    );
+    await client.query("delete from recipes where slug <> all($1::text[])", [slugsFichiers]);
+    console.log(`\n${retirees.length} recette(s) retirée(s) des fichiers, supprimée(s) de la base :`);
+    for (const r of retirees) console.log(`  - ${r.slug} (${r.titre})`);
+  }
+
   const { rows: total } = await client.query<{ n: string }>("select count(*)::text as n from recipes");
   console.log(`\n✓ ${valides.length} recette(s) écrites — ${total[0].n} en base au total`);
   await client.end();

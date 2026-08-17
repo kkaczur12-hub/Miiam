@@ -1038,10 +1038,10 @@
     "astuce": "Ne remue jamais le poisson dans la sauce : soulève-le à la spatule, sinon il part en miettes."
   },
   {
-    "slug": "moules-tomate-ail-spaghetti",
-    "titre": "Moules à la tomate et spaghetti",
+    "slug": "crevettes-lait-de-coco-riz-curcuma",
+    "titre": "Crevettes au lait de coco et riz au curcuma",
     "type_repas": "diner",
-    "temps_prep_min": 10,
+    "temps_prep_min": 8,
     "temps_cuisson_min": 15,
     "portions_base": 2,
     "materiel": [
@@ -1054,32 +1054,32 @@
     "famille_proteine": "fruits_de_mer",
     "ingredients": [
       {
-        "slug": "moules",
-        "quantite_g": 600
+        "slug": "crevettes-surgelees",
+        "quantite_g": 150
       },
       {
-        "slug": "spaghetti",
-        "quantite_g": 260
+        "slug": "riz-basmati",
+        "quantite_g": 190
       },
       {
-        "slug": "tomates-concassees",
+        "slug": "lait-de-coco",
         "quantite_g": 300
       },
       {
-        "slug": "huile-d-olive",
-        "quantite_g": 45
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 30
+      },
+      {
+        "slug": "curcuma",
+        "quantite_g": 5
       },
       {
         "slug": "ail",
-        "quantite_g": 12
-      },
-      {
-        "slug": "persil-frais",
-        "quantite_g": 15
-      },
-      {
-        "slug": "piment-en-poudre",
-        "quantite_g": 2
+        "quantite_g": 8
       },
       {
         "slug": "sel",
@@ -1087,13 +1087,13 @@
       }
     ],
     "etapes": [
-      "Gratte les moules et jette celles qui restent ouvertes quand tu les tapes : elles ne sont plus bonnes.",
-      "Fais cuire les spaghettis dans une grande casserole d'eau bouillante salée.",
-      "Dans une sauteuse, fais tiédir l'ail dans l'huile avec le piment, puis verse les tomates concassées et laisse réduire 6 minutes.",
-      "Ajoute les moules, couvre et secoue la sauteuse : elles sont cuites dès qu'elles sont toutes ouvertes, en 4 à 5 minutes.",
-      "Égoutte les pâtes, verse-les dans la sauteuse avec le persil et mélange une minute à feu vif."
+      "Fais cuire le riz avec le curcuma dans une casserole d'eau bouillante salée pendant 11 minutes, puis égoutte-le.",
+      "Fais revenir l'ail écrasé 30 secondes dans l'huile à feu moyen, sans le laisser colorer.",
+      "Verse le lait de coco et laisse-le réduire 6 minutes à découvert : il doit napper la cuillère.",
+      "Ajoute les petits pois encore surgelés, laisse 3 minutes, puis jette les crevettes encore surgelées et compte 4 minutes de plus.",
+      "Les crevettes sont cuites dès qu'elles sont roses et fermes : au-delà elles deviennent caoutchouteuses, alors sers tout de suite sur le riz."
     ],
-    "astuce": "Ne prolonge pas la cuisson pour les récalcitrantes : deux minutes de trop et toutes les autres deviennent caoutchouteuses."
+    "astuce": "Éponge les crevettes surgelées avant de les jeter dans la sauce, sinon elles la diluent en rendant leur eau."
   },
   {
     "slug": "couscous-crevettes-pois-chiches-cumin",
@@ -1502,8 +1502,8 @@
     "astuce": "Assaisonne quand c'est tiède et non froid : les pommes de terre absorbent la sauce au lieu de la garder en surface."
   },
   {
-    "slug": "moules-lait-de-coco-riz-basmati",
-    "titre": "Moules au lait de coco et riz basmati",
+    "slug": "polenta-lait-de-coco-sardines-grillees",
+    "titre": "Polenta au lait de coco et sardines grillées",
     "type_repas": "diner",
     "temps_prep_min": 10,
     "temps_cuisson_min": 18,
@@ -1512,52 +1512,53 @@
       "plaque"
     ],
     "tags": [
-      "monde",
-      "proteines"
+      "proteines",
+      "monde"
     ],
-    "famille_proteine": "fruits_de_mer",
+    "famille_proteine": "poisson_gras",
     "ingredients": [
       {
-        "slug": "moules",
-        "quantite_g": 500
+        "slug": "polenta",
+        "quantite_g": 180
       },
       {
         "slug": "lait-de-coco",
         "quantite_g": 300
       },
       {
-        "slug": "riz-basmati",
-        "quantite_g": 190
+        "slug": "sardines-fraiches",
+        "quantite_g": 300
       },
       {
-        "slug": "citron-vert",
-        "quantite_g": 40
-      },
-      {
-        "slug": "coriandre-fraiche",
-        "quantite_g": 12
-      },
-      {
-        "slug": "huile-de-tournesol",
+        "slug": "huile-d-olive",
         "quantite_g": 20
       },
       {
-        "slug": "curry",
-        "quantite_g": 5
+        "slug": "citron",
+        "quantite_g": 50
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 12
       },
       {
         "slug": "sel",
         "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
       }
     ],
     "etapes": [
-      "Gratte et rince les moules, puis jette celles qui ne se referment pas quand tu les tapes contre l'évier.",
-      "Fais cuire le riz dans une casserole d'eau bouillante salée pendant 11 minutes, puis égoutte-le.",
-      "Dans une grande casserole, chauffe l'huile avec le curry 30 secondes, puis verse le lait de coco.",
-      "Ajoute les moules, couvre et laisse 5 minutes à feu vif : elles sont cuites dès qu'elles sont toutes ouvertes.",
-      "Finis par le jus de citron vert et la coriandre, et sers sur le riz avec le jus de cuisson."
+      "Porte le lait de coco, 350 ml d'eau et la moitié du sel à ébullition dans une casserole.",
+      "Verse la polenta en pluie en fouettant, puis remue 5 minutes à feu doux : elle est prête quand elle se décolle des parois.",
+      "Sale les sardines sur les deux faces avec le reste du sel et fais-les cuire 3 minutes par face à feu vif dans l'huile.",
+      "Ne les bouge pas avant que la peau ne se détache d'elle-même, sinon elles collent et se déchirent.",
+      "Elles sont cuites quand la chair près de l'arête est opaque et se soulève à la fourchette.",
+      "Sers-les sur la polenta, arrose du jus de citron, poivre et parsème le persil haché."
     ],
-    "astuce": "Prélève le jus de cuisson à la louche plutôt que de verser la casserole : le sable, s'il y en a, reste au fond."
+    "astuce": "Si la polenta au lait de coco épaissit trop vite, rallonge-la à l'eau chaude — jamais froide, qui la fait grumeler."
   },
   {
     "slug": "tofu-brocoli-sautes-soja-graines-de-courge",
