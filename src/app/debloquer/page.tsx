@@ -186,9 +186,16 @@ export default function Debloquer() {
     }
 
     if (maquette) {
-      // Stripe n'est pas encore branché. On démarre l'essai localement : ça débloque
-      // exactement ce que le vrai paiement débloquera, pour que le reste du produit
-      // soit testable de bout en bout.
+      // Le contournement de développement, et rien d'autre.
+      //
+      // Stripe est branché depuis : cette branche ne sert plus qu'à travailler en local
+      // sans payer avec une vraie carte à chaque essai. Elle déverrouille exactement ce
+      // que le vrai paiement déverrouille, donc le reste du produit reste testable de
+      // bout en bout.
+      //
+      // `NEXT_PUBLIC_PAYWALL_MOCK` ne doit JAMAIS être posée en production : elle y
+      // ouvrirait tout gratuitement. Vérifié absente de Vercel, et rappelé dans
+      // VERCEL.txt comme dans .env.local.
       demarrerEssai(email.trim());
       suivre("essai");
       router.replace("/menu");
@@ -418,11 +425,6 @@ export default function Debloquer() {
             ))}
           </div>
 
-          {maquette && (
-            <p className="mt-4 rounded-douce bg-creme-profond px-4 py-2.5 text-center text-[0.75rem] text-texte-doux">
-              Mode maquette : Stripe n&apos;est pas connecté, aucune carte n&apos;est demandée.
-            </p>
-          )}
         </div>
       </main>
 
