@@ -11,11 +11,12 @@ import { SectionRecettesEnvie } from "@/components/SectionRecettesEnvie";
 import { coutPortion } from "@/lib/courses";
 import { planifier } from "@/lib/planifier";
 import { bibliotheque, magasins } from "@/lib/requetes";
+import { adresseSite } from "@/lib/site";
 import { REPONSES_DEFAUT } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
 
-const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://miiam.fr";
+const SITE = adresseSite();
 
 export const metadata: Metadata = {
   title: "Miiam — menu de la semaine et liste de courses automatique",

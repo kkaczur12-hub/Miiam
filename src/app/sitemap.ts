@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { bibliotheque } from "@/lib/requetes";
+import { adresseSite } from "@/lib/site";
 
 /**
  * L'accueil, plus les 520 fiches recette.
@@ -9,7 +10,7 @@ import { bibliotheque } from "@/lib/requetes";
  * le seul canal d'acquisition gratuit du produit à côté de TikTok.
  */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const site = process.env.NEXT_PUBLIC_SITE_URL ?? "https://miiam.fr";
+  const site = adresseSite();
 
   let recettes: { slug: string }[] = [];
   try {

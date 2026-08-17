@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { adresseSite } from "@/lib/site";
 import { FORMULES, prixDe, stripe, type IdFormule } from "@/lib/stripe";
 
 export const dynamic = "force-dynamic";
@@ -44,8 +45,10 @@ export async function POST(req: Request) {
     );
   }
 
-  const site =
-    process.env.NEXT_PUBLIC_SITE_URL ?? new URL(req.url).origin.replace(/\/$/, "");
+  // L'origine de la requête reste le dernier recours : sur Vercel, elle vaut l'URL du
+  // déploiement en cours, qui change à chaque commit et ne doit pas finir dans une URL
+  // de retour Stripe partagée.
+  const site = adresseSite() || new URL(req.url).origin.replace(/\/$/, "");
   const config = FORMULES[id];
 
   try {

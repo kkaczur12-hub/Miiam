@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { adresseSite } from "@/lib/site";
 
 /**
  * Le produit est un tunnel : seule la page d'accueil a un intérêt à être indexée.
@@ -6,7 +7,7 @@ import type { MetadataRoute } from "next";
  * les indexer ne donnerait que des pages vides dans les résultats de recherche.
  */
 export default function robots(): MetadataRoute.Robots {
-  const site = process.env.NEXT_PUBLIC_SITE_URL ?? "https://miiam.fr";
+  const site = adresseSite();
   return {
     rules: [
       {
