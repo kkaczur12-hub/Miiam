@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Logo } from "@/components/Logo";
+import { emailContact } from "@/lib/legal";
 
 export const metadata: Metadata = {
   title: "Confidentialité — Miiam",
@@ -54,7 +55,7 @@ export default function Confidentialite() {
           <h2 className="text-lg text-sapin">Tes droits</h2>
           <p className="mt-1 text-texte-doux">
             Tu peux demander l&apos;accès, la correction ou la suppression de tes données à tout
-            moment en écrivant à [À COMPLÉTER : e-mail de contact].
+            moment en écrivant à {emailContact()}.
           </p>
         </section>
       </div>

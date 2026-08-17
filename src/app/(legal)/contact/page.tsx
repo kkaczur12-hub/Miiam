@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Logo } from "@/components/Logo";
+import { emailContact } from "@/lib/legal";
 
 export const metadata: Metadata = {
   title: "Contact — Miiam",
@@ -20,7 +21,7 @@ export default function Contact() {
       <div className="mt-6 space-y-4 text-[0.9375rem] leading-relaxed text-texte">
         <p className="text-texte-doux">
           Une question sur ton menu, ta liste de courses ou ton abonnement ? Écris-nous à{" "}
-          [À COMPLÉTER : e-mail de contact]. On répond sous quelques jours ouvrés.
+          {emailContact()}. On répond sous quelques jours ouvrés.
         </p>
         <p className="text-texte-doux">
           Pour résilier, un clic depuis ton compte suffit — pas besoin de nous écrire, mais on

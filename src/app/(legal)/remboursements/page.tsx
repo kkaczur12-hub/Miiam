@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Logo } from "@/components/Logo";
+import { emailContact } from "@/lib/legal";
 
 export const metadata: Metadata = {
   title: "Remboursements — Miiam",
@@ -48,7 +49,7 @@ export default function Remboursements() {
         <section>
           <h2 className="text-lg text-sapin">Comment demander un remboursement</h2>
           <p className="mt-1 text-texte-doux">
-            Écris à [À COMPLÉTER : e-mail de contact] avec l&apos;e-mail utilisé pour ton
+            Écris à {emailContact()} avec l&apos;e-mail utilisé pour ton
             abonnement. Réponse et traitement sous quelques jours ouvrés.
           </p>
         </section>

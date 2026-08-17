@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Logo } from "@/components/Logo";
+import { LEGAL, emailContact, ouManquant } from "@/lib/legal";
 
 export const metadata: Metadata = {
   title: "Conditions générales de vente — Miiam",
@@ -36,7 +37,8 @@ export default function CGV() {
         <section>
           <h2 className="text-lg text-sapin">Vendeur</h2>
           <p className="mt-1 text-texte-doux">
-            [À COMPLÉTER : raison sociale], [À COMPLÉTER : SIREN], [À COMPLÉTER : adresse]. Voir
+            {ouManquant(LEGAL.raisonSociale, "raison sociale")}, SIREN{" "}
+            {ouManquant(LEGAL.siren, "SIREN")}, {ouManquant(LEGAL.adresse, "adresse du siège")}. Voir
             les{" "}
             <Link href="/mentions-legales" className="underline underline-offset-4">
               mentions légales
@@ -97,8 +99,7 @@ export default function CGV() {
         <section>
           <h2 className="text-lg text-sapin">Contact</h2>
           <p className="mt-1 text-texte-doux">
-            Pour toute question relative à ces conditions, écris à [À COMPLÉTER : e-mail de
-            contact].
+            Pour toute question relative à ces conditions, écris à {emailContact()}.
           </p>
         </section>
       </div>

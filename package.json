@@ -13,6 +13,7 @@
     "export": "tsx scripts/export-bibliotheque.ts",
     "seed": "npm run seed:magasins && npm run seed:ingredients && npm run seed:recettes && npm run export",
     "verif": "tsx scripts/verif-profils.ts",
+    "verif:legal": "tsx scripts/verif-legal.ts",
     "images": "tsx scripts/gen-images.ts && npm run export",
     "marque": "tsx scripts/gen-marque.ts"
   },

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Logo } from "@/components/Logo";
+import { emailContact, LEGAL, ouManquant, phraseEditeur, phraseHebergement } from "@/lib/legal";
 
 export const metadata: Metadata = {
   title: "Mentions légales — Miiam",
@@ -27,21 +28,19 @@ export default function MentionsLegales() {
         <section>
           <h2 className="text-lg text-sapin">Éditeur du site</h2>
           <p className="mt-1 text-texte-doux">
-            Miiam est édité par [À COMPLÉTER : raison sociale], [À COMPLÉTER : forme juridique],
-            immatriculée sous le numéro SIREN [À COMPLÉTER : SIREN], dont le siège social est
-            situé [À COMPLÉTER : adresse].
+            {phraseEditeur()}
           </p>
           <p className="mt-1 text-texte-doux">
-            Directeur de la publication : [À COMPLÉTER : nom]. Contact :{" "}
-            [À COMPLÉTER : e-mail de contact].
+            Directeur de la publication :{" "}
+            {ouManquant(LEGAL.directeurPublication, "nom du directeur de la publication")}.
+            Contact : {emailContact()}.
           </p>
         </section>
 
         <section>
           <h2 className="text-lg text-sapin">Hébergement</h2>
           <p className="mt-1 text-texte-doux">
-            Le site est hébergé par [À COMPLÉTER : hébergeur], [À COMPLÉTER : adresse de
-            l&apos;hébergeur].
+            {phraseHebergement()}
           </p>
         </section>
 
@@ -67,7 +66,7 @@ export default function MentionsLegales() {
         <section>
           <h2 className="text-lg text-sapin">Contact</h2>
           <p className="mt-1 text-texte-doux">
-            Pour toute question, écris à [À COMPLÉTER : e-mail de contact] ou consulte la{" "}
+            Pour toute question, écris à {emailContact()} ou consulte la{" "}
             <Link href="/contact" className="underline underline-offset-4">
               page contact
             </Link>
