@@ -1,0 +1,1736 @@
+[
+  {
+    "slug": "dahl-epais-riz-graines-de-courge",
+    "titre": "Dahl épais au riz et graines de courge",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "lentilles-corail",
+        "quantite_g": 140
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 250
+      },
+      {
+        "slug": "riz-basmati",
+        "quantite_g": 130
+      },
+      {
+        "slug": "graines-de-courge",
+        "quantite_g": 40
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 6
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Émince l'oignon et fais-le revenir 3 minutes dans l'huile, à feu moyen, jusqu'à ce qu'il devienne translucide.",
+      "Ajoute le curry et remue 30 secondes : la poudre doit chauffer dans le gras pour libérer son parfum, sinon le dahl reste plat.",
+      "Verse les lentilles corail, le lait de coco et 250 ml d'eau, sale, puis laisse frémir 18 minutes sans couvrir.",
+      "Fais cuire le riz à côté dans une casserole d'eau bouillante salée pendant 11 minutes, puis égoutte-le.",
+      "Le dahl est prêt quand les lentilles se sont défaites et que la cuillère laisse une trace au fond du récipient.",
+      "Sers-le sur le riz et parsème les graines de courge au dernier moment pour qu'elles restent croquantes."
+    ],
+    "astuce": "Si le dahl épaissit trop en refroidissant, rallonge-le avec un fond d'eau chaude et rectifie le sel."
+  },
+  {
+    "slug": "polenta-cremeuse-oeufs-epinards",
+    "titre": "Polenta crémeuse aux œufs et épinards",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "polenta",
+        "quantite_g": 180
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 400
+      },
+      {
+        "slug": "epinards-surgeles",
+        "quantite_g": 250
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 80
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 32
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Verse le lait, 300 ml d'eau et le sel dans une casserole et porte à ébullition.",
+      "Verse la polenta en pluie tout en fouettant, puis remue 5 minutes à feu doux : elle est prête quand elle se décolle des parois.",
+      "Coupe le feu et incorpore l'emmental râpé, qui la rend crémeuse en fondant.",
+      "Dans une poêle, fais fondre les épinards encore surgelés avec l'huile pendant 5 minutes, le temps que toute l'eau s'évapore.",
+      "Casse les quatre œufs sur les épinards et couvre 3 minutes : le blanc doit être opaque et le jaune encore coulant.",
+      "Sers les œufs et les épinards sur la polenta, avec un tour de moulin à poivre."
+    ],
+    "astuce": "Si la polenta durcit en attendant, rallonge-la avec un peu de lait chaud et refouette-la vivement."
+  },
+  {
+    "slug": "tofu-beurre-de-cacahuete-riz-basmati",
+    "titre": "Tofu au beurre de cacahuète et riz basmati",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      {
+        "slug": "tofu-nature",
+        "quantite_g": 280
+      },
+      {
+        "slug": "beurre-de-cacahuete",
+        "quantite_g": 60
+      },
+      {
+        "slug": "riz-basmati",
+        "quantite_g": 150
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 150
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 5
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Presse le tofu 2 minutes entre deux feuilles de papier absorbant : moins il est humide, mieux il dore.",
+      "Coupe-le en cubes de deux centimètres et fais-les dorer 6 minutes dans l'huile à feu vif, en les retournant seulement deux fois.",
+      "Fais cuire le riz dans une casserole d'eau bouillante salée pendant 11 minutes, puis égoutte-le.",
+      "Mélange dans un bol le beurre de cacahuète, le lait de coco, l'ail écrasé et le curry jusqu'à obtenir une sauce lisse.",
+      "Verse la sauce sur le tofu, baisse le feu et laisse épaissir 4 minutes, puis sers sur le riz."
+    ],
+    "astuce": "Si la sauce se sépare et devient huileuse, ajoute deux cuillères d'eau chaude et remue hors du feu."
+  },
+  {
+    "slug": "polenta-gratinee-comte-tomates",
+    "titre": "Polenta gratinée au comté et tomates",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": [
+      "plaque",
+      "four"
+    ],
+    "tags": [
+      "gourmand"
+    ],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      {
+        "slug": "polenta",
+        "quantite_g": 190
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 350
+      },
+      {
+        "slug": "comte",
+        "quantite_g": 100
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 100
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 250
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Porte le lait, 250 ml d'eau et le sel à ébullition dans une casserole.",
+      "Verse la polenta en pluie en fouettant, puis remue 5 minutes à feu doux jusqu'à ce qu'elle épaississe et se décolle.",
+      "Ajoute la crème et la moitié du comté râpé, puis étale le tout dans un plat huilé.",
+      "Recouvre des tomates concassées, du reste de comté, et poivre généreusement.",
+      "Enfourne 20 minutes à 210 °C : c'est prêt quand le dessus est doré et que ça bouillonne sur les bords."
+    ],
+    "astuce": "Tu peux faire la polenta la veille : froide, elle se coupe en tranches nettes qu'on range à plat avant de gratiner."
+  },
+  {
+    "slug": "ecrase-pommes-de-terre-emmental-oeufs-au-plat",
+    "titre": "Écrasé de pommes de terre à l'emmental et œufs au plat",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 750
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 80
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 45
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 100
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en morceaux réguliers et fais-les cuire 18 minutes dans une casserole d'eau bouillante salée.",
+      "Elles sont prêtes quand la pointe d'un couteau entre sans résistance : égoutte-les aussitôt.",
+      "Écrase-les à la fourchette avec le beurre, le lait chaud et l'emmental, sans les fouetter — battues, elles deviennent élastiques.",
+      "Fais chauffer l'huile dans une poêle et casse les œufs dedans, à feu moyen.",
+      "Couvre 3 minutes : le blanc doit être opaque et le jaune encore brillant.",
+      "Sers les œufs sur l'écrasé et poivre au moment de passer à table."
+    ],
+    "astuce": "Garde deux cuillères d'eau de cuisson : versée dans l'écrasé, elle le rend souple sans ajouter de gras."
+  },
+  {
+    "slug": "quinoa-poele-pois-chiches-graines-de-tournesol",
+    "titre": "Quinoa poêlé aux pois chiches et graines de tournesol",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "healthy",
+      "proteines"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "quinoa",
+        "quantite_g": 180
+      },
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 400
+      },
+      {
+        "slug": "graines-de-tournesol",
+        "quantite_g": 50
+      },
+      {
+        "slug": "courgette",
+        "quantite_g": 250
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 40
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 5
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Rince le quinoa 30 secondes sous l'eau froide : cela enlève l'amertume de sa pellicule.",
+      "Fais-le cuire 14 minutes dans une casserole avec deux fois son volume d'eau salée, puis laisse-le gonfler à couvert.",
+      "Pendant ce temps, coupe la courgette en demi-lunes et fais-la dorer 6 minutes dans l'huile à feu vif.",
+      "Ajoute les pois chiches égouttés et le cumin, et laisse-les colorer 4 minutes sans remuer souvent — c'est ce qui les rend croustillants.",
+      "Mélange avec le quinoa, poivre, et parsème les graines de tournesol juste avant de servir."
+    ],
+    "astuce": "Fais griller les graines 2 minutes à sec dans la poêle avant de les ajouter : leur goût devient beaucoup plus net."
+  },
+  {
+    "slug": "tortilla-espagnole-pommes-de-terre-emmental",
+    "titre": "Tortilla espagnole aux pommes de terre et emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "famille",
+      "proteines"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 700
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 300
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 90
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 50
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en tranches de trois millimètres et l'oignon en fines lamelles.",
+      "Fais-les cuire 12 minutes dans l'huile à feu moyen, à couvert, en remuant deux fois : elles doivent être fondantes, pas croustillantes.",
+      "Bats les œufs avec le sel, le poivre et l'emmental, verse les pommes de terre chaudes dedans et attends 2 minutes.",
+      "Remets le tout dans la poêle et laisse prendre 6 minutes à feu doux, sans y toucher.",
+      "Retourne la tortilla à l'aide d'une grande assiette et poursuis 3 minutes : le centre doit rester juste moelleux."
+    ],
+    "astuce": "Si le retournement t'inquiète, pose un couvercle dessus, fais glisser la tortilla sur le couvercle et remets-la face crue en dessous."
+  },
+  {
+    "slug": "haricots-rouges-lait-de-coco-riz-basmati",
+    "titre": "Haricots rouges au lait de coco et riz basmati",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "haricots-rouges-en-conserve",
+        "quantite_g": 500
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 250
+      },
+      {
+        "slug": "riz-basmati",
+        "quantite_g": 160
+      },
+      {
+        "slug": "poivron-rouge",
+        "quantite_g": 160
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 5
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Coupe le poivron en lanières et fais-le revenir 4 minutes dans l'huile à feu vif.",
+      "Ajoute l'ail écrasé et le paprika, et remue 30 secondes pour qu'ils grillent sans brûler.",
+      "Verse les haricots rouges égouttés et le lait de coco, sale, puis laisse réduire 12 minutes à feu doux.",
+      "Fais cuire le riz dans une casserole d'eau bouillante salée pendant 11 minutes, puis égoutte-le.",
+      "La sauce est prête quand elle nappe la cuillère : écrase quelques haricots contre la paroi pour l'épaissir, puis sers sur le riz."
+    ],
+    "astuce": "Sans poivron, 200 g de tomates concassées font exactement le même travail dans cette sauce."
+  },
+  {
+    "slug": "tofu-pommes-de-terre-rotis-amandes",
+    "titre": "Tofu et pommes de terre rôtis aux amandes",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "proteines"
+    ],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      {
+        "slug": "tofu-nature",
+        "quantite_g": 250
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 600
+      },
+      {
+        "slug": "amandes",
+        "quantite_g": 80
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 50
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 5
+      },
+      {
+        "slug": "ail-en-poudre",
+        "quantite_g": 4
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 210 °C et coupe les pommes de terre en cubes de deux centimètres, sans les éplucher.",
+      "Coupe le tofu en cubes de la même taille et mélange-le aux pommes de terre dans un grand plat avec l'huile, le paprika, l'ail en poudre et le sel.",
+      "Étale le tout en une seule couche : entassés, les cubes cuisent à la vapeur et ne dorent jamais.",
+      "Enfourne 30 minutes en retournant à mi-cuisson avec une spatule.",
+      "Ajoute les amandes concassées pour les 8 dernières minutes seulement, sinon elles brûlent et deviennent amères."
+    ],
+    "astuce": "C'est cuit quand la pointe d'un couteau traverse une pomme de terre sans effort et que les arêtes des cubes sont brunes."
+  },
+  {
+    "slug": "riz-curcuma-oeufs-brouilles-graines-de-tournesol",
+    "titre": "Riz au curcuma, œufs brouillés et graines de tournesol",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 170
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 300
+      },
+      {
+        "slug": "graines-de-tournesol",
+        "quantite_g": 45
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 20
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 25
+      },
+      {
+        "slug": "curcuma",
+        "quantite_g": 5
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Fais cuire le riz avec le curcuma dans une casserole d'eau bouillante salée pendant 12 minutes.",
+      "Ajoute les petits pois encore surgelés dans la même eau pour les 3 dernières minutes, puis égoutte le tout.",
+      "Bats les œufs à la fourchette sans excès : trop battus, ils rendent de l'eau à la cuisson.",
+      "Fais fondre le beurre avec l'huile dans une poêle à feu doux et verse les œufs dedans.",
+      "Remue lentement 3 minutes et coupe le feu quand ils sont encore brillants : ils finissent de cuire tout seuls.",
+      "Mélange le riz, les petits pois et les œufs, puis parsème les graines de tournesol."
+    ],
+    "astuce": "Coupe le feu 30 secondes trop tôt plutôt que trop tard : la chaleur de la poêle termine toujours le travail."
+  },
+  {
+    "slug": "gratin-de-riz-epinards-emmental",
+    "titre": "Gratin de riz aux épinards et à l'emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": [
+      "plaque",
+      "four"
+    ],
+    "tags": [
+      "gourmand",
+      "famille"
+    ],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 190
+      },
+      {
+        "slug": "epinards-surgeles",
+        "quantite_g": 400
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 120
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 180
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 120
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais cuire le riz 10 minutes seulement dans une casserole d'eau bouillante salée : il finira de gonfler au four.",
+      "Fais fondre les épinards surgelés 6 minutes dans une poêle avec l'huile, puis presse-les pour chasser l'eau.",
+      "Bats les œufs avec la crème, les deux tiers de l'emmental, le sel et le poivre.",
+      "Mélange le riz égoutté, les épinards pressés et cet appareil, puis verse dans un plat.",
+      "Parsème le reste d'emmental et enfourne 20 minutes à 200 °C, jusqu'à ce que le dessus soit doré et ferme au toucher."
+    ],
+    "astuce": "L'eau des épinards est l'ennemie du gratin : presse-les vraiment, à la louche contre une passoire, avant de les mélanger."
+  },
+  {
+    "slug": "poelee-pommes-de-terre-lentilles-vertes-chevre",
+    "titre": "Poêlée de pommes de terre, lentilles vertes et chèvre",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 22,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "lentilles-vertes",
+        "quantite_g": 160
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 600
+      },
+      {
+        "slug": "chevre-buche",
+        "quantite_g": 120
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 45
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "thym",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Rince les lentilles et fais-les cuire 22 minutes dans une casserole d'eau non salée, à petits bouillons.",
+      "Sale seulement en fin de cuisson : le sel versé au départ durcit leur peau.",
+      "Pendant ce temps, coupe les pommes de terre en cubes et fais-les dorer 15 minutes dans l'huile à feu moyen, à couvert.",
+      "Ajoute l'oignon émincé et le thym pour les 5 dernières minutes.",
+      "Mélange les lentilles égouttées aux pommes de terre, poivre, et écrase le chèvre en morceaux par-dessus pour qu'il fonde à la chaleur."
+    ],
+    "astuce": "Des lentilles vieilles mettent plus longtemps : goûte-les à 20 minutes et prolonge de 5 si elles craquent encore sous la dent."
+  },
+  {
+    "slug": "chou-fleur-pois-chiches-gratines-raclette",
+    "titre": "Chou-fleur et pois chiches gratinés à la raclette",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 32,
+    "portions_base": 2,
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "gourmand"
+    ],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      {
+        "slug": "chou-fleur",
+        "quantite_g": 600
+      },
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 400
+      },
+      {
+        "slug": "fromage-a-raclette",
+        "quantite_g": 150
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 150
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 4
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 210 °C et détaille le chou-fleur en petits bouquets de la taille d'une noix.",
+      "Mélange-les dans un plat avec les pois chiches égouttés, l'huile, le paprika et le sel.",
+      "Enfourne 20 minutes : les pointes doivent commencer à brunir, c'est là que le chou-fleur devient sucré.",
+      "Verse la crème, poivre, et couvre de tranches de raclette.",
+      "Remets 12 minutes à 210 °C, jusqu'à ce que le fromage soit doré et fasse des cloques."
+    ],
+    "astuce": "Coupe vraiment les bouquets petits : gros, ils restent crus au cœur même après 30 minutes."
+  },
+  {
+    "slug": "quinoa-lait-de-coco-brocoli-amandes",
+    "titre": "Quinoa au lait de coco, brocoli et amandes",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "healthy",
+      "monde"
+    ],
+    "famille_proteine": "cereale",
+    "ingredients": [
+      {
+        "slug": "quinoa",
+        "quantite_g": 200
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 250
+      },
+      {
+        "slug": "brocoli-surgele",
+        "quantite_g": 300
+      },
+      {
+        "slug": "amandes",
+        "quantite_g": 70
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 5
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Rince le quinoa 30 secondes sous l'eau froide pour enlever son amertume.",
+      "Fais revenir l'ail écrasé 30 secondes dans l'huile, ajoute le curry et remue pour qu'il chauffe dans le gras.",
+      "Verse le quinoa, le lait de coco, 250 ml d'eau et le sel, puis laisse frémir 15 minutes à couvert.",
+      "Ajoute le brocoli encore surgelé pour les 7 dernières minutes : il doit rester ferme sous la dent.",
+      "Parsème les amandes concassées juste avant de servir, quand tout est déjà dans l'assiette."
+    ],
+    "astuce": "Fais griller les amandes 2 minutes à sec dans une poêle chaude : sur un plat au lait de coco, ça change tout."
+  },
+  {
+    "slug": "gratin-patate-douce-haricots-rouges-cheddar",
+    "titre": "Gratin de patate douce aux haricots rouges et cheddar",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 32,
+    "portions_base": 2,
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "gourmand",
+      "famille"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "patate-douce",
+        "quantite_g": 550
+      },
+      {
+        "slug": "haricots-rouges-en-conserve",
+        "quantite_g": 400
+      },
+      {
+        "slug": "cheddar-en-tranches",
+        "quantite_g": 90
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 120
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 25
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C et coupe la patate douce en tranches de cinq millimètres, épluchée ou non.",
+      "Mélange les haricots rouges égouttés avec la crème, le cumin, le sel et le poivre.",
+      "Alterne dans un plat huilé une couche de patate douce et une couche de haricots, en finissant par la patate douce.",
+      "Arrose du reste d'huile, couvre de cheddar et enfourne 32 minutes.",
+      "C'est cuit quand la pointe d'un couteau traverse les tranches sans résistance et que le dessus est bien doré."
+    ],
+    "astuce": "Des tranches fines et régulières valent mieux qu'un plat vite coupé : c'est la seule façon que tout cuise en même temps."
+  },
+  {
+    "slug": "spaghetti-sardines-ail-persil",
+    "titre": "Spaghetti aux sardines, ail et persil",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      {
+        "slug": "spaghetti",
+        "quantite_g": 280
+      },
+      {
+        "slug": "sardines-a-l-huile",
+        "quantite_g": 180
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 55
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 12
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 15
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 50
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Fais cuire les spaghettis dans une grande casserole d'eau bouillante salée, une minute de moins que le temps du paquet.",
+      "Pendant ce temps, fais tiédir l'ail émincé dans l'huile d'olive à feu doux, sans le colorer : brûlé, il rend tout le plat amer.",
+      "Ajoute les sardines égouttées et écrase-les grossièrement à la fourchette pour qu'elles se répartissent partout.",
+      "Garde une tasse d'eau de cuisson, égoutte les pâtes et verse-les dans la poêle avec deux cuillères de cette eau.",
+      "Remue 1 minute à feu vif : l'amidon de l'eau lie l'huile et les pâtes deviennent brillantes au lieu de grasses.",
+      "Coupe le feu et ajoute le persil haché, le jus de citron et du poivre."
+    ],
+    "astuce": "Sans eau de cuisson, la sauce glisse et reste au fond de l'assiette : c'est elle qui fait tenir l'ensemble."
+  },
+  {
+    "slug": "penne-thon-olives-tomate",
+    "titre": "Penne au thon, olives et tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "penne",
+        "quantite_g": 280
+      },
+      {
+        "slug": "thon-au-naturel",
+        "quantite_g": 224
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 300
+      },
+      {
+        "slug": "olives-vertes",
+        "quantite_g": 60
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 45
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 3
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Fais cuire les penne dans une casserole d'eau bouillante salée, selon le temps du paquet.",
+      "Fais revenir l'ail écrasé 30 secondes dans l'huile à feu moyen, puis verse les tomates concassées et l'origan.",
+      "Laisse réduire 8 minutes à découvert : la sauce doit perdre son goût de conserve et foncer légèrement.",
+      "Ajoute le thon égoutté et les olives coupées en deux, puis coupe le feu au bout de 2 minutes pour que le thon ne se dessèche pas.",
+      "Égoutte les pâtes, mélange-les à la sauce avec deux cuillères d'eau de cuisson, et sers tout de suite."
+    ],
+    "astuce": "Si la sauce reste acide, une seule pincée de sucre l'arrondit — deux et elle devient sirupeuse."
+  },
+  {
+    "slug": "colin-curry-coco-riz-basmati",
+    "titre": "Colin au curry coco et riz basmati",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "filet-de-colin-surgele",
+        "quantite_g": 240
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 350
+      },
+      {
+        "slug": "riz-basmati",
+        "quantite_g": 180
+      },
+      {
+        "slug": "carotte",
+        "quantite_g": 160
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 25
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 6
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 8
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Coupe les carottes en rondelles fines et fais-les revenir 5 minutes dans l'huile à feu moyen.",
+      "Ajoute l'ail écrasé et le curry, et remue 30 secondes pour réveiller les épices dans le gras.",
+      "Verse le lait de coco, sale, laisse frémir 5 minutes, puis pose les filets de colin encore surgelés dessus.",
+      "Couvre et laisse cuire 10 minutes : le poisson est prêt quand il se sépare en gros flocons sous la fourchette.",
+      "Fais cuire le riz à côté dans une casserole d'eau bouillante salée pendant 11 minutes, puis sers-le avec le poisson et sa sauce."
+    ],
+    "astuce": "Ne remue jamais le poisson dans la sauce : soulève-le à la spatule, sinon il part en miettes."
+  },
+  {
+    "slug": "moules-tomate-ail-spaghetti",
+    "titre": "Moules à la tomate et spaghetti",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      {
+        "slug": "moules",
+        "quantite_g": 600
+      },
+      {
+        "slug": "spaghetti",
+        "quantite_g": 260
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 300
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 45
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 12
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 15
+      },
+      {
+        "slug": "piment-en-poudre",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Gratte les moules et jette celles qui restent ouvertes quand tu les tapes : elles ne sont plus bonnes.",
+      "Fais cuire les spaghettis dans une grande casserole d'eau bouillante salée.",
+      "Dans une sauteuse, fais tiédir l'ail dans l'huile avec le piment, puis verse les tomates concassées et laisse réduire 6 minutes.",
+      "Ajoute les moules, couvre et secoue la sauteuse : elles sont cuites dès qu'elles sont toutes ouvertes, en 4 à 5 minutes.",
+      "Égoutte les pâtes, verse-les dans la sauteuse avec le persil et mélange une minute à feu vif."
+    ],
+    "astuce": "Ne prolonge pas la cuisson pour les récalcitrantes : deux minutes de trop et toutes les autres deviennent caoutchouteuses."
+  },
+  {
+    "slug": "couscous-crevettes-pois-chiches-cumin",
+    "titre": "Couscous aux crevettes, pois chiches et cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      {
+        "slug": "semoule-de-couscous",
+        "quantite_g": 230
+      },
+      {
+        "slug": "crevettes-surgelees",
+        "quantite_g": 180
+      },
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 250
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 50
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 5
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 50
+      },
+      {
+        "slug": "coriandre-fraiche",
+        "quantite_g": 12
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Porte 300 ml d'eau salée à ébullition dans une casserole, verse-la sur la semoule dans un saladier, couvre et attends 5 minutes.",
+      "Égraine la semoule à la fourchette avec la moitié de l'huile : c'est ce geste qui évite les paquets compacts.",
+      "Fais chauffer le reste d'huile dans une poêle et jette les crevettes encore surgelées avec le cumin.",
+      "Cuis-les 4 minutes à feu vif, pas plus : dès qu'elles sont roses et fermes, elles sont prêtes.",
+      "Ajoute les pois chiches égouttés, réchauffe 2 minutes, puis mélange le tout à la semoule avec le jus de citron et la coriandre."
+    ],
+    "astuce": "Éponge les crevettes surgelées avant de les cuire, sinon elles bouillent dans leur eau au lieu de dorer."
+  },
+  {
+    "slug": "nouilles-sautees-thon-cacahuete",
+    "titre": "Nouilles sautées au thon et cacahuète",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "monde"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "nouilles-chinoises",
+        "quantite_g": 250
+      },
+      {
+        "slug": "thon-au-naturel",
+        "quantite_g": 112
+      },
+      {
+        "slug": "beurre-de-cacahuete",
+        "quantite_g": 60
+      },
+      {
+        "slug": "melange-wok-surgele",
+        "quantite_g": 300
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 20
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 8
+      },
+      {
+        "slug": "citron-vert",
+        "quantite_g": 40
+      }
+    ],
+    "etapes": [
+      "Fais cuire les nouilles 3 minutes dans une casserole d'eau bouillante, égoutte-les et rince-les à l'eau froide pour arrêter la cuisson.",
+      "Fais chauffer l'huile dans une grande poêle à feu vif et jette le mélange wok encore surgelé.",
+      "Laisse-le rendre son eau 5 minutes sans couvrir : couvert, il bouillirait au lieu de sauter.",
+      "Ajoute l'ail, le beurre de cacahuète, la sauce soja et trois cuillères d'eau, puis remue jusqu'à obtenir une sauce lisse.",
+      "Verse les nouilles et le thon égoutté, mélange 2 minutes, et finis par le jus de citron vert."
+    ],
+    "astuce": "Le beurre de cacahuète fige au contact du froid : détends-le toujours à l'eau chaude avant d'ajouter les nouilles."
+  },
+  {
+    "slug": "sardines-grillees-pommes-de-terre-citron",
+    "titre": "Sardines grillées, pommes de terre et citron",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "healthy"
+    ],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      {
+        "slug": "sardines-fraiches",
+        "quantite_g": 320
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 950
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 52
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 15
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 60
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en rondelles de cinq millimètres et fais-les cuire 15 minutes dans une poêle avec les deux tiers de l'huile, à couvert et à feu moyen.",
+      "Découvre pour les 5 dernières minutes et laisse-les dorer sans les remuer : c'est là qu'elles croustillent.",
+      "Sale les sardines sur les deux faces et fais-les cuire à part 3 minutes par face à feu vif, dans le reste d'huile.",
+      "Elles sont prêtes quand la peau se détache et que la chair près de l'arête est opaque.",
+      "Ajoute l'ail et le persil hachés sur les pommes de terre, poivre, et sers avec le citron coupé en quartiers."
+    ],
+    "astuce": "Ne bouge pas les sardines avant que la peau ne se détache d'elle-même, sinon elles collent et se déchirent."
+  },
+  {
+    "slug": "colin-pane-paprika-frites-au-four",
+    "titre": "Colin pané au paprika et frites au four",
+    "type_repas": "diner",
+    "temps_prep_min": 12,
+    "temps_cuisson_min": 25,
+    "portions_base": 2,
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "famille",
+      "gourmand"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "filet-de-colin-surgele",
+        "quantite_g": 300
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 80
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 60
+      },
+      {
+        "slug": "frites-surgelees",
+        "quantite_g": 500
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 25
+      },
+      {
+        "slug": "mayonnaise",
+        "quantite_g": 40
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 4
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 220 °C et laisse décongeler les filets de colin 10 minutes à température ambiante.",
+      "Bats l'œuf dans une assiette creuse, et mélange la chapelure avec le paprika et le sel dans une autre.",
+      "Passe chaque filet dans l'œuf puis dans la chapelure, en appuyant bien pour que la panure tienne.",
+      "Étale les frites d'un côté de la plaque et les filets de l'autre, arrose d'huile et enfourne 25 minutes.",
+      "Retourne les frites à mi-cuisson ; la panure du poisson, elle, ne se retourne pas, elle dore d'un seul côté.",
+      "Sers avec la mayonnaise à part."
+    ],
+    "astuce": "Éponge les filets avant de les paner : sur un poisson mouillé, la chapelure glisse et tombe à la cuisson."
+  },
+  {
+    "slug": "poelee-pommes-de-terre-oeufs-sardines",
+    "titre": "Poêlée de pommes de terre, œufs et sardines",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 1000
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "sardines-a-l-huile",
+        "quantite_g": 90
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 50
+      },
+      {
+        "slug": "oignon-rouge",
+        "quantite_g": 110
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 12
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 4
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes de deux centimètres et fais-les cuire 15 minutes dans l'huile à feu moyen, à couvert.",
+      "Ajoute l'oignon rouge émincé, le paprika et le sel, puis découvre pour laisser tout dorer 5 minutes.",
+      "Creuse quatre puits dans la poêlée et casse un œuf dans chacun.",
+      "Couvre 4 minutes : les blancs doivent être pris et les jaunes encore souples au centre.",
+      "Répartis les sardines égouttées et le persil au dernier moment, pour qu'elles restent entières."
+    ],
+    "astuce": "Si les blancs ne prennent pas, verse deux cuillères d'eau au bord de la poêle et remets le couvercle : la vapeur les fige en une minute."
+  },
+  {
+    "slug": "riz-cantonais-thon-petits-pois",
+    "titre": "Riz cantonais au thon et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 240
+      },
+      {
+        "slug": "thon-au-naturel",
+        "quantite_g": 160
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 180
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 40
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 20
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 8
+      },
+      {
+        "slug": "ciboulette-fraiche",
+        "quantite_g": 8
+      }
+    ],
+    "etapes": [
+      "Fais cuire le riz 12 minutes dans une casserole d'eau bouillante, égoutte-le et étale-le pour qu'il refroidisse.",
+      "Du riz encore chaud colle et devient de la bouillie une fois sauté : laisse-le tiédir au moins 5 minutes.",
+      "Bats les œufs, verse-les dans une grande poêle huilée à feu vif, brouille-les 1 minute et réserve-les dans une assiette.",
+      "Fais sauter l'ail et les petits pois encore surgelés 4 minutes dans le reste d'huile.",
+      "Ajoute le riz, la sauce soja, le thon égoutté et les œufs, mélange 2 minutes à feu vif et finis par la ciboulette."
+    ],
+    "astuce": "Si tu as du riz de la veille au réfrigérateur, utilise-le : c'est le meilleur riz cantonais qui existe."
+  },
+  {
+    "slug": "pommes-de-terre-haricots-verts-thon-moutarde",
+    "titre": "Pommes de terre, haricots verts et thon à la moutarde",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 750
+      },
+      {
+        "slug": "haricots-verts-surgeles",
+        "quantite_g": 300
+      },
+      {
+        "slug": "thon-au-naturel",
+        "quantite_g": 112
+      },
+      {
+        "slug": "mayonnaise",
+        "quantite_g": 80
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 40
+      },
+      {
+        "slug": "moutarde",
+        "quantite_g": 20
+      },
+      {
+        "slug": "oignon-rouge",
+        "quantite_g": 80
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre en cubes et fais-les cuire 16 minutes dans une casserole d'eau bouillante salée.",
+      "Ajoute les haricots verts encore surgelés dans la même eau pour les 6 dernières minutes.",
+      "Égoutte et laisse tiédir 5 minutes : brûlants, les légumes font tourner la sauce.",
+      "Mélange la mayonnaise, la moutarde, l'huile d'olive et l'oignon rouge émincé dans un grand saladier.",
+      "Verse les légumes tièdes et le thon égoutté, et remue doucement pour ne pas écraser les pommes de terre."
+    ],
+    "astuce": "Assaisonne quand c'est tiède et non froid : les pommes de terre absorbent la sauce au lieu de la garder en surface."
+  },
+  {
+    "slug": "moules-lait-de-coco-riz-basmati",
+    "titre": "Moules au lait de coco et riz basmati",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines"
+    ],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      {
+        "slug": "moules",
+        "quantite_g": 500
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 300
+      },
+      {
+        "slug": "riz-basmati",
+        "quantite_g": 190
+      },
+      {
+        "slug": "citron-vert",
+        "quantite_g": 40
+      },
+      {
+        "slug": "coriandre-fraiche",
+        "quantite_g": 12
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 5
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Gratte et rince les moules, puis jette celles qui ne se referment pas quand tu les tapes contre l'évier.",
+      "Fais cuire le riz dans une casserole d'eau bouillante salée pendant 11 minutes, puis égoutte-le.",
+      "Dans une grande casserole, chauffe l'huile avec le curry 30 secondes, puis verse le lait de coco.",
+      "Ajoute les moules, couvre et laisse 5 minutes à feu vif : elles sont cuites dès qu'elles sont toutes ouvertes.",
+      "Finis par le jus de citron vert et la coriandre, et sers sur le riz avec le jus de cuisson."
+    ],
+    "astuce": "Prélève le jus de cuisson à la louche plutôt que de verser la casserole : le sable, s'il y en a, reste au fond."
+  },
+  {
+    "slug": "tofu-brocoli-sautes-soja-graines-de-courge",
+    "titre": "Tofu et brocoli sautés au soja et graines de courge",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 20,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      {
+        "slug": "tofu-nature",
+        "quantite_g": 280
+      },
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 220
+      },
+      {
+        "slug": "graines-de-courge",
+        "quantite_g": 30
+      },
+      {
+        "slug": "brocoli-surgele",
+        "quantite_g": 300
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 25
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 38
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 8
+      },
+      {
+        "slug": "gingembre-frais",
+        "quantite_g": 10
+      }
+    ],
+    "etapes": [
+      "Presse le tofu 2 minutes entre deux feuilles de papier absorbant, puis coupe-le en cubes de deux centimètres.",
+      "Fais cuire le riz dans une casserole d'eau bouillante salée pendant 12 minutes, puis égoutte-le.",
+      "Fais dorer les cubes de tofu 7 minutes dans une poêle avec l'huile, à feu vif, en les retournant seulement deux fois.",
+      "Ajoute le brocoli encore surgelé, l'ail et le gingembre râpé, et laisse 6 minutes : le brocoli doit rester ferme.",
+      "Verse la sauce soja hors du feu, mélange au riz et parsème les graines de courge."
+    ],
+    "astuce": "La sauce soja versée sur une poêle brûlante s'évapore et sale sans parfumer : ajoute-la toujours feu coupé."
+  },
+  {
+    "slug": "tian-colin-pommes-de-terre-tomate",
+    "titre": "Tian de colin, pommes de terre et tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 15,
+    "temps_cuisson_min": 30,
+    "portions_base": 2,
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "proteines"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "filet-de-colin-surgele",
+        "quantite_g": 240
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 850
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 250
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 90
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 55
+      },
+      {
+        "slug": "thym",
+        "quantite_g": 2
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C et coupe les pommes de terre en tranches de trois millimètres — plus épaisses, elles resteront crues.",
+      "Range les tranches en couches serrées dans un plat huilé, sale, et arrose de la moitié de l'huile.",
+      "Enfourne 15 minutes, le temps que les pommes de terre commencent à s'attendrir.",
+      "Étale les tomates concassées avec l'ail et le thym, puis pose les filets de colin encore surgelés dessus.",
+      "Couvre de chapelure, arrose du reste d'huile et remets 15 minutes : la chapelure doit être dorée et le poisson se défaire en flocons."
+    ],
+    "astuce": "Choisis un plat large plutôt que profond : ça cuit par le dessus, et un plat trop haut laisse le fond cru."
+  },
+  {
+    "slug": "couscous-oeufs-durs-pois-chiches-paprika",
+    "titre": "Couscous aux œufs durs et pois chiches au paprika",
+    "type_repas": "diner",
+    "temps_prep_min": 10,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "semoule-de-couscous",
+        "quantite_g": 210
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 300
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 40
+      },
+      {
+        "slug": "raisins-secs",
+        "quantite_g": 40
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 5
+      },
+      {
+        "slug": "coriandre-fraiche",
+        "quantite_g": 12
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 4
+      }
+    ],
+    "etapes": [
+      "Plonge les œufs dans une casserole d'eau bouillante et compte 9 minutes pour un jaune juste cuit.",
+      "Passe-les sous l'eau froide avant de les écaler : la coquille se détache alors sans emporter le blanc.",
+      "Porte 280 ml d'eau salée à ébullition, verse-la sur la semoule dans un saladier, couvre et attends 5 minutes.",
+      "Égraine la semoule à la fourchette avec l'huile et le paprika, puis ajoute les raisins secs.",
+      "Réchauffe les pois chiches égouttés 3 minutes, mélange-les à la semoule et pose les œufs coupés en deux par-dessus.",
+      "Finis par la coriandre hachée."
+    ],
+    "astuce": "Les raisins secs ajoutés dans la semoule encore chaude gonflent tout seuls : inutile de les faire tremper avant."
+  }
+]

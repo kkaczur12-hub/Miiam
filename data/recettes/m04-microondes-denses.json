@@ -1,0 +1,1684 @@
+[
+  {
+    "slug": "gratin-penne-jambon-emmental-microondes",
+    "titre": "Gratin de penne au jambon et à l'emmental",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand",
+      "proteines"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "penne",
+        "quantite_g": 260
+      },
+      {
+        "slug": "jambon-blanc",
+        "quantite_g": 140
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 120
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 200
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 30
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Verse les penne dans un grand saladier, couvre d'eau chaude du robinet deux centimètres au-dessus, ajoute le sel et cuis 14 minutes à 900 W à découvert.",
+      "Remue deux fois pendant la cuisson : les pâtes qui dépassent de l'eau restent crues, c'est le seul vrai piège du micro-ondes.",
+      "Égoutte en gardant deux cuillères d'eau de cuisson, puis ajoute le beurre, le lait et l'emmental et remue jusqu'à ce que le fromage ait complètement disparu.",
+      "Ajoute le jambon coupé en lanières, poivre, et remets 2 minutes à 900 W à découvert pour que le dessus prenne.",
+      "Laisse reposer 3 minutes : la sauce est liquide à la sortie et c'est le repos qui l'épaissit."
+    ],
+    "astuce": "Si la sauce reste trop liquide, remue une minute hors du micro-ondes : l'amidon des pâtes finit de la lier."
+  },
+  {
+    "slug": "riz-cremeux-poulet-curry-microondes",
+    "titre": "Riz crémeux au poulet et au curry",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "proteines",
+      "gourmand"
+    ],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 260
+      },
+      {
+        "slug": "emince-de-poulet-surgele",
+        "quantite_g": 260
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 150
+      },
+      {
+        "slug": "oignons-eminces-surgeles",
+        "quantite_g": 100
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 25
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 5
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Verse le riz dans un grand plat creux avec 55 cl d'eau chaude, ajoute le sel, les oignons surgelés et le curry, puis remue.",
+      "Pose par-dessus l'émincé de poulet encore surgelé en une seule couche, sans le mélanger au riz : il va cuire dans la vapeur.",
+      "Couvre d'une assiette retournée et cuis 16 minutes au micro-ondes à 900 W, sans soulever avant la fin pour ne pas perdre la vapeur.",
+      "Vérifie qu'il ne reste plus d'eau libre et que le poulet est blanc jusqu'au centre, puis ajoute la crème, le beurre et le poivre et mélange tout.",
+      "Laisse reposer 4 minutes couvert : le riz finit d'absorber la crème et devient onctueux."
+    ],
+    "astuce": "Si le riz croque encore, ajoute trois cuillères d'eau et remets 2 minutes couvert."
+  },
+  {
+    "slug": "pommes-de-terre-lardons-emmental-bol",
+    "titre": "Pommes de terre, lardons et emmental au bol",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand",
+      "famille"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 700
+      },
+      {
+        "slug": "lardons",
+        "quantite_g": 150
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 100
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 100
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre non épluchées en cubes de deux centimètres, pas plus gros, sinon le cœur reste dur.",
+      "Mets-les dans un saladier avec trois cuillères d'eau, couvre d'une assiette et cuis 11 minutes au micro-ondes à 900 W.",
+      "Étale les lardons dans une assiette creuse, couvre d'une feuille de papier cuisson et cuis 3 minutes à 900 W : ils ne dorent pas mais rendent leur gras, garde-le.",
+      "Verse les lardons et leur gras sur les pommes de terre, ajoute la crème, le beurre et l'emmental, sale et poivre, puis remue franchement pour écraser un quart des cubes.",
+      "Laisse reposer 3 minutes couvert, le temps que le fromage file et que la vapeur finisse la cuisson."
+    ],
+    "astuce": "Un cube qui résiste à la pointe du couteau veut dire deux minutes de plus, couvert."
+  },
+  {
+    "slug": "penne-thon-creme-citronnee-microondes",
+    "titre": "Penne au thon et à la crème citronnée",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "penne",
+        "quantite_g": 260
+      },
+      {
+        "slug": "thon-au-naturel",
+        "quantite_g": 200
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 120
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 50
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 30
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Mets les penne dans un grand saladier avec le sel, couvre d'eau chaude du robinet à deux centimètres au-dessus et cuis 14 minutes au micro-ondes à 900 W à découvert.",
+      "Remue deux fois pendant la cuisson pour que toutes les pâtes restent immergées, sinon celles du dessus durcissent.",
+      "Égoutte en gardant une cuillère d'eau de cuisson, puis ajoute la crème, l'emmental, l'huile d'olive et le thon égoutté et effeuillé.",
+      "Presse le citron par-dessus et poivre : le jus réveille la crème et enlève son côté lourd.",
+      "Laisse reposer 2 minutes puis sers sans réchauffer, pour que le thon ne devienne pas sec et filandreux."
+    ],
+    "astuce": "L'eau de cuisson mise de côté est ce qui rattrape une sauce devenue trop épaisse."
+  },
+  {
+    "slug": "polenta-cremeuse-comte-petits-pois",
+    "titre": "Polenta crémeuse au comté et aux petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      {
+        "slug": "polenta",
+        "quantite_g": 220
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 400
+      },
+      {
+        "slug": "comte",
+        "quantite_g": 120
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 30
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Mets les petits pois surgelés dans un bol avec deux cuillères d'eau, couvre et cuis 4 minutes au micro-ondes à 900 W, puis réserve.",
+      "Dans un grand saladier, verse le lait et 20 cl d'eau, ajoute le sel, puis la polenta en pluie en remuant au fouet.",
+      "Cuis 6 minutes à 900 W en remuant toutes les deux minutes : sans ces arrêts, la polenta fait des grumeaux au fond.",
+      "Ajoute le comté râpé grossièrement et le beurre, remue jusqu'à ce que le mélange nappe la cuillère, puis incorpore les petits pois et le poivre.",
+      "Laisse reposer 3 minutes couvert : la polenta s'épaissit encore beaucoup, ne la sers pas au moment où elle te semble déjà ferme."
+    ],
+    "astuce": "Trop épaisse, elle se détend avec un fond de lait froid et un coup de fouet."
+  },
+  {
+    "slug": "spaghetti-poulet-sauce-cacahuete-microondes",
+    "titre": "Spaghetti au poulet et sauce cacahuète",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      {
+        "slug": "spaghetti",
+        "quantite_g": 260
+      },
+      {
+        "slug": "emince-de-poulet-surgele",
+        "quantite_g": 250
+      },
+      {
+        "slug": "beurre-de-cacahuete",
+        "quantite_g": 80
+      },
+      {
+        "slug": "brocoli-surgele",
+        "quantite_g": 200
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 20
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Casse les spaghetti en deux et mets-les dans un grand saladier avec l'émincé de poulet encore surgelé, puis couvre d'eau chaude du robinet à trois centimètres au-dessus.",
+      "Cuis 11 minutes au micro-ondes à 900 W à découvert, remue, ajoute le brocoli surgelé et poursuis 4 minutes.",
+      "Égoutte en gardant une petite tasse d'eau de cuisson, et vérifie que le poulet est blanc jusqu'au centre avant d'aller plus loin.",
+      "Dans le fond du saladier, délaie le beurre de cacahuète avec la sauce soja, l'huile et l'eau de cuisson réservée jusqu'à obtenir une sauce lisse.",
+      "Remets pâtes, poulet et brocoli, poivre, remue une minute puis sers."
+    ],
+    "astuce": "La sauce épaissit en refroidissant : ajoute l'eau de cuisson cuillère par cuillère jusqu'à ce qu'elle nappe."
+  },
+  {
+    "slug": "semoule-pois-chiches-feta-cumin",
+    "titre": "Semoule aux pois chiches, feta et cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 5,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "monde",
+      "proteines"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "semoule-de-couscous",
+        "quantite_g": 240
+      },
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 250
+      },
+      {
+        "slug": "feta",
+        "quantite_g": 120
+      },
+      {
+        "slug": "raisins-secs",
+        "quantite_g": 40
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 25
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Verse la semoule dans un saladier avec le sel, le cumin et les raisins secs, puis ajoute 30 cl d'eau chaude.",
+      "Couvre d'une assiette et cuis 2 minutes au micro-ondes à 900 W, puis laisse gonfler 6 minutes sans soulever : c'est ce repos qui rend la semoule légère.",
+      "Égoutte et rince les pois chiches, mets-les dans un bol avec l'huile d'olive et cuis 3 minutes à 900 W couvert.",
+      "Égraine la semoule à la fourchette, mélange les pois chiches et leur huile, puis poivre.",
+      "Émiette la feta par-dessus au dernier moment, sans la cuire : elle doit rester en morceaux froids et salés contre la semoule tiède."
+    ],
+    "astuce": "Un filet de jus de citron réveille l'ensemble si tu le trouves un peu doux."
+  },
+  {
+    "slug": "pommes-de-terre-ecrasees-oeufs-cheddar",
+    "titre": "Pommes de terre écrasées aux œufs et au cheddar",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand",
+      "famille"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 700
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "cheddar-en-tranches",
+        "quantite_g": 120
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 100
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 25
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre non épluchées en cubes de deux centimètres et mets-les dans un saladier avec trois cuillères d'eau.",
+      "Couvre d'une assiette et cuis 10 minutes au micro-ondes à 900 W, jusqu'à ce qu'une pointe de couteau traverse un cube sans effort.",
+      "Écrase grossièrement à la fourchette avec le beurre, la crème, le sel et le poivre : garde des morceaux, une purée lisse serait tristement uniforme.",
+      "Bats les œufs à la fourchette, verse-les sur l'écrasé, remue et cuis 3 minutes à 900 W en mélangeant chaque minute.",
+      "Pose les tranches de cheddar dessus, remets 1 minute à découvert, puis laisse reposer 2 minutes le temps qu'il fonde complètement."
+    ],
+    "astuce": "Les œufs continuent de cuire hors du micro-ondes : arrête-toi quand ils sont encore un peu baveux."
+  },
+  {
+    "slug": "lentilles-corail-riz-cumin-emmental",
+    "titre": "Lentilles corail et riz au cumin",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "lentilles-corail",
+        "quantite_g": 160
+      },
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 160
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 250
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 80
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 35
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Rince les lentilles et le riz ensemble sous l'eau froide jusqu'à ce que l'eau ressorte claire.",
+      "Mets-les dans un très grand plat creux avec 60 cl d'eau chaude, le sel et le cumin, couvre d'une assiette et cuis 16 minutes au micro-ondes à 900 W.",
+      "Le plat doit être grand et rempli à moitié au maximum : les lentilles corail moussent beaucoup et débordent sinon.",
+      "Ajoute les tomates concassées et l'huile d'olive, remue et remets 2 minutes couvert pour réchauffer l'ensemble.",
+      "Mélange l'emmental et le poivre, puis laisse reposer 3 minutes : le plat épaissit et devient crémeux tout seul."
+    ],
+    "astuce": "Si c'est encore soupeux, laisse reposer cinq minutes de plus à découvert plutôt que de prolonger la cuisson."
+  },
+  {
+    "slug": "gnocchis-cremeux-lardons-microondes",
+    "titre": "Gnocchis crémeux aux lardons",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 11,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "gnocchis",
+        "quantite_g": 500
+      },
+      {
+        "slug": "lardons",
+        "quantite_g": 130
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 120
+      },
+      {
+        "slug": "oignons-eminces-surgeles",
+        "quantite_g": 100
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 40
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Mets les lardons et les oignons surgelés dans un plat creux avec l'huile, couvre et cuis 5 minutes au micro-ondes à 900 W en remuant une fois.",
+      "Ajoute les gnocchis, la crème et 5 cl d'eau, puis remue pour que chaque gnocchi soit enrobé de liquide.",
+      "Couvre et cuis 6 minutes à 900 W : les gnocchis doivent avoir gonflé et ne plus être farineux au centre.",
+      "Mélange l'emmental, sale et poivre, puis laisse reposer 3 minutes couvert pour que la sauce se lie."
+    ],
+    "astuce": "Sans liquide autour d'eux, les gnocchis sèchent et durcissent : garde toujours deux centimètres de crème au fond."
+  },
+  {
+    "slug": "coquillettes-haricots-blancs-parmesan",
+    "titre": "Coquillettes aux haricots blancs et au parmesan",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 13,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "coquillettes",
+        "quantite_g": 240
+      },
+      {
+        "slug": "haricots-blancs-en-conserve",
+        "quantite_g": 400
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 200
+      },
+      {
+        "slug": "parmesan",
+        "quantite_g": 50
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 30
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 12
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Égoutte et rince les haricots blancs, puis écrase la moitié à la fourchette et laisse l'autre moitié entière : la partie écrasée épaissira le plat, l'autre lui donnera de la mâche.",
+      "Mets les coquillettes dans un saladier avec le sel, couvre d'eau chaude du robinet à deux centimètres au-dessus et cuis 10 minutes au micro-ondes à 900 W à découvert, en remuant deux fois.",
+      "Dans un bol à part, mélange les tomates concassées, l'huile d'olive et l'ail écrasé, couvre et cuis 3 minutes à 900 W.",
+      "Égoutte les pâtes en gardant une tasse d'eau de cuisson, puis mélange-les à la tomate et aux haricots, écrasés et entiers, avec la moitié de cette eau.",
+      "Ajoute le parmesan et le poivre, couvre et laisse reposer 4 minutes : les haricots écrasés boivent l'eau de cuisson et le plat devient crémeux sans une goutte de crème."
+    ],
+    "astuce": "Trop épais après le repos, il se détend avec le reste de l'eau de cuisson ; trop liquide, deux minutes de repos de plus le rattrapent."
+  },
+  {
+    "slug": "riz-gratine-thon-tomate-microondes",
+    "titre": "Riz gratiné au thon et à la tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
+    "famille_proteine": "poisson_blanc",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 260
+      },
+      {
+        "slug": "thon-au-naturel",
+        "quantite_g": 200
+      },
+      {
+        "slug": "coulis-de-tomate",
+        "quantite_g": 200
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 100
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Verse le riz dans un plat creux avec 55 cl d'eau chaude et le sel, couvre d'une assiette et cuis 15 minutes au micro-ondes à 900 W.",
+      "Vérifie qu'il n'y a plus d'eau libre au fond : s'il en reste, remue et laisse reposer deux minutes de plus.",
+      "Mélange au riz le coulis de tomate, l'huile d'olive, l'origan, le poivre et le thon égoutté et effeuillé.",
+      "Couvre toute la surface d'emmental râpé et remets 2 minutes à 900 W à découvert, le temps que le fromage fonde en nappe.",
+      "Laisse reposer 3 minutes : le fromage ne dorera pas, mais en tiédissant il forme une couche qui se coupe à la cuillère."
+    ],
+    "astuce": "Pour un dessus moins pâle, mélange une cuillère de chapelure au fromage avant les deux dernières minutes."
+  },
+  {
+    "slug": "pommes-de-terre-ecrasees-sardines",
+    "titre": "Pommes de terre écrasées aux sardines",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "poisson_gras",
+    "ingredients": [
+      {
+        "slug": "sardines-a-l-huile",
+        "quantite_g": 180
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 750
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 120
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 40
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 30
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre non épluchées en cubes de deux centimètres et mets-les dans un saladier avec quatre cuillères d'eau.",
+      "Couvre d'une assiette et cuis 12 minutes au micro-ondes à 900 W, jusqu'à ce qu'un cube s'écrase sans résistance sous la fourchette.",
+      "Jette l'eau restante, ajoute le beurre, la crème, l'huile, le sel et le poivre, et écrase grossièrement.",
+      "Ouvre les boîtes de sardines, retire l'arête centrale si elle te gêne, et mélange les filets en gros morceaux à l'écrasé.",
+      "Presse le citron dessus, remue une fois et remets 2 minutes couvert, juste pour réchauffer sans cuire davantage le poisson."
+    ],
+    "astuce": "Verse aussi l'huile des boîtes de sardines : c'est là que se trouve l'essentiel du goût."
+  },
+  {
+    "slug": "nouilles-tofu-sauce-cacahuete-microondes",
+    "titre": "Nouilles au tofu et sauce cacahuète",
+    "type_repas": "diner",
+    "temps_prep_min": 6,
+    "temps_cuisson_min": 11,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "monde",
+      "proteines"
+    ],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      {
+        "slug": "nouilles-chinoises",
+        "quantite_g": 220
+      },
+      {
+        "slug": "tofu-nature",
+        "quantite_g": 250
+      },
+      {
+        "slug": "beurre-de-cacahuete",
+        "quantite_g": 70
+      },
+      {
+        "slug": "melange-wok-surgele",
+        "quantite_g": 150
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 20
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe le tofu en cubes de deux centimètres et presse-les entre deux feuilles de papier absorbant : sans ça, il reste spongieux.",
+      "Mets le mélange wok surgelé et le tofu dans un plat creux avec l'huile et la sauce soja, couvre et cuis 6 minutes au micro-ondes à 900 W.",
+      "Dans un saladier à part, couvre les nouilles d'eau chaude du robinet et cuis 5 minutes à 900 W à découvert, puis égoutte en gardant une tasse d'eau.",
+      "Délaie le beurre de cacahuète avec cette eau de cuisson jusqu'à obtenir une sauce lisse et coulante.",
+      "Mélange nouilles, tofu, légumes et sauce, poivre, et laisse reposer 2 minutes pour que les nouilles boivent la sauce."
+    ],
+    "astuce": "Si la sauce fige, une cuillère d'eau chaude et un tour de cuillère la remettent d'aplomb."
+  },
+  {
+    "slug": "boulgour-cremeux-poulet-microondes",
+    "titre": "Boulgour crémeux au poulet",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 12,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "poulet",
+    "ingredients": [
+      {
+        "slug": "boulgour",
+        "quantite_g": 260
+      },
+      {
+        "slug": "emince-de-poulet-surgele",
+        "quantite_g": 250
+      },
+      {
+        "slug": "creme-liquide-legere",
+        "quantite_g": 150
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 60
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "bouillon-cube-volaille",
+        "quantite_g": 10
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Émiette le bouillon cube dans 50 cl d'eau chaude et verse le tout sur le boulgour, dans un grand plat creux.",
+      "Pose l'émincé de poulet encore surgelé par-dessus en une seule couche, couvre d'une assiette et cuis 12 minutes au micro-ondes à 900 W.",
+      "Vérifie que le poulet est blanc jusqu'au centre et qu'il n'y a plus de liquide libre autour du boulgour.",
+      "Ajoute la crème, l'emmental, l'huile d'olive et le poivre, puis mélange en séparant les grains à la fourchette.",
+      "Couvre et laisse reposer 5 minutes : le boulgour gonfle encore et absorbe la crème."
+    ],
+    "astuce": "Boulgour encore ferme ? Cinq minutes de repos couvert font plus qu'une minute de cuisson en plus."
+  },
+  {
+    "slug": "pain-perdu-sale-oeufs-comte",
+    "titre": "Pain perdu salé aux œufs et au comté",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 7,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand",
+      "proteines"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "pain-de-mie",
+        "quantite_g": 200
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 300
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 250
+      },
+      {
+        "slug": "comte",
+        "quantite_g": 100
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 35
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Beurre généreusement un plat creux, coupe le pain de mie en gros cubes et tasse-les dedans.",
+      "Bats les œufs avec le lait, le sel et le poivre, verse sur le pain et appuie pour qu'il boive tout le mélange.",
+      "Laisse tremper 3 minutes : un pain qui n'a pas bu donne un dessus mouillé et un fond sec.",
+      "Ajoute le comté coupé en petits dés, couvre d'une assiette et cuis 7 minutes au micro-ondes à 900 W.",
+      "Le centre doit être juste pris et trembler légèrement ; laisse reposer 4 minutes couvert pour finir la cuisson."
+    ],
+    "astuce": "Cuit trop longtemps, l'œuf rend de l'eau et devient caoutchouteux : arrête-toi dès que le centre ne coule plus."
+  },
+  {
+    "slug": "riz-epice-haricots-rouges-cheddar",
+    "titre": "Riz épicé aux haricots rouges et au cheddar",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "monde",
+      "gourmand"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 240
+      },
+      {
+        "slug": "haricots-rouges-en-conserve",
+        "quantite_g": 250
+      },
+      {
+        "slug": "cheddar-en-tranches",
+        "quantite_g": 100
+      },
+      {
+        "slug": "coulis-de-tomate",
+        "quantite_g": 150
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 25
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "piment-en-poudre",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Mets le riz dans un plat creux avec 52 cl d'eau chaude, le sel, le cumin et l'huile, puis couvre d'une assiette.",
+      "Cuis 15 minutes au micro-ondes à 900 W sans soulever : chaque coup d'œil fait perdre la vapeur qui cuit le riz.",
+      "Égoutte et rince les haricots rouges, puis mélange-les au riz avec le coulis de tomate et le piment.",
+      "Pose les tranches de cheddar dessus, remets 2 minutes à découvert et laisse reposer 3 minutes pour qu'il fonde en nappe."
+    ],
+    "astuce": "Ajoute le piment en fin de cuisson : chauffé longtemps, il devient amer plutôt que piquant."
+  },
+  {
+    "slug": "coquillettes-fondues-raclette",
+    "titre": "Coquillettes fondues au fromage à raclette",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 13,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand",
+      "famille"
+    ],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      {
+        "slug": "coquillettes",
+        "quantite_g": 270
+      },
+      {
+        "slug": "fromage-a-raclette",
+        "quantite_g": 150
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 200
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 30
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Émince l'oignon finement, mets-le dans un plat creux avec le beurre, couvre et cuis 4 minutes à 900 W jusqu'à ce qu'il devienne translucide.",
+      "Ajoute les coquillettes, le sel, le lait et 35 cl d'eau chaude, remue et cuis 9 minutes à 900 W à découvert en remuant deux fois.",
+      "Il doit rester deux cuillères de liquide au fond : c'est ce jus d'amidon qui va lier le fromage.",
+      "Coupe le fromage à raclette en lanières et mélange-les aux pâtes brûlantes, hors du micro-ondes, puis poivre.",
+      "Couvre 3 minutes sans chauffer : le fromage fond à la chaleur des pâtes et reste filant au lieu de se séparer."
+    ],
+    "astuce": "Chauffé directement, ce fromage rend son gras : c'est pour ça qu'on le fond hors du micro-ondes."
+  },
+  {
+    "slug": "penne-boeuf-hache-creme-tomate",
+    "titre": "Penne au bœuf haché et à la crème de tomate",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 17,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "proteines",
+      "famille",
+      "gourmand"
+    ],
+    "famille_proteine": "boeuf",
+    "ingredients": [
+      {
+        "slug": "penne",
+        "quantite_g": 260
+      },
+      {
+        "slug": "steak-hache-15",
+        "quantite_g": 250
+      },
+      {
+        "slug": "coulis-de-tomate",
+        "quantite_g": 200
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 80
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "herbes-de-provence",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Écrase le steak haché en petits morceaux dans un plat creux avec l'huile et les herbes de Provence.",
+      "Couvre et cuis 6 minutes au micro-ondes à 900 W en cassant la viande à la fourchette à mi-cuisson : elle grise sans dorer, le coulis rattrapera la couleur.",
+      "Ajoute les penne crus, le coulis de tomate, le sel et 45 cl d'eau chaude, puis remue pour immerger les pâtes.",
+      "Couvre et cuis 11 minutes à 900 W en remuant deux fois, jusqu'à ce que les pâtes soient tendres.",
+      "Mélange la crème et le poivre, puis laisse reposer 3 minutes pour que la sauce s'accroche aux penne."
+    ],
+    "astuce": "Retire une cuillère du gras rendu par la viande avant d'ajouter les pâtes si tu ne veux pas une sauce lourde."
+  },
+  {
+    "slug": "polenta-lardons-champignons",
+    "titre": "Polenta crémeuse aux lardons et aux champignons",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 11,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "polenta",
+        "quantite_g": 200
+      },
+      {
+        "slug": "lardons",
+        "quantite_g": 150
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 350
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 80
+      },
+      {
+        "slug": "champignons-en-conserve",
+        "quantite_g": 200
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 25
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Égoutte les champignons, mets-les dans un plat creux avec les lardons, couvre et cuis 5 minutes à 900 W en remuant une fois.",
+      "Ajoute le lait et 15 cl d'eau, puis verse la polenta en pluie en remuant au fouet pour éviter les grumeaux.",
+      "Cuis 6 minutes à 900 W en remuant toutes les deux minutes, sinon la polenta prend en masse au fond du plat.",
+      "Hors du micro-ondes, ajoute le beurre, l'emmental et le poivre et remue jusqu'à ce que le mélange nappe la cuillère.",
+      "Laisse reposer 3 minutes couvert : la polenta s'épaissit beaucoup, sers-la juste avant qu'elle ne devienne ferme."
+    ],
+    "astuce": "Un fond de lait froid et un coup de fouet détendent une polenta trop prise."
+  },
+  {
+    "slug": "riz-curry-oeufs-brouilles-petits-pois",
+    "titre": "Riz au curry, œufs brouillés et petits pois",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "oeuf",
+    "ingredients": [
+      {
+        "slug": "riz-basmati",
+        "quantite_g": 240
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "creme-liquide-legere",
+        "quantite_g": 150
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 25
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 5
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Rince le riz basmati sous l'eau froide, mets-le dans un plat creux avec 48 cl d'eau chaude, le sel et le curry.",
+      "Couvre d'une assiette et cuis 12 minutes au micro-ondes à 900 W, puis ajoute les petits pois surgelés et remets 3 minutes couvert.",
+      "Bats les œufs avec la crème, verse-les sur le riz brûlant et remue immédiatement pour les répartir partout.",
+      "Cuis 3 minutes à 900 W en remuant chaque minute : les œufs doivent former de petits grains crémeux, pas une omelette.",
+      "Ajoute le beurre, remue et laisse reposer 2 minutes : les œufs finissent de prendre à la chaleur du riz."
+    ],
+    "astuce": "Arrête la cuisson quand les œufs paraissent encore un peu liquides, ils durcissent toujours après."
+  },
+  {
+    "slug": "tortillas-roulees-haricots-rouges-cheddar",
+    "titre": "Tortillas roulées aux haricots rouges et au cheddar",
+    "type_repas": "diner",
+    "temps_prep_min": 8,
+    "temps_cuisson_min": 6,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "monde",
+      "gourmand"
+    ],
+    "famille_proteine": "legumineuse",
+    "ingredients": [
+      {
+        "slug": "tortillas-de-ble",
+        "quantite_g": 220
+      },
+      {
+        "slug": "haricots-rouges-en-conserve",
+        "quantite_g": 250
+      },
+      {
+        "slug": "cheddar-en-tranches",
+        "quantite_g": 130
+      },
+      {
+        "slug": "coulis-de-tomate",
+        "quantite_g": 150
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 80
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Égoutte et rince les haricots rouges, puis écrase-les grossièrement à la fourchette avec le cumin, le sel et le poivre.",
+      "Mélange la crème à cette purée : c'est elle qui empêche la garniture de sécher pendant la cuisson.",
+      "Étale la garniture sur les tortillas, roule-les serré et pose-les côte à côte dans un plat, la fermeture vers le bas.",
+      "Nappe de coulis de tomate, couvre de tranches de cheddar, puis couvre le plat d'une assiette.",
+      "Cuis 6 minutes au micro-ondes à 900 W et laisse reposer 3 minutes : les tortillas restent souples, elles ne croustilleront pas et c'est normal."
+    ],
+    "astuce": "Couvre bien le plat : à découvert, les bords des tortillas durcissent comme du carton."
+  },
+  {
+    "slug": "riz-crevettes-lait-de-coco-microondes",
+    "titre": "Riz aux crevettes et au lait de coco",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
+    "famille_proteine": "fruits_de_mer",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 250
+      },
+      {
+        "slug": "crevettes-surgelees",
+        "quantite_g": 200
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 200
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 20
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 4
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Mets le riz dans un plat creux avec 50 cl d'eau chaude, le sel, le curry et l'huile, puis couvre d'une assiette.",
+      "Cuis 14 minutes au micro-ondes à 900 W sans soulever l'assiette, pour garder toute la vapeur à l'intérieur.",
+      "Verse le lait de coco, remue, pose les crevettes encore surgelées dessus et couvre à nouveau.",
+      "Cuis 4 minutes à 900 W : les crevettes sont prêtes dès qu'elles sont chaudes et fermes, une minute de trop les rend caoutchouteuses.",
+      "Ajoute le beurre, remue et laisse reposer 3 minutes couvert avant de servir."
+    ],
+    "astuce": "Ajoute les crevettes tout à la fin : on ne fait que les réchauffer, pas les cuire deux fois."
+  },
+  {
+    "slug": "spaghetti-pesto-mozzarella-microondes",
+    "titre": "Spaghetti au pesto et à la mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 13,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      {
+        "slug": "spaghetti",
+        "quantite_g": 270
+      },
+      {
+        "slug": "mozzarella",
+        "quantite_g": 200
+      },
+      {
+        "slug": "pesto",
+        "quantite_g": 90
+      },
+      {
+        "slug": "tomate-cerise",
+        "quantite_g": 150
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Casse les spaghetti en deux, mets-les dans un grand saladier et couvre d'eau chaude du robinet à trois centimètres au-dessus.",
+      "Ajoute le sel et cuis 13 minutes au micro-ondes à 900 W à découvert, en remuant deux fois pour que rien ne colle en paquet.",
+      "Égoutte en gardant une petite tasse d'eau de cuisson, puis mélange le pesto, l'huile d'olive et deux cuillères de cette eau.",
+      "Coupe la mozzarella en dés et les tomates cerises en deux, ajoute-les aux pâtes encore brûlantes et poivre.",
+      "Laisse reposer 2 minutes sans chauffer : la mozzarella fond juste assez pour filer, sans rendre son eau."
+    ],
+    "astuce": "Ne remets jamais le pesto à chauffer : le basilic noircit et devient amer."
+  },
+  {
+    "slug": "coquillettes-camembert-noix",
+    "titre": "Coquillettes au camembert fondu et aux noix",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand"
+    ],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      {
+        "slug": "coquillettes",
+        "quantite_g": 240
+      },
+      {
+        "slug": "camembert",
+        "quantite_g": 160
+      },
+      {
+        "slug": "creme-liquide-legere",
+        "quantite_g": 120
+      },
+      {
+        "slug": "noix",
+        "quantite_g": 30
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Mets les coquillettes dans un saladier avec le sel et couvre d'eau chaude du robinet à deux centimètres au-dessus.",
+      "Cuis 10 minutes à 900 W à découvert en remuant deux fois, puis égoutte en gardant deux cuillères d'eau.",
+      "Coupe le camembert en morceaux avec sa croûte et ajoute-le aux pâtes brûlantes avec la crème et le beurre.",
+      "Remue hors du micro-ondes jusqu'à ce que le fromage disparaisse dans la sauce : la chaleur des pâtes suffit à le fondre.",
+      "Concasse les noix, parsème-les avec le poivre et laisse reposer 2 minutes."
+    ],
+    "astuce": "Un camembert bien mûr fond plus vite et donne une sauce plus lisse qu'un camembert encore ferme."
+  },
+  {
+    "slug": "polenta-tomate-mozzarella",
+    "titre": "Polenta à la tomate et à la mozzarella",
+    "type_repas": "diner",
+    "temps_prep_min": 3,
+    "temps_cuisson_min": 10,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand",
+      "monde"
+    ],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      {
+        "slug": "polenta",
+        "quantite_g": 220
+      },
+      {
+        "slug": "mozzarella",
+        "quantite_g": 200
+      },
+      {
+        "slug": "coulis-de-tomate",
+        "quantite_g": 250
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 300
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 30
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 25
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Verse le lait et 20 cl d'eau dans un grand saladier, ajoute le sel, puis la polenta en pluie en remuant au fouet.",
+      "Cuis 6 minutes au micro-ondes à 900 W en remuant toutes les deux minutes : c'est le seul moyen d'éviter les grumeaux ici.",
+      "Ajoute le beurre, remue, étale la polenta dans un plat et laisse reposer 3 minutes pour qu'elle se raffermisse un peu.",
+      "Mélange le coulis de tomate avec l'huile d'olive et l'origan, verse sur la polenta, puis répartis la mozzarella en tranches.",
+      "Cuis 4 minutes à 900 W à découvert et laisse reposer 3 minutes : la mozzarella fond sans dorer, elle doit être brillante et filante."
+    ],
+    "astuce": "Égoutte bien la mozzarella avant de la poser, sinon son eau détrempe la polenta."
+  },
+  {
+    "slug": "nouilles-dinde-creme-moutarde",
+    "titre": "Nouilles à la dinde, crème et moutarde",
+    "type_repas": "diner",
+    "temps_prep_min": 5,
+    "temps_cuisson_min": 14,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
+    "famille_proteine": "dinde",
+    "ingredients": [
+      {
+        "slug": "nouilles-chinoises",
+        "quantite_g": 220
+      },
+      {
+        "slug": "escalope-de-dinde",
+        "quantite_g": 220
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 150
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 25
+      },
+      {
+        "slug": "moutarde",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe les escalopes de dinde en lanières d'un centimètre, plus fines qu'un doigt, pour qu'elles cuisent vite et restent tendres.",
+      "Mets-les dans un plat creux avec la moutarde, la crème et le beurre, couvre et cuis 6 minutes au micro-ondes à 900 W en remuant une fois.",
+      "Ajoute les petits pois surgelés et remets 3 minutes couvert : la dinde doit être blanche à cœur et la sauce frémissante.",
+      "Dans un saladier à part, couvre les nouilles d'eau chaude du robinet et cuis 5 minutes à 900 W, puis égoutte.",
+      "Mélange les nouilles à la sauce, sale, poivre et laisse reposer 2 minutes pour qu'elles s'imprègnent."
+    ],
+    "astuce": "La dinde sèche vite : sors-la dès qu'elle n'est plus rose, la sauce chaude finira de la cuire."
+  },
+  {
+    "slug": "riz-tofu-fume-brocoli-coco",
+    "titre": "Riz au tofu fumé, brocoli et coco",
+    "type_repas": "diner",
+    "temps_prep_min": 2,
+    "temps_cuisson_min": 18,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "monde",
+      "healthy"
+    ],
+    "famille_proteine": "tofu",
+    "ingredients": [
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 250
+      },
+      {
+        "slug": "tofu-fume",
+        "quantite_g": 200
+      },
+      {
+        "slug": "brocoli-surgele",
+        "quantite_g": 200
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 200
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 20
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 5
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
+    ],
+    "etapes": [
+      "Mets le riz dans un plat creux avec 50 cl d'eau chaude, le sel, le curry et l'huile, puis couvre d'une assiette.",
+      "Cuis 13 minutes au micro-ondes à 900 W, puis ajoute le brocoli surgelé et le tofu fumé coupé en cubes, sans remuer.",
+      "Couvre à nouveau et cuis 5 minutes : la vapeur du riz décongèle le brocoli et réchauffe le tofu à cœur.",
+      "Verse le lait de coco, mélange l'ensemble et laisse reposer 3 minutes couvert pour que le riz boive la sauce."
+    ],
+    "astuce": "Le tofu fumé est déjà cuit : plus tu le chauffes, plus il durcit, cinq minutes suffisent."
+  },
+  {
+    "slug": "spaghetti-carbonara-au-bol",
+    "titre": "Spaghetti carbonara au bol",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 15,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
+    "famille_proteine": "porc",
+    "ingredients": [
+      {
+        "slug": "spaghetti",
+        "quantite_g": 280
+      },
+      {
+        "slug": "lardons",
+        "quantite_g": 140
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 120
+      },
+      {
+        "slug": "parmesan",
+        "quantite_g": 50
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 2
+      }
+    ],
+    "etapes": [
+      "Bats les œufs avec le parmesan et beaucoup de poivre dans un bol, et laisse ce mélange de côté à température ambiante.",
+      "Mets les lardons dans une assiette creuse avec l'huile, couvre et cuis 3 minutes à 900 W, puis garde le gras rendu.",
+      "Casse les spaghetti en deux dans un saladier, ajoute le sel, couvre d'eau chaude du robinet et cuis 12 minutes à 900 W.",
+      "Égoutte en gardant une demi-tasse d'eau de cuisson, puis remets les pâtes dans le saladier avec les lardons et leur gras.",
+      "Verse le mélange œufs-parmesan hors du micro-ondes et remue vite avec un peu d'eau de cuisson : la chaleur des pâtes lie la sauce sans la cuire."
+    ],
+    "astuce": "Si tu remets le plat à chauffer après les œufs, tu obtiens des œufs brouillés : la sauce se fait uniquement hors du micro-ondes."
+  },
+  {
+    "slug": "pommes-de-terre-fondantes-raclette",
+    "titre": "Pommes de terre fondantes à la raclette",
+    "type_repas": "diner",
+    "temps_prep_min": 4,
+    "temps_cuisson_min": 16,
+    "portions_base": 2,
+    "materiel": [
+      "micro_ondes"
+    ],
+    "tags": [
+      "gourmand",
+      "famille"
+    ],
+    "famille_proteine": "fromage",
+    "ingredients": [
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 750
+      },
+      {
+        "slug": "fromage-a-raclette",
+        "quantite_g": 200
+      },
+      {
+        "slug": "creme-liquide-legere",
+        "quantite_g": 120
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 35
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes de terre non épluchées en rondelles de cinq millimètres et l'oignon en fines lamelles.",
+      "Range-les en couches dans un plat creux avec le beurre en morceaux, le sel et trois cuillères d'eau.",
+      "Couvre d'une assiette et cuis 13 minutes au micro-ondes à 900 W, jusqu'à ce qu'une rondelle se coupe à la cuillère.",
+      "Verse la crème, poivre, puis couvre toute la surface de tranches de fromage à raclette.",
+      "Remets 3 minutes à découvert et laisse reposer 4 minutes : le fromage ne dorera pas mais formera une couche qui se coupe en parts."
+    ],
+    "astuce": "Des rondelles régulières comptent plus que le temps de cuisson : une tranche épaisse restera dure quand les autres seront fondues."
+  }
+]
