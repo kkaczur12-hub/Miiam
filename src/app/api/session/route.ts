@@ -54,7 +54,11 @@ export async function GET(req: Request) {
     if (compteId) {
       await sql(
         `update users
-         set stripe_customer_id = coalesce($2, stripe_customer_id), abonnement_actif = true
+         set stripe_customer_id = coalesce($2, stripe_customer_id),
+             abonnement_actif = true,
+             -- C'est ici que l'essai commence, pas à l'inscription : la carte vient
+             -- d'être enregistrée. Le coalesce protège un essai déjà entamé.
+             essai_debut = coalesce(essai_debut, now())
          where id = $1`,
         [compteId, clientId]
       );
@@ -62,11 +66,12 @@ export async function GET(req: Request) {
       // Pas de compte : quelqu'un a payé sans en créer un. On rattache par l'e-mail,
       // comme avant, plutôt que de perdre le paiement.
       await sql(
-        `insert into users (email, stripe_customer_id, abonnement_actif)
-         values ($1, $2, true)
+        `insert into users (email, stripe_customer_id, abonnement_actif, essai_debut)
+         values ($1, $2, true, now())
          on conflict (email) do update set
            stripe_customer_id = coalesce(excluded.stripe_customer_id, users.stripe_customer_id),
-           abonnement_actif = true`,
+           abonnement_actif = true,
+           essai_debut = coalesce(users.essai_debut, excluded.essai_debut)`,
         [email, clientId]
       );
     }

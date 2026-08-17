@@ -1,4 +1,6 @@
+import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
+import { accesServeur, NOM_COOKIE } from "@/lib/comptes";
 import { construireListe, coutPortion, type RecetteAvecIngredients, type RepasPourCourses } from "@/lib/courses";
 import { ECHANGE_GAIN_MIN, filtresDurs, remplacer, remplacerMoinsCher, remplacerPar } from "@/lib/moteur";
 import { kcalCible } from "@/lib/nutrition";
@@ -23,6 +25,10 @@ type Remplacement = { clics?: number; cible?: string };
  * l'attente visible de quatre secondes est ajoutée côté écran, volontairement.
  */
 export async function POST(req: Request) {
+  // L'accès se lit sur la session signée : c'est elle qui décide si le détail de la
+  // liste de courses peut quitter le serveur.
+  const acces = accesServeur((await cookies()).get(NOM_COOKIE)?.value);
+
   const corps = (await req.json()) as {
     reponses?: Partial<Reponses>;
     semaine?: string;
@@ -344,7 +350,25 @@ export async function POST(req: Request) {
         },
       ])
     ),
-    courses,
+    // **La liste de courses détaillée ne quitte pas le serveur pour un visiteur
+    // verrouillé.** Elle partait entièrement — vingt-cinq lignes avec quantités,
+    // rayons et prix — alors que c'est la fonction que l'abonnement vend. Le mur
+    // n'était donc pas un mur : il suffisait de lire la réponse de l'API.
+    //
+    // On garde le total, le nombre d'articles et l'économie de placard : ce sont les
+    // chiffres affichés sur l'écran de déverrouillage, et c'est précisément ce qui
+    // donne envie de payer. On retire le détail, qui est ce qu'on paie.
+    courses: acces.debloque
+      ? courses
+      : {
+          total: courses.total,
+          resteAAcheter: courses.resteAAcheter,
+          nbArticles: courses.nbArticles,
+          economiePlacard: courses.economiePlacard,
+          lignes: [],
+          besoins: {},
+          prisAuStock: {},
+        },
     // Un remplacement peut faire sortir du budget : on recalcule le verdict plutôt
     // que de garder celui du plan initial, qui deviendrait un mensonge.
     budget: {

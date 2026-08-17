@@ -1,4 +1,5 @@
 import { cookies } from "next/headers";
+import { accesServeur, NOM_COOKIE } from "@/lib/comptes";
 import { notFound, redirect } from "next/navigation";
 import { formaterQuantite } from "@/lib/courses";
 import { recetteParSlug } from "@/lib/requetes";
@@ -22,7 +23,9 @@ export default async function PageCuisine({ params }: PageProps<"/recette/[slug]
 
   // Le contrôle d'abord, la base ensuite : inutile de charger la bibliothèque
   // pour quelqu'un qu'on va rediriger.
-  if ((await cookies()).get("miam_abonne")?.value !== "1") redirect("/debloquer");
+  // Même règle qu'ailleurs : la session signée, pas le cookie falsifiable.
+  const { debloque } = accesServeur((await cookies()).get(NOM_COOKIE)?.value);
+  if (!debloque) redirect("/debloquer");
 
   const r = await recetteParSlug(slug);
   if (!r) notFound();

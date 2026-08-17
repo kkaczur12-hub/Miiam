@@ -61,19 +61,22 @@ export async function POST(req: Request) {
             `update users
              set stripe_customer_id = coalesce($2, stripe_customer_id),
                  abonnement = coalesce($3, abonnement),
-                 abonnement_actif = true
+                 abonnement_actif = true,
+                 -- L'essai démarre à la confirmation du paiement, jamais à l'inscription.
+                 essai_debut = coalesce(essai_debut, now())
              where id = $1`,
             [compteId, clientId ?? null, formule]
           );
         } else if (email) {
           // Payé sans compte : on rattache par l'e-mail plutôt que de perdre le paiement.
           await sql(
-            `insert into users (email, stripe_customer_id, abonnement, abonnement_actif)
-             values ($1, $2, $3, true)
+            `insert into users (email, stripe_customer_id, abonnement, abonnement_actif, essai_debut)
+             values ($1, $2, $3, true, now())
              on conflict (email) do update set
                stripe_customer_id = coalesce(excluded.stripe_customer_id, users.stripe_customer_id),
                abonnement = coalesce(excluded.abonnement, users.abonnement),
-               abonnement_actif = true`,
+               abonnement_actif = true,
+               essai_debut = coalesce(users.essai_debut, excluded.essai_debut)`,
             [email, clientId ?? null, formule]
           );
         } else {

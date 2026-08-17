@@ -1,4 +1,5 @@
 import { cookies } from "next/headers";
+import { accesServeur, NOM_COOKIE } from "@/lib/comptes";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BoutonFavori } from "@/components/BoutonFavori";
@@ -30,7 +31,10 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
   // Les étapes payantes ne quittent pas le serveur pour un visiteur non abonné :
   // les envoyer floutées en CSS laisserait la barrière tomber d'un clic droit.
   // On ne transmet que la première, celle qu'on montre volontairement.
-  const abonne = (await cookies()).get("miam_abonne")?.value === "1";
+  // La session signée fait autorité, jamais le cookie `miam_abonne` : celui-ci est posé
+  // par le navigateur, donc falsifiable, et une ligne dans la console suffisait à obtenir
+  // les ingrédients et la préparation des 890 recettes.
+  const { debloque: abonne } = accesServeur((await cookies()).get(NOM_COOKIE)?.value);
   const etapes = abonne ? toutesEtapes : toutesEtapes.slice(0, 1);
 
   // Les ingrédients aussi sont derrière le mur : c'est ce qui permet de cuisiner

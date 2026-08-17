@@ -181,12 +181,22 @@ export async function inscrire(emailBrut: string, motDePasse: string): Promise<R
 
     const hash = await bcrypt.hash(motDePasse, COUT_BCRYPT);
 
+    // **L'inscription ne démarre PAS l'essai.**
+    //
+    // Elle le faisait, et c'était une porte ouverte : créer un compte suffisait à obtenir
+    // trois jours d'accès complet sans jamais donner de carte, et il suffisait de revenir
+    // en arrière depuis la page de paiement pour en profiter. Le produit annonce « essai
+    // gratuit 3 jours, carte requise » — la carte fait partie de la promesse, pas de la
+    // petite ligne.
+    //
+    // `essai_debut` est donc posé par la confirmation de Stripe : le webhook
+    // `checkout.session.completed`, ou le retour sur `/api/session`. Un compte fraîchement
+    // créé est un compte verrouillé.
     const ligne = await one<LigneUtilisateur>(
-      `insert into users (email, mot_de_passe_hash, essai_debut, derniere_connexion)
-       values ($1, $2, now(), now())
+      `insert into users (email, mot_de_passe_hash, derniere_connexion)
+       values ($1, $2, now())
        on conflict (email) do update set
          mot_de_passe_hash = excluded.mot_de_passe_hash,
-         essai_debut = coalesce(users.essai_debut, excluded.essai_debut),
          derniere_connexion = now()
        returning id, email, mot_de_passe_hash, essai_debut, abonnement, abonnement_actif`,
       [email, hash]
@@ -311,4 +321,29 @@ export function essaiActif(compte: SessionCompte): boolean {
 export function debloque(compte: SessionCompte | null): boolean {
   if (!compte) return false;
   return compte.abonnement_actif || essaiActif(compte);
+}
+
+/**
+ * L'accès au contenu payant, côté serveur, et **la seule autorité qui compte**.
+ *
+ * Le contenu payant était découpé sur un cookie `miam_abonne=1` posé par le navigateur.
+ * Il était donc falsifiable : une ligne dans la console du navigateur suffisait à obtenir
+ * les ingrédients, la préparation et la liste de courses de 890 recettes. Mesuré : la
+ * fiche recette passait de 24 313 à 25 980 octets rien qu'en ajoutant le cookie à la main.
+ *
+ * On tranche désormais sur la session signée, qu'un visiteur ne peut pas fabriquer sans le
+ * secret du serveur. Le cookie `miam_abonne` continue d'exister pour l'affichage côté
+ * navigateur — savoir s'il faut griser un bouton — mais le serveur ne le croit plus.
+ *
+ * `NEXT_PUBLIC_PAYWALL_MOCK` reste la seule échappatoire, pour le développement local. Il
+ * ne doit jamais être posé en production : il ouvrirait tout gratuitement, et c'est écrit
+ * partout où on peut l'écrire.
+ */
+export function accesServeur(cookieSigne: string | undefined): {
+  compte: SessionCompte | null;
+  debloque: boolean;
+} {
+  const compte = ouvrir(cookieSigne);
+  const maquette = process.env.NEXT_PUBLIC_PAYWALL_MOCK === "1";
+  return { compte, debloque: maquette || debloque(compte) };
 }
