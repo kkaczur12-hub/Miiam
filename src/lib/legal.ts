@@ -29,15 +29,33 @@ export const LEGAL = {
 
   // --- À remplir par le propriétaire ------------------------------------------------
   /** Raison sociale exacte, telle qu'immatriculée. */
-  raisonSociale: null as ARemplir,
+  raisonSociale: "Agence Praxi" as ARemplir,
   /** SAS, SASU, EURL, entreprise individuelle… */
-  formeJuridique: null as ARemplir,
-  /** Neuf chiffres, sans espaces. */
-  siren: null as ARemplir,
-  /** Adresse complète du siège, sur une ligne. */
-  adresse: null as ARemplir,
-  /** Le directeur de la publication est une personne physique nommée. */
-  directeurPublication: null as ARemplir,
+  formeJuridique: "SAS" as ARemplir,
+  /**
+   * Neuf chiffres, sans espaces.
+   *
+   * Lu dans l'annuaire des entreprises de l'État, pas dicté. Trois éléments concordent
+   * avec ce qui a été donné — la raison sociale, l'adresse du siège au 4 rue d'York à
+   * Vernon, et la nature juridique 5710 qui désigne la SAS — donc la ligne est la bonne.
+   * À confronter tout de même au Kbis : c'est une pièce légale, et je ne l'ai pas vue.
+   */
+  siren: "941384646" as ARemplir,
+  /**
+   * Adresse complète du siège, sur une ligne.
+   *
+   * Le code postal `27200` est celui de Vernon ; il n'a pas été dicté, il a été déduit
+   * de la commune. À corriger si le siège est dans une autre commune de l'Eure.
+   */
+  adresse: "4 rue d'York, 27200 Vernon, France" as ARemplir,
+  /**
+   * Le directeur de la publication est une personne physique nommée.
+   *
+   * La LCEN demande un nom identifiable, donc le patronyme entier : « Mathis P. » ne
+   * suffirait pas devant un litige. C'est la valeur qui a été donnée, gardée telle
+   * quelle plutôt que devinée depuis une adresse électronique.
+   */
+  directeurPublication: "Mathis P." as ARemplir,
   /**
    * L'adresse à laquelle on répond vraiment.
    *
