@@ -9,7 +9,25 @@ import { Pool } from "pg";
  */
 const globalForDb = globalThis as unknown as { miamPool?: Pool };
 
-const url = process.env.DATABASE_URL ?? "postgres://miam:miam@localhost:54329/miam";
+const LOCAL_PAR_DEFAUT = "postgres://miam:miam@localhost:54329/miam";
+const url = process.env.DATABASE_URL ?? LOCAL_PAR_DEFAUT;
+
+/**
+ * Le repli local est un confort de développement, et un piège en production.
+ *
+ * Sans `DATABASE_URL`, un déploiement se rabat silencieusement sur `localhost:54329`,
+ * où il n'y a rien, et chaque page qui lit la bibliothèque rend un 500 sans dire
+ * pourquoi. C'est arrivé au premier déploiement : la landing et `/commencer` étaient en
+ * erreur, les pages statiques répondaient, et rien dans les journaux ne nommait la cause.
+ *
+ * On la nomme donc, une fois, au chargement du module.
+ */
+if (process.env.NODE_ENV === "production" && !process.env.DATABASE_URL) {
+  console.error(
+    "[miiam] DATABASE_URL est absente : la base ne sera pas joignable. " +
+      "Renseigne-la dans les variables d'environnement de l'hébergeur — voir DEPLOIEMENT.md."
+  );
+}
 
 /**
  * TLS dès qu'on sort de la machine locale. Supabase, Neon et compagnie l'exigent,

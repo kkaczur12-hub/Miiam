@@ -50,10 +50,48 @@ function lundiProchain(): string {
 }
 
 export default async function Accueil() {
-  // Un seul chargement de la bibliothèque, partagé entre la maquette de
-  // téléphone du hero et la bande « des repas que tu auras envie de cuisiner » :
-  // pas de doublons entre les deux, pour montrer plus de variété.
-  const biblio = await bibliotheque();
+  // La landing doit survivre à une base injoignable.
+  //
+  // C'est la seule page que voit le trafic froid, et elle n'a aucune raison de tomber
+  // avec la base : le récit, les tarifs, la FAQ et le bouton « commencer » n'ont besoin
+  // de rien. Sans ce filet, une base indisponible rend un 500 sur la page d'acquisition
+  // — c'est exactement ce qui est arrivé au premier déploiement, faute de `DATABASE_URL`.
+  //
+  // **Aucun chiffre de repli.** Quand la base manque, on retire l'accroche chiffrée et
+  // la maquette au lieu d'inventer un prix : le prix est la seule promesse que ce
+  // produit vend, et un prix faux la détruirait plus sûrement qu'une page dégradée.
+  let biblio: Awaited<ReturnType<typeof bibliotheque>> = [];
+  let listeMagasins: Awaited<ReturnType<typeof magasins>> = [];
+  let exemple: ReturnType<typeof planifier> | null = null;
+  let moinsChere: (typeof listeMagasins)[number] | undefined;
+
+  try {
+    biblio = await bibliotheque();
+    listeMagasins = await magasins();
+
+    // Le chiffre du hero est CALCULÉ, pas écrit à la main.
+    //
+    // C'est le prix réel d'une semaine complète pour une personne, dans l'enseigne la
+    // moins chère : on compose vraiment le menu, on monte la vraie liste de courses avec
+    // ses paquets entiers, et on affiche ce qu'elle coûte. Un chiffre d'accroche saisi en
+    // dur vieillirait au premier changement de prix, et surtout il serait démenti par le
+    // premier menu généré — c'est-à-dire trente secondes plus tard, sur la seule promesse
+    // que ce produit vend.
+    moinsChere = [...listeMagasins].sort((a, b) => a.coef_prix - b.coef_prix)[0];
+    const coef = moinsChere?.coef_prix ?? 1;
+    exemple = planifier(
+      biblio.map((r) => ({ ...r, cout_portion: coutPortion(r, coef) })),
+      { ...REPONSES_DEFAUT, magasin: moinsChere?.id ?? "", foyer: 1, objectif: "petit_budget", budget: 200 },
+      lundiProchain(),
+      coef
+    );
+  } catch (e) {
+    console.error(
+      "[miiam] la landing s'affiche sans les chiffres : la base est injoignable —",
+      (e as Error).message
+    );
+  }
+
   const avecPhoto = biblio.filter((r) => r.image_url && r.type_repas === "diner");
 
   // On échantillonne au lieu de prendre les premiers.
@@ -84,24 +122,6 @@ export default async function Accueil() {
 
   const pourMaquette = pourVitrine.slice(0, 4);
   const pourEnvie = pourVitrine.slice(4, 10);
-  const listeMagasins = await magasins();
-
-  // Le chiffre du hero est CALCULÉ, pas écrit à la main.
-  //
-  // C'est le prix réel d'une semaine complète pour une personne, dans l'enseigne
-  // la moins chère : on compose vraiment le menu, on monte la vraie liste de
-  // courses avec ses paquets entiers, et on affiche ce qu'elle coûte. Un chiffre
-  // d'accroche saisi en dur vieillirait au premier changement de prix, et surtout
-  // il serait démenti par le premier menu généré — c'est-à-dire trente secondes
-  // plus tard, sur la seule promesse que ce produit vend.
-  const moinsChere = [...listeMagasins].sort((a, b) => a.coef_prix - b.coef_prix)[0];
-  const coef = moinsChere?.coef_prix ?? 1;
-  const exemple = planifier(
-    biblio.map((r) => ({ ...r, cout_portion: coutPortion(r, coef) })),
-    { ...REPONSES_DEFAUT, magasin: moinsChere?.id ?? "", foyer: 1, objectif: "petit_budget", budget: 200 },
-    lundiProchain(),
-    coef
-  );
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -143,14 +163,14 @@ export default async function Accueil() {
         <EnTeteLanding />
         <SectionHero
           repas={pourMaquette}
-          prixExemple={exemple.courses.resteAAcheter}
-          nbRepas={exemple.resultat.menu.nb_recettes}
+          prixExemple={exemple?.courses.resteAAcheter ?? null}
+          nbRepas={exemple?.resultat.menu.nb_recettes ?? 15}
           nbRecettes={biblio.length}
           enseigne={moinsChere?.nom ?? ""}
         />
-        <SectionEnseignes magasins={listeMagasins} />
+        {listeMagasins.length > 0 && <SectionEnseignes magasins={listeMagasins} />}
         <SectionCommentCaMarche />
-        <SectionRecettesEnvie recettes={pourEnvie} />
+        {pourEnvie.length > 0 && <SectionRecettesEnvie recettes={pourEnvie} />}
         <SectionPrix />
         <SectionFAQ />
         <SectionCTAFinal />

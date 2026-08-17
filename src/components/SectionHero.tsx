@@ -28,7 +28,15 @@ export function SectionHero({
   enseigne,
 }: {
   repas: RepasMaquette[];
-  prixExemple: number;
+  /**
+   * Le prix réel d'une semaine, ou `null` si la base est injoignable.
+   *
+   * `null` n'est pas un cas théorique : c'est ce qui arrive quand la base tombe, et la
+   * landing est la seule page que voit le trafic froid. On préfère alors une accroche
+   * sans chiffre à une page en erreur — mais **jamais un chiffre de repli**, qui serait
+   * un prix inventé sur la seule promesse que ce produit vend.
+   */
+  prixExemple: number | null;
   nbRepas: number;
   /**
    * Compté en base, pas écrit à la main. Le chiffre était figé à « 520 recettes » et
@@ -42,14 +50,24 @@ export function SectionHero({
     <section className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 px-5 pb-16 pt-4 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:pb-24 lg:pt-6">
       <div>
         <h1 className="text-[2.75rem] leading-[1.02] text-sapin sm:text-[3.5rem]">
-          {nbRepas} repas pour la semaine.
-          <br />
-          <span className="text-vert-vif">{euros(prixExemple, 0)} de courses.</span>
+          {prixExemple === null ? (
+            <>
+              15 repas pour la semaine.
+              <br />
+              <span className="text-vert-vif">Le prix des courses avant d&apos;acheter.</span>
+            </>
+          ) : (
+            <>
+              {nbRepas} repas pour la semaine.
+              <br />
+              <span className="text-vert-vif">{euros(prixExemple, 0)} de courses.</span>
+            </>
+          )}
         </h1>
 
         <p className="mt-3 max-w-md text-[1.0625rem] leading-snug text-texte-doux">
           Tu sais ce que tu manges et ce que tu paies, avant d&apos;aller au magasin.
-          {enseigne && (
+          {prixExemple !== null && enseigne && (
             <span className="block text-[0.9375rem]">
               Exemple pour une personne, du lundi au vendredi, chez {enseigne}.
             </span>
@@ -79,11 +97,14 @@ export function SectionHero({
             « +5 600 foyers nous font confiance » serait un mensonge. On ne montre
             que du vérifiable. */}
         <p className="mt-4 text-[0.875rem] text-texte-doux">
-          {nbRecettes} recettes · essai gratuit 3 jours · résiliation en un clic
+          {nbRecettes > 0 && `${nbRecettes} recettes · `}essai gratuit 3 jours · résiliation
+          en un clic
         </p>
       </div>
 
-      <MaquetteTelephone repas={repas} cout={prixExemple} />
+      {repas.length > 0 && prixExemple !== null && (
+        <MaquetteTelephone repas={repas} cout={prixExemple} />
+      )}
     </section>
   );
 }
