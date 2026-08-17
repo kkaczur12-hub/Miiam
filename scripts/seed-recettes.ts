@@ -198,6 +198,18 @@ async function main() {
       if (calc.cout > 8)
         avertissements.push(`${r.slug} : ${calc.cout.toFixed(2)} € la portion — cher pour le produit`);
 
+      // Les étapes ne doivent pas réclamer un appareil que la recette ne déclare pas.
+      //
+      // Le matériel est un filtre dur : quelqu'un qui n'a qu'une mijoteuse ne verra que
+      // des recettes `["mijoteuse"]`. Si l'une d'elles dit « fais revenir à la poêle »,
+      // le filtre a bien fonctionné et le produit est cassé quand même — c'est pire
+      // qu'un filtre absent, parce que la personne a fait confiance. Un lot entier
+      // avait failli passer avec des pâtes bouillies dans un gratin « four seul ».
+      for (const manque of materielImplicite(r.etapes, r.materiel))
+        avertissements.push(
+          `${r.slug} : les étapes supposent ${manque}, absent de materiel [${r.materiel.join(", ")}]`
+        );
+
       // Cohérence entre la protéine annoncée et les ingrédients réellement présents.
       const famillesPresentes = new Set(
         r.ingredients
@@ -358,6 +370,55 @@ function calculer(r: Recette, parSlug: Map<string, IngredientBase>): Calculs {
     regimes: REGIMES.filter((reg) => !exclus.has(reg)),
     familleDeduite: meilleureFamille,
   };
+}
+
+/**
+ * Les appareils que le texte des étapes réclame implicitement.
+ *
+ * Les motifs sont volontairement étroits, parce qu'un contrôle qui crie pour rien finit
+ * ignoré. La première version en produisait 35, dont 33 faux : elle relevait
+ * « Préchauffe » sur des recettes à l'air fryer — qui se préchauffe aussi — et le mot
+ * « plaque » sur des pizzas, où il désigne la plaque de cuisson qu'on met **dans** le
+ * four. Les deux pièges sont écartés ici, avec deux autres : « fourchette » contient
+ * « four », et « poêlée » est un nom de plat autant qu'un ustensile.
+ */
+const INDICES_MATERIEL: { materiel: string; nom: string; motif: RegExp }[] = [
+  {
+    materiel: "plaque",
+    nom: "une plaque de cuisson",
+    // Pas le mot « plaque » seul : dans une recette au four, c'est la tôle à pâtisserie.
+    // Et « poêlée » est exclu, c'est le nom du plat.
+    motif:
+      /(?:po[êe]le(?![ée])|casserole|sauteuse|faitout|feu (?:vif|doux|moyen)|fais(?:-le)? revenir|faire revenir|porte[rz]? [àa] [ée]bullition|eau bouillante)/i,
+  },
+  {
+    materiel: "four",
+    nom: "un four",
+    // Ni « préchauffe » ni « gratine » : un air fryer se préchauffe et gratine aussi.
+    motif: /(?:enfourne|(?:au|du|le) four\b)/i,
+  },
+  {
+    materiel: "micro_ondes",
+    nom: "un micro-ondes",
+    motif: /micro-?ondes/i,
+  },
+  {
+    materiel: "air_fryer",
+    nom: "un air fryer",
+    motif: /(?:air ?fryer|friteuse [àa] air)/i,
+  },
+  {
+    materiel: "mijoteuse",
+    nom: "une mijoteuse",
+    motif: /(?:mijoteuse|la cuve)/i,
+  },
+];
+
+function materielImplicite(etapes: string[], declare: readonly string[]): string[] {
+  const texte = etapes.join(" ");
+  return INDICES_MATERIEL.filter(
+    (i) => !declare.includes(i.materiel) && i.motif.test(texte)
+  ).map((i) => i.nom);
 }
 
 function round(n: number) {

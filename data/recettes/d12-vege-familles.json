@@ -6,16 +6,39 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 25,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "healthy"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "healthy"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "lentilles-vertes", "quantite_g": 150 },
-      { "slug": "oignon", "quantite_g": 110 },
-      { "slug": "comte", "quantite_g": 60 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "lentilles-vertes",
+        "quantite_g": 150
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "comte",
+        "quantite_g": 60
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Rince les lentilles sous l'eau froide dans une passoire : ça enlève la poussière et évite la mousse à la cuisson.",
@@ -33,18 +56,47 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 25,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "gourmand"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "lentilles-vertes", "quantite_g": 150 },
-      { "slug": "echalote", "quantite_g": 100 },
-      { "slug": "moutarde", "quantite_g": 20 },
-      { "slug": "creme-liquide-legere", "quantite_g": 60 },
-      { "slug": "persil-frais", "quantite_g": 10 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "lentilles-vertes",
+        "quantite_g": 150
+      },
+      {
+        "slug": "echalote",
+        "quantite_g": 100
+      },
+      {
+        "slug": "moutarde",
+        "quantite_g": 20
+      },
+      {
+        "slug": "creme-liquide-legere",
+        "quantite_g": 60
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Pèle les échalotes et coupe-les en fines rondelles ; elles sont plus douces que l'oignon et fondront complètement.",
@@ -62,17 +114,43 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 25,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "healthy"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "healthy"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "lentilles-vertes", "quantite_g": 150 },
-      { "slug": "tomate-cerise", "quantite_g": 200 },
-      { "slug": "feta", "quantite_g": 80 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "vinaigre-de-vin", "quantite_g": 10 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "lentilles-vertes",
+        "quantite_g": 150
+      },
+      {
+        "slug": "tomate-cerise",
+        "quantite_g": 200
+      },
+      {
+        "slug": "feta",
+        "quantite_g": 80
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "vinaigre-de-vin",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Mets les lentilles rincées dans une casserole avec trois fois leur volume d'eau froide et porte à petits bouillons.",
@@ -90,16 +168,39 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 25,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "healthy"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "healthy"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "lentilles-vertes", "quantite_g": 150 },
-      { "slug": "poireau", "quantite_g": 250 },
-      { "slug": "lait-de-coco", "quantite_g": 100 },
-      { "slug": "curry", "quantite_g": 6 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "lentilles-vertes",
+        "quantite_g": 150
+      },
+      {
+        "slug": "poireau",
+        "quantite_g": 250
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 100
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 6
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Fends le poireau en deux dans la longueur et rince l'intérieur sous l'eau : c'est là que la terre se cache.",
@@ -117,17 +218,43 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "healthy"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "healthy"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "lentilles-corail", "quantite_g": 170 },
-      { "slug": "carotte", "quantite_g": 300 },
-      { "slug": "gingembre-frais", "quantite_g": 12 },
-      { "slug": "bouillon-cube-legumes", "quantite_g": 10 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "lentilles-corail",
+        "quantite_g": 170
+      },
+      {
+        "slug": "carotte",
+        "quantite_g": 300
+      },
+      {
+        "slug": "gingembre-frais",
+        "quantite_g": 12
+      },
+      {
+        "slug": "bouillon-cube-legumes",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe les carottes en rondelles fines, d'un demi-centimètre : plus elles sont fines, plus vite le velouté sera prêt.",
@@ -145,18 +272,48 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines", "healthy"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines",
+      "healthy"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "lentilles-corail", "quantite_g": 160 },
-      { "slug": "epinards-surgeles", "quantite_g": 350 },
-      { "slug": "citron", "quantite_g": 60 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "cumin", "quantite_g": 4 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "lentilles-corail",
+        "quantite_g": 160
+      },
+      {
+        "slug": "epinards-surgeles",
+        "quantite_g": 350
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 60
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Écrase les gousses d'ail du plat du couteau et fais-les chauffer avec le cumin dans l'huile, 40 secondes à feu moyen.",
@@ -174,17 +331,43 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "healthy"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "healthy"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "lentilles-corail", "quantite_g": 160 },
-      { "slug": "courge-butternut", "quantite_g": 400 },
-      { "slug": "oignon", "quantite_g": 110 },
-      { "slug": "curcuma", "quantite_g": 4 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "lentilles-corail",
+        "quantite_g": 160
+      },
+      {
+        "slug": "courge-butternut",
+        "quantite_g": 400
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "curcuma",
+        "quantite_g": 4
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe la butternut en cubes de deux centimètres ; garde la peau si elle est fine, elle devient tendre à la cuisson.",
@@ -202,18 +385,48 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines", "monde"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "lentilles-corail", "quantite_g": 160 },
-      { "slug": "tomates-concassees", "quantite_g": 400 },
-      { "slug": "yaourt-grec", "quantite_g": 80 },
-      { "slug": "coriandre-fraiche", "quantite_g": 10 },
-      { "slug": "cumin", "quantite_g": 4 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "lentilles-corail",
+        "quantite_g": 160
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 400
+      },
+      {
+        "slug": "yaourt-grec",
+        "quantite_g": 80
+      },
+      {
+        "slug": "coriandre-fraiche",
+        "quantite_g": 10
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Fais chauffer l'huile avec le cumin 30 secondes à feu moyen, jusqu'à ce que les graines sentent le grillé.",
@@ -231,17 +444,43 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "pois-chiches-en-conserve", "quantite_g": 500 },
-      { "slug": "yaourt-grec", "quantite_g": 100 },
-      { "slug": "paprika", "quantite_g": 5 },
-      { "slug": "ail-en-poudre", "quantite_g": 3 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 500
+      },
+      {
+        "slug": "yaourt-grec",
+        "quantite_g": 100
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 5
+      },
+      {
+        "slug": "ail-en-poudre",
+        "quantite_g": 3
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Égoutte les pois chiches et sèche-les dans un torchon : l'eau qui reste les fait bouillir au lieu de dorer.",
@@ -259,18 +498,47 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 18,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "monde"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "pois-chiches-en-conserve", "quantite_g": 500 },
-      { "slug": "poivron-rouge", "quantite_g": 160 },
-      { "slug": "tomates-concassees", "quantite_g": 200 },
-      { "slug": "oignon", "quantite_g": 110 },
-      { "slug": "cumin", "quantite_g": 4 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 500
+      },
+      {
+        "slug": "poivron-rouge",
+        "quantite_g": 160
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 200
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe le poivron en lanières d'un centimètre et l'oignon en demi-lunes, sans chercher la précision.",
@@ -288,17 +556,43 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "pois-chiches-en-conserve", "quantite_g": 480 },
-      { "slug": "feta", "quantite_g": 80 },
-      { "slug": "tomate-cerise", "quantite_g": 200 },
-      { "slug": "origan", "quantite_g": 2 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 480
+      },
+      {
+        "slug": "feta",
+        "quantite_g": 80
+      },
+      {
+        "slug": "tomate-cerise",
+        "quantite_g": 200
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 2
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe les tomates cerises en deux et fais-les fondre 5 minutes dans l'huile chaude, face coupée vers le bas.",
@@ -316,16 +610,40 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines", "monde"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "pois-chiches-en-conserve", "quantite_g": 500 },
-      { "slug": "haricots-verts-surgeles", "quantite_g": 300 },
-      { "slug": "lait-de-coco", "quantite_g": 100 },
-      { "slug": "curry", "quantite_g": 5 },
-      { "slug": "huile-d-olive", "quantite_g": 10 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 500
+      },
+      {
+        "slug": "haricots-verts-surgeles",
+        "quantite_g": 300
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 100
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 5
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Fais chauffer l'huile avec le curry dans une sauteuse, 30 secondes, le temps que l'odeur monte.",
@@ -343,18 +661,47 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 25,
     "portions_base": 2,
-    "materiel": ["four"],
-    "tags": ["proteines", "monde"],
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "pois-chiches-en-conserve", "quantite_g": 480 },
-      { "slug": "aubergine", "quantite_g": 300 },
-      { "slug": "yaourt-grec", "quantite_g": 80 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "cumin", "quantite_g": 4 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "pois-chiches-en-conserve",
+        "quantite_g": 480
+      },
+      {
+        "slug": "aubergine",
+        "quantite_g": 300
+      },
+      {
+        "slug": "yaourt-grec",
+        "quantite_g": 80
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "cumin",
+        "quantite_g": 4
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Préchauffe le four à 220 °C : en dessous, l'aubergine cuit à la vapeur au lieu de rôtir.",
@@ -372,17 +719,43 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "monde"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
-      { "slug": "riz-blanc", "quantite_g": 140 },
-      { "slug": "oignon", "quantite_g": 110 },
-      { "slug": "piment-en-poudre", "quantite_g": 2 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "haricots-rouges-en-conserve",
+        "quantite_g": 400
+      },
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 140
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "piment-en-poudre",
+        "quantite_g": 2
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Fais revenir l'oignon émincé 4 minutes dans l'huile à feu moyen, jusqu'à ce qu'il devienne doré sur les bords.",
@@ -400,17 +773,43 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "gourmand"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
-      { "slug": "poivron-vert", "quantite_g": 150 },
-      { "slug": "emmental-rape", "quantite_g": 60 },
-      { "slug": "oignon", "quantite_g": 110 },
-      { "slug": "paprika", "quantite_g": 4 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "haricots-rouges-en-conserve",
+        "quantite_g": 400
+      },
+      {
+        "slug": "poivron-vert",
+        "quantite_g": 150
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 60
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 4
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Coupe le poivron vert en dés d'un centimètre et l'oignon en petits morceaux de la même taille.",
@@ -428,18 +827,47 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 18,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "gourmand"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "haricots-rouges-en-conserve", "quantite_g": 420 },
-      { "slug": "champignon-de-paris", "quantite_g": 250 },
-      { "slug": "creme-fraiche-epaisse", "quantite_g": 60 },
-      { "slug": "oignon", "quantite_g": 110 },
-      { "slug": "thym", "quantite_g": 2 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "haricots-rouges-en-conserve",
+        "quantite_g": 420
+      },
+      {
+        "slug": "champignon-de-paris",
+        "quantite_g": 250
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 60
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "thym",
+        "quantite_g": 2
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Essuie les champignons avec un papier au lieu de les laver, puis coupe-les en quatre.",
@@ -457,18 +885,47 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 12,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "famille"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
     "famille_proteine": "legumineuse",
     "ingredients": [
-      { "slug": "haricots-rouges-en-conserve", "quantite_g": 400 },
-      { "slug": "oeufs", "quantite_g": 60 },
-      { "slug": "chapelure", "quantite_g": 50 },
-      { "slug": "oignon", "quantite_g": 110 },
-      { "slug": "paprika", "quantite_g": 4 },
-      { "slug": "huile-de-tournesol", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "haricots-rouges-en-conserve",
+        "quantite_g": 400
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 60
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 50
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 4
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Égoutte les haricots et écrase-les à la fourchette en laissant un tiers entier, pour que les galettes tiennent.",
@@ -486,16 +943,40 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines", "monde"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": "tofu",
     "ingredients": [
-      { "slug": "tofu-nature", "quantite_g": 300 },
-      { "slug": "riz-blanc", "quantite_g": 140 },
-      { "slug": "sauce-soja", "quantite_g": 25 },
-      { "slug": "gingembre-frais", "quantite_g": 10 },
-      { "slug": "huile-de-tournesol", "quantite_g": 15 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "tofu-nature",
+        "quantite_g": 300
+      },
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 140
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 25
+      },
+      {
+        "slug": "gingembre-frais",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Mets le riz à cuire dans deux fois son volume d'eau, à couvert et à feu très doux, pendant 12 minutes.",
@@ -513,18 +994,47 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "gourmand"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
     "famille_proteine": "tofu",
     "ingredients": [
-      { "slug": "tofu-nature", "quantite_g": 250 },
-      { "slug": "polenta", "quantite_g": 100 },
-      { "slug": "tomates-concassees", "quantite_g": 400 },
-      { "slug": "oignon", "quantite_g": 110 },
-      { "slug": "origan", "quantite_g": 2 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "tofu-nature",
+        "quantite_g": 250
+      },
+      {
+        "slug": "polenta",
+        "quantite_g": 100
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 400
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 2
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe le tofu en cubes de deux centimètres et fais-les dorer 6 minutes dans l'huile chaude, en les retournant une fois.",
@@ -542,17 +1052,43 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "healthy"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "healthy"
+    ],
     "famille_proteine": "tofu",
     "ingredients": [
-      { "slug": "tofu-nature", "quantite_g": 250 },
-      { "slug": "poivron-rouge", "quantite_g": 160 },
-      { "slug": "riz-blanc", "quantite_g": 120 },
-      { "slug": "oignon", "quantite_g": 110 },
-      { "slug": "paprika", "quantite_g": 5 },
-      { "slug": "huile-de-tournesol", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "tofu-nature",
+        "quantite_g": 250
+      },
+      {
+        "slug": "poivron-rouge",
+        "quantite_g": 160
+      },
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 120
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 5
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Lance le riz dans deux fois son volume d'eau, couvercle fermé, feu au minimum, pour 12 minutes.",
@@ -570,17 +1106,43 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 25,
     "portions_base": 2,
-    "materiel": ["four"],
-    "tags": ["proteines", "famille"],
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
     "famille_proteine": "tofu",
     "ingredients": [
-      { "slug": "tofu-nature", "quantite_g": 250 },
-      { "slug": "chapelure", "quantite_g": 60 },
-      { "slug": "haricots-verts-surgeles", "quantite_g": 300 },
-      { "slug": "ail-en-poudre", "quantite_g": 3 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "tofu-nature",
+        "quantite_g": 250
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 60
+      },
+      {
+        "slug": "haricots-verts-surgeles",
+        "quantite_g": 300
+      },
+      {
+        "slug": "ail-en-poudre",
+        "quantite_g": 3
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Préchauffe le four à 210 °C et presse le tofu 5 minutes sous une assiette lestée pour en chasser l'eau.",
@@ -598,18 +1160,47 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 18,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "monde"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": "tofu",
     "ingredients": [
-      { "slug": "tofu-nature", "quantite_g": 250 },
-      { "slug": "epinards-surgeles", "quantite_g": 300 },
-      { "slug": "lait-de-coco", "quantite_g": 120 },
-      { "slug": "riz-blanc", "quantite_g": 100 },
-      { "slug": "curcuma", "quantite_g": 4 },
-      { "slug": "huile-de-tournesol", "quantite_g": 10 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "tofu-nature",
+        "quantite_g": 250
+      },
+      {
+        "slug": "epinards-surgeles",
+        "quantite_g": 300
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 120
+      },
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 100
+      },
+      {
+        "slug": "curcuma",
+        "quantite_g": 4
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Mets le riz à cuire dans deux fois son volume d'eau, couvert, feu minimum, 12 minutes.",
@@ -627,17 +1218,43 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 25,
     "portions_base": 2,
-    "materiel": ["four"],
-    "tags": ["proteines", "gourmand"],
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
     "famille_proteine": "tofu",
     "ingredients": [
-      { "slug": "tofu-fume", "quantite_g": 250 },
-      { "slug": "pomme-de-terre", "quantite_g": 400 },
-      { "slug": "moutarde", "quantite_g": 25 },
-      { "slug": "thym", "quantite_g": 2 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "tofu-fume",
+        "quantite_g": 250
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 400
+      },
+      {
+        "slug": "moutarde",
+        "quantite_g": 25
+      },
+      {
+        "slug": "thym",
+        "quantite_g": 2
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Préchauffe le four à 220 °C et coupe les pommes de terre en quartiers fins, sans les éplucher.",
@@ -655,17 +1272,43 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 10,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
     "famille_proteine": "oeuf",
     "ingredients": [
-      { "slug": "oeufs", "quantite_g": 240 },
-      { "slug": "comte", "quantite_g": 70 },
-      { "slug": "petits-pois-surgeles", "quantite_g": 200 },
-      { "slug": "ciboulette-fraiche", "quantite_g": 10 },
-      { "slug": "beurre", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "comte",
+        "quantite_g": 70
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "ciboulette-fraiche",
+        "quantite_g": 10
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Plonge les petits pois congelés 3 minutes dans l'eau bouillante, puis égoutte-les soigneusement.",
@@ -683,17 +1326,43 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "monde"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": "oeuf",
     "ingredients": [
-      { "slug": "oeufs", "quantite_g": 300 },
-      { "slug": "lait-de-coco", "quantite_g": 120 },
-      { "slug": "riz-blanc", "quantite_g": 120 },
-      { "slug": "oignon", "quantite_g": 110 },
-      { "slug": "curry", "quantite_g": 5 },
-      { "slug": "huile-de-tournesol", "quantite_g": 10 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "oeufs",
+        "quantite_g": 300
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 120
+      },
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 120
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 110
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 5
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Plonge les œufs dans l'eau bouillante et compte exactement 9 minutes pour un jaune juste pris, pas crayeux.",
@@ -711,20 +1380,43 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["four"],
-    "tags": ["proteines", "gourmand"],
+    "materiel": [
+      "four"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
     "famille_proteine": "oeuf",
     "ingredients": [
-      { "slug": "oeufs", "quantite_g": 300 },
-      { "slug": "epinards-surgeles", "quantite_g": 350 },
-      { "slug": "creme-fraiche-epaisse", "quantite_g": 80 },
-      { "slug": "emmental-rape", "quantite_g": 50 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "oeufs",
+        "quantite_g": 300
+      },
+      {
+        "slug": "epinards-surgeles",
+        "quantite_g": 350
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 80
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 50
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
-      "Préchauffe le four à 180 °C et fais décongeler les épinards 5 minutes dans une casserole à feu moyen.",
-      "Presse-les fortement dans une passoire : l'eau qu'ils gardent noierait les œufs et allongerait la cuisson.",
+      "Préchauffe le four à 180 °C. Mets les épinards surgelés dans une passoire et fais couler de l'eau chaude du robinet dessus 2 minutes pour les détacher.",
+      "Presse-les fortement contre la passoire avec le dos d'une cuillère : l'eau qu'ils gardent noierait les œufs et allongerait la cuisson.",
       "Mélange-les à la crème, sale, poivre, puis répartis dans deux petits plats à four ou deux ramequins larges.",
       "Creuse deux nids par plat avec le dos d'une cuillère et casse un œuf dans chacun, sans crever le jaune.",
       "Parsème l'emmental et enfourne 20 minutes : le blanc doit être opaque et le jaune encore tremblotant au centre."
@@ -738,18 +1430,47 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "famille"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
     "famille_proteine": "oeuf",
     "ingredients": [
-      { "slug": "oeufs", "quantite_g": 240 },
-      { "slug": "pomme-de-terre", "quantite_g": 500 },
-      { "slug": "lait-demi-ecreme", "quantite_g": 60 },
-      { "slug": "emmental-rape", "quantite_g": 40 },
-      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
-      { "slug": "beurre", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 500
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 60
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 40
+      },
+      {
+        "slug": "ciboulette-fraiche",
+        "quantite_g": 8
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe les pommes de terre en cubes de trois centimètres et fais-les cuire 18 minutes dans l'eau salée bouillante.",
@@ -767,16 +1488,39 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 18,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "gourmand"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
     "famille_proteine": "oeuf",
     "ingredients": [
-      { "slug": "oeufs", "quantite_g": 300 },
-      { "slug": "poireau", "quantite_g": 250 },
-      { "slug": "chevre-buche", "quantite_g": 70 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "oeufs",
+        "quantite_g": 300
+      },
+      {
+        "slug": "poireau",
+        "quantite_g": 250
+      },
+      {
+        "slug": "chevre-buche",
+        "quantite_g": 70
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Fends les poireaux en deux, rince l'intérieur et coupe-les en demi-rondelles fines.",
@@ -794,17 +1538,43 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
     "famille_proteine": "oeuf",
     "ingredients": [
-      { "slug": "oeufs", "quantite_g": 240 },
-      { "slug": "gnocchis", "quantite_g": 300 },
-      { "slug": "courgette", "quantite_g": 300 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "oeufs",
+        "quantite_g": 240
+      },
+      {
+        "slug": "gnocchis",
+        "quantite_g": 300
+      },
+      {
+        "slug": "courgette",
+        "quantite_g": 300
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Verse les gnocchis crus directement dans la poêle avec l'huile chaude, sans les faire bouillir avant.",
@@ -822,17 +1592,43 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "gourmand"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "polenta", "quantite_g": 160 },
-      { "slug": "comte", "quantite_g": 80 },
-      { "slug": "champignon-de-paris", "quantite_g": 250 },
-      { "slug": "lait-demi-ecreme", "quantite_g": 200 },
-      { "slug": "beurre", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "polenta",
+        "quantite_g": 160
+      },
+      {
+        "slug": "comte",
+        "quantite_g": 80
+      },
+      {
+        "slug": "champignon-de-paris",
+        "quantite_g": 250
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 200
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe les champignons en lamelles et fais-les sauter 7 minutes dans le beurre à feu vif, sans les saler.",
@@ -850,18 +1646,48 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 25,
     "portions_base": 2,
-    "materiel": ["plaque", "four"],
-    "tags": ["proteines", "famille"],
+    "materiel": [
+      "plaque",
+      "four"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "chou-fleur", "quantite_g": 600 },
-      { "slug": "cheddar-en-tranches", "quantite_g": 100 },
-      { "slug": "lait-demi-ecreme", "quantite_g": 150 },
-      { "slug": "farine", "quantite_g": 20 },
-      { "slug": "beurre", "quantite_g": 20 },
-      { "slug": "ail-en-poudre", "quantite_g": 2 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "chou-fleur",
+        "quantite_g": 600
+      },
+      {
+        "slug": "cheddar-en-tranches",
+        "quantite_g": 100
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 150
+      },
+      {
+        "slug": "farine",
+        "quantite_g": 20
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 20
+      },
+      {
+        "slug": "ail-en-poudre",
+        "quantite_g": 2
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Préchauffe le four à 210 °C et détache le chou-fleur en petits bouquets de la taille d'une bouchée.",
@@ -879,17 +1705,44 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 25,
     "portions_base": 2,
-    "materiel": ["plaque", "four"],
-    "tags": ["proteines", "gourmand"],
+    "materiel": [
+      "plaque",
+      "four"
+    ],
+    "tags": [
+      "proteines",
+      "gourmand"
+    ],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "endive", "quantite_g": 500 },
-      { "slug": "comte", "quantite_g": 100 },
-      { "slug": "lait-demi-ecreme", "quantite_g": 200 },
-      { "slug": "farine", "quantite_g": 20 },
-      { "slug": "beurre", "quantite_g": 20 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "endive",
+        "quantite_g": 500
+      },
+      {
+        "slug": "comte",
+        "quantite_g": 100
+      },
+      {
+        "slug": "lait-demi-ecreme",
+        "quantite_g": 200
+      },
+      {
+        "slug": "farine",
+        "quantite_g": 20
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Préchauffe le four à 200 °C, coupe le pied des endives et retire le cône dur du centre, qui est le plus amer.",
@@ -907,18 +1760,48 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 22,
     "portions_base": 2,
-    "materiel": ["plaque", "four"],
-    "tags": ["proteines", "monde"],
+    "materiel": [
+      "plaque",
+      "four"
+    ],
+    "tags": [
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "feta", "quantite_g": 160 },
-      { "slug": "polenta", "quantite_g": 100 },
-      { "slug": "poivron-rouge", "quantite_g": 160 },
-      { "slug": "oignon-rouge", "quantite_g": 110 },
-      { "slug": "origan", "quantite_g": 3 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "sel", "quantite_g": 2 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "feta",
+        "quantite_g": 160
+      },
+      {
+        "slug": "polenta",
+        "quantite_g": 100
+      },
+      {
+        "slug": "poivron-rouge",
+        "quantite_g": 160
+      },
+      {
+        "slug": "oignon-rouge",
+        "quantite_g": 110
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 3
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Préchauffe le four à 200 °C, coupe le poivron en lanières et l'oignon rouge en pétales épais.",
@@ -936,16 +1819,40 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 8,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "gourmand", "famille"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand",
+      "famille"
+    ],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "pain-de-mie", "quantite_g": 200 },
-      { "slug": "emmental-rape", "quantite_g": 100 },
-      { "slug": "tomate", "quantite_g": 120 },
-      { "slug": "moutarde", "quantite_g": 15 },
-      { "slug": "beurre", "quantite_g": 20 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "pain-de-mie",
+        "quantite_g": 200
+      },
+      {
+        "slug": "emmental-rape",
+        "quantite_g": 100
+      },
+      {
+        "slug": "tomate",
+        "quantite_g": 120
+      },
+      {
+        "slug": "moutarde",
+        "quantite_g": 15
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 20
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe la tomate en rondelles fines et pose-les sur du papier absorbant : l'eau détremperait le pain.",
@@ -963,18 +1870,48 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 12,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines", "gourmand"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines",
+      "gourmand"
+    ],
     "famille_proteine": "fromage",
     "ingredients": [
-      { "slug": "penne", "quantite_g": 200 },
-      { "slug": "ricotta", "quantite_g": 180 },
-      { "slug": "epinards-surgeles", "quantite_g": 200 },
-      { "slug": "parmesan", "quantite_g": 30 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "penne",
+        "quantite_g": 200
+      },
+      {
+        "slug": "ricotta",
+        "quantite_g": 180
+      },
+      {
+        "slug": "epinards-surgeles",
+        "quantite_g": 200
+      },
+      {
+        "slug": "parmesan",
+        "quantite_g": 30
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Fais cuire les penne dans un grand volume d'eau bouillante salée, une minute de moins que le paquet indique.",
@@ -992,17 +1929,44 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines", "healthy"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines",
+      "healthy"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "quinoa", "quantite_g": 200 },
-      { "slug": "petits-pois-surgeles", "quantite_g": 250 },
-      { "slug": "citron", "quantite_g": 60 },
-      { "slug": "persil-frais", "quantite_g": 10 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "quinoa",
+        "quantite_g": 200
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 250
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 60
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Rince le quinoa 30 secondes sous l'eau froide : sa pellicule naturelle est amère et part au rinçage.",
@@ -1020,17 +1984,43 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["proteines", "healthy"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "healthy"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "quinoa", "quantite_g": 200 },
-      { "slug": "courgette", "quantite_g": 400 },
-      { "slug": "graines-de-tournesol", "quantite_g": 40 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "quinoa",
+        "quantite_g": 200
+      },
+      {
+        "slug": "courgette",
+        "quantite_g": 400
+      },
+      {
+        "slug": "graines-de-tournesol",
+        "quantite_g": 40
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Rince le quinoa, mets-le dans 400 ml d'eau salée, couvre et laisse frémir 13 minutes à feu doux.",
@@ -1048,18 +2038,48 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 25,
     "portions_base": 2,
-    "materiel": ["plaque", "four"],
-    "tags": ["proteines", "healthy"],
+    "materiel": [
+      "plaque",
+      "four"
+    ],
+    "tags": [
+      "proteines",
+      "healthy"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "quinoa", "quantite_g": 200 },
-      { "slug": "courge-butternut", "quantite_g": 400 },
-      { "slug": "graines-de-courge", "quantite_g": 30 },
-      { "slug": "oignon-rouge", "quantite_g": 110 },
-      { "slug": "curcuma", "quantite_g": 4 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "quinoa",
+        "quantite_g": 200
+      },
+      {
+        "slug": "courge-butternut",
+        "quantite_g": 400
+      },
+      {
+        "slug": "graines-de-courge",
+        "quantite_g": 30
+      },
+      {
+        "slug": "oignon-rouge",
+        "quantite_g": 110
+      },
+      {
+        "slug": "curcuma",
+        "quantite_g": 4
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Préchauffe le four à 220 °C et coupe la butternut en cubes de deux centimètres, l'oignon rouge en pétales.",
@@ -1077,16 +2097,40 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 12,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines", "monde"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "beurre-de-cacahuete", "quantite_g": 100 },
-      { "slug": "nouilles-chinoises", "quantite_g": 120 },
-      { "slug": "brocoli", "quantite_g": 300 },
-      { "slug": "sauce-soja", "quantite_g": 25 },
-      { "slug": "huile-de-tournesol", "quantite_g": 10 },
-      { "slug": "piment-en-poudre", "quantite_g": 2 }
+      {
+        "slug": "beurre-de-cacahuete",
+        "quantite_g": 100
+      },
+      {
+        "slug": "nouilles-chinoises",
+        "quantite_g": 120
+      },
+      {
+        "slug": "brocoli",
+        "quantite_g": 300
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 25
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "piment-en-poudre",
+        "quantite_g": 2
+      }
     ],
     "etapes": [
       "Détache le brocoli en petits bouquets et coupe la tige en rondelles : elle est aussi bonne que les fleurs.",
@@ -1104,16 +2148,40 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 12,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines", "monde"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines",
+      "monde"
+    ],
     "famille_proteine": null,
     "ingredients": [
-      { "slug": "graines-de-courge", "quantite_g": 80 },
-      { "slug": "riz-blanc", "quantite_g": 130 },
-      { "slug": "melange-wok-surgele", "quantite_g": 300 },
-      { "slug": "sauce-soja", "quantite_g": 25 },
-      { "slug": "huile-de-tournesol", "quantite_g": 10 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "graines-de-courge",
+        "quantite_g": 80
+      },
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 130
+      },
+      {
+        "slug": "melange-wok-surgele",
+        "quantite_g": 300
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 25
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Fais cuire le riz 12 minutes dans deux fois son volume d'eau, à couvert et à feu minimum.",
