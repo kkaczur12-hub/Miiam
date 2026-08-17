@@ -1,6 +1,6 @@
 import { construireListe, type Liste, type RecetteAvecIngredients, type RepasPourCourses, type Stock } from "./courses";
 import { construireMenu, type ResultatMenu } from "./moteur";
-import { kcalCible } from "./nutrition";
+import { kcalCible, partJournee } from "./nutrition";
 import { NB_JOURS, type LigneCourses, type Reponses } from "./types";
 
 /**
@@ -120,11 +120,14 @@ export function planifier(
   //
   // 90 % : assez pour bloquer la dérive, assez souple pour ne pas rejeter une
   // semaine honnête que l'arrondi des portions place juste sous la cible.
-  const kcalCibleSemaine = kcalCible(reponses.objectif, reponses.appetit) * NB_JOURS;
+  // La cible porte sur les repas qu'on planifie, pas sur la journée entière : quelqu'un
+  // qui ne nous demande que le dîner prend ses deux autres repas ailleurs.
+  const kcalCibleSemaine =
+    kcalCible(reponses.objectif, reponses.appetit) * partJournee(reponses.repas) * NB_JOURS;
   const plancherKcal = kcalCibleSemaine * 0.9;
 
   for (const pression of PALIERS) {
-    const resultat = construireMenu(bibliotheque, reponses, semaine, [], pression);
+    const resultat = construireMenu(bibliotheque, reponses, semaine, [], pression, coefMagasin);
     const courses = listePour(resultat, coefMagasin, options.stock, options.coefPortion ?? 1);
     const kcal = kcalDeLaSemaine(resultat);
     const essai = { resultat, courses, kcal };
@@ -138,9 +141,28 @@ export function planifier(
     if (!meilleur || courses.resteAAcheter < meilleur.courses.resteAAcheter)
       meilleur = essai;
 
-    // En mode « moins cher », le budget n'est plus une ligne d'arrivée : on note au
-    // passage le menu que la boucle normale aurait retenu, et on continue.
-    if (!retenu && courses.resteAAcheter <= cible) {
+    // **La décision se prend sur des prix nationaux, jamais sur ceux de l'enseigne.**
+    //
+    // C'est le correctif du défaut le plus déroutant qu'on ait eu. La boucle comparait le
+    // total dans l'enseigne choisie au budget ; elle s'arrêtait donc à un palier différent
+    // selon l'enseigne, et rendait un menu différent. Résultat mesuré : passer de Lidl à
+    // Aldi — l'enseigne moins chère — faisait monter la note de 39,46 € à 46,03 € et
+    // basculer l'écran sur « au-dessus de ton budget ». Choisir moins cher coûtait plus
+    // cher, ce qui est le contraire de ce que ce produit vend.
+    //
+    // Cela rendait faux, du même coup, le comparateur qui annonce « le même panier dans
+    // les neuf enseignes » : ce n'était pas le même panier.
+    //
+    // En divisant par le coefficient, on compare toujours le même panier au même budget.
+    // Le menu devient donc identique dans les neuf enseignes, et le total exactement
+    // proportionnel : la moins chère est toujours la moins chère.
+    //
+    // Le renoncement est assumé : dans une enseigne bon marché, on ne dépense pas la marge
+    // gagnée pour offrir un menu plus riche. On rend un panier moins cher que le budget, ce
+    // qui est le bon sens de l'erreur. Et dans une enseigne chère, l'écran dit franchement
+    // qu'on dépasse et explique quoi changer.
+    const coutNational = courses.resteAAcheter / (coefMagasin || 1);
+    if (!retenu && coutNational <= cible) {
       retenu = essai;
       if (!options.moinsCher) break;
     }

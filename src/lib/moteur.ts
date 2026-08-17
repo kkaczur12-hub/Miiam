@@ -42,8 +42,25 @@ function generateur(graine: number) {
   };
 }
 
+/**
+ * La graine du tirage — **sans le magasin, et c'est un correctif de fond.**
+ *
+ * Le magasin en faisait partie, donc changer d'enseigne rebattait tout le menu. Or le
+ * coefficient d'enseigne est un multiplicateur uniforme sur tous les prix : il ne peut pas
+ * changer quel plat est le moins cher, seulement ce que l'ensemble coûte. Le menu n'avait
+ * donc aucune raison de bouger, et il bougeait quand même.
+ *
+ * Le résultat était absurde et visible à l'écran. Mesuré sur un même profil, budget 40 € :
+ * Leclerc (coefficient 0,92) sortait à 51,33 € et une enseigne à coefficient 1,00 à
+ * 50,17 € — l'enseigne la plus chère devenait la moins chère. Et surtout, passer de Lidl à
+ * Aldi faisait monter la note de 39,46 € à 46,03 €, en la faisant dépasser le budget :
+ * choisir le magasin moins cher coûtait plus cher.
+ *
+ * Cela rendait faux, du même coup, le comparateur qui annonce « le même panier dans les
+ * neuf enseignes » : ce n'était pas le même panier.
+ */
 export function graineDepuisReponses(r: Reponses, semaine: string): number {
-  const texte = JSON.stringify([r.magasin, r.repas, r.foyer, r.budget, r.equipement, r.objectif, r.regime, r.ambiances, semaine]);
+  const texte = JSON.stringify([r.repas, r.foyer, r.budget, r.equipement, r.objectif, r.regime, r.ambiances, semaine]);
   let h = 2166136261;
   for (let i = 0; i < texte.length; i++) {
     h ^= texte.charCodeAt(i);
@@ -86,7 +103,7 @@ export function filtresDurs<T extends Recipe>(recettes: T[], r: Reponses): T[] {
  * calorique et aux goûts ; à 1 on sacrifie tout le reste au prix. La boucle qui
  * la fait monter est dans planifier.ts — ici on se contente d'en tenir compte.
  */
-function score(rec: Recipe, kcalVisees: number, r: Reponses, pression = 0): number {
+function score(rec: Recipe, kcalVisees: number, r: Reponses, pression = 0, coefPrix = 1): number {
   let s = 100;
 
   // L'écart à la cible calorique reste **symétrique**, et c'est délibéré.
@@ -111,7 +128,18 @@ function score(rec: Recipe, kcalVisees: number, r: Reponses, pression = 0): numb
   // — cinq jours, trois créneaux — et moins si la personne n'en a pas choisi trois.
   // En dessous de 55 €, chaque euro par portion pèse lourd.
   const serre = r.objectif === "petit_budget" || r.budget <= 55;
-  s -= rec.cout_portion * ((serre ? 3 : 0) + pression * 9);
+
+  // Le prix est **ramené au national** avant d'entrer dans le score, et c'est le dernier
+  // endroit par lequel l'enseigne fuyait dans la composition du menu.
+  //
+  // `cout_portion` arrive multiplié par le coefficient de l'enseigne, pour que chaque plat
+  // affiche son prix là où la personne fait ses courses. Mais les autres termes du score —
+  // l'écart calorique, les ambiances, les favoris, le temps — ne sont pas multipliés, eux.
+  // Le rapport de force entre le prix et le reste se déplaçait donc avec l'enseigne : à
+  // Franprix, 20 % plus cher, le prix pesait 20 % plus lourd face aux calories, et le menu
+  // n'était plus le même. Or un multiplicateur uniforme ne peut pas changer quel plat est
+  // le meilleur — il ne change que ce que l'ensemble coûte.
+  s -= (rec.cout_portion / (coefPrix || 1)) * ((serre ? 3 : 0) + pression * 9);
 
   // Les ambiances choisies ne sont pas un filtre dur — sinon la bibliothèque se vide.
   // Elles poussent, elles n'excluent pas.
@@ -244,9 +272,9 @@ function coutMarginal(rec: Recipe, panier: Set<string>, foyer: number): number {
  * Jamais la même protéine principale deux soirs de suite, jamais plus de deux fois
  * dans la semaine. Sans cette règle on sort sept poulets-riz et l'utilisateur part.
  */
-function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Reponses, alea: () => number, pression: number): T[] {
+function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Reponses, alea: () => number, pression: number, coefPrix = 1): T[] {
   const notes = candidats
-    .map((rec) => ({ rec, note: score(rec, kcalVisees, r, pression) + alea() * 6 }))
+    .map((rec) => ({ rec, note: score(rec, kcalVisees, r, pression, coefPrix) + alea() * 6 }))
     .sort((a, b) => b.note - a.note);
 
   const choisis: T[] = [];
@@ -312,6 +340,8 @@ function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Re
       // 8 € à quatre. Divisé par le foyer, il reste comparable — et l'effet de
       // l'arrondi au paquet, plus lourd pour une personne seule, subsiste puisqu'il
       // est réellement plus lourd par personne.
+      // `coutMarginal` calcule depuis `prix_kg`, qui est national : rien à convertir, et
+      // c'est désormais la même monnaie que le terme de prix du score.
       const marginal =
         pression > 0 ? coutMarginal(rec, panier, r.foyer) / Math.max(1, r.foyer) : 0;
 
@@ -355,9 +385,9 @@ function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Re
 // ---------------------------------------------------------------------------
 
 /** Deux ou trois options en rotation. Jamais sept petits-déjeuners différents. */
-function tirerPetitsDejeuners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Reponses, alea: () => number, pression: number): T[] {
+function tirerPetitsDejeuners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Reponses, alea: () => number, pression: number, coefPrix = 1): T[] {
   const tries = candidats
-    .map((rec) => ({ rec, note: score(rec, kcalVisees, r, pression) + alea() * 4 }))
+    .map((rec) => ({ rec, note: score(rec, kcalVisees, r, pression, coefPrix) + alea() * 4 }))
     .sort((a, b) => b.note - a.note)
     .map((x) => x.rec);
   return tries.slice(0, Math.min(3, tries.length));
@@ -382,7 +412,21 @@ export function construireMenu<T extends Recipe>(
   /** Jours (0 = lundi) où l'utilisateur ne veut pas de restes : on met une boîte froide. */
   joursSansRestes: number[] = [],
   /** Poids mis sur le prix, de 0 à 1. Voir `score` et planifier.ts. */
-  pression = 0
+  pression = 0,
+  /**
+   * Le coefficient de l'enseigne, uniquement pour mettre le coût marginal à la même
+   * échelle que `cout_portion`.
+   *
+   * `cout_portion` arrive déjà multiplié par ce coefficient — la route du menu le fait
+   * avant d'appeler le moteur, pour que chaque plat affiche son prix dans l'enseigne
+   * choisie. `coutMarginal`, lui, recalcule depuis `prix_kg`, qui est national. Sans ce
+   * paramètre, les deux signaux de prix ne parlent pas de la même monnaie et leur
+   * équilibre se déplace avec l'enseigne : le menu changeait donc de composition selon le
+   * magasin, alors qu'un multiplicateur uniforme ne peut pas changer quel plat est le
+   * moins cher. Mesuré à Franprix (coefficient 1,20) : 51,91 € au lieu des 48,31 €
+   * proportionnels, avec deux articles de plus.
+   */
+  coefPrix = 1
 ): ResultatMenu<T> {
   const alea = generateur(graineDepuisReponses(r, semaine));
   const dispo = filtresDurs(toutes, r);
@@ -398,14 +442,14 @@ export function construireMenu<T extends Recipe>(
   const kcalDiner = kcalCreneau(r.objectif, r.repas, "diner");
   const kcalPdj = kcalCreneau(r.objectif, r.repas, "petit_dejeuner");
 
-  const dinersChoisis = veutDiner ? tirerDiners(diners, kcalDiner, r, alea, pression) : [];
-  const pdjChoisis = veutPdj ? tirerPetitsDejeuners(pdj, kcalPdj, r, alea, pression) : [];
+  const dinersChoisis = veutDiner ? tirerDiners(diners, kcalDiner, r, alea, pression, coefPrix) : [];
+  const pdjChoisis = veutPdj ? tirerPetitsDejeuners(pdj, kcalPdj, r, alea, pression, coefPrix) : [];
 
   // Le lundi midi n'a pas de dîner de la veille : boîte froide, comme les jours
   // où l'utilisateur a coché « je ne veux pas de restes ».
   const joursBoite = new Set<number>([0, ...joursSansRestes]);
   const boitesTriees = boites
-    .map((rec) => ({ rec, note: score(rec, kcalCreneau(r.objectif, r.repas, "dejeuner"), r, pression) + alea() * 5 }))
+    .map((rec) => ({ rec, note: score(rec, kcalCreneau(r.objectif, r.repas, "dejeuner"), r, pression, coefPrix) + alea() * 5 }))
     .sort((a, b) => b.note - a.note)
     .map((x) => x.rec);
 
