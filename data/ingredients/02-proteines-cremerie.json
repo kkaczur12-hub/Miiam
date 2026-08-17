@@ -583,8 +583,8 @@
   },
   {
     "slug": "moules",
-    "nom": "Moule",
-    "nom_pluriel": "Moules",
+    "nom": "Moules en coquilles",
+    "nom_pluriel": "Moules en coquilles",
     "emoji": "🦪",
     "rayon": "poissonnerie",
     "unite_achat": "g",
@@ -592,10 +592,10 @@
     "poids_piece_g": null,
     "prix_kg": 4.9,
     "ciqual_code": "10014",
-    "kcal_100g": 72,
-    "proteines_100g": 11.2,
-    "glucides_100g": 2.7,
-    "lipides_100g": 1.8,
+    "kcal_100g": 21.5,
+    "proteines_100g": 3.36,
+    "glucides_100g": 0.81,
+    "lipides_100g": 0.54,
     "allergenes": [
       "mollusques"
     ],

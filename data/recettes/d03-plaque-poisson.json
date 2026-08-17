@@ -6,18 +6,47 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["healthy", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "healthy",
+      "proteines"
+    ],
     "famille_proteine": "poisson_blanc",
     "ingredients": [
-      { "slug": "dos-de-cabillaud", "quantite_g": 280 },
-      { "slug": "courgette", "quantite_g": 300 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "citron", "quantite_g": 60 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "persil-frais", "quantite_g": 5 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "dos-de-cabillaud",
+        "quantite_g": 280
+      },
+      {
+        "slug": "courgette",
+        "quantite_g": 300
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 60
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 5
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Sors le cabillaud du frigo et sèche-le des deux côtés avec du papier absorbant : un poisson mouillé bout au lieu de dorer.",
@@ -35,17 +64,43 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["gourmand", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "gourmand",
+      "proteines"
+    ],
     "famille_proteine": "poisson_blanc",
     "ingredients": [
-      { "slug": "dos-de-cabillaud", "quantite_g": 280 },
-      { "slug": "creme-fraiche-epaisse", "quantite_g": 100 },
-      { "slug": "echalote", "quantite_g": 40 },
-      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
-      { "slug": "huile-d-olive", "quantite_g": 10 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "dos-de-cabillaud",
+        "quantite_g": 280
+      },
+      {
+        "slug": "creme-fraiche-epaisse",
+        "quantite_g": 100
+      },
+      {
+        "slug": "echalote",
+        "quantite_g": 40
+      },
+      {
+        "slug": "ciboulette-fraiche",
+        "quantite_g": 8
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Émince les échalotes finement et fais-les fondre 4 minutes dans l'huile à feu doux, sans les colorer : elles doivent devenir translucides et sucrées.",
@@ -63,17 +118,44 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "healthy", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "healthy",
+      "proteines"
+    ],
     "famille_proteine": "poisson_blanc",
     "ingredients": [
-      { "slug": "filet-de-colin", "quantite_g": 280 },
-      { "slug": "haricots-verts-surgeles", "quantite_g": 350 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "paprika", "quantite_g": 3 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "filet-de-colin",
+        "quantite_g": 280
+      },
+      {
+        "slug": "haricots-verts-surgeles",
+        "quantite_g": 350
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "paprika",
+        "quantite_g": 3
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Jette les haricots verts encore surgelés dans une grande poêle avec un fond d'eau, couvre et laisse 7 minutes à feu vif pour les décongeler.",
@@ -91,17 +173,43 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["monde", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines"
+    ],
     "famille_proteine": "poisson_blanc",
     "ingredients": [
-      { "slug": "filet-de-colin-surgele", "quantite_g": 300 },
-      { "slug": "lait-de-coco", "quantite_g": 200 },
-      { "slug": "oignon", "quantite_g": 100 },
-      { "slug": "riz-basmati", "quantite_g": 160 },
-      { "slug": "curry", "quantite_g": 6 },
-      { "slug": "huile-de-tournesol", "quantite_g": 10 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "filet-de-colin-surgele",
+        "quantite_g": 300
+      },
+      {
+        "slug": "lait-de-coco",
+        "quantite_g": 200
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 100
+      },
+      {
+        "slug": "riz-basmati",
+        "quantite_g": 160
+      },
+      {
+        "slug": "curry",
+        "quantite_g": 6
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Mets le riz à cuire dans une casserole d'eau salée pendant 11 minutes, puis égoutte-le et laisse-le couvert.",
@@ -119,18 +227,47 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 12,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
     "famille_proteine": "poisson_blanc",
     "ingredients": [
-      { "slug": "spaghetti", "quantite_g": 160 },
-      { "slug": "thon-au-naturel", "quantite_g": 160 },
-      { "slug": "citron", "quantite_g": 60 },
-      { "slug": "ail", "quantite_g": 8 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "persil-frais", "quantite_g": 6 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "spaghetti",
+        "quantite_g": 160
+      },
+      {
+        "slug": "thon-au-naturel",
+        "quantite_g": 160
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 60
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 8
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 6
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Fais cuire les spaghetti dans une grande casserole d'eau bien salée selon le temps du paquet, et garde une tasse d'eau de cuisson avant d'égoutter.",
@@ -148,17 +285,44 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "famille", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "famille",
+      "proteines"
+    ],
     "famille_proteine": "poisson_blanc",
     "ingredients": [
-      { "slug": "riz-blanc", "quantite_g": 160 },
-      { "slug": "thon-au-naturel", "quantite_g": 160 },
-      { "slug": "mais-en-conserve", "quantite_g": 140 },
-      { "slug": "oignon-rouge", "quantite_g": 80 },
-      { "slug": "huile-de-tournesol", "quantite_g": 12 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 160
+      },
+      {
+        "slug": "thon-au-naturel",
+        "quantite_g": 160
+      },
+      {
+        "slug": "mais-en-conserve",
+        "quantite_g": 140
+      },
+      {
+        "slug": "oignon-rouge",
+        "quantite_g": 80
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 12
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Fais cuire le riz dans une grande quantité d'eau salée pendant 12 minutes, puis égoutte-le soigneusement.",
@@ -176,18 +340,47 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 18,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["healthy", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "healthy",
+      "proteines"
+    ],
     "famille_proteine": "poisson_blanc",
     "ingredients": [
-      { "slug": "thon-au-naturel", "quantite_g": 160 },
-      { "slug": "tomates-concassees", "quantite_g": 400 },
-      { "slug": "poivron-rouge", "quantite_g": 150 },
-      { "slug": "oignon", "quantite_g": 100 },
-      { "slug": "origan", "quantite_g": 2 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "thon-au-naturel",
+        "quantite_g": 160
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 400
+      },
+      {
+        "slug": "poivron-rouge",
+        "quantite_g": 150
+      },
+      {
+        "slug": "oignon",
+        "quantite_g": 100
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 2
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe le poivron et l'oignon en lanières fines et fais-les revenir 6 minutes dans l'huile à feu moyen-vif.",
@@ -205,17 +398,44 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 10,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "famille", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "famille",
+      "proteines"
+    ],
     "famille_proteine": "poisson_blanc",
     "ingredients": [
-      { "slug": "filet-de-colin", "quantite_g": 300 },
-      { "slug": "chapelure", "quantite_g": 60 },
-      { "slug": "oeufs", "quantite_g": 120 },
-      { "slug": "citron", "quantite_g": 60 },
-      { "slug": "huile-de-tournesol", "quantite_g": 25 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "filet-de-colin",
+        "quantite_g": 300
+      },
+      {
+        "slug": "chapelure",
+        "quantite_g": 60
+      },
+      {
+        "slug": "oeufs",
+        "quantite_g": 120
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 60
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 25
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Sèche les filets de colin au papier absorbant, sale-les et poivre-les des deux côtés.",
@@ -233,17 +453,44 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 12,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "healthy", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "healthy",
+      "proteines"
+    ],
     "famille_proteine": "poisson_gras",
     "ingredients": [
-      { "slug": "filet-de-saumon", "quantite_g": 280 },
-      { "slug": "epinard-frais", "quantite_g": 300 },
-      { "slug": "ail", "quantite_g": 8 },
-      { "slug": "citron", "quantite_g": 60 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "filet-de-saumon",
+        "quantite_g": 280
+      },
+      {
+        "slug": "epinard-frais",
+        "quantite_g": 300
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 8
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 60
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Chauffe la poêle à sec 2 minutes, ajoute l'huile puis pose les filets de saumon côté peau vers le bas.",
@@ -261,16 +508,39 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["monde", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "proteines"
+    ],
     "famille_proteine": "poisson_gras",
     "ingredients": [
-      { "slug": "filet-de-saumon", "quantite_g": 280 },
-      { "slug": "riz-basmati", "quantite_g": 160 },
-      { "slug": "sauce-soja", "quantite_g": 30 },
-      { "slug": "gingembre-frais", "quantite_g": 10 },
-      { "slug": "huile-de-tournesol", "quantite_g": 10 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "filet-de-saumon",
+        "quantite_g": 280
+      },
+      {
+        "slug": "riz-basmati",
+        "quantite_g": 160
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 30
+      },
+      {
+        "slug": "gingembre-frais",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 10
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Mets le riz basmati à cuire 11 minutes dans de l'eau bouillante, puis égoutte-le et garde-le couvert.",
@@ -288,17 +558,44 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 12,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "gourmand", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand",
+      "proteines"
+    ],
     "famille_proteine": "poisson_gras",
     "ingredients": [
-      { "slug": "filet-de-truite", "quantite_g": 280 },
-      { "slug": "amandes", "quantite_g": 40 },
-      { "slug": "beurre", "quantite_g": 25 },
-      { "slug": "citron", "quantite_g": 60 },
-      { "slug": "persil-frais", "quantite_g": 5 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "filet-de-truite",
+        "quantite_g": 280
+      },
+      {
+        "slug": "amandes",
+        "quantite_g": 40
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 25
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 60
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 5
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Fais griller les amandes concassées à sec dans la poêle 3 minutes en remuant, jusqu'à ce qu'elles sentent le grillé, puis réserve-les.",
@@ -316,17 +613,43 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["gourmand", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "gourmand",
+      "proteines"
+    ],
     "famille_proteine": "poisson_gras",
     "ingredients": [
-      { "slug": "filet-de-truite", "quantite_g": 250 },
-      { "slug": "penne", "quantite_g": 160 },
-      { "slug": "creme-liquide-legere", "quantite_g": 120 },
-      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
-      { "slug": "huile-d-olive", "quantite_g": 10 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "filet-de-truite",
+        "quantite_g": 250
+      },
+      {
+        "slug": "penne",
+        "quantite_g": 160
+      },
+      {
+        "slug": "creme-liquide-legere",
+        "quantite_g": 120
+      },
+      {
+        "slug": "ciboulette-fraiche",
+        "quantite_g": 8
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 10
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Lance les penne dans une grande casserole d'eau salée pour le temps indiqué sur le paquet.",
@@ -344,17 +667,44 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 10,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "healthy", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "healthy",
+      "proteines"
+    ],
     "famille_proteine": "poisson_gras",
     "ingredients": [
-      { "slug": "sardines-fraiches", "quantite_g": 500 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "persil-frais", "quantite_g": 8 },
-      { "slug": "citron", "quantite_g": 60 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "sardines-fraiches",
+        "quantite_g": 500
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 8
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 60
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Rince les sardines, sèche-les bien et sale-les sur les deux faces cinq minutes avant de cuire pour raffermir la chair.",
@@ -372,17 +722,43 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 15,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "proteines"
+    ],
     "famille_proteine": "poisson_gras",
     "ingredients": [
-      { "slug": "spaghetti", "quantite_g": 160 },
-      { "slug": "sardines-a-l-huile", "quantite_g": 120 },
-      { "slug": "tomates-concassees", "quantite_g": 300 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "huile-d-olive", "quantite_g": 10 },
-      { "slug": "piment-en-poudre", "quantite_g": 1 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "spaghetti",
+        "quantite_g": 160
+      },
+      {
+        "slug": "sardines-a-l-huile",
+        "quantite_g": 120
+      },
+      {
+        "slug": "tomates-concassees",
+        "quantite_g": 300
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 10
+      },
+      {
+        "slug": "piment-en-poudre",
+        "quantite_g": 1
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Fais bouillir l'eau salée et lance les spaghetti pour le temps du paquet.",
@@ -400,17 +776,44 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 12,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "gourmand", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "gourmand",
+      "proteines"
+    ],
     "famille_proteine": "poisson_gras",
     "ingredients": [
-      { "slug": "penne", "quantite_g": 160 },
-      { "slug": "saumon-fume", "quantite_g": 120 },
-      { "slug": "citron", "quantite_g": 60 },
-      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "penne",
+        "quantite_g": 160
+      },
+      {
+        "slug": "saumon-fume",
+        "quantite_g": 120
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 60
+      },
+      {
+        "slug": "ciboulette-fraiche",
+        "quantite_g": 8
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Fais cuire les penne dans une grande casserole d'eau salée et prélève une louche d'eau de cuisson avant d'égoutter.",
@@ -428,17 +831,43 @@
     "temps_prep_min": 10,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["gourmand", "famille"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "gourmand",
+      "famille"
+    ],
     "famille_proteine": "poisson_gras",
     "ingredients": [
-      { "slug": "pomme-de-terre", "quantite_g": 450 },
-      { "slug": "saumon-fume", "quantite_g": 120 },
-      { "slug": "oignon-rouge", "quantite_g": 80 },
-      { "slug": "ciboulette-fraiche", "quantite_g": 8 },
-      { "slug": "huile-d-olive", "quantite_g": 20 },
-      { "slug": "sel", "quantite_g": 3 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 450
+      },
+      {
+        "slug": "saumon-fume",
+        "quantite_g": 120
+      },
+      {
+        "slug": "oignon-rouge",
+        "quantite_g": 80
+      },
+      {
+        "slug": "ciboulette-fraiche",
+        "quantite_g": 8
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 20
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Coupe les pommes de terre non épluchées en cubes d'un centimètre et demi : plus gros, elles ne cuiront jamais en vingt minutes.",
@@ -456,17 +885,44 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 10,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "healthy", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "healthy",
+      "proteines"
+    ],
     "famille_proteine": "fruits_de_mer",
     "ingredients": [
-      { "slug": "crevettes-surgelees", "quantite_g": 300 },
-      { "slug": "ail", "quantite_g": 12 },
-      { "slug": "citron", "quantite_g": 60 },
-      { "slug": "persil-frais", "quantite_g": 6 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "piment-en-poudre", "quantite_g": 1 },
-      { "slug": "sel", "quantite_g": 3 }
+      {
+        "slug": "crevettes-surgelees",
+        "quantite_g": 300
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 12
+      },
+      {
+        "slug": "citron",
+        "quantite_g": 60
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 6
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "piment-en-poudre",
+        "quantite_g": 1
+      },
+      {
+        "slug": "sel",
+        "quantite_g": 3
+      }
     ],
     "etapes": [
       "Fais décongeler les crevettes 5 minutes dans un saladier d'eau froide, puis sèche-les très soigneusement.",
@@ -479,30 +935,57 @@
   },
   {
     "slug": "moules-echalote-persil",
-    "titre": "Moules à l'échalote et au persil",
+    "titre": "Moules marinière et pommes de terre vapeur",
     "type_repas": "diner",
     "temps_prep_min": 10,
-    "temps_cuisson_min": 10,
+    "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "proteines",
+      "famille"
+    ],
     "famille_proteine": "fruits_de_mer",
     "ingredients": [
-      { "slug": "moules", "quantite_g": 1500 },
-      { "slug": "echalote", "quantite_g": 60 },
-      { "slug": "ail", "quantite_g": 8 },
-      { "slug": "persil-frais", "quantite_g": 10 },
-      { "slug": "beurre", "quantite_g": 25 },
-      { "slug": "poivre-noir", "quantite_g": 2 }
+      {
+        "slug": "moules",
+        "quantite_g": 1200
+      },
+      {
+        "slug": "pomme-de-terre",
+        "quantite_g": 800
+      },
+      {
+        "slug": "echalote",
+        "quantite_g": 60
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 8
+      },
+      {
+        "slug": "persil-frais",
+        "quantite_g": 10
+      },
+      {
+        "slug": "beurre",
+        "quantite_g": 40
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 2
+      }
     ],
     "etapes": [
-      "Trie les moules sous l'eau froide et jette celles qui restent ouvertes quand tu tapes dessus : elles ne sont plus bonnes.",
-      "Fais fondre le beurre dans une grande cocotte et fais-y suer les échalotes et l'ail hachés 4 minutes à feu doux.",
-      "Monte à feu vif, verse toutes les moules d'un coup et couvre immédiatement : c'est leur propre eau qui va les cuire à la vapeur.",
-      "Secoue la cocotte deux fois et laisse 5 minutes, jusqu'à ce que toutes les coquilles soient ouvertes.",
-      "Poivre, ajoute le persil ciselé, mélange et sers avec le jus de cuisson dans le fond."
+      "Fais cuire les pommes de terre coupées en deux 18 minutes dans une casserole d'eau : plante un couteau dedans, il doit entrer sans résistance.",
+      "Pendant ce temps, trie les moules sous l'eau froide et jette celles qui restent ouvertes quand tu tapes dessus : elles ne sont plus bonnes.",
+      "Fais fondre la moitié du beurre dans une grande cocotte et fais-y suer les échalotes et l'ail hachés 4 minutes à feu doux.",
+      "Monte à feu vif, verse toutes les moules d'un coup et couvre immédiatement : c'est leur propre eau qui les cuit à la vapeur. Secoue deux fois, compte 5 minutes.",
+      "Poivre, ajoute le persil ciselé, et sers les pommes de terre à côté avec le reste du beurre et une louche de jus de cuisson dessus."
     ],
-    "astuce": "Ne sale jamais des moules : leur jus est déjà salé, et si le bouillon te paraît trop fort, allonge-le d'un peu d'eau."
+    "astuce": "Ne sale jamais des moules : leur jus l'est déjà. Et compte bien 600 g de moules par personne — en coquilles, les trois quarts du poids partent à la poubelle."
   },
   {
     "slug": "crevettes-tomates-cerises-feta",
@@ -511,17 +994,44 @@
     "temps_prep_min": 8,
     "temps_cuisson_min": 12,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["rapide", "monde", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "rapide",
+      "monde",
+      "proteines"
+    ],
     "famille_proteine": "fruits_de_mer",
     "ingredients": [
-      { "slug": "crevettes-surgelees", "quantite_g": 300 },
-      { "slug": "tomate-cerise", "quantite_g": 300 },
-      { "slug": "feta", "quantite_g": 80 },
-      { "slug": "ail", "quantite_g": 10 },
-      { "slug": "huile-d-olive", "quantite_g": 15 },
-      { "slug": "origan", "quantite_g": 2 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "crevettes-surgelees",
+        "quantite_g": 300
+      },
+      {
+        "slug": "tomate-cerise",
+        "quantite_g": 300
+      },
+      {
+        "slug": "feta",
+        "quantite_g": 80
+      },
+      {
+        "slug": "ail",
+        "quantite_g": 10
+      },
+      {
+        "slug": "huile-d-olive",
+        "quantite_g": 15
+      },
+      {
+        "slug": "origan",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Décongèle les crevettes dans un saladier d'eau froide pendant que tu coupes les tomates cerises en deux, puis sèche-les bien.",
@@ -539,17 +1049,44 @@
     "temps_prep_min": 5,
     "temps_cuisson_min": 20,
     "portions_base": 2,
-    "materiel": ["plaque"],
-    "tags": ["monde", "famille", "proteines"],
+    "materiel": [
+      "plaque"
+    ],
+    "tags": [
+      "monde",
+      "famille",
+      "proteines"
+    ],
     "famille_proteine": "fruits_de_mer",
     "ingredients": [
-      { "slug": "riz-blanc", "quantite_g": 160 },
-      { "slug": "crevettes-cuites", "quantite_g": 200 },
-      { "slug": "petits-pois-surgeles", "quantite_g": 150 },
-      { "slug": "sauce-soja", "quantite_g": 25 },
-      { "slug": "huile-de-tournesol", "quantite_g": 15 },
-      { "slug": "ail-en-poudre", "quantite_g": 2 },
-      { "slug": "poivre-noir", "quantite_g": 1 }
+      {
+        "slug": "riz-blanc",
+        "quantite_g": 160
+      },
+      {
+        "slug": "crevettes-cuites",
+        "quantite_g": 200
+      },
+      {
+        "slug": "petits-pois-surgeles",
+        "quantite_g": 150
+      },
+      {
+        "slug": "sauce-soja",
+        "quantite_g": 25
+      },
+      {
+        "slug": "huile-de-tournesol",
+        "quantite_g": 15
+      },
+      {
+        "slug": "ail-en-poudre",
+        "quantite_g": 2
+      },
+      {
+        "slug": "poivre-noir",
+        "quantite_g": 1
+      }
     ],
     "etapes": [
       "Fais cuire le riz 12 minutes dans de l'eau salée, égoutte-le et étale-le sur une assiette pour qu'il refroidisse et sèche.",

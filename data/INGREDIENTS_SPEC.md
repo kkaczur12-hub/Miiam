@@ -114,3 +114,25 @@ entière » (20901, 432 kcal), qui décrit une graine sèche et non une fève im
 plus proche du halloumi est « Fromage de brebis à pâte pressée » (12827, 384 kcal), qui
 surestime nettement le gras. Déclarer l'un pour l'autre reviendrait à afficher un
 chiffre inventé sur des macros que le produit présente comme calculées.
+
+## Les quantités s'expriment toujours en poids acheté
+
+C'est la règle qui découle du produit : **la liste de courses est ce qu'on paie en
+caisse**, donc une quantité de recette doit être ce qu'on prend au rayon, pas ce qu'on
+en tire après épluchage ou décoquillage.
+
+Un seul ingrédient contredisait cette règle, et il produisait une vraie erreur.
+`moules` portait un `prix_kg` de 4,90 € et un `pas_achat_g` de 1 000 — donc un sac
+d'un kilo, moules en coquilles — mais ses macros venaient de la ligne CIQUAL 10014
+« Moule commune, crue », qui décrit la **chair**. Une recette déclarant 1 500 g de
+moules pour deux, ce qui est la portion normale en coquilles, annonçait donc environ
+378 kcal de trop par portion.
+
+Les macros sont désormais celles du poids acheté : CIQUAL 10014 multiplié par un
+rendement comestible de **30 %**, valeur usuelle pour la moule en coquilles. Le code
+CIQUAL reste inscrit, pour que la dérivation soit relisible.
+
+Conséquence à connaître : une vraie portion de moules pèse 700 à 1 000 g par personne
+en coquilles, soit 3,50 à 5 € — un plat de moules ne peut donc pas être un dîner
+consistant et bon marché à la fois. Ce n'est pas un défaut de la table, c'est le prix
+des coquilles.
