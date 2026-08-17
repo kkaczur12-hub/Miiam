@@ -13,8 +13,9 @@
  */
 import "./_env";
 import { Client } from "pg";
-import { construireMenu } from "../src/lib/moteur";
-import { construireListe, coutPortion, type RecetteAvecIngredients, type RepasPourCourses } from "../src/lib/courses";
+import { coutPortion, type RecetteAvecIngredients } from "../src/lib/courses";
+import { planifier } from "../src/lib/planifier";
+import { kcalCible } from "../src/lib/nutrition";
 import { NB_JOURS, REPONSES_DEFAUT, type Reponses } from "../src/lib/types";
 
 const PROFILS: { nom: string; reponses: Partial<Reponses> }[] = [
@@ -85,16 +86,17 @@ async function main() {
 
   for (const { nom, reponses: partiel } of PROFILS) {
     const reponses: Reponses = { ...REPONSES_DEFAUT, magasin: "lidl", ...partiel };
-    const { menu, recettes: choisies, alerte } = construireMenu(ajustees, reponses, "2026-08-17");
 
-    const pourCourses: RepasPourCourses[] = [];
-    for (const j of menu.jours)
-      for (const p of j.repas)
-        if (p.origine === "cuisine") {
-          const rec = choisies.get(p.recipe_id);
-          if (rec) pourCourses.push({ recette: rec, portions: p.portions });
-        }
-    const liste = construireListe(pourCourses, coefLidl);
+    // On passe par `planifier`, et non par `construireMenu` seul.
+    //
+    // C'est le chemin de production : la boucle de budget essaie cinq paliers de
+    // pression sur le prix, monte la vraie liste de courses à chaque fois et refuse
+    // tout palier qui tombe sous le plancher calorique. Le contrôle appelait
+    // directement le moteur, donc il ne voyait ni la boucle, ni le plancher, ni la
+    // liste réellement affichée — il validait un chemin que personne n'emprunte.
+    const plan = planifier(ajustees, reponses, "2026-08-17", coefLidl, {});
+    const { menu, recettes: choisies, alerte } = plan.resultat;
+    const liste = plan.courses;
 
     const attendus = reponses.repas.length * NB_JOURS;
     const kcalMoyen = Math.round(menu.jours.reduce((s, j) => s + j.kcal, 0) / NB_JOURS);
@@ -111,6 +113,23 @@ async function main() {
     if (menu.nb_recettes < attendus) problemes.push(`${menu.nb_recettes}/${attendus} repas`);
     if (repetitions > 0) problemes.push(`${repetitions} protéine(s) répétée(s) deux soirs de suite`);
     if (kcalMoyen < 1200 && reponses.repas.length === 3) problemes.push(`${kcalMoyen} kcal/jour`);
+
+    // Le plancher calorique, comparé à la cible **de ce profil** et non à un seuil
+    // absolu : une perte de gras vise 20 % de moins, la juger sur le même barème
+    // qu'une prise de muscle produirait une alerte permanente et donc ignorée.
+    //
+    // `planifier` refuse déjà tout palier sous 90 % de la cible. Voir cette alerte ici
+    // signifie donc qu'**aucun** palier ne l'atteignait et qu'on a servi le repli le
+    // plus copieux : la bibliothèque est trop pauvre en plats consistants pour ce
+    // profil, et c'est un lot de recettes à écrire, pas un réglage à tourner.
+    if (reponses.repas.length === 3) {
+      const cibleJour = kcalCible(reponses.objectif ?? "manger_mieux", reponses.appetit ?? "normale");
+      if (kcalMoyen < cibleJour * 0.9) {
+        problemes.push(
+          `${kcalMoyen} kcal/jour pour une cible de ${cibleJour} — aucun palier n'a tenu le plancher`
+        );
+      }
+    }
     if (alerte) problemes.push(alerte);
 
     // Le seuil de conception du PRD : moins de 60 dîners après filtrage et la

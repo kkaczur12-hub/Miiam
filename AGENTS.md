@@ -79,6 +79,40 @@ Si un écran a besoin d'être expliqué, il est raté.
   c'est-à-dire assez pour juger le produit sur ce qu'il promet.
 - **Aucun menu de navigation avant le résultat.** La barre à quatre onglets
   (Plan · Préférences · Favoris · Compte) n'apparaît qu'à partir de l'écran du menu.
+- **La liste de courses doit s'ouvrir sans réseau.** C'est son lieu d'usage : un
+  sous-sol de supermarché, une 4G saturée, un samedi matin. Le dernier menu est gardé en
+  clair dans le localStorage (`miam.menu_cache`, signé par l'ensemble des entrées du
+  calcul) et l'écran se peint avant que la requête ne parte ; `public/sw.js` garde la
+  page et les fichiers de build. **Ne jamais mettre `/api/` en cache** : un prix périmé
+  servi en silence est pire qu'une erreur franche, et le bandeau ambre dit quand on
+  affiche du cache.
+- **Le prix se mesure sur le panier, jamais sur la portion.** L'arrondi au
+  conditionnement fait divorcer les deux : un plat à 1,35 € la portion qui ouvre un
+  paquet de 300 g pour en utiliser 100 coûte plus, en caisse, qu'un plat à 1,80 € qui
+  réutilise ce qu'on a déjà. `coutMarginal()` dans `src/lib/moteur.ts` chiffre ce que
+  chaque plat ajoute au panier déjà commencé, **ramené par personne** — sans quoi le
+  terme écrase tout le reste du score dès qu'on cuisine à quatre.
+- **Une baisse de prix ne se paie jamais en calories.** Sous pression sur le prix, le
+  moteur a un marché rationnel et malhonnête : servir moins à manger. Le plancher de
+  `src/lib/planifier.ts` refuse tout palier sous 90 % de la cible calorique **de la
+  semaine**. Ne pas déplacer ce garde-fou plat par plat : la cible d'un dîner est à
+  903 kcal alors que la bibliothèque est écrite entre 430 et 800, donc presque tout y
+  serait « en manque » et le moteur courrait après les rares plats caloriques et chers.
+- **Les plats ordinaires sont marqués, pas déduits.** La colonne `ordinaire` réserve les
+  plats sans légume — pâtes au ketchup, jambon-purée — aux profils « petit budget » et
+  « étudiant » (`src/lib/ordinaire.ts`). Déduire la règle du contenu écarterait 160 des
+  400 dîners existants : un dos de cabillaud pané contient moins de 80 g de légume.
+- **Un raccourci ne présume jamais du matériel.** La puce « je suis étudiant » règle le
+  budget et l'objectif, pas l'équipement : présumer « plaque et micro-ondes » supprimait
+  les 110 dîners au four et faisait *monter* le panier de 53,96 € à 58,18 €.
+- **Toute recette a une famille de protéine.** Le moteur en interdit deux identiques
+  d'affilée et deux par semaine : une recette non classée tombe dans un panier commun,
+  et le plafond frappe alors des plats qui n'ont rien à voir. C'est ce qui limitait une
+  semaine végétarienne à huit dîners possibles quel que soit le catalogue. Quinze
+  familles, dont sept sans viande ni poisson. `scripts/seed-recettes.ts` la déduit de
+  l'ingrédient qui apporte le plus de protéines quand la recette n'en déclare aucune.
+- **Prix, variété et calories se mesurent ensemble.** Chaque fois qu'on a optimisé l'un
+  seul, il s'est payé sur l'un des deux autres, en silence.
 
 ## Scripts de génération
 
