@@ -98,7 +98,12 @@ export default function Debloquer() {
   const [enCours, setEnCours] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
 
-  const maquette = process.env.NEXT_PUBLIC_PAYWALL_MOCK === "1";
+  // La même règle que `maquettePaiement()` côté serveur, réécrite ici plutôt
+  // qu'importée : `comptes.ts` fait du crypto Node, et cet écran est un composant
+  // client. Les deux expressions sont figées à la construction et donnent donc
+  // toujours le même verdict.
+  const maquette =
+    process.env.NODE_ENV !== "production" && process.env.NEXT_PUBLIC_PAYWALL_MOCK === "1";
   const compte = useCompte();
 
   useEffect(() => {
@@ -194,9 +199,11 @@ export default function Debloquer() {
       // que le vrai paiement déverrouille, donc le reste du produit reste testable de
       // bout en bout.
       //
-      // `NEXT_PUBLIC_PAYWALL_MOCK` ne doit JAMAIS être posée en production : elle y
-      // ouvrirait tout gratuitement. Vérifié absente de Vercel, et rappelé dans
-      // VERCEL.txt comme dans .env.local.
+      // `NEXT_PUBLIC_PAYWALL_MOCK` était protégée par une consigne — « ne jamais la
+      // poser en production » — et une consigne ne protège pas d'une conséquence
+      // irréversible : la variable est inlinée à la construction, donc l'oubli
+      // n'aurait pas pu se corriger à chaud. La condition porte désormais aussi sur
+      // `NODE_ENV`, ce qui rend cette branche morte dans toute construction déployée.
       demarrerEssai(email.trim());
       suivre("essai");
       router.replace("/menu");

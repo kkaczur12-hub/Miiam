@@ -456,14 +456,23 @@ export function useMenu() {
 
   const charger = useCallback(async (silencieux = false) => {
     const entrees = entreesMenu();
-    const signature = JSON.stringify(entrees);
+    const corps = JSON.stringify(entrees);
+    // La signature du cache inclut l'état d'accès, la requête non.
+    //
+    // Sans cela, le cache gardait la version VERROUILLÉE du menu après un paiement : le
+    // serveur retient les vingt-cinq lignes de la liste de courses pour un visiteur qui
+    // n'a pas payé, et cette réponse-là restait en cache. L'écran des courses peignait
+    // donc une liste vide instantanément, puis la vraie arrivait du réseau quelques
+    // instants plus tard — ce qui se voyait, et se lisait comme une lenteur alors que
+    // c'était une donnée périmée.
+    const signature = `${corps}|${estDebloque() ? "debloque" : "verrouille"}`;
     setOccupe(true);
     if (!silencieux) setChargement(true);
     try {
       const r = await fetch("/api/menu", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: signature,
+        body: corps,
       });
       const json = await r.json();
       if (!r.ok) throw new Error(json.erreur ?? "Génération impossible");
@@ -503,7 +512,9 @@ export function useMenu() {
     // Le cache d'abord, s'il correspond exactement : l'écran est peint avant même
     // que la requête ne parte, et le réseau ne fait plus que confirmer.
     const cache = lireCacheMenu();
-    const exact = cache?.signature === JSON.stringify(entreesMenu());
+    const exact =
+      cache?.signature ===
+      `${JSON.stringify(entreesMenu())}|${estDebloque() ? "debloque" : "verrouille"}`;
     if (cache && exact) {
       setData(cache.reponse);
       setChargement(false);

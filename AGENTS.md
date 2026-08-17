@@ -100,6 +100,19 @@ Si un écran a besoin d'être expliqué, il est raté.
   sur la seconde, puisqu'il identifie lui-même la rétention comme sa faiblesse n°1 tout en
   se privant du seul canal de retour. Le contenu payant ne quitte pas le serveur pour un
   visiteur non déverrouillé : la barrière n'est pas un flou CSS.
+- **La session signée est l'unique autorité, et elle doit être re-scellée au retour de
+  Stripe.** Elle porte l'abonnement tel qu'il était à la signature. `/api/session` la
+  re-scelle depuis la base après un paiement : sans ce geste, le planning se déverrouille
+  par le drapeau du navigateur mais le serveur retient encore les ingrédients et la liste
+  de courses — l'onglet Courses s'ouvre vide juste après avoir payé.
+- **La maquette de paiement est inerte en production.** `NEXT_PUBLIC_PAYWALL_MOCK` est
+  inlinée à la construction : posée par erreur dans l'environnement de build, elle
+  ouvrirait tout gratuitement et aucun réglage à chaud ne le refermerait. La condition
+  porte donc aussi sur `NODE_ENV`, et la maquette ne vit plus que sous `npm run dev`.
+- **Le cache du menu est signé par les réponses *et* par l'état d'accès.** Sans cela il
+  garde la version verrouillée après un paiement, et l'écran des courses peint une liste
+  vide avant que la vraie arrive — ce qui se lit comme une lenteur alors que c'est une
+  donnée périmée.
 - **L'essai dure 3 jours.** Assez pour cuisiner deux dîners et faire une vraie course,
   c'est-à-dire assez pour juger le produit sur ce qu'il promet.
 - **Aucun menu de navigation avant le résultat.** La barre à quatre onglets

@@ -335,15 +335,35 @@ export function debloque(compte: SessionCompte | null): boolean {
  * secret du serveur. Le cookie `miam_abonne` continue d'exister pour l'affichage côté
  * navigateur — savoir s'il faut griser un bouton — mais le serveur ne le croit plus.
  *
- * `NEXT_PUBLIC_PAYWALL_MOCK` reste la seule échappatoire, pour le développement local. Il
- * ne doit jamais être posé en production : il ouvrirait tout gratuitement, et c'est écrit
- * partout où on peut l'écrire.
+ * `NEXT_PUBLIC_PAYWALL_MOCK` reste l'échappatoire du développement local, et elle est
+ * désormais **inopérante en production**, quoi qu'on mette dans l'environnement.
+ *
+ * La discipline ne suffisait pas ici. Une variable en `NEXT_PUBLIC_` est inlinée à la
+ * construction : sa valeur est écrite en dur dans le bundle, côté serveur comme côté
+ * navigateur. Si elle se retrouvait un jour dans l'environnement de build — une ligne
+ * recopiée depuis `.env.local`, un aller-retour de configuration — le produit serait
+ * gratuit pour tout le monde, et **aucun réglage à chaud ne le refermerait** : il
+ * faudrait s'en apercevoir, puis reconstruire. Le commentaire « ne jamais poser en
+ * production » protégeait donc de l'erreur d'inattention, mais pas de sa conséquence.
+ *
+ * Le test sur `NODE_ENV` est lui aussi figé à la construction, et il vaut `production`
+ * dans toute construction déployée. La maquette ne vit donc plus que sous `npm run dev`,
+ * qui est le seul endroit où on en a besoin.
  */
 export function accesServeur(cookieSigne: string | undefined): {
   compte: SessionCompte | null;
   debloque: boolean;
 } {
   const compte = ouvrir(cookieSigne);
-  const maquette = process.env.NEXT_PUBLIC_PAYWALL_MOCK === "1";
-  return { compte, debloque: maquette || debloque(compte) };
+  return { compte, debloque: maquettePaiement() || debloque(compte) };
+}
+
+/**
+ * La maquette de paiement est-elle active ? Un seul endroit décide, pour que le mur du
+ * serveur et l'affichage du navigateur ne puissent pas se contredire.
+ */
+export function maquettePaiement(): boolean {
+  return (
+    process.env.NODE_ENV !== "production" && process.env.NEXT_PUBLIC_PAYWALL_MOCK === "1"
+  );
 }

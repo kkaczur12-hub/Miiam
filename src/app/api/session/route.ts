@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { cookieSession, type SessionCompte } from "@/lib/comptes";
 import { sql } from "@/lib/db";
 import { stripe } from "@/lib/stripe";
 
@@ -51,29 +52,43 @@ export async function GET(req: Request) {
     // `client_reference_id` est posé par nous et le client ne peut pas y toucher.
     const compteId = session.client_reference_id ?? session.metadata?.compte_id ?? null;
 
+    // La ligne telle qu'elle est après écriture : c'est elle qui sert à re-sceller la
+    // session, plus bas. On la demande en `returning` plutôt que par une seconde requête.
+    const CHAMPS = "id, email, essai_debut, abonnement, abonnement_actif";
+    let ligne: Record<string, unknown> | null = null;
+
     if (compteId) {
-      await sql(
+      const r = await sql(
         `update users
          set stripe_customer_id = coalesce($2, stripe_customer_id),
              abonnement_actif = true,
              -- C'est ici que l'essai commence, pas à l'inscription : la carte vient
              -- d'être enregistrée. Le coalesce protège un essai déjà entamé.
              essai_debut = coalesce(essai_debut, now())
-         where id = $1`,
+         where id = $1
+         returning ${CHAMPS}`,
         [compteId, clientId]
       );
-    } else if (email) {
-      // Pas de compte : quelqu'un a payé sans en créer un. On rattache par l'e-mail,
-      // comme avant, plutôt que de perdre le paiement.
-      await sql(
+      ligne = r[0] ?? null;
+    }
+
+    // Deux cas mènent ici : personne n'a de compte, ou l'identifiant de compte n'a
+    // retrouvé aucune ligne. Le second ne devrait pas arriver — cet identifiant vient
+    // de notre propre base — mais s'il arrivait, ne rien faire laisserait quelqu'un
+    // **payé et verrouillé**, qui est la pire panne que ce produit puisse avoir. On
+    // rattache alors par l'e-mail plutôt que de perdre le paiement.
+    if (!ligne && email) {
+      const r = await sql(
         `insert into users (email, stripe_customer_id, abonnement_actif, essai_debut)
          values ($1, $2, true, now())
          on conflict (email) do update set
            stripe_customer_id = coalesce(excluded.stripe_customer_id, users.stripe_customer_id),
            abonnement_actif = true,
-           essai_debut = coalesce(users.essai_debut, excluded.essai_debut)`,
+           essai_debut = coalesce(users.essai_debut, excluded.essai_debut)
+         returning ${CHAMPS}`,
         [email, clientId]
       );
+      ligne = r[0] ?? null;
     }
 
     const reponse = NextResponse.json({
@@ -82,9 +97,36 @@ export async function GET(req: Request) {
       formule: session.mode === "payment" ? "vie" : null,
     });
 
-    // Le cookie que lit le rendu serveur pour envoyer les étapes et les
-    // ingrédients. `httpOnly` est volontairement absent : l'interface le lit
-    // aussi. Il ne protège rien de sensible, il ouvre du contenu payant.
+    // **Re-sceller la session signée.** C'est le geste qui manquait, et c'est lui qui
+    // rendait l'onglet Courses vide juste après un paiement réussi.
+    //
+    // Le serveur ne tranche que sur cette session — depuis qu'on a bouché la faille où
+    // un simple `miam_abonne=1` posé à la console ouvrait 890 recettes. Mais la session
+    // est un **instantané** : elle porte l'abonnement tel qu'il était à la signature.
+    // Celle de la personne qui vient de payer avait été scellée à l'inscription, donc
+    // elle disait « non payé », et le serveur continuait à retenir les lignes de la
+    // liste de courses et les ingrédients — alors que le planning, lui, se déverrouillait
+    // par le drapeau du navigateur. D'où le symptôme exact : la semaine s'ouvre, les
+    // courses restent vides. L'accès finissait par arriver, quand un appel à
+    // `/api/compte` re-scellait la session au passage : c'était ça, la lenteur.
+    if (ligne) {
+      const compte: SessionCompte = {
+        id: String(ligne.id),
+        email: String(ligne.email),
+        essai_debut:
+          ligne.essai_debut instanceof Date
+            ? ligne.essai_debut.toISOString()
+            : (ligne.essai_debut as string | null),
+        abonnement: (ligne.abonnement as string | null) ?? null,
+        abonnement_actif: Boolean(ligne.abonnement_actif),
+      };
+      const c = cookieSession(compte);
+      reponse.cookies.set(c.name, c.value, c.options);
+    }
+
+    // Le cookie d'affichage, que l'interface lit pour savoir s'il faut griser un
+    // bouton. Le rendu serveur ne le croit plus — il ne fait donc qu'éviter un
+    // aller-retour, il n'ouvre rien par lui-même.
     reponse.cookies.set("miam_abonne", "1", {
       path: "/",
       maxAge: 31_536_000,

@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { BandeauHorsLigne, BarreActivite } from "@/components/BarreActivite";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { Mascotte } from "@/components/Mascotte";
@@ -67,6 +67,25 @@ export default function Courses() {
     router.replace("/debloquer");
   }, [data, router]);
 
+  // Autorisé, mais la liste est vide : les deux sources d'accès ne disent pas la
+  // même chose. Le drapeau du navigateur dit « payé », la réponse du serveur a été
+  // calculée alors qu'il disait encore « verrouillé » — il retient les vingt-cinq
+  // lignes dans ce cas, et l'écran s'ouvrait donc sur ses seuls titres, sans rien
+  // à acheter. C'est ce qu'on voyait en revenant de Stripe.
+  //
+  // On redemande la liste une fois plutôt que d'afficher un vide : la cause est
+  // temporaire, et l'écran se répare tout seul avant que la personne ait le temps
+  // de croire que le produit est cassé. Une seule tentative, sinon deux sources
+  // durablement en désaccord feraient tourner la page en boucle.
+  const relanceFaite = useRef(false);
+  useEffect(() => {
+    if (!autorise || !data || chargement) return;
+    if (data.courses.lignes.length > 0) return;
+    if (relanceFaite.current) return;
+    relanceFaite.current = true;
+    recharger();
+  }, [autorise, data, chargement, recharger]);
+
   const parRayon = useMemo(() => {
     const map = new Map<Rayon, LigneCourses[]>();
     for (const l of data?.courses.lignes ?? []) {
@@ -94,6 +113,28 @@ export default function Courses() {
           className="action rounded-full px-6 py-3 font-semibold text-creme"
         >
           Réessayer
+        </button>
+      </main>
+    );
+  }
+
+  // La relance ci-dessus a eu lieu et la liste est toujours vide. On le dit au lieu
+  // d'afficher les seuls titres au-dessus d'un blanc : « 0 sur 0 articles pris » et
+  // un rien en dessous, c'est un écran qui ment sur son propre état.
+  if (autorise && data && !chargement && !occupe && data.courses.lignes.length === 0) {
+    return (
+      <main className="flex min-h-dvh flex-col items-center justify-center gap-4 bg-creme px-8 text-center">
+        <Mascotte pose="dort" taille="moyenne" />
+        <p className="text-texte-doux">
+          Ta liste est vide, ce qui n&apos;est pas normal avec un menu à l&apos;écran.
+          Recharge-la — et si elle reste vide, regénère ton menu.
+        </p>
+        <button
+          type="button"
+          onClick={recharger}
+          className="action rounded-full px-6 py-3 font-semibold text-creme"
+        >
+          Recharger la liste
         </button>
       </main>
     );

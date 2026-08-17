@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Suspense, useEffect, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import { Annulation, type Annulable } from "@/components/Annulation";
 import { BandeauHorsLigne, BarreActivite } from "@/components/BarreActivite";
 import { BarreOnglets } from "@/components/BarreOnglets";
@@ -78,17 +78,34 @@ function EcranMenu() {
   // Le retour de Stripe. Sans ce contrôle, quelqu'un qui vient de payer revient
   // sur un écran encore verrouillé : le webhook confirme le paiement côté serveur
   // quelques secondes plus tard, mais il ne peut pas toucher CE navigateur.
+  //
+  // Déverrouiller ne suffit pas : il faut aussi **jeter ce qui a été mis en cache
+  // pendant que c'était verrouillé**, à deux endroits.
+  //
+  //  - `recharger()` redemande le menu. Le serveur retient les lignes de la liste
+  //    de courses pour qui n'a pas payé, donc la réponse gardée en mémoire n'en
+  //    contient aucune : sans ce rappel, l'onglet Courses s'ouvrait vide juste
+  //    après le paiement, puis se remplissait tout seul un instant plus tard.
+  //  - `router.refresh()` vide le cache du routeur. Les fiches recette sont
+  //    rendues côté serveur et gardées côté client ; une fiche ouverte avant de
+  //    payer restait affichée dans sa version verrouillée, sans ingrédients.
+  //
+  // Le drapeau évite de refaire tout cela deux fois : `recharger` change d'identité
+  // à chaque rendu, et il est dans les dépendances.
+  const paiementTraite = useRef(false);
   useEffect(() => {
     const idSession = params.get("session");
-    if (params.get("paiement") !== "ok" || !idSession) return;
-    verifierRetourPaiement(idSession).then((ouvert) => {
-      if (ouvert) {
-        suivre("paiement");
-        setFeter(true);
-      }
+    if (params.get("paiement") !== "ok" || !idSession || paiementTraite.current) return;
+    paiementTraite.current = true;
+    verifierRetourPaiement(idSession).then(async (ouvert) => {
       router.replace("/menu");
+      if (!ouvert) return;
+      suivre("paiement");
+      setFeter(true);
+      router.refresh();
+      await recharger();
     });
-  }, [params, router]);
+  }, [params, router, recharger]);
 
   // Les deux dernières mesures du tunnel. « mur » ne se déclenche que si la
   // personne voit vraiment le verrou : c'est le dénominateur du taux de paiement.
