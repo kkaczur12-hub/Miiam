@@ -44,7 +44,23 @@ export async function GET(req: Request) {
 
     // Le webhook fait foi sur la durée, mais il peut arriver après ce retour :
     // on écrit ici aussi pour que le compte existe dès la première seconde.
-    if (email) {
+    //
+    // **L'identifiant de compte passe avant l'e-mail.** Stripe laisse le client modifier
+    // son adresse sur la page de paiement ; s'y fier faisait débiter quelqu'un et laisser
+    // son compte verrouillé, parce que l'abonnement atterrissait sur une autre ligne.
+    // `client_reference_id` est posé par nous et le client ne peut pas y toucher.
+    const compteId = session.client_reference_id ?? session.metadata?.compte_id ?? null;
+
+    if (compteId) {
+      await sql(
+        `update users
+         set stripe_customer_id = coalesce($2, stripe_customer_id), abonnement_actif = true
+         where id = $1`,
+        [compteId, clientId]
+      );
+    } else if (email) {
+      // Pas de compte : quelqu'un a payé sans en créer un. On rattache par l'e-mail,
+      // comme avant, plutôt que de perdre le paiement.
       await sql(
         `insert into users (email, stripe_customer_id, abonnement_actif)
          values ($1, $2, true)

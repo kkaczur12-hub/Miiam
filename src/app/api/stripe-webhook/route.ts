@@ -48,19 +48,37 @@ export async function POST(req: Request) {
         const s = evenement.data.object;
         const email = s.customer_details?.email ?? s.customer_email;
         const clientId = typeof s.customer === "string" ? s.customer : s.customer?.id;
-        if (!email) break;
-
         const formule = s.mode === "payment" ? "vie" : null;
 
-        await sql(
-          `insert into users (email, stripe_customer_id, abonnement, abonnement_actif)
-           values ($1, $2, $3, true)
-           on conflict (email) do update set
-             stripe_customer_id = coalesce(excluded.stripe_customer_id, users.stripe_customer_id),
-             abonnement = coalesce(excluded.abonnement, users.abonnement),
-             abonnement_actif = true`,
-          [email, clientId ?? null, formule]
-        );
+        // **L'identifiant de compte passe avant l'e-mail.** Stripe laisse le client
+        // modifier son adresse sur la page de paiement ; s'y fier faisait débiter
+        // quelqu'un et laisser son compte verrouillé, l'abonnement atterrissant sur une
+        // ligne portant la seconde adresse.
+        const compteId = s.client_reference_id ?? s.metadata?.compte_id ?? null;
+
+        if (compteId) {
+          await sql(
+            `update users
+             set stripe_customer_id = coalesce($2, stripe_customer_id),
+                 abonnement = coalesce($3, abonnement),
+                 abonnement_actif = true
+             where id = $1`,
+            [compteId, clientId ?? null, formule]
+          );
+        } else if (email) {
+          // Payé sans compte : on rattache par l'e-mail plutôt que de perdre le paiement.
+          await sql(
+            `insert into users (email, stripe_customer_id, abonnement, abonnement_actif)
+             values ($1, $2, $3, true)
+             on conflict (email) do update set
+               stripe_customer_id = coalesce(excluded.stripe_customer_id, users.stripe_customer_id),
+               abonnement = coalesce(excluded.abonnement, users.abonnement),
+               abonnement_actif = true`,
+            [email, clientId ?? null, formule]
+          );
+        } else {
+          break;
+        }
 
         // Le tunnel se referme ici : c'est le seul « paiement » qui compte.
         await sql(
@@ -78,7 +96,16 @@ export async function POST(req: Request) {
         const clientId = typeof abo.customer === "string" ? abo.customer : abo.customer.id;
         // « trialing » et « active » donnent accès ; tout le reste le retire.
         const actif = abo.status === "active" || abo.status === "trialing";
-        const interval = abo.items.data[0]?.price?.recurring?.interval;
+
+        // L'intervalle est lu défensivement, et ce n'est pas de la prudence gratuite.
+        //
+        // `abo.items.data[0]` faisait planter le traitement dès que `items` manquait, et
+        // ce plantage tombait sur le **chemin de résiliation** : on répond alors 500,
+        // Stripe rejoue quelques fois puis abandonne, et l'accès reste ouvert
+        // indéfiniment pour quelqu'un qui a résilié. L'intervalle n'est qu'une étiquette
+        // d'affichage — « annuel » ou « mensuel » — il ne doit jamais empêcher
+        // d'enregistrer un changement de statut, qui est la seule chose qui compte ici.
+        const interval = abo.items?.data?.[0]?.price?.recurring?.interval;
         await sql(
           `update users
               set abonnement_actif = $2,

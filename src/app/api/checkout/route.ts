@@ -1,4 +1,6 @@
 import { NextResponse } from "next/server";
+import { cookies } from "next/headers";
+import { NOM_COOKIE, ouvrir } from "@/lib/comptes";
 import { adresseSite } from "@/lib/site";
 import { FORMULES, prixDe, stripe, type IdFormule } from "@/lib/stripe";
 
@@ -26,6 +28,18 @@ export async function POST(req: Request) {
     email?: string;
     essai?: number;
   };
+
+  // L'identité vient du cookie de session, pas du corps de la requête.
+  //
+  // Sans cela, le paiement ne se rattachait au compte que par l'e-mail renvoyé par
+  // Stripe — et Stripe laisse le client modifier cet e-mail sur sa page. Quelqu'un qui
+  // créait son compte avec une adresse puis payait avec une autre voyait son argent
+  // débité et son compte rester verrouillé : la ligne créée par le webhook portait la
+  // seconde adresse, celle du compte gardait `abonnement_actif` à faux.
+  //
+  // `client_reference_id` traverse Stripe intact, le client ne peut pas y toucher, et
+  // c'est lui que le webhook et le retour de paiement utiliseront en priorité.
+  const compte = ouvrir((await cookies()).get(NOM_COOKIE)?.value);
 
   const id = formule as IdFormule | undefined;
   if (!id || !(id in FORMULES)) {
@@ -55,7 +69,11 @@ export async function POST(req: Request) {
     const session = await client.checkout.sessions.create({
       mode: config.mode,
       line_items: [{ price: prix, quantity: 1 }],
-      customer_email: email || undefined,
+      // L'e-mail du compte fait foi sur celui envoyé par le navigateur : c'est le
+      // compte qu'on déverrouille, pas une adresse saisie à la volée.
+      customer_email: compte?.email || email || undefined,
+      client_reference_id: compte?.id ?? undefined,
+      metadata: compte ? { compte_id: compte.id, compte_email: compte.email } : undefined,
       // Sans cela, un paiement unique ne crée pas de client et on perd le lien
       // entre l'e-mail et l'achat à vie.
       customer_creation: config.mode === "payment" ? "always" : undefined,
