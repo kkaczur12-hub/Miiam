@@ -49,3 +49,4 @@ next-env.d.ts
 /data/ciqual*.xls
 /data/ciqual_2020_fr.xls
 /data/test-image.jpg
+VERCEL.txt

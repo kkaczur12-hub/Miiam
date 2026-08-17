@@ -13,6 +13,34 @@
 > En revanche Postgres reste indispensable **en local** : c'est lui qui calcule les macros,
 > le coût, les allergènes et les régimes à l'import, et `npm run export` fige le résultat.
 > Ne jamais éditer `data/bibliotheque.json` à la main.
+>
+> **Depuis les comptes, la base redevient nécessaire pour eux.** Sans `DATABASE_URL` ni
+> `SESSION_SECRET`, l'inscription répond 503 et l'écran de déverrouillage continue sans
+> compte : le menu, la liste et les fiches restent intacts, mais personne ne peut créer de
+> compte ni retrouver ses réglages sur un autre appareil.
+
+## Ce que Supabase doit contenir, et ce qu'il ne doit pas contenir
+
+**Les recettes n'y vont pas.** Elles voyagent dans `data/bibliotheque.json`. Supabase ne
+sert qu'à ce qui s'écrit : comptes, profils, événements du tunnel, abonnements.
+
+```bash
+DATABASE_URL="…" npm run migrate        # les 4 migrations
+DATABASE_URL="…" npm run seed:magasins  # les 9 enseignes, et elles seules
+```
+
+Les 9 enseignes sont nécessaires même sans recettes : `profiles.magasin_id` et
+`evenements.magasin_id` y font référence par clé étrangère.
+
+**Le port est 6543, le pooler de transaction**, et non 5432. Vercel exécute des fonctions
+serverless qui ouvrent beaucoup de connexions très courtes ; c'est le cas d'usage du
+pooler de transaction. Vérifié à travers lui : requêtes paramétrées, jointures, et
+`insert … on conflict … returning`, qui est le motif qui casse le plus souvent derrière
+pgBouncer.
+
+**Le mot de passe doit être encodé dans l'URL.** Un `?` non encodé ouvre la chaîne de
+requête et tronque le mot de passe ; l'authentification échoue alors avec un message qui
+ne dit pas pourquoi. `?` devient `%3F`, `]` devient `%5D`, `@` devient `%40`.
 
 Compte une heure et demie, dont l'essentiel en attente de validations chez Stripe.
 L'ordre compte : chaque étape utilise ce que produit la précédente.
