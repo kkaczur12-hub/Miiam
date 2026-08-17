@@ -20,9 +20,14 @@ export interface RepasMaquette {
  * contenu à l'intérieur reprend fidèlement `CarteRepas` et l'en-tête de
  * `src/app/menu/page.tsx` — même hiérarchie, mêmes couleurs, prix réels.
  */
-export function MaquetteTelephone({ repas }: { repas: RepasMaquette[] }) {
-  const cout = repas.reduce((s, r) => s + r.cout_portion, 0);
-
+export function MaquetteTelephone({
+  repas,
+  cout,
+}: {
+  repas: RepasMaquette[];
+  /** Le montant réel des courses de la semaine — celui de l'accroche, pas un autre. */
+  cout: number;
+}) {
   return (
     <div className="relative mx-auto w-[264px] shrink-0 sm:w-[288px]" aria-hidden>
       {/* Le cadre : bordure sombre épaisse, coins très arrondis, encoche haute. */}
@@ -45,17 +50,21 @@ export function MaquetteTelephone({ repas }: { repas: RepasMaquette[] }) {
           </p>
           <h2 className="mt-0.5 text-[1.375rem] leading-none text-sapin">bon appétit&nbsp;!</h2>
 
-          {/* La carte de coût, comme sur l'écran du menu : le prix avant les plats. */}
+          {/* La carte de coût, comme sur l'écran du menu : le prix avant les plats.
+              Le montant est celui de la semaine entière, le même que l'accroche du
+              hero. Il était calculé ici comme la somme des quatre plats visibles, ce
+              qui ne voulait rien dire et affichait 11 € à côté d'un titre annonçant
+              53 € : deux chiffres qui se contredisent sur la même page valent moins
+              que pas de chiffre du tout. La barre de progression, elle, a été retirée
+              plutôt que corrigée — elle était remplie à 72 % en dur, sans budget de
+              référence, donc elle donnait à un chiffre inventé l'apparence d'une mesure. */}
           <div className="mt-2.5 rounded-2xl bg-carte p-3 shadow-carte">
             <p className="text-[0.5625rem] font-bold uppercase tracking-wider text-texte-doux">
-              Coût estimé
+              Courses de la semaine
             </p>
             <p className="chiffre mt-0.5 text-[1.375rem] leading-none text-sapin">
               {euros(cout, 0)}
             </p>
-            <div className="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-creme-profond">
-              <div className="h-full w-[72%] rounded-full bg-vert-vif" />
-            </div>
           </div>
 
           <div className="mt-2.5 space-y-2">

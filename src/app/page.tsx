@@ -56,8 +56,34 @@ export default async function Accueil() {
   const biblio = await bibliotheque();
   const avecPhoto = biblio.filter((r) => r.image_url && r.type_repas === "diner");
 
-  const pourMaquette = avecPhoto.slice(0, 4);
-  const pourEnvie = avecPhoto.slice(4, 10);
+  // On échantillonne au lieu de prendre les premiers.
+  //
+  // `bibliotheque()` trie par slug — ce qui est indispensable au déterminisme du
+  // tirage — et les dix premières recettes commençaient donc toutes par `airfryer-`.
+  // La maquette du hero montrait quatre plats à l'air fryer d'affilée : la vitrine
+  // du produit donnait l'impression d'un catalogue d'un seul appareil.
+  //
+  // On répartit donc les prises sur toute la bibliothèque, en écartant deux plats de
+  // la même protéine, et sans aléa : la page se rend côté serveur, et un tirage
+  // instable rendrait la vitrine impossible à relire deux fois de suite.
+  const pourVitrine: typeof avecPhoto = [];
+  const famillesVues = new Set<string>();
+  const pas = Math.max(1, Math.floor(avecPhoto.length / 10));
+  for (let tour = 0; tour < 2 && pourVitrine.length < 10; tour++) {
+    for (let i = 0; i < avecPhoto.length && pourVitrine.length < 10; i += pas) {
+      const r = avecPhoto[i];
+      if (pourVitrine.includes(r)) continue;
+      const fam = r.famille_proteine ?? "—";
+      // Au second tour on accepte les familles déjà vues : mieux vaut dix plats dont
+      // deux se ressemblent qu'une vitrine à moitié vide.
+      if (tour === 0 && famillesVues.has(fam)) continue;
+      famillesVues.add(fam);
+      pourVitrine.push(r);
+    }
+  }
+
+  const pourMaquette = pourVitrine.slice(0, 4);
+  const pourEnvie = pourVitrine.slice(4, 10);
   const listeMagasins = await magasins();
 
   // Le chiffre du hero est CALCULÉ, pas écrit à la main.
@@ -119,6 +145,7 @@ export default async function Accueil() {
           repas={pourMaquette}
           prixExemple={exemple.courses.resteAAcheter}
           nbRepas={exemple.resultat.menu.nb_recettes}
+          nbRecettes={biblio.length}
           enseigne={moinsChere?.nom ?? ""}
         />
         <SectionEnseignes magasins={listeMagasins} />

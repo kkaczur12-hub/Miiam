@@ -24,11 +24,18 @@ export function SectionHero({
   repas,
   prixExemple,
   nbRepas,
+  nbRecettes,
   enseigne,
 }: {
   repas: RepasMaquette[];
   prixExemple: number;
   nbRepas: number;
+  /**
+   * Compté en base, pas écrit à la main. Le chiffre était figé à « 520 recettes » et
+   * la bibliothèque en comptait 765 : une preuve vérifiable devenue fausse est pire
+   * qu'une preuve absente, puisque c'est justement celle qu'on peut aller compter.
+   */
+  nbRecettes: number;
   enseigne: string;
 }) {
   return (
@@ -72,11 +79,11 @@ export function SectionHero({
             « +5 600 foyers nous font confiance » serait un mensonge. On ne montre
             que du vérifiable. */}
         <p className="mt-4 text-[0.875rem] text-texte-doux">
-          520 recettes · essai gratuit 3 jours · résiliation en un clic
+          {nbRecettes} recettes · essai gratuit 3 jours · résiliation en un clic
         </p>
       </div>
 
-      <MaquetteTelephone repas={repas} />
+      <MaquetteTelephone repas={repas} cout={prixExemple} />
     </section>
   );
 }
