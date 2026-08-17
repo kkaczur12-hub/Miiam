@@ -1,90 +1,74 @@
-import { sql } from "./db";
+import bibliothequeFigee from "../../data/bibliotheque.json";
 import type { RecetteAvecIngredients } from "./courses";
-import type { Ingredient, Magasin, Recipe } from "./types";
+import type { Magasin } from "./types";
 
 /**
- * Toute la bibliothèque tient en mémoire : quelques centaines de recettes et 200 ingrédients,
- * quelques centaines de kilo-octets. On la charge une fois par process plutôt
- * que de refaire une jointure à chaque menu généré.
+ * La bibliothèque, lue depuis un fichier et non depuis la base.
  *
- * C'est ce qui rend la génération d'un menu instantanée : aucun appel à un modèle,
- * une lecture en mémoire, et le coût par utilisateur reste proche de zéro.
+ * **Pourquoi.** En production, la bibliothèque est une donnée statique lue seule :
+ * 890 recettes et 207 ingrédients qui ne changent qu'au prochain import. Ce module la
+ * chargeait déjà entièrement en mémoire au premier appel, précisément pour ne pas
+ * requêter à chaque menu généré. La base ne servait donc qu'à la transporter — et elle
+ * le faisait mal :
+ *
+ *  - Sans base joignable, **toutes** les pages du produit rendaient un 500. C'est arrivé
+ *    au premier déploiement : Postgres tournait en local dans Docker, l'hébergeur n'avait
+ *    aucune `DATABASE_URL`, et le produit était entièrement à l'arrêt pour une donnée qui
+ *    ne change jamais.
+ *  - Chaque démarrage à froid payait une connexion TLS et deux jointures sur 3 000 lignes
+ *    avant de pouvoir répondre.
+ *
+ * Le fichier est importé à la construction, côté serveur uniquement : 3,7 Mo sur le
+ * serveur, rien dans le navigateur. Générer un menu ne touche donc plus aucun réseau —
+ * c'est ce qui permet d'encaisser des dizaines de milliers de visiteurs.
+ *
+ * **Postgres reste la source de vérité et le lieu du calcul.** Les macros, le coût, les
+ * allergènes et les régimes compatibles sont recalculés par `scripts/seed-recettes.ts`,
+ * qui écrit en base ; `scripts/export-bibliotheque.ts` ne fait que figer le résultat. Il
+ * faut donc le relancer après tout import de recettes ou toute génération d'images —
+ * `AGENTS.md` le rappelle dans la séquence de démarrage.
+ *
+ * La base reste nécessaire pour ce qui s'écrit vraiment en production : les événements du
+ * tunnel, les utilisateurs et les abonnements Stripe. Aucun des trois n'empêche le
+ * produit de fonctionner s'il manque.
  */
-
-interface Cache {
+interface BibliothequeFigee {
   recettes: RecetteAvecIngredients[];
-  parSlug: Map<string, RecetteAvecIngredients>;
-  chargeLe: number;
+  magasins: Magasin[];
 }
 
-const globalForCache = globalThis as unknown as { miamCache?: Cache };
+const donnees = bibliothequeFigee as unknown as BibliothequeFigee;
 
-/** En dev on veut voir les nouvelles recettes sans redémarrer ; en prod, une minute suffit. */
-const DUREE_CACHE = process.env.NODE_ENV === "production" ? 300_000 : 5_000;
+/**
+ * Indexé une seule fois par process, à la première demande.
+ *
+ * L'ordre du tableau est celui du fichier, trié par slug à l'export. Ce n'est pas
+ * cosmétique : le tirage départage les recettes de score voisin avec un aléa indexé sur
+ * leur position, donc un ordre instable donnerait deux menus différents au même profil.
+ */
+const parSlug: Map<string, RecetteAvecIngredients> = new Map(
+  donnees.recettes.map((r) => [r.slug, r])
+);
 
+/**
+ * Les fonctions restent `async` alors qu'elles n'attendent plus rien.
+ *
+ * C'est délibéré : une trentaine d'appelants les attendent, et les rendre synchrones
+ * n'apporterait rien qu'une diffusion du changement dans tout le code. Le jour où la
+ * bibliothèque redeviendrait distante, la signature n'aurait pas à rebouger.
+ */
 export async function bibliotheque(): Promise<RecetteAvecIngredients[]> {
-  const cache = globalForCache.miamCache;
-  if (cache && Date.now() - cache.chargeLe < DUREE_CACHE) return cache.recettes;
-
-  const recettes = await sql<Recipe & { portions_base: number }>(
-    `select id, slug, titre, type_repas, temps_prep_min, temps_cuisson_min, portions_base,
-            materiel::text[] as materiel, tags::text[] as tags, regime::text[] as regime,
-            allergenes::text[] as allergenes, famille_proteine,
-            kcal_portion::float, proteines_portion::float, glucides_portion::float,
-            lipides_portion::float, cout_portion::float, image_url, etapes, astuce, ordinaire
-     from recipes
-     -- L'ordre doit être stable : le tirage départage les recettes à score voisin
-     -- avec un aléa indexé sur leur position. Sans ORDER BY, Postgres renvoie les
-     -- lignes dans l'ordre physique, qui change à chaque écriture (la génération
-     -- d'images, par exemple) — et le même profil obtiendrait deux menus différents.
-     order by slug`
-  );
-
-  const liens = await sql<{ recipe_id: string; quantite_g: number } & Ingredient>(
-    `select ri.recipe_id, ri.quantite_g::float,
-            i.id, i.slug, i.nom, i.nom_pluriel, i.emoji, i.rayon, i.unite_achat,
-            i.pas_achat_g::float, i.poids_piece_g::float, i.prix_kg::float, i.ciqual_code,
-            i.kcal_100g::float, i.proteines_100g::float, i.glucides_100g::float,
-            i.lipides_100g::float, i.allergenes::text[] as allergenes,
-            i.regimes_exclus::text[] as regimes_exclus, i.famille_proteine, i.placard
-     from recipe_ingredients ri
-     join ingredients i on i.id = ri.ingredient_id
-     order by ri.recipe_id, i.slug`
-  );
-
-  const parRecette = new Map<string, { ingredient: Ingredient; quantite_g: number }[]>();
-  for (const l of liens) {
-    const { recipe_id, quantite_g, ...ing } = l;
-    const liste = parRecette.get(recipe_id) ?? [];
-    liste.push({ ingredient: ing as Ingredient, quantite_g });
-    parRecette.set(recipe_id, liste);
-  }
-
-  const complet: RecetteAvecIngredients[] = recettes.map((r) => ({
-    ...r,
-    ingredients: parRecette.get(r.id) ?? [],
-  }));
-
-  globalForCache.miamCache = {
-    recettes: complet,
-    parSlug: new Map(complet.map((r) => [r.slug, r])),
-    chargeLe: Date.now(),
-  };
-  return complet;
+  return donnees.recettes;
 }
 
 export async function recetteParSlug(slug: string): Promise<RecetteAvecIngredients | null> {
-  await bibliotheque();
-  return globalForCache.miamCache?.parSlug.get(slug) ?? null;
+  return parSlug.get(slug) ?? null;
 }
 
 export async function magasins(): Promise<Magasin[]> {
-  return sql<Magasin>(
-    "select id, nom, couleur, couleur_texte, coef_prix::float, ordre from magasins order by ordre"
-  );
+  return donnees.magasins;
 }
 
 export async function magasinParId(id: string): Promise<Magasin | null> {
-  const liste = await magasins();
-  return liste.find((m) => m.id === id) ?? null;
+  return donnees.magasins.find((m) => m.id === id) ?? null;
 }

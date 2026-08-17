@@ -1,4 +1,18 @@
-# Mettre Miiam en production
+# Déploiement
+
+> **La base de données n'est plus nécessaire pour lancer.** Depuis le 17 août 2026, le site
+> lit `data/bibliotheque.json`, un fichier versionné dans le dépôt : les 890 recettes, les
+> 207 ingrédients et les 9 enseignes voyagent avec le code. Un déploiement sans
+> `DATABASE_URL` fonctionne de bout en bout — vérifié base éteinte : landing, choix du
+> magasin, les sept questions, génération du menu, fiches recette, liste de courses.
+>
+> Postgres reste nécessaire à trois choses, et aucune n'est encore active : les événements
+> du tunnel (`/api/evenement`), les utilisateurs et les abonnements Stripe. On peut donc
+> provisionner la base **après** le lancement, quand on voudra mesurer le tunnel.
+>
+> En revanche Postgres reste indispensable **en local** : c'est lui qui calcule les macros,
+> le coût, les allergènes et les régimes à l'import, et `npm run export` fige le résultat.
+> Ne jamais éditer `data/bibliotheque.json` à la main.
 
 Compte une heure et demie, dont l'essentiel en attente de validations chez Stripe.
 L'ordre compte : chaque étape utilise ce que produit la précédente.

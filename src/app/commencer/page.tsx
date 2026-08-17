@@ -1,7 +1,6 @@
 import { GrilleMagasins } from "@/components/GrilleMagasins";
 import { Logo } from "@/components/Logo";
-import { sql } from "@/lib/db";
-import type { Magasin } from "@/lib/types";
+import { magasins as lireMagasins } from "@/lib/requetes";
 
 export const dynamic = "force-dynamic";
 
@@ -12,11 +11,15 @@ export const dynamic = "force-dynamic";
  * vit désormais à la racine, et c'est ici qu'atterrit son bouton d'appel à
  * l'action. Rien ne change dans le tunnel lui-même : `GrilleMagasins` gère déjà
  * le cookie, le localStorage et la mesure du tunnel, un clic mène à `/q/1`.
+ *
+ * La liste passe par `requetes.ts` et non par une requête écrite ici. Cette page était
+ * la dernière du tunnel à interroger la base en direct, et c'est ce qui la faisait rendre
+ * un 500 quand la base manquait — le premier écran du parcours, donc tout le parcours.
+ * Son SQL oubliait au passage le `::float` sur `coef_prix`, qui arrivait donc en chaîne
+ * de caractères.
  */
 export default async function Commencer() {
-  const magasins = await sql<Magasin>(
-    "select id, nom, couleur, couleur_texte, coef_prix, ordre from magasins order by ordre"
-  );
+  const magasins = await lireMagasins();
 
   return (
     <main className="mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-10 pt-8">

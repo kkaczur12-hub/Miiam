@@ -9,11 +9,14 @@ semaine pour 12 € ». Le PRD complet est dans `prd.MD` — il fait autorité.
 ```bash
 docker compose up -d          # Postgres 16 sur le port 54329
 npm run migrate               # applique db/migrations/*.sql
-npm run seed:magasins         # les 9 enseignes
-npm run seed:ingredients      # les 207 ingrédients (data/ingredients/*.json)
-npm run seed:recettes         # les recettes (data/recettes/*.json)
+npm run seed                  # enseignes, ingrédients, recettes, PUIS l'export
 npm run dev
 ```
+
+`npm run seed` enchaîne les trois imports et **l'export** — `npm run export`, qui écrit
+`data/bibliotheque.json`. C'est ce fichier que le site lit, pas la base. Si tu lances les
+imports un par un, ou si tu génères des images, relance l'export : sans lui, le site
+continue de servir l'état précédent. `npm run images` le fait déjà tout seul.
 
 Variables dans `.env.local` (jamais commité) : `DATABASE_URL`, `FAL_KEY`, et les clés
 Stripe quand le compte existera.
@@ -48,6 +51,15 @@ Si un écran a besoin d'être expliqué, il est raté.
 
 - **Aucun appel à un modèle IA en production.** Générer un menu, c'est une lecture en
   mémoire. C'est ce qui permet d'encaisser des dizaines de milliers de visiteurs.
+- **Le site ne lit pas la base : il lit `data/bibliotheque.json`.** La bibliothèque est une
+  donnée statique lue seule, que le code chargeait déjà entièrement en mémoire. La base ne
+  servait qu'à la transporter, et elle le faisait mal : sans `DATABASE_URL`, **toutes** les
+  pages rendaient un 500 pour une donnée qui ne change jamais — c'est ce qui est arrivé au
+  premier déploiement. Postgres reste la source de vérité et le lieu du calcul (macros,
+  coût, allergènes, régimes, dans `scripts/seed-recettes.ts`) ; l'export ne fait que figer
+  le résultat. La base n'est plus nécessaire qu'à ce qui s'écrit vraiment : les événements
+  du tunnel, les utilisateurs et Stripe — et aucun des trois n'empêche le produit de
+  fonctionner s'il manque.
 - **Les macros et le coût ne viennent jamais du modèle.** Ils sont recalculés en code
   depuis les quantités et la table CIQUAL, dans `scripts/seed-recettes.ts`. Idem pour
   les allergènes et les régimes compatibles, déduits des ingrédients.
