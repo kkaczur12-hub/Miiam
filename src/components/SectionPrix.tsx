@@ -15,7 +15,7 @@ export const FORMULES_PRIX = [
     semaine: "0,75 € par semaine",
     badge: "Le plus choisi",
   },
-  { id: "mensuel", prix: "9,99 €", periode: "/ mois", semaine: "2,30 € par semaine" },
+  { id: "mensuel", prix: "4,99 €", periode: "/ mois", semaine: "1,15 € par semaine" },
   { id: "vie", prix: "79 €", periode: "une fois", semaine: "payé une seule fois" },
 ] as const;
 

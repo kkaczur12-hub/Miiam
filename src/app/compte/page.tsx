@@ -14,7 +14,7 @@ import { lireReponses } from "@/lib/reponses";
 
 const LIBELLE_FORMULE: Record<string, string> = {
   annuel: "Abonnement annuel — 39 € par an",
-  mensuel: "Abonnement mensuel — 9,99 € par mois",
+  mensuel: "Abonnement mensuel — 4,99 € par mois",
   vie: "Accès à vie — 79 € payés une fois",
 };
 

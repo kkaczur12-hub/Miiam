@@ -51,16 +51,20 @@ const FORMULES = [
     id: "annuel",
     prix: "39 €",
     periode: "/ an",
-    // 39 € contre 12 × 9,99 € : l'économie est réelle, pas un prix barré inventé.
+    // 39 € contre 12 × 4,99 € = 59,88 € : l'économie est réelle, pas un prix barré
+    // inventé. Le chiffre a suivi la baisse du mensuel — il annonçait 67 % quand le
+    // mois valait 9,99 €, et le laisser tel quel aurait été une réduction fausse
+    // affichée sur une page qui encaisse. C'est exactement ce qu'un litige bancaire
+    // retient contre un marchand.
     semaine: "0,75 € par semaine",
-    equivalent: "67 % de moins qu'au mois",
-    badge: "−67 %",
+    equivalent: "35 % de moins qu'au mois",
+    badge: "−35 %",
   },
   {
     id: "mensuel",
-    prix: "9,99 €",
+    prix: "4,99 €",
     periode: "/ mois",
-    semaine: "2,30 € par semaine",
+    semaine: "1,15 € par semaine",
     equivalent: "sans engagement",
   },
   {

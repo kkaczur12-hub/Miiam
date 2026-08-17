@@ -50,8 +50,8 @@ export default function CGV() {
         <section>
           <h2 className="text-lg text-sapin">Formules et prix</h2>
           <p className="mt-1 text-texte-doux">
-            Trois formules au choix : 39 € par an (soit environ 0,75 € par semaine), 9,99 € par
-            mois (soit environ 2,30 € par semaine), ou 79 € en paiement unique à vie. Les prix
+            Trois formules au choix : 39 € par an (soit environ 0,75 € par semaine), 4,99 € par
+            mois (soit environ 1,15 € par semaine), ou 79 € en paiement unique à vie. Les prix
             sont exprimés en euros, toutes taxes comprises.
           </p>
         </section>

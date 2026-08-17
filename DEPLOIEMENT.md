@@ -97,7 +97,7 @@ recette, et que les photos se chargent.
    | Formule | Prix | Type |
    | --- | --- | --- |
    | Miiam annuel | 39,00 € | Récurrent, tous les ans |
-   | Miiam mensuel | 9,99 € | Récurrent, tous les mois |
+   | Miiam mensuel | 4,99 € | Récurrent, tous les mois |
    | Miiam à vie | 79,00 € | Paiement unique |
 
    Copier les identifiants `price_…` de chacun.

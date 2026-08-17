@@ -64,7 +64,7 @@ Deux tarifs récurrents sur ce produit :
     Description       Formule annuelle
 
   TARIF B — mensuel
-    Montant            9,99 EUR
+    Montant            4,99 EUR
     Récurrence        tous les mois
     Comportement TVA  INCLUSE dans le prix
     Description       Formule mensuelle
@@ -136,7 +136,7 @@ Cinq valeurs, chacune sur sa ligne, sans rien d'autre :
 
   STRIPE_SECRET_KEY        = sk_live_…   (clé secrète, mode réel)
   STRIPE_PRICE_ANNUEL      = price_…     (le TARIF A, 39 €/an)
-  STRIPE_PRICE_MENSUEL     = price_…     (le TARIF B, 9,99 €/mois)
+  STRIPE_PRICE_MENSUEL     = price_…     (le TARIF B, 4,99 €/mois)
   STRIPE_PRICE_VIE         = price_…     (le TARIF C, 79 € une fois)
   STRIPE_WEBHOOK_SECRET    = whsec_…     (le secret de signature du webhook)
 

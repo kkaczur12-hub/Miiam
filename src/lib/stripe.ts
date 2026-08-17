@@ -20,7 +20,7 @@ export function stripe(): Stripe | null {
 
 export const FORMULES = {
   annuel: { env: "STRIPE_PRICE_ANNUEL", mode: "subscription" as const, libelle: "39 € par an" },
-  mensuel: { env: "STRIPE_PRICE_MENSUEL", mode: "subscription" as const, libelle: "9,99 € par mois" },
+  mensuel: { env: "STRIPE_PRICE_MENSUEL", mode: "subscription" as const, libelle: "4,99 € par mois" },
   vie: { env: "STRIPE_PRICE_VIE", mode: "payment" as const, libelle: "79 € une fois" },
 } as const;
 
