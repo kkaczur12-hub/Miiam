@@ -113,6 +113,7 @@ export default function Debloquer() {
   const nbArticles = data?.courses.nbArticles ?? 0;
   const cout = data?.courses.resteAAcheter ?? 0;
   const magasin = data?.magasin;
+  const enseignes = data?.comparaison ?? [];
   const economise = data?.menu.temps_economise_min ?? 0;
   const cuisine = data?.menu.temps_cuisine_min ?? 0;
 
@@ -274,7 +275,7 @@ export default function Debloquer() {
             </div>
 
             {magasin && (
-              <p className="flex items-center justify-center gap-2 border-t border-trait px-4 py-2.5 text-[0.875rem] text-texte-doux">
+              <p className="flex items-center justify-center gap-2 border-t border-trait px-4 pb-2 pt-2.5 text-[0.875rem] text-texte-doux">
                 Prévue pour
                 <LogoMagasin
                   id={magasin.id}
@@ -284,6 +285,35 @@ export default function Debloquer() {
                 />
                 <span className="font-semibold text-texte">{magasin.nom}</span>
               </p>
+            )}
+
+            {/* Les neuf enseignes, sous le magasin choisi.
+                « Prévue pour Aldi » répond à une question et en ouvre une autre : et si
+                je fais mes courses ailleurs ? Cette ligne y répond sans un mot, et elle
+                énonce une chose devenue littéralement vraie depuis qu'on a corrigé le
+                tirage — c'est le MÊME panier qui est chiffré dans les neuf, pas neuf
+                menus différents. L'enseigne choisie est en pleine couleur, les autres
+                estompées : on lit d'un coup d'œil où l'on est et qu'on n'y est pas
+                enfermé. */}
+            {enseignes.length > 1 && (
+              <div className="border-t border-trait px-4 pb-3 pt-2.5">
+                <p className="text-center text-[0.75rem] text-texte-doux">
+                  Le même panier chiffré dans {enseignes.length} enseignes
+                </p>
+                <div className="mt-2 flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
+                  {enseignes.map((e) => (
+                    <LogoMagasin
+                      key={e.id}
+                      id={e.id}
+                      nom={e.nom}
+                      couleur={e.couleur}
+                      className={`h-4 w-8 transition-opacity ${
+                        e.id === magasin?.id ? "opacity-100" : "opacity-40"
+                      }`}
+                    />
+                  ))}
+                </div>
+              </div>
             )}
           </div>
 

@@ -93,10 +93,16 @@ self.addEventListener("fetch", (e) => {
     return;
   }
 
-  // Les images de marque et le manifeste.
+  // Les images de marque, les logos d'enseignes et le manifeste.
+  //
+  // Le chemin était `/enseignes/`, qui n'existe pas : les logos sont servis depuis
+  // `/logos/`. La règle ne mettait donc rien en cache, et les neuf logos d'enseignes
+  // manquaient hors réseau — au sous-sol d'un supermarché, le comparateur et la grille de
+  // magasins affichaient des cases vides. C'est précisément le lieu où cette application
+  // doit fonctionner.
   if (
     url.pathname.startsWith("/marque/") ||
-    url.pathname.startsWith("/enseignes/") ||
+    url.pathname.startsWith("/logos/") ||
     url.pathname === "/manifest.webmanifest"
   ) {
     e.respondWith(cacheDAbord(e.request, CACHE_FICHIERS));

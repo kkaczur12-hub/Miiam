@@ -103,6 +103,26 @@ export type TypeRepas = "petit_dejeuner" | "boite_froide" | "diner";
 /** Les trois créneaux affichés à l'utilisateur — distincts du type de recette. */
 export type Creneau = "petit_dejeuner" | "dejeuner" | "diner";
 
+/**
+ * Le créneau où l'on sert un type de recette.
+ *
+ * `boite_froide` est un nom de production, pas un mot d'utilisateur : personne ne mange
+ * une « boîte froide », on déjeune. La correspondance vit ici plutôt que recopiée dans
+ * chaque écran, parce qu'une traduction dupliquée finit par diverger.
+ */
+export const CRENEAU_DU_TYPE: Record<TypeRepas, Creneau> = {
+  petit_dejeuner: "petit_dejeuner",
+  boite_froide: "dejeuner",
+  diner: "diner",
+};
+
+/** Abrégé, pour les étiquettes qui n'ont pas la place du libellé complet. */
+export const ABREGE_CRENEAU: Record<Creneau, string> = {
+  petit_dejeuner: "PETIT-DÉJ",
+  dejeuner: "DÉJEUNER",
+  diner: "DÎNER",
+};
+
 export const LIBELLE_CRENEAU: Record<Creneau, string> = {
   petit_dejeuner: "Petit-déjeuner",
   dejeuner: "Déjeuner",

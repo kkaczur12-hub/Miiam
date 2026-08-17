@@ -1,6 +1,6 @@
 "use client";
 
-import type { Recipe } from "@/lib/types";
+import { ABREGE_CRENEAU, CRENEAU_DU_TYPE, type Recipe } from "@/lib/types";
 
 /**
  * Les plats de la semaine qui défilent.
@@ -38,7 +38,7 @@ export function BandeauRecettes({ recettes }: { recettes: Recipe[] }) {
     >
       <div className="defile flex w-max gap-2">
         {[...base, ...base].map((r, i) => (
-          <figure key={`${r.id}-${i}`} className="w-[96px] shrink-0">
+          <figure key={`${r.id}-${i}`} className="relative w-[96px] shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={r.image_url!}
@@ -49,6 +49,19 @@ export function BandeauRecettes({ recettes }: { recettes: Recipe[] }) {
               // d'écran ne doivent pas annoncer chaque plat deux fois.
               aria-hidden={i >= base.length}
             />
+            {/* Le créneau, sur la photo.
+                Sans lui, la bande montrait dix assiettes indifférenciées : on voyait
+                qu'il y avait beaucoup de plats, pas qu'il y avait des journées entières.
+                Or c'est exactement ce que l'abonnement vend — le petit-déjeuner, le
+                déjeuner et le dîner, pas une collection de recettes.
+                Le fond sapin translucide tient sur une photo claire comme sur une
+                sombre, là où du texte posé à nu disparaît sur la moitié des plats. */}
+            <span
+              className="absolute inset-x-1 bottom-1 rounded-md bg-sapin/85 px-1 py-0.5 text-center text-[0.5rem] font-bold tracking-wider text-creme backdrop-blur-sm"
+              aria-hidden
+            >
+              {ABREGE_CRENEAU[CRENEAU_DU_TYPE[r.type_repas]]}
+            </span>
           </figure>
         ))}
       </div>

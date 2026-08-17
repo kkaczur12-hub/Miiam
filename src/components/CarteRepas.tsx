@@ -4,13 +4,7 @@ import Link from "next/link";
 import { Icone } from "@/components/Icones";
 import { COULEUR_AMBIANCE } from "@/lib/couleurs";
 import { euros } from "@/lib/courses";
-import { LIBELLE_AMBIANCE, LIBELLE_CRENEAU, type Creneau, type Recipe } from "@/lib/types";
-
-const ABREGE_CRENEAU: Record<Creneau, string> = {
-  petit_dejeuner: "PETIT-DÉJ",
-  dejeuner: "DÉJEUNER",
-  diner: "DÎNER",
-};
+import { ABREGE_CRENEAU, LIBELLE_AMBIANCE, LIBELLE_CRENEAU, type Creneau, type Recipe } from "@/lib/types";
 
 /**
  * Un repas de la semaine, en carte pleine.
