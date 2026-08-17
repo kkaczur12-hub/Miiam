@@ -7,6 +7,7 @@ import { BandeauRecettes } from "@/components/BandeauRecettes";
 import { Icone, type NomIcone } from "@/components/Icones";
 import { LogoMagasin } from "@/components/LogoMagasin";
 import { euros } from "@/lib/courses";
+import { Mascotte } from "@/components/Mascotte";
 import {
   connecter,
   inscrire,
@@ -327,12 +328,28 @@ export default function Debloquer() {
             {FORMULES.map((f) => {
               const actif = formule === f.id;
               return (
+                // La mascotte dépasse du bord supérieur de la formule choisie.
+                //
+                // Elle ne suit pas la souris et ne s'anime pas : elle marque simplement
+                // laquelle des trois est sélectionnée, en plus de la bordure et du fond.
+                // C'est un troisième signal pour la même information, ce qui aide quand on
+                // regarde l'écran au soleil ou qu'on distingue mal les verts.
+                //
+                // `pointer-events-none` est indispensable : posée au-dessus du bouton,
+                // elle en avalerait le clic sur toute sa surface.
+                <div key={f.id} className="relative">
+                  {actif && (
+                    <Mascotte
+                      pose="cache"
+                      taille="petite"
+                      className="pointer-events-none absolute right-4 top-0 -translate-y-[62%]"
+                    />
+                  )}
                 <button
-                  key={f.id}
                   type="button"
                   onClick={() => setFormule(f.id)}
                   aria-pressed={actif}
-                  className={`flex w-full items-center gap-3 rounded-douce border-2 px-4 py-3 text-left transition-colors ${
+                  className={`relative flex w-full items-center gap-3 rounded-douce border-2 px-4 py-3 text-left transition-colors ${
                     actif ? "border-vert-vif bg-menthe" : "border-trait bg-carte"
                   }`}
                 >
@@ -366,6 +383,7 @@ export default function Debloquer() {
                     {actif && <span className="h-2 w-2 rounded-full bg-carte" />}
                   </span>
                 </button>
+                </div>
               );
             })}
           </div>

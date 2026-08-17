@@ -1,5 +1,7 @@
 "use client";
 
+import { Mascotte } from "@/components/Mascotte";
+
 /**
  * La barre d'activité : un fil qui traverse le haut de l'écran pendant qu'un menu
  * se recalcule.
@@ -39,18 +41,10 @@ export function BarreActivite({ actif }: { actif: boolean }) {
 export function BandeauHorsLigne({ actif }: { actif: boolean }) {
   if (!actif) return null;
   return (
-    <p className="flex items-center justify-center gap-2 bg-ambre-pale px-4 py-2 text-center text-[0.875rem] font-medium text-ambre">
-      <svg
-        viewBox="0 0 24 24"
-        aria-hidden
-        className="h-4 w-4 shrink-0"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-      >
-        <path d="M3 3l18 18M8.5 16.5a5 5 0 017 0M5 13a10 10 0 0114 0" />
-      </svg>
+    <p className="flex items-center justify-center gap-2 bg-ambre-pale px-4 py-1.5 text-center text-[0.875rem] font-medium text-ambre">
+      {/* La mascotte endormie dit l'attente mieux qu'un pictogramme de wifi barré, et
+          elle adoucit un message que personne n'a envie de lire. */}
+      <Mascotte pose="dort" taille="minuscule" className="shrink-0" />
       Pas de réseau — voici ta dernière liste enregistrée
     </p>
   );

@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { BandeauHorsLigne, BarreActivite } from "@/components/BarreActivite";
 import { BarreOnglets } from "@/components/BarreOnglets";
+import { Mascotte } from "@/components/Mascotte";
 import { ComparateurMagasins } from "@/components/ComparateurMagasins";
 import { Icone } from "@/components/Icones";
 import { NotePrix } from "@/components/NotePrix";
@@ -362,7 +363,17 @@ export default function Courses() {
 
       {/* Le bloc qui compte, fixé à l'écran, au-dessus de la barre d'onglets. */}
       <div className="fixed inset-x-0 bottom-[4.5rem] z-30 px-5">
-        <div className="mx-auto w-full max-w-md rounded-carte bg-sapin px-5 py-4 text-creme shadow-flottant">
+        <div className="relative mx-auto w-full max-w-md rounded-carte bg-sapin px-5 py-4 text-creme shadow-flottant">
+          {/* Elle n'apparaît qu'une fois tout coché : c'est une récompense, pas une
+              décoration. Posée au-dessus du bord du bloc, elle est en dehors du flux —
+              donc sans effet sur la hauteur de la carte, qui est fixée à l'écran. */}
+          {fini && (
+            <Mascotte
+              pose="caddie"
+              taille="petite"
+              className="pointer-events-none absolute -top-1 right-4 -translate-y-full"
+            />
+          )}
           <div className="flex items-end justify-between gap-3">
             <div className="min-w-0">
               <div className="text-[0.8125rem] opacity-75">

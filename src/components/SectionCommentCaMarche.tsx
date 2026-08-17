@@ -1,5 +1,6 @@
 import { ApparitionScroll } from "@/components/ApparitionScroll";
 import { Icone, type NomIcone } from "@/components/Icones";
+import { Mascotte } from "@/components/Mascotte";
 
 const ETAPES: { icone: NomIcone; titre: string; texte: string }[] = [
   {
@@ -23,6 +24,7 @@ const ETAPES: { icone: NomIcone; titre: string; texte: string }[] = [
 export function SectionCommentCaMarche() {
   return (
     <section className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8" aria-labelledby="comment-titre">
+      <Mascotte pose="ticket" taille="moyenne" className="mx-auto mb-3" />
       <h2 id="comment-titre" className="text-center text-[1.875rem] text-sapin sm:text-[2.25rem]">
         Comment ça marche&nbsp;?
       </h2>

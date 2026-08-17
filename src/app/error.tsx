@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { Mascotte } from "@/components/Mascotte";
 
 /**
  * L'écran d'erreur. Sans lui, Next affiche sa page technique en anglais — sur du
@@ -21,9 +22,10 @@ export default function Erreur({
 
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center px-8 text-center">
-      <p className="text-5xl" aria-hidden>
-        🍳
-      </p>
+      {/* La mascotte endormie plutôt qu'un emoji de poêle : un emoji est rendu
+          différemment sur chaque système, et celui-ci parlait de cuisine brûlée quand
+          l'écran parle d'une panne. Un personnage qui dort dit « ça reviendra ». */}
+      <Mascotte pose="dort" taille="grande" />
       <h1 className="mt-6 text-[1.75rem] leading-tight text-sapin">
         Quelque chose a brûlé
       </h1>

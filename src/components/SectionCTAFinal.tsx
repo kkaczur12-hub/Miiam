@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Mascotte } from "@/components/Mascotte";
 import { ApparitionScroll } from "@/components/ApparitionScroll";
 
 /**
@@ -39,13 +40,10 @@ export function SectionCTAFinal() {
             </Link>
           </div>
 
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/illustrations/illustration-courses.png"
-            alt=""
-            aria-hidden
-            className="hidden h-40 w-40 shrink-0 object-contain opacity-90 sm:block sm:h-48 sm:w-48"
-          />
+          {/* La variante à contour crème, obligatoire ici : le fond est vert sapin, et la
+              pose normale s'y noierait — seul le corps crème surnage, l'anse disparaît.
+              Masquée sur téléphone, où l'espace va au bouton. */}
+          <Mascotte pose="neutre-clair" taille="grande" className="hidden shrink-0 sm:block" />
         </div>
       </ApparitionScroll>
     </section>

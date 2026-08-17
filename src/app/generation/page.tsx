@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Confettis, demanderConfettis } from "@/components/Confettis";
 import { Logo } from "@/components/Logo";
+import { Mascotte } from "@/components/Mascotte";
 
 const ETAPES = [
   "Analyse de ton budget",
@@ -37,6 +38,10 @@ export default function Generation() {
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center px-8">
       <Logo className="h-7 w-auto text-sapin opacity-60" />
+
+      {/* Les quatre secondes d'attente sont volontaires : elles donnent au résultat le
+          poids d'un travail. Autant les meubler avec quelqu'un plutôt qu'avec du vide. */}
+      <Mascotte pose="content" taille="grande" className="mt-8" />
 
       <div className="mt-12 w-full max-w-xs space-y-5">
         {ETAPES.map((texte, i) => {
