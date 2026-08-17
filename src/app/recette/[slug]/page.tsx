@@ -44,36 +44,53 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
 
   return (
     <main className="lecture mx-auto w-full max-w-md pb-24">
+      {/* La photo est haute de 36 % de l'écran, plus jamais d'un rapport fixe.
+          Elle était en `aspect-[3/4]` : sur un téléphone de 390 px de large, cela faisait
+          520 px de photo, soit 62 % d'un écran de 844 px. Le titre n'apparaissait qu'à
+          552 px du haut, et les macros — la raison pour laquelle cette fiche est crédible —
+          arrivaient tout en bas de l'écran. En unités de hauteur d'écran dynamique (dvh, pour que la barre d'outils du
+          navigateur ne fasse pas sauter la photo au scroll), elle s'adapte
+          au téléphone au lieu de suivre sa propre largeur, et les bornes l'empêchent d'être
+          ridicule sur un petit écran ou envahissante sur une tablette. */}
       <div className="relative">
         {r.image_url ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src={r.image_url}
             alt={r.titre}
-            className="aspect-[3/4] w-full object-cover"
+            width={768}
+            height={1024}
+            // La plus grande image de l'écran, donc celle qui décide du ressenti de
+            // vitesse. Sans cette priorité, le navigateur la met en file derrière les
+            // fichiers de la page et la fiche reste grise une seconde de trop.
+            fetchPriority="high"
+            className="h-[36dvh] min-h-[190px] max-h-[320px] w-full object-cover"
           />
         ) : (
-          <div className="flex aspect-[3/4] w-full items-center justify-center bg-creme-profond text-6xl">
+          <div className="flex h-[36dvh] min-h-[190px] max-h-[320px] w-full items-center justify-center bg-creme-profond text-6xl">
             🍽️
           </div>
         )}
 
+        {/* Les deux boutons flottants respectent l'encoche : posés à 16 px du haut, ils
+            passaient sous la barre d'état une fois l'app installée sur l'écran d'accueil. */}
         <Link
           href="/menu"
           aria-label="Revenir au menu"
-          className="absolute left-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-creme/90 text-sapin backdrop-blur"
+          className="absolute left-4 flex h-10 w-10 items-center justify-center rounded-full bg-creme/90 text-sapin shadow-carte backdrop-blur"
+          style={{ top: "max(1rem, env(safe-area-inset-top))" }}
         >
           <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
             <path d="M15 18l-6-6 6-6" />
           </svg>
         </Link>
 
-        <div className="absolute right-4 top-4">
+        <div className="absolute right-4" style={{ top: "max(1rem, env(safe-area-inset-top))" }}>
           <BoutonFavori slug={r.slug} titre={r.titre} />
         </div>
       </div>
 
-      <div className="-mt-8 rounded-t-carte bg-creme px-5 pt-7">
+      <div className="-mt-7 rounded-t-carte bg-creme px-5 pt-6">
         <h1 className="text-[1.875rem] leading-tight text-sapin">{r.titre}</h1>
 
         {r.tags.length > 0 && (
@@ -90,7 +107,7 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
         )}
 
         {/* Les six chiffres. Ce bloc est la raison pour laquelle on est crédible sur les macros. */}
-        <div className="mt-6 grid grid-cols-3 overflow-hidden rounded-carte bg-carte shadow-carte">
+        <div className="mt-5 grid grid-cols-3 overflow-hidden rounded-carte bg-carte shadow-carte">
           <Chiffre valeur={`${arrondi(r.proteines_portion)} g`} libelle="Protéines" />
           <Chiffre valeur={`${arrondi(r.glucides_portion)} g`} libelle="Glucides" />
           <Chiffre valeur={`${arrondi(r.lipides_portion)} g`} libelle="Lipides" />
@@ -106,7 +123,7 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
           </p>
         )}
 
-        <h2 className="mt-9 text-xl text-sapin">
+        <h2 className="mt-7 text-xl text-sapin">
           Ingrédients{" "}
           <span className="text-base font-normal text-texte-doux">
             pour {r.portions_base} personnes
@@ -159,7 +176,7 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
 
 function Chiffre({ valeur, libelle, fort }: { valeur: string; libelle: string; fort?: boolean }) {
   return (
-    <div className="border-b border-r border-trait px-2 py-4 text-center last:border-r-0 [&:nth-child(3n)]:border-r-0 [&:nth-child(n+4)]:border-b-0">
+    <div className="border-b border-r border-trait px-2 py-3 text-center last:border-r-0 [&:nth-child(3n)]:border-r-0 [&:nth-child(n+4)]:border-b-0">
       <div className={`chiffre ${fort ? "text-[1.375rem] text-sapin" : "text-[1.125rem] text-texte"}`}>
         {valeur}
       </div>
