@@ -18,9 +18,21 @@ npm run dev
 imports un par un, ou si tu génères des images, relance l'export : sans lui, le site
 continue de servir l'état précédent. `npm run images` le fait déjà tout seul.
 
-Variables dans `.env.local` (jamais commité) : `DATABASE_URL`, `FAL_KEY`,
-`SESSION_SECRET` (au moins 32 caractères aléatoires, pour signer les sessions), et les
-clés Stripe quand le compte existera.
+### Les variables d'environnement
+
+Trois fichiers, aucun versionné, et l'écart entre eux est délibéré :
+
+| fichier | usage |
+| --- | --- |
+| `.env.local` | le développement. `DATABASE_URL` pointe sur le **Docker**, jamais sur la production — c'est Postgres qui recalcule les macros à l'import, et `npm run seed` écrit dedans. |
+| `.env.vercel` | la production, au format importable par Vercel (Settings → Environment Variables → Import .env). |
+| `.env.supabase` | la base de production, pour l'administration seule. Jamais lue par l'application. Port 5432 (pooler de session) parce que le DDL des migrations l'exige, là où l'application utilise 6543. |
+
+Deux valeurs ne doivent jamais aller en production : `NEXT_PUBLIC_PAYWALL_MOCK`, qui
+déverrouillerait tout gratuitement, et `FAL_KEY`, qui ne sert qu'aux scripts d'images.
+
+Les deux `SESSION_SECRET` sont différentes exprès : une session fabriquée en
+développement ne doit pas ouvrir le contenu payant en ligne.
 
 ## Les trois règles qui priment sur tout le reste
 
