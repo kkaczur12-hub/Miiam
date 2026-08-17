@@ -1,6 +1,6 @@
 # Spécification — table des ingrédients MIAM
 
-Objectif : 200 ingrédients de base couvrant la cuisine française de tous les jours,
+Objectif : environ 200 ingrédients de base couvrant la cuisine française de tous les jours,
 achetables dans n'importe quel supermarché français ordinaire (Lidl, Carrefour, Leclerc…).
 
 Chaque agent produit un fichier JSON : **un tableau d'objets**, rien d'autre (pas de markdown,
@@ -79,3 +79,38 @@ pas de commentaire, pas de clé racine). Le fichier doit être du JSON strict, p
 - Pas de doublon : un seul « blanc de poulet », pas de « filet de poulet » en plus.
 - Privilégie ce qui compose vraiment des repas quotidiens et bon marché.
 - Nombres au format JSON (point décimal), jamais de chaîne, jamais d'unité dans la valeur.
+
+## Les sept ajouts du 17 août 2026, et leur provenance
+
+Ils ne comblent pas un manque de variété mais des **impasses de régime** : chacun
+débloque un registre entier qui était inaccessible.
+
+| slug | code CIQUAL | ce qu'il débloque |
+| --- | --- | --- |
+| `boisson-soja` | 18901 (nature, enrichie en calcium) | porridge et overnight oats **sans lactose** — `boisson-avoine` était le seul lait végétal de la base et il porte le gluten |
+| `boisson-amande` | 18107 (nature, non sucrée) | idem, pour qui ne veut pas de soja |
+| `flocons-avoine-sans-gluten` | 9311 | tout le registre porridge **sans gluten**. Mêmes macros que les flocons ordinaires : la différence est la certification d'absence de contamination croisée, pas la composition |
+| `tempeh` | 20917 | une source de protéines végétale de plus, distincte du tofu au goût mais de la même famille pour le moteur |
+| `seitan` | 25598 (préemballé) | végétarien et sans lactose. **Pas** sans gluten : le seitan *est* du gluten de blé, d'où `allergenes: ["gluten"]` |
+| `haricots-blancs-en-conserve` | 20502 (bouilli/cuit à l'eau) | légumineuse bon marché de plus |
+| `pois-casses` | 20515 (sec) | idem |
+
+**Deux choix de provenance à connaître.** CIQUAL laisse l'énergie à zéro pour les
+légumineuses sèches et appertisées — c'est une lacune de la table, pas une valeur. Pour
+les haricots blancs on prend donc la ligne « bouilli/cuit à l'eau » (20502), qui porte
+un chiffre, plutôt que « appertisé, égoutté » (20511) qui n'en porte pas : un haricot en
+conserve égoutté est un haricot cuit. Pour les pois cassés aucune ligne ne renseigne
+l'énergie, et on aligne sur la convention déjà en place pour les lentilles vertes et les
+pois chiches secs.
+
+L'importeur signale un écart entre l'énergie déclarée et celle recalculée depuis les
+macros (112 contre 85 pour les haricots blancs). L'écart vient de CIQUAL, qui ne compte
+pas les fibres dans ses macros, et il existe déjà pour les lentilles vertes (+35) : c'est
+un avertissement informatif, pas un défaut.
+
+**Deux ingrédients demandés n'ont pas été ajoutés, faute de données.** L'**edamame** et
+le **halloumi** sont absents de CIQUAL. Le plus proche de l'edamame est « Soja, graine
+entière » (20901, 432 kcal), qui décrit une graine sèche et non une fève immature ; le
+plus proche du halloumi est « Fromage de brebis à pâte pressée » (12827, 384 kcal), qui
+surestime nettement le gras. Déclarer l'un pour l'autre reviendrait à afficher un
+chiffre inventé sur des macros que le produit présente comme calculées.

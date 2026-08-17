@@ -3,7 +3,7 @@ import type { RecetteAvecIngredients } from "./courses";
 import type { Ingredient, Magasin, Recipe } from "./types";
 
 /**
- * Toute la bibliothèque tient en mémoire : 500 recettes et 200 ingrédients,
+ * Toute la bibliothèque tient en mémoire : quelques centaines de recettes et 200 ingrédients,
  * quelques centaines de kilo-octets. On la charge une fois par process plutôt
  * que de refaire une jointure à chaque menu généré.
  *

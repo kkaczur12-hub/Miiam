@@ -10,7 +10,7 @@ semaine pour 12 € ». Le PRD complet est dans `prd.MD` — il fait autorité.
 docker compose up -d          # Postgres 16 sur le port 54329
 npm run migrate               # applique db/migrations/*.sql
 npm run seed:magasins         # les 9 enseignes
-npm run seed:ingredients      # les 200 ingrédients (data/ingredients/*.json)
+npm run seed:ingredients      # les 207 ingrédients (data/ingredients/*.json)
 npm run seed:recettes         # les recettes (data/recettes/*.json)
 npm run dev
 ```

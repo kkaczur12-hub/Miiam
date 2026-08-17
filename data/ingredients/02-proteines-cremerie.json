@@ -1294,5 +1294,95 @@
     ],
     "famille_proteine": null,
     "placard": false
+  },
+  {
+    "slug": "boisson-soja",
+    "nom": "Boisson au soja",
+    "nom_pluriel": "Boisson au soja",
+    "emoji": "🥛",
+    "rayon": "cremerie",
+    "unite_achat": "ml",
+    "pas_achat_g": 1000,
+    "poids_piece_g": null,
+    "prix_kg": 1.7,
+    "ciqual_code": "18901",
+    "kcal_100g": 44.2,
+    "proteines_100g": 3.42,
+    "glucides_100g": 2.18,
+    "lipides_100g": 2.05,
+    "allergenes": [
+      "soja"
+    ],
+    "regimes_exclus": [],
+    "famille_proteine": "tofu",
+    "placard": false
+  },
+  {
+    "slug": "boisson-amande",
+    "nom": "Boisson à l'amande",
+    "nom_pluriel": "Boisson à l'amande",
+    "emoji": "🥛",
+    "rayon": "cremerie",
+    "unite_achat": "ml",
+    "pas_achat_g": 1000,
+    "poids_piece_g": null,
+    "prix_kg": 2.0,
+    "ciqual_code": "18107",
+    "kcal_100g": 36.3,
+    "proteines_100g": 1.06,
+    "glucides_100g": 0.68,
+    "lipides_100g": 3.2,
+    "allergenes": [
+      "fruits_a_coque"
+    ],
+    "regimes_exclus": [],
+    "famille_proteine": "graines",
+    "placard": false
+  },
+  {
+    "slug": "tempeh",
+    "nom": "Tempeh",
+    "nom_pluriel": "Tempeh",
+    "emoji": "🌱",
+    "rayon": "cremerie",
+    "unite_achat": "g",
+    "pas_achat_g": 200,
+    "poids_piece_g": null,
+    "prix_kg": 14.0,
+    "ciqual_code": "20917",
+    "kcal_100g": 157,
+    "proteines_100g": 16.1,
+    "glucides_100g": 7.89,
+    "lipides_100g": 4.7,
+    "allergenes": [
+      "soja"
+    ],
+    "regimes_exclus": [],
+    "famille_proteine": "tofu",
+    "placard": false
+  },
+  {
+    "slug": "seitan",
+    "nom": "Seitan",
+    "nom_pluriel": "Seitan",
+    "emoji": "🌾",
+    "rayon": "cremerie",
+    "unite_achat": "g",
+    "pas_achat_g": 200,
+    "poids_piece_g": null,
+    "prix_kg": 12.0,
+    "ciqual_code": "25598",
+    "kcal_100g": 134,
+    "proteines_100g": 20.6,
+    "glucides_100g": 6.74,
+    "lipides_100g": 2.5,
+    "allergenes": [
+      "gluten"
+    ],
+    "regimes_exclus": [
+      "sans_gluten"
+    ],
+    "famille_proteine": "cereale",
+    "placard": false
   }
 ]

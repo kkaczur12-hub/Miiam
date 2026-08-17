@@ -50,9 +50,9 @@ echalote | Échalote | fruits_legumes | g | - | -
 epinard-frais | Épinards frais | fruits_legumes | g | - | -
 
 ## boucherie
-bavette-de-boeuf | Bavette de boeuf | boucherie | g | boeuf | -
+bavette-de-boeuf | Bavette de bœuf | boucherie | g | boeuf | -
 blanc-de-poulet | Blanc de poulet | boucherie | g | poulet | -
-boeuf-a-bourguignon | Boeuf à bourguignon | boucherie | g | boeuf | -
+boeuf-a-bourguignon | Bœuf à bourguignon | boucherie | g | boeuf | -
 chair-a-saucisse | Chair à saucisse | boucherie | g | porc | -
 chipolata | Chipolata | boucherie | g | porc | -
 cuisse-de-poulet | Cuisse de poulet | boucherie | g | poulet | -
@@ -81,51 +81,56 @@ saumon-fume | Saumon fumé | poissonnerie | g | poisson_gras | -
 
 ## cremerie
 beurre | Beurre | cremerie | g | - | -
+boisson-soja | Boisson au soja | cremerie | ml | tofu | -
+boisson-amande | Boisson à l'amande | cremerie | ml | graines | -
 boisson-avoine | Boisson à l'avoine | cremerie | ml | - | -
 chevre-buche | Bûche de chèvre | cremerie | g | fromage | -
 camembert | Camembert | cremerie | g | fromage | -
-cheddar-en-tranches | Cheddar en tranches | cremerie | g | - | -
-comte | Comté | cremerie | g | - | -
-creme-fraiche-epaisse | Crème fraîche épaisse | cremerie | g | - | -
-creme-liquide-legere | Crème liquide légère | cremerie | ml | - | -
-emmental-rape | Emmental râpé | cremerie | g | - | -
+cheddar-en-tranches | Cheddar en tranches | cremerie | g | fromage | -
+comte | Comté | cremerie | g | fromage | -
+creme-fraiche-epaisse | Crème fraîche épaisse | cremerie | g | laitier | -
+creme-liquide-legere | Crème liquide légère | cremerie | ml | laitier | -
+emmental-rape | Emmental râpé | cremerie | g | fromage | -
 feta | Feta | cremerie | g | fromage | -
-fromage-ail-et-fines-herbes | Fromage ail et fines herbes | cremerie | g | - | -
-fromage-blanc | Fromage blanc | cremerie | g | - | -
+fromage-ail-et-fines-herbes | Fromage ail et fines herbes | cremerie | g | fromage | -
+fromage-blanc | Fromage blanc | cremerie | g | laitier | -
 fromage-a-raclette | Fromage à raclette | cremerie | g | fromage | -
-lait-demi-ecreme | Lait demi-écrémé | cremerie | ml | - | -
-mascarpone | Mascarpone | cremerie | g | - | -
+lait-demi-ecreme | Lait demi-écrémé | cremerie | ml | laitier | -
+mascarpone | Mascarpone | cremerie | g | fromage | -
 mozzarella | Mozzarella | cremerie | g | fromage | -
-oeufs | Oeuf | cremerie | piece | oeuf | -
-parmesan | Parmesan | cremerie | g | - | -
-petit-suisse | Petit-suisse | cremerie | piece | - | -
+parmesan | Parmesan | cremerie | g | fromage | -
+petit-suisse | Petit-suisse | cremerie | piece | laitier | -
 pate-brisee | Pâte brisée | cremerie | g | - | -
 pate-feuilletee | Pâte feuilletée | cremerie | g | - | -
 pate-a-pizza | Pâte à pizza | cremerie | g | - | -
 ricotta | Ricotta | cremerie | g | fromage | -
-roquefort | Roquefort | cremerie | g | - | -
-skyr | Skyr | cremerie | g | - | -
+roquefort | Roquefort | cremerie | g | fromage | -
+seitan | Seitan | cremerie | g | cereale | -
+skyr | Skyr | cremerie | g | laitier | -
+tempeh | Tempeh | cremerie | g | tofu | -
 tofu-fume | Tofu fumé | cremerie | g | tofu | -
 tofu-nature | Tofu nature | cremerie | g | tofu | -
-yaourt-nature | Yaourt nature | cremerie | piece | - | -
-yaourt-grec | Yaourt à la grecque | cremerie | g | - | -
+yaourt-nature | Yaourt nature | cremerie | piece | laitier | -
+yaourt-grec | Yaourt à la grecque | cremerie | g | laitier | -
+oeufs | Œuf | cremerie | piece | oeuf | -
 
 ## epicerie_salee
 ail-en-poudre | Ail en poudre | epicerie_salee | g | - | placard
 bouillon-cube-legumes | Bouillon cube légumes | epicerie_salee | g | - | placard
 bouillon-cube-volaille | Bouillon cube volaille | epicerie_salee | g | - | placard
-boulgour | Boulgour | epicerie_salee | g | - | -
+boulgour | Boulgour | epicerie_salee | g | cereale | -
 champignons-en-conserve | Champignons en conserve | epicerie_salee | g | - | -
 chapelure | Chapelure | epicerie_salee | g | - | -
 concentre-de-tomate | Concentré de tomate | epicerie_salee | g | - | -
-coquillettes | Coquillettes | epicerie_salee | g | - | -
+coquillettes | Coquillettes | epicerie_salee | g | cereale | -
 cornichons | Cornichons | epicerie_salee | g | - | -
 coulis-de-tomate | Coulis de tomate | epicerie_salee | g | - | -
 cumin | Cumin | epicerie_salee | g | - | placard
 curcuma | Curcuma | epicerie_salee | g | - | placard
 curry | Curry | epicerie_salee | g | - | placard
 farine | Farine de blé | epicerie_salee | g | - | placard
-gnocchis | Gnocchis | epicerie_salee | g | - | -
+gnocchis | Gnocchis | epicerie_salee | g | cereale | -
+haricots-blancs-en-conserve | Haricots blancs en conserve | epicerie_salee | g | legumineuse | -
 haricots-rouges-en-conserve | Haricots rouges en conserve | epicerie_salee | g | legumineuse | -
 haricots-rouges-secs | Haricots rouges secs | epicerie_salee | g | legumineuse | -
 herbes-de-provence | Herbes de Provence | epicerie_salee | g | - | placard
@@ -138,56 +143,58 @@ lentilles-vertes | Lentilles vertes | epicerie_salee | g | legumineuse | -
 mayonnaise | Mayonnaise | epicerie_salee | g | - | -
 mais-en-conserve | Maïs en conserve | epicerie_salee | g | - | -
 moutarde | Moutarde | epicerie_salee | g | - | -
-nouilles-chinoises | Nouilles chinoises | epicerie_salee | g | - | -
+nouilles-chinoises | Nouilles chinoises | epicerie_salee | g | cereale | -
 olives-vertes | Olives vertes | epicerie_salee | g | - | -
 origan | Origan séché | epicerie_salee | g | - | placard
-pain-de-mie | Pain de mie | epicerie_salee | g | - | -
+pain-de-mie | Pain de mie | epicerie_salee | g | cereale | -
 paprika | Paprika | epicerie_salee | g | - | placard
-penne | Penne | epicerie_salee | g | - | -
+penne | Penne | epicerie_salee | g | cereale | -
 pesto | Pesto | epicerie_salee | g | - | -
 piment-en-poudre | Piment en poudre | epicerie_salee | g | - | placard
+pois-casses | Pois cassés | epicerie_salee | g | legumineuse | -
 pois-chiches-en-conserve | Pois chiches en conserve | epicerie_salee | g | legumineuse | -
 pois-chiches-secs | Pois chiches secs | epicerie_salee | g | legumineuse | -
 poivre-noir | Poivre noir | epicerie_salee | g | - | placard
-polenta | Polenta | epicerie_salee | g | - | -
-quinoa | Quinoa | epicerie_salee | g | - | -
-riz-basmati | Riz basmati | epicerie_salee | g | - | -
-riz-blanc | Riz blanc | epicerie_salee | g | - | -
+polenta | Polenta | epicerie_salee | g | cereale | -
+quinoa | Quinoa | epicerie_salee | g | cereale | -
+riz-basmati | Riz basmati | epicerie_salee | g | cereale | -
+riz-blanc | Riz blanc | epicerie_salee | g | cereale | -
 sardines-a-l-huile | Sardines à l'huile | epicerie_salee | g | poisson_gras | -
 sauce-soja | Sauce soja | epicerie_salee | ml | - | -
 sauce-tomate-cuisinee | Sauce tomate cuisinée | epicerie_salee | g | - | -
 sel | Sel | epicerie_salee | g | - | placard
-semoule-de-couscous | Semoule de couscous | epicerie_salee | g | - | -
-spaghetti | Spaghetti | epicerie_salee | g | - | -
+semoule-de-couscous | Semoule de couscous | epicerie_salee | g | cereale | -
+spaghetti | Spaghetti | epicerie_salee | g | cereale | -
 thon-au-naturel | Thon au naturel | epicerie_salee | g | poisson_blanc | -
 thym | Thym séché | epicerie_salee | g | - | placard
 tomates-concassees | Tomates concassées | epicerie_salee | g | - | -
 tortillas-de-ble | Tortillas de blé | epicerie_salee | g | - | -
-vermicelles-de-riz | Vermicelles de riz | epicerie_salee | g | - | -
+vermicelles-de-riz | Vermicelles de riz | epicerie_salee | g | cereale | -
 vinaigre-balsamique | Vinaigre balsamique | epicerie_salee | ml | - | placard
 vinaigre-de-vin | Vinaigre de vin | epicerie_salee | ml | - | placard
 
 ## epicerie_sucree
 abricots-secs | Abricot sec | epicerie_sucree | g | - | -
-amandes | Amande | epicerie_sucree | g | - | -
-beurre-de-cacahuete | Beurre de cacahuète | epicerie_sucree | g | - | -
-biscuits-petit-beurre | Biscuits petit-beurre | epicerie_sucree | g | - | -
+amandes | Amande | epicerie_sucree | g | graines | -
+beurre-de-cacahuete | Beurre de cacahuète | epicerie_sucree | g | graines | -
+biscuits-petit-beurre | Biscuits petit-beurre | epicerie_sucree | g | cereale | -
 cacao-en-poudre-non-sucre | Cacao en poudre non sucré | epicerie_sucree | g | - | placard
-noix | Cerneaux de noix | epicerie_sucree | g | - | -
+noix | Cerneaux de noix | epicerie_sucree | g | graines | -
 chocolat-au-lait | Chocolat au lait | epicerie_sucree | g | - | -
 chocolat-noir | Chocolat noir | epicerie_sucree | g | - | -
 compote-de-pomme-sans-sucre | Compote de pomme sans sucre ajouté | epicerie_sucree | g | - | -
 confiture-de-fraise | Confiture de fraise | epicerie_sucree | g | - | -
-corn-flakes | Corn flakes | epicerie_sucree | g | - | -
+corn-flakes | Corn flakes | epicerie_sucree | g | cereale | -
 dattes | Datte | epicerie_sucree | g | - | -
-flocons-avoine | Flocons d'avoine | epicerie_sucree | g | - | -
-graines-de-chia | Graines de chia | epicerie_sucree | g | - | -
-graines-de-courge | Graines de courge | epicerie_sucree | g | - | -
-graines-de-tournesol | Graines de tournesol | epicerie_sucree | g | - | -
+flocons-avoine | Flocons d'avoine | epicerie_sucree | g | cereale | -
+flocons-avoine-sans-gluten | Flocons d'avoine sans gluten | epicerie_sucree | g | cereale | -
+graines-de-chia | Graines de chia | epicerie_sucree | g | graines | -
+graines-de-courge | Graines de courge | epicerie_sucree | g | graines | -
+graines-de-tournesol | Graines de tournesol | epicerie_sucree | g | graines | -
 levure-chimique | Levure chimique | epicerie_sucree | g | - | placard
 miel | Miel | epicerie_sucree | g | - | -
-muesli | Muesli | epicerie_sucree | g | - | -
-noisettes | Noisette | epicerie_sucree | g | - | -
+muesli | Muesli | epicerie_sucree | g | cereale | -
+noisettes | Noisette | epicerie_sucree | g | graines | -
 pate-a-tartiner-chocolat-noisette | Pâte à tartiner chocolat-noisette | epicerie_sucree | g | - | -
 raisins-secs | Raisins secs | epicerie_sucree | g | - | -
 sucre-en-poudre | Sucre en poudre | epicerie_sucree | g | - | placard

@@ -637,5 +637,25 @@
     "regimes_exclus": [],
     "famille_proteine": null,
     "placard": true
+  },
+  {
+    "slug": "flocons-avoine-sans-gluten",
+    "nom": "Flocons d'avoine sans gluten",
+    "nom_pluriel": "Flocons d'avoine sans gluten",
+    "emoji": "🌾",
+    "rayon": "epicerie_sucree",
+    "unite_achat": "g",
+    "pas_achat_g": 500,
+    "poids_piece_g": null,
+    "prix_kg": 5.0,
+    "ciqual_code": "9311",
+    "kcal_100g": 367,
+    "proteines_100g": 13.3,
+    "glucides_100g": 57.9,
+    "lipides_100g": 6.51,
+    "allergenes": [],
+    "regimes_exclus": [],
+    "famille_proteine": "cereale",
+    "placard": false
   }
 ]
