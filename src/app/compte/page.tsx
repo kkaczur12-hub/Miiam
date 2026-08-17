@@ -8,6 +8,7 @@ import { Logo } from "@/components/Logo";
 import { Icone } from "@/components/Icones";
 import { euros } from "@/lib/courses";
 import { libelleSemaine, lireHistorique, type SemainePassee } from "@/lib/historique";
+import { deconnecter, useCompte } from "@/lib/compte-client";
 import { avancerSemaine, estDebloque, useAcces, resilier } from "@/lib/menu-client";
 import { lireReponses } from "@/lib/reponses";
 
@@ -20,6 +21,7 @@ const LIBELLE_FORMULE: Record<string, string> = {
 export default function Compte() {
   const router = useRouter();
   const acces = useAcces();
+  const compte = useCompte();
   const [abonne, setAbonne] = useState(false);
   const [formule, setFormule] = useState<string | null>(null);
   const [magasin, setMagasin] = useState("");
@@ -53,6 +55,20 @@ export default function Compte() {
     setAbonne(false);
     setFormule(null);
     setConfirmation(false);
+  }
+
+  /**
+   * Se déconnecter, sans rien perdre.
+   *
+   * On efface la session et le miroir local, mais **jamais** les réponses, les favoris,
+   * les plats refusés ni le placard : ce sont les réglages de l'appareil, pas ceux du
+   * compte, et les effacer punirait quelqu'un qui voulait simplement changer de compte.
+   */
+  async function seDeconnecter() {
+    await deconnecter();
+    setAbonne(false);
+    setFormule(null);
+    router.replace("/");
   }
 
   return (
@@ -128,6 +144,25 @@ export default function Compte() {
                 Débloquer ma semaine
               </Link>
             </>
+          )}
+
+          {/* La déconnexion n'apparaît que s'il y a un compte : un bouton
+              « se déconnecter » sur un écran où personne n'est connecté ne fait que
+              poser une question. Elle est séparée de la résiliation, qui est un autre
+              geste — on peut vouloir quitter cet appareil sans quitter le produit. */}
+          {compte.pret && compte.connecte && (
+            <div className="mt-5 border-t border-trait pt-4">
+              <p className="text-[0.9375rem] text-texte-doux">
+                Connecté avec <span className="text-texte">{compte.email}</span>
+              </p>
+              <button
+                type="button"
+                onClick={seDeconnecter}
+                className="mt-2 text-[0.9375rem] text-texte-doux underline underline-offset-4"
+              >
+                Se déconnecter
+              </button>
+            </div>
           )}
         </div>
 

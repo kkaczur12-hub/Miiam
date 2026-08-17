@@ -224,7 +224,10 @@ function EcranMenu() {
 
             <h1 className="mt-1 text-[2.75rem] leading-[1] text-sapin">bon appétit&nbsp;!</h1>
             <p className="manuscrit mt-1.5 text-[1.5rem] text-sapin/75">
-              On a tout prévu pour toi.
+              {/* Une phrase qui informe, pas qui rassure. « On a tout prévu pour toi »
+                  ne disait rien de vérifiable et sonnait comme une promesse de marque ;
+                  celle-ci énonce ce que l'écran contient réellement. */}
+              Cinq jours de repas, une seule course.
             </p>
 
             {acces.essai && (

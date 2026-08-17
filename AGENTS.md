@@ -18,8 +18,9 @@ npm run dev
 imports un par un, ou si tu génères des images, relance l'export : sans lui, le site
 continue de servir l'état précédent. `npm run images` le fait déjà tout seul.
 
-Variables dans `.env.local` (jamais commité) : `DATABASE_URL`, `FAL_KEY`, et les clés
-Stripe quand le compte existera.
+Variables dans `.env.local` (jamais commité) : `DATABASE_URL`, `FAL_KEY`,
+`SESSION_SECRET` (au moins 32 caractères aléatoires, pour signer les sessions), et les
+clés Stripe quand le compte existera.
 
 ## Les trois règles qui priment sur tout le reste
 
@@ -123,6 +124,16 @@ Si un écran a besoin d'être expliqué, il est raté.
   semaine végétarienne à huit dîners possibles quel que soit le catalogue. Quinze
   familles, dont sept sans viande ni poisson. `scripts/seed-recettes.ts` la déduit de
   l'ingrédient qui apporte le plus de protéines quand la recette n'en déclare aucune.
+- **Les comptes sont un plus, jamais une condition.** Sans base ni `SESSION_SECRET`,
+  l'inscription répond 503 avec le code `indisponible` et l'écran de déverrouillage
+  continue sans compte : le produit marchait sans, il doit continuer. Vérifié base éteinte.
+- **La session est une signature, pas une ligne en base.** Le cookie porte l'identité et
+  l'état d'accès, scellés par un HMAC : le vérifier ne coûte aucune requête. Le prix est
+  assumé et borné — une résiliation met au plus sept jours à prendre effet, et le cookie
+  se renouvelle à chaque lecture réussie. Ne jamais signer avec une valeur par défaut :
+  n'importe qui fabriquerait alors une session valide et déverrouillerait le payant.
+- **Le début de l'essai vit côté serveur.** Dans le navigateur, il suffisait de vider le
+  localStorage pour s'offrir trois jours de plus, indéfiniment.
 - **Prix, variété et calories se mesurent ensemble.** Chaque fois qu'on a optimisé l'un
   seul, il s'est payé sur l'un des deux autres, en silence.
 

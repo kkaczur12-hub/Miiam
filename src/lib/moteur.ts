@@ -107,7 +107,8 @@ function score(rec: Recipe, kcalVisees: number, r: Reponses, pression = 0): numb
   if (r.objectif === "prendre_muscle") s += rec.proteines_portion * 0.5;
   if (r.objectif === "perdre_gras") s += rec.proteines_portion * 0.3;
 
-  // « Budget serré » : le budget hebdomadaire par personne couvre 21 repas.
+  // « Budget serré » : le budget hebdomadaire par personne couvre au plus quinze repas
+  // — cinq jours, trois créneaux — et moins si la personne n'en a pas choisi trois.
   // En dessous de 55 €, chaque euro par portion pèse lourd.
   const serre = r.objectif === "petit_budget" || r.budget <= 55;
   s -= rec.cout_portion * ((serre ? 3 : 0) + pression * 9);

@@ -2,11 +2,17 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { BandeauRecettes } from "@/components/BandeauRecettes";
 import { Icone, type NomIcone } from "@/components/Icones";
 import { LogoMagasin } from "@/components/LogoMagasin";
 import { euros } from "@/lib/courses";
+import {
+  connecter,
+  inscrire,
+  LONGUEUR_MOT_DE_PASSE_MIN,
+  useCompte,
+} from "@/lib/compte-client";
 import { demarrerEssai, JOURS_ESSAI, useAcces, useMenu } from "@/lib/menu-client";
 import { suivre } from "@/lib/suivi";
 
@@ -77,18 +83,47 @@ export default function Debloquer() {
   const router = useRouter();
 
   const [email, setEmail] = useState("");
+  const [motDePasse, setMotDePasse] = useState("");
+  /**
+   * « J'ai déjà un compte ».
+   *
+   * On ouvre sur la création, parce que c'est le cas de la quasi-totalité des gens qui
+   * arrivent ici : ils viennent de générer leur premier menu. Mais un écran qui ne
+   * propose que l'inscription enferme dehors celui qui revient sur un autre téléphone —
+   * et c'est justement la personne à qui le compte devait servir.
+   */
+  const [connexion, setConnexion] = useState(false);
   const [formule, setFormule] = useState<string>("annuel");
   const [enCours, setEnCours] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
 
   const maquette = process.env.NEXT_PUBLIC_PAYWALL_MOCK === "1";
+  const compte = useCompte();
+
+  useEffect(() => {
+    if (!compte.pret || !compte.connecte || !compte.email) return;
+    setEmail((actuel) => actuel || compte.email);
+    setConnexion(true);
+  }, [compte.pret, compte.connecte, compte.email]);
   const emailValide = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim());
+  const motDePasseValide = motDePasse.length >= LONGUEUR_MOT_DE_PASSE_MIN;
 
   const nbRepas = data?.menu.nb_recettes ?? 15;
   const nbArticles = data?.courses.nbArticles ?? 0;
   const cout = data?.courses.resteAAcheter ?? 0;
   const magasin = data?.magasin;
   const economise = data?.menu.temps_economise_min ?? 0;
+  const cuisine = data?.menu.temps_cuisine_min ?? 0;
+
+  /**
+   * Le quatrième chiffre ne doit jamais être un zéro.
+   *
+   * « 0 min épargnées » s'affichait comme argument de vente dès qu'on n'avait pas choisi
+   * le déjeuner : sans déjeuner, pas de reste de la veille, donc rien d'épargné. Le
+   * calcul était juste, l'affichage se tirait une balle dans le pied. On montre alors le
+   * temps de cuisine, qui est mesuré lui aussi et toujours vrai.
+   */
+  const montreEconomie = economise > 0;
 
   // Toute la semaine, pas trois plats : le bandeau défile, donc il peut tout montrer.
   const photos = Object.values(data?.recettes ?? {});
@@ -108,8 +143,46 @@ export default function Debloquer() {
       setErreur("Il manque une adresse valide.");
       return;
     }
+    if (!motDePasseValide) {
+      setErreur(`Le mot de passe fait au moins ${LONGUEUR_MOT_DE_PASSE_MIN} caractères.`);
+      return;
+    }
     setEnCours(true);
     setErreur(null);
+
+    // Le compte d'abord, le paiement ensuite.
+    //
+    // C'est l'ordre qui compte : si l'on créait le compte au retour de Stripe, une
+    // personne qui abandonne le paiement repartirait sans rien, et une personne dont le
+    // webhook arrive en retard verrait un écran encore verrouillé. Le compte porte
+    // l'identité et le début de l'essai ; le paiement ne fait que s'y rattacher.
+    //
+    // Si les comptes ne sont pas configurés sur ce serveur — pas de secret de signature,
+    // pas de base — on continue sans compte plutôt que de bloquer la vente. Le produit
+    // marchait sans compte avant, il doit continuer.
+    const issue = connexion
+      ? await connecter(email.trim(), motDePasse)
+      : await inscrire(email.trim(), motDePasse);
+
+    if (!issue.ok && issue.code !== "indisponible") {
+      // Un e-mail déjà pris n'est pas une erreur, c'est quelqu'un qui revient : on
+      // l'emmène sur la connexion au lieu de le laisser buter sur un message.
+      if (issue.code === "existe") {
+        setConnexion(true);
+        setErreur("Tu as déjà un compte. Entre ton mot de passe pour te connecter.");
+      } else {
+        setErreur(issue.message);
+      }
+      setEnCours(false);
+      return;
+    }
+
+    if (issue.ok && issue.etat.debloque && issue.etat.abonnementActif) {
+      // Déjà abonné : rien à payer, on ouvre.
+      suivre("essai");
+      router.replace("/menu");
+      return;
+    }
 
     if (maquette) {
       // Stripe n'est pas encore branché. On démarre l'essai localement : ça débloque
@@ -184,7 +257,12 @@ export default function Debloquer() {
               <Stat icone="assiette" fond="bg-menthe text-sapin" valeur={String(nbRepas)} libelle="repas" />
               <Stat icone="panier" fond="bg-ambre-pale text-ambre" valeur={String(nbArticles)} libelle="articles" />
               <Stat icone="euro" fond="bg-corail-pale text-corail" valeur={euros(cout, 0)} libelle="de courses" />
-              <Stat icone="horloge" fond="bg-lagune-pale text-lagune" valeur={formaterDuree(economise)} libelle="épargnées" />
+              <Stat
+                icone="horloge"
+                fond="bg-lagune-pale text-lagune"
+                valeur={formaterDuree(montreEconomie ? economise : cuisine)}
+                libelle={montreEconomie ? "épargnées" : "de cuisine"}
+              />
             </div>
 
             {magasin && (
@@ -214,6 +292,36 @@ export default function Debloquer() {
             }}
             className="mt-4 h-14 w-full rounded-full border border-trait bg-carte px-5 text-[1.0625rem] text-texte shadow-carte outline-none placeholder:text-texte-doux focus:border-vert-vif"
           />
+
+          {/* Le mot de passe.
+              `autoComplete` distingue les deux cas et ce n'est pas cosmétique : sur
+              « new-password » le gestionnaire du téléphone propose d'en générer un, sur
+              « current-password » il propose celui qu'il a enregistré. Se tromper de
+              valeur fait remplir le champ avec le mauvais, ou rien du tout. */}
+          <input
+            type="password"
+            autoComplete={connexion ? "current-password" : "new-password"}
+            placeholder={connexion ? "Ton mot de passe" : `Un mot de passe (${LONGUEUR_MOT_DE_PASSE_MIN} caractères)`}
+            aria-label="Mot de passe"
+            minLength={LONGUEUR_MOT_DE_PASSE_MIN}
+            value={motDePasse}
+            onChange={(e) => {
+              setMotDePasse(e.target.value);
+              setErreur(null);
+            }}
+            className="mt-2.5 h-14 w-full rounded-full border border-trait bg-carte px-5 text-[1.0625rem] text-texte shadow-carte outline-none placeholder:text-texte-doux focus:border-vert-vif"
+          />
+
+          <button
+            type="button"
+            onClick={() => {
+              setConnexion(!connexion);
+              setErreur(null);
+            }}
+            className="mt-2 w-full text-center text-[0.9375rem] text-texte-doux underline underline-offset-4"
+          >
+            {connexion ? "Créer un compte plutôt" : "J'ai déjà un compte"}
+          </button>
 
           <div className="mt-2.5 space-y-2">
             {FORMULES.map((f) => {

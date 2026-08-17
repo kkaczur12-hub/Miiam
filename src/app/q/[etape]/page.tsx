@@ -7,6 +7,7 @@ import { Icone } from "@/components/Icones";
 import { bascule, useReponses } from "@/lib/reponses";
 import { suivre } from "@/lib/suivi";
 import {
+  NB_JOURS,
   LIBELLE_AMBIANCE,
   LIBELLE_MATERIEL,
   LIBELLE_OBJECTIF,
@@ -23,6 +24,16 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
   const etape = Math.min(Math.max(parseInt(brut, 10) || 1, 1), NB_ETAPES);
   const router = useRouter();
   const { reponses, modifier, pret } = useReponses();
+
+  // L'URL doit dire la vérité sur ce qu'elle montre.
+  //
+  // Le numéro d'étape était borné en silence : `/q/99` affichait la septième question et
+  // `/q/abc` la première, en gardant leur adresse. La barre de progression indiquait donc
+  // « 7 / 7 » sous une URL qui promet autre chose, et un lien partagé ou un doigt qui
+  // ripe menaient à un état incohérent. On corrige l'adresse plutôt que de la subir.
+  useEffect(() => {
+    if (String(etape) !== brut) router.replace(`/q/${etape}`);
+  }, [etape, brut, router]);
 
   // Tant que le localStorage n'est pas lu, on n'affiche rien : montrer les valeurs
   // par défaut puis les remplacer ferait clignoter les choix déjà faits.
@@ -171,7 +182,11 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
         <EcranQuestion
           etape={6}
           question="Régime ou allergies ?"
-          rassurance="Toujours respecté, sur les 21 repas de la semaine."
+          // Le nombre est calculé, pas écrit : il valait « 21 » — un reste de l'époque
+          // où la semaine faisait sept jours — alors qu'elle en fait cinq, et que le
+          // total dépend en plus des repas choisis à la première question. Trois repas
+          // par jour font 15, deux en font 10.
+          rassurance={`Toujours respecté, sur les ${reponses.repas.length * NB_JOURS} repas de la semaine.`}
           suivant={suivant}
         >
           <div className="space-y-3">
