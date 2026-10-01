@@ -169,14 +169,18 @@ export default async function Concours() {
               texte: "Ton e-mail, un mot de passe, une case. Sans carte, sans abonnement.",
             },
             {
+              titre: "Tague au moins un ami sous le post",
+              texte: "En commentaire de la publication du concours sur Instagram. C'est obligatoire : on le vérifie pour le gagnant.",
+            },
+            {
               titre: "Multiplie tes chances",
               texte: `Abonne-toi : +${t.mensuel} au mois, +${t.annuel} à l'année, +${t.vie} à vie. Ils s'ajoutent au premier paiement — à la fin des 3 jours d'essai si tu le prends.`,
             },
             {
               titre: `Rendez-vous le ${libelleTirage()}`,
-              texte: `Tirage au hasard parmi tous les tickets.${
-                CONCOURS.instagram ? ` Résultat en live sur ${CONCOURS.instagram},` : ""
-              } le gagnant est prévenu par e-mail.`,
+              texte: `Tirage au hasard parmi tous les tickets. ${
+                CONCOURS.instagram ? `Résultat en live sur ${CONCOURS.instagram}, le` : "Le"
+              } gagnant est prévenu par e-mail.`,
             },
           ].map((e, i) => (
             <li key={e.titre} className="flex gap-3 rounded-carte bg-carte p-4 shadow-carte">
@@ -199,6 +203,10 @@ export default async function Concours() {
           <h2 className="text-[1.375rem] text-sapin">Les questions qu&apos;on nous pose</h2>
           <div className="mt-3 space-y-2">
             {[
+              {
+                q: "Je dois vraiment taguer un ami ?",
+                r: "Oui : commente la publication du concours sur Instagram en mentionnant au moins un ami. Pour le gagnant, on vérifie le commentaire ; sans lui, l'iPhone passe au suivant.",
+              },
               {
                 q: "C'est vraiment gratuit ?",
                 r: "Oui. Créer ton compte te donne 1 ticket, sans carte et sans abonnement. Tu peux même découvrir ton menu de la semaine gratuitement.",
@@ -285,8 +293,9 @@ function Reglement() {
           <p className={article}>
             Toute personne physique majeure résidant en France, titulaire d&apos;un compte{" "}
             {LEGAL.marque}, qui s&apos;est inscrite au tirage depuis l&apos;application en
-            acceptant le présent règlement. La participation est gratuite et sans obligation
-            d&apos;achat. Une seule participation par personne : plusieurs
+            acceptant le présent règlement, et qui a commenté la publication du concours
+            sur Instagram en y mentionnant au moins un autre compte. La participation est
+            gratuite et sans obligation d&apos;achat. Une seule participation par personne : plusieurs
             comptes au nom d&apos;une même personne entraînent l&apos;annulation de toutes ses
             participations. Les membres de l&apos;organisation sont exclus.
           </p>
@@ -336,7 +345,11 @@ function Reglement() {
             {CONCOURS.instagram
               ? `, et le résultat est annoncé sur le compte Instagram ${CONCOURS.instagram} (pseudo seulement, avec son accord)`
               : ""}
-            . Sans réponse sous 15 jours, le lot revient au premier suppléant, puis au second.
+            . Le gagnant indique alors son compte Instagram (s&apos;il ne l&apos;a pas déjà
+            donné) : si aucun commentaire de ce compte, mentionnant un autre compte, ne figure
+            sous la publication du concours, la participation n&apos;est pas valable et le lot
+            revient au premier suppléant. Sans réponse sous 15 jours, le lot revient au premier
+            suppléant, puis au second.
             Le gagnant peut devoir justifier de son identité et de sa majorité.
           </p>
         </div>

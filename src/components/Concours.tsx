@@ -117,6 +117,7 @@ export function InscriptionConcours({ onFait }: { onFait: () => void }) {
   const [email, setEmail] = useState("");
   const [motDePasse, setMotDePasse] = useState("");
   const [connexion, setConnexion] = useState(false);
+  const [instagram, setInstagram] = useState("");
   const [accepte, setAccepte] = useState(false);
   const [enCours, setEnCours] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
@@ -151,7 +152,7 @@ export function InscriptionConcours({ onFait }: { onFait: () => void }) {
       }
       return;
     }
-    const r = await participer();
+    const r = await participer(instagram);
     setEnCours(false);
     if (!r.ok) {
       setErreur(r.message);
@@ -170,7 +171,7 @@ export function InscriptionConcours({ onFait }: { onFait: () => void }) {
         Ton ticket offert en 20 secondes
       </p>
       <p className="mt-1 text-[0.875rem] leading-snug text-texte-doux">
-        Sans carte, sans abonnement. Juste ton compte Miiam.
+        Sans carte, sans abonnement. N&apos;oublie pas de taguer un ami sous le post Instagram.
       </p>
 
       <input
@@ -197,6 +198,19 @@ export function InscriptionConcours({ onFait }: { onFait: () => void }) {
           setMotDePasse(e.target.value);
           setErreur(null);
         }}
+        className="mt-2.5 h-13 w-full rounded-full border border-trait bg-creme px-5 py-3.5 text-base text-texte outline-none placeholder:text-texte-doux focus:border-vert-vif"
+      />
+      {/* Le pseudo sert à retrouver le commentaire qui tague un ami, condition du
+          règlement. Facultatif ici : le gagnant peut aussi le donner après le tirage. */}
+      <input
+        type="text"
+        inputMode="text"
+        autoCapitalize="none"
+        autoCorrect="off"
+        placeholder="@ton_instagram"
+        aria-label="Ton pseudo Instagram"
+        value={instagram}
+        onChange={(e) => setInstagram(e.target.value)}
         className="mt-2.5 h-13 w-full rounded-full border border-trait bg-creme px-5 py-3.5 text-base text-texte outline-none placeholder:text-texte-doux focus:border-vert-vif"
       />
 
