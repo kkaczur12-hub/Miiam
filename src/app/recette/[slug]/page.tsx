@@ -7,7 +7,7 @@ import { EtapesRecette } from "@/components/EtapesRecette";
 import { COULEUR_AMBIANCE } from "@/lib/couleurs";
 import { coutPortion, euros, formaterQuantite } from "@/lib/courses";
 import { magasinParId, recetteParSlug } from "@/lib/requetes";
-import { LIBELLE_ALLERGENE, LIBELLE_AMBIANCE, type Etape } from "@/lib/types";
+import { COEF_APPETIT, LIBELLE_ALLERGENE, LIBELLE_AMBIANCE, type Appetit, type Etape } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
 
@@ -22,8 +22,11 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
 
   // Le prix doit être exactement celui affiché sur le menu : même enseigne,
   // même coefficient. L'enseigne vient du cookie posé au premier écran.
-  const magasin = await magasinParId((await cookies()).get("miam_magasin")?.value ?? "");
-  const prixPortion = coutPortion(r, magasin?.coef_prix ?? 1);
+  const jar = await cookies();
+  const magasin = await magasinParId(jar.get("miam_magasin")?.value ?? "");
+  const appetit = jar.get("miam_appetit")?.value as Appetit | undefined;
+  const coefAppetit = (appetit && COEF_APPETIT[appetit]) || 1;
+  const prixPortion = Math.round(coutPortion(r, magasin?.coef_prix ?? 1) * coefAppetit * 100) / 100;
 
   const temps = r.temps_prep_min + r.temps_cuisson_min;
   const toutesEtapes = (r.etapes ?? []) as Etape[];

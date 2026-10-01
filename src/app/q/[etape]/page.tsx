@@ -116,7 +116,8 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
       const MATERIELS: { id: Materiel; emoji: string }[] = [
         { id: "plaque", emoji: "🍳" },
         { id: "four", emoji: "🔥" },
-        { id: "micro_ondes", emoji: "📻" },
+        // Il n'existe pas d'emoji « micro-ondes » : 📻 est une radio, et c'est ce qu'on lisait.
+        { id: "micro_ondes", emoji: "♨️" },
         { id: "air_fryer", emoji: "🌀" },
         { id: "mijoteuse", emoji: "🍲" },
       ];
@@ -215,7 +216,8 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
     default: {
       const AMBIANCES: { id: Ambiance; emoji: string }[] = [
         { id: "healthy", emoji: "🥬" },
-        { id: "rapide", emoji: "⚡" },
+        // Avec le sélecteur VS16, sinon certains Android le rendent en glyphe texte, gris et fin.
+        { id: "rapide", emoji: "⚡️" },
         { id: "proteines", emoji: "🥩" },
         { id: "gourmand", emoji: "🧀" },
         { id: "famille", emoji: "👨‍👩‍👧" },
@@ -322,7 +324,7 @@ function EcranBudget() {
         </div>
 
         <div className="mt-2 text-center text-[0.9375rem] text-texte-doux">
-          soit <span className="chiffre text-texte">{(valeur / (nbRepas * 7)).toFixed(2).replace(".", ",")} €</span> le repas
+          soit <span className="chiffre text-texte">{(valeur / (nbRepas * NB_JOURS)).toFixed(2).replace(".", ",")} €</span> le repas
         </div>
 
         <input

@@ -152,7 +152,7 @@ interface LigneUtilisateur {
 
 export type Resultat =
   | { ok: true; compte: SessionCompte }
-  | { ok: false; code: "email" | "motdepasse" | "existe" | "inconnu" | "trop" | "indisponible"; message: string };
+  | { ok: false; code: "email" | "motdepasse" | "existe" | "achat" | "inconnu" | "trop" | "indisponible"; message: string };
 
 /**
  * Crée le compte et démarre l'essai.
@@ -178,6 +178,22 @@ export async function inscrire(emailBrut: string, motDePasse: string): Promise<R
     );
     if (existant?.mot_de_passe_hash)
       return { ok: false, code: "existe", message: "Un compte existe déjà avec cet e-mail." };
+
+    // **Une ligne déjà payée ne se réclame pas avec un simple formulaire.**
+    //
+    // Le paiement peut créer une ligne sans mot de passe, rattachée par l'e-mail que
+    // Stripe a renvoyé. La compléter ici revenait à donner l'accès payé à quiconque
+    // tapait cet e-mail, sans jamais prouver qu'il lui appartient : reproduit, une
+    // inscription sur l'adresse d'un acheteur « à vie » rendait une session
+    // déverrouillée. Tant qu'on n'envoie pas de lien de vérification par e-mail, ce
+    // rattachement passe par le support — c'est rare, et c'est le seul chemin sûr.
+    if (existant && (existant.abonnement_actif || existant.abonnement))
+      return {
+        ok: false,
+        code: "achat",
+        message:
+          "Un achat existe déjà avec cet e-mail. Écris-nous depuis cette adresse pour le rattacher à un mot de passe.",
+      };
 
     const hash = await bcrypt.hash(motDePasse, COUT_BCRYPT);
 
@@ -260,13 +276,57 @@ export async function connecter(emailBrut: string, motDePasse: string): Promise<
  * Sert à raccourcir le délai entre une résiliation et sa prise d'effet : on renouvelle le
  * cookie quand la base répond, et on garde l'ancien quand elle ne répond pas.
  */
-export async function rafraichir(id: string): Promise<SessionCompte | null> {
+export async function rafraichir(id: string): Promise<SessionCompte | null | undefined> {
+  // Deux absences qui ne veulent pas dire la même chose : `null`, la ligne n'existe
+  // plus (compte supprimé) et la session doit mourir ; `undefined`, la base ne répond
+  // pas et le cookie continue de faire foi. Les confondre gardait en vie, et
+  // re-scellait à chaque visite, la session d'un compte effacé.
   try {
     const ligne = await one<LigneUtilisateur>(
       "select id, email, mot_de_passe_hash, essai_debut, abonnement, abonnement_actif from users where id = $1",
       [id]
     );
     return ligne ? versSession(ligne) : null;
+  } catch {
+    return undefined;
+  }
+}
+
+/** Au-delà d'un jour, une session se relit en base avant d'être prolongée. */
+const RENOUVELLEMENT_S = 24 * 60 * 60;
+
+/**
+ * Prolonge la session d'une personne qui utilise le produit.
+ *
+ * Le cookie ne se renouvelait que sur `/compte` et `/debloquer`. Un abonné qui
+ * n'ouvrait que le Plan et les Courses perdait donc sa session au bout de sept jours :
+ * le serveur retenait alors la liste et les ingrédients alors que le navigateur, lui,
+ * le croyait toujours abonné — un onglet Courses vide sans explication.
+ *
+ * On ne relit la base qu'une fois par jour et par personne : prolonger sans relire
+ * aurait gardé ouvert, indéfiniment, l'accès de quelqu'un qui a résilié.
+ *
+ * Renvoie le cookie à poser, `"effacer"` si le compte n'existe plus, ou `null` s'il
+ * n'y a rien à faire.
+ */
+export async function renouveler(
+  cookie: string | undefined
+): Promise<ReturnType<typeof cookieSession> | "effacer" | null> {
+  const session = ouvrir(cookie);
+  if (!session || !cookie) return null;
+  const exp = expiration(cookie);
+  if (exp === null || exp - Date.now() / 1000 > DUREE_SESSION_S - RENOUVELLEMENT_S) return null;
+  const frais = await rafraichir(session.id);
+  if (frais === null) return "effacer";
+  if (frais === undefined) return null;
+  return cookieSession(frais);
+}
+
+function expiration(cookie: string): number | null {
+  try {
+    const corps = cookie.slice(0, cookie.lastIndexOf("."));
+    const p = JSON.parse(Buffer.from(corps, "base64url").toString("utf8")) as { exp?: number };
+    return typeof p.exp === "number" ? p.exp : null;
   } catch {
     return null;
   }

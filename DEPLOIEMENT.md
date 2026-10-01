@@ -25,7 +25,7 @@
 sert qu'à ce qui s'écrit : comptes, profils, événements du tunnel, abonnements.
 
 ```bash
-DATABASE_URL="…" npm run migrate        # les 4 migrations
+DATABASE_URL="…" npm run migrate        # les 5 migrations
 DATABASE_URL="…" npm run seed:magasins  # les 9 enseignes, et elles seules
 ```
 
@@ -116,6 +116,12 @@ recette, et que les photos se chargent.
    `checkout.session.completed`, `customer.subscription.updated`,
    `customer.subscription.deleted`, `invoice.payment_failed`.
    Copier le secret `whsec_…`.
+
+5 bis. **L'espace client** : Settings → Billing → Customer portal, activé avec
+   « Cancel subscriptions ». C'est lui qu'ouvre « Gérer ou résilier mon abonnement ».
+
+5 ter. **La migration 0005** (statut d'abonnement et concours) :
+   `DATABASE_URL="…" npm run migrate`, avec la chaîne de `.env.supabase`.
 
 6. Compléter les variables sur Vercel, puis **passer `NEXT_PUBLIC_PAYWALL_MOCK` à `0`** :
 

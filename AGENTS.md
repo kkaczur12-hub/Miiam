@@ -149,9 +149,23 @@ Si un écran a besoin d'être expliqué, il est raté.
   semaine végétarienne à huit dîners possibles quel que soit le catalogue. Quinze
   familles, dont sept sans viande ni poisson. `scripts/seed-recettes.ts` la déduit de
   l'ingrédient qui apporte le plus de protéines quand la recette n'en déclare aucune.
-- **Les comptes sont un plus, jamais une condition.** Sans base ni `SESSION_SECRET`,
-  l'inscription répond 503 avec le code `indisponible` et l'écran de déverrouillage
-  continue sans compte : le produit marchait sans, il doit continuer. Vérifié base éteinte.
+- **Les comptes sont un plus pour le gratuit, une condition pour payer.** Sans base ni
+  `SESSION_SECRET`, l'inscription répond 503 avec le code `indisponible` et tout le
+  parcours gratuit continue. Mais `/api/checkout` refuse sans compte : on continuait vers
+  Stripe, la carte était débitée et rien ne pouvait se déverrouiller au retour.
+- **L'essai est décidé par le serveur.** `/api/checkout` ignore toute durée envoyée par
+  le navigateur (`essai: 730` donnait deux ans gratuits) et n'accorde les 3 jours que si
+  le compte n'a ni `essai_debut` ni client Stripe.
+- **Le retour de Stripe n'ouvre que le compte du cookie.** `/api/session` exige que
+  `client_reference_id` soit le compte connecté, et décide sur le statut de
+  l'abonnement, jamais sur `payment_status` (resté « paid » après une résiliation).
+  L'inscription refuse de réclamer une ligne déjà payée sans mot de passe.
+- **Résilier passe par Stripe.** Le bouton du compte ouvre le portail client
+  (`/api/portail`) ; effacer des drapeaux locaux laissait Stripe prélever.
+- **Le placard est daté** (`miam.placard.v2`) : les restes d'une semaine rangée ne
+  valent qu'à partir de la suivante, sinon la semaine qu'on vient d'acheter se recalcule.
+- **Le stockage navigateur passe par `src/lib/stockage.ts`**, qui ne lève jamais :
+  en navigation privée stricte, un `setItem` qui lève tuait le tunnel au premier tap.
 - **La session est une signature, pas une ligne en base.** Le cookie porte l'identité et
   l'état d'accès, scellés par un HMAC : le vérifier ne coûte aucune requête. Le prix est
   assumé et borné — une résiliation met au plus sept jours à prendre effet, et le cookie
@@ -161,6 +175,22 @@ Si un écran a besoin d'être expliqué, il est raté.
   localStorage pour s'offrir trois jours de plus, indéfiniment.
 - **Prix, variété et calories se mesurent ensemble.** Chaque fois qu'on a optimisé l'un
   seul, il s'est payé sur l'un des deux autres, en silence.
+
+## Le concours Instagram
+
+`/concours` est la page de la bio Instagram : lot, chances, règlement complet. On s'y
+inscrit avec un compte, par une case explicite (18 ans + règlement), sur l'écran de
+déverrouillage, sur le compte, ou dans la question posée une fois sur le menu à un
+abonné qui ne participe pas encore.
+
+- Les tickets ne sont **jamais stockés** : `ticketsPour()` (`src/lib/concours.ts`) les
+  calcule sur l'abonnement **payé** au moment où on les lit — mensuel 1, annuel 5, à vie
+  5. L'essai n'en donne pas. C'est pour ça que `users.abonnement_statut` existe.
+- Le lot, sa valeur et le compte Instagram sont à remplir dans `CONCOURS` ;
+  `npm run verif:legal` bloque tant qu'ils manquent.
+- Le tirage : `npm run concours:tirage -- --essai` pour simuler, sans option pour
+  consigner. Graine et participants vont dans `concours_tirages` : `--graine <hex>`
+  rejoue un tirage à l'identique.
 
 ## Scripts de génération
 

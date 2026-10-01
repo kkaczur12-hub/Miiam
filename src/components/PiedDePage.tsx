@@ -4,6 +4,7 @@ import { Mascotte } from "@/components/Mascotte";
 
 const LIENS = [
   { href: "#tarifs", label: "Tarifs" },
+  { href: "/concours", label: "Concours" },
   { href: "/mentions-legales", label: "Mentions légales" },
   { href: "/cgv", label: "CGV" },
   { href: "/confidentialite", label: "Confidentialité" },

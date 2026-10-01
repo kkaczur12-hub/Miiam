@@ -18,8 +18,17 @@ export const dynamic = "force-dynamic";
  * Son SQL oubliait au passage le `::float` sur `coef_prix`, qui arrivait donc en chaîne
  * de caractères.
  */
-export default async function Commencer() {
+/** Seuls les chemins internes sont acceptés : un `?retour=https://…` serait une redirection ouverte. */
+const RETOURS = new Set(["/menu", "/compte", "/preferences", "/courses"]);
+
+export default async function Commencer({
+  searchParams,
+}: {
+  searchParams: Promise<{ retour?: string }>;
+}) {
   const magasins = await lireMagasins();
+  const brut = (await searchParams).retour;
+  const retour = brut && RETOURS.has(brut) ? brut : undefined;
 
   return (
     <main className="mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-10 pt-8">
@@ -33,7 +42,7 @@ export default async function Commencer() {
       </p>
 
       <div className="mt-7">
-        <GrilleMagasins magasins={magasins} />
+        <GrilleMagasins magasins={magasins} retour={retour} />
       </div>
 
       <p className="mt-5 text-center text-sm text-texte-doux">

@@ -1,5 +1,7 @@
 "use client";
 
+import { stockage } from "./stockage";
+
 const CLE_VISITEUR = "miam.visiteur";
 const CLE_SOURCE = "miam.source";
 const CLE_ENVOYEES = "miam.etapes";
@@ -25,10 +27,10 @@ export type Etape =
  * payeur, et donc combien lui verser.
  */
 function identifiant(): string {
-  let id = localStorage.getItem(CLE_VISITEUR);
+  let id = stockage.getItem(CLE_VISITEUR);
   if (!id) {
     id = crypto.randomUUID();
-    localStorage.setItem(CLE_VISITEUR, id);
+    stockage.setItem(CLE_VISITEUR, id);
   }
   return id;
 }
@@ -38,8 +40,8 @@ export function capterSource() {
   const s = new URLSearchParams(window.location.search).get("s");
   // Le premier lien gagne : si quelqu'un revient par un autre créateur, c'est
   // celui qui l'a fait découvrir le produit qui doit être crédité.
-  if (s && !localStorage.getItem(CLE_SOURCE)) {
-    localStorage.setItem(CLE_SOURCE, s.slice(0, 64));
+  if (s && !stockage.getItem(CLE_SOURCE)) {
+    stockage.setItem(CLE_SOURCE, s.slice(0, 64));
   }
 }
 
@@ -47,15 +49,15 @@ export function suivre(etape: Etape) {
   if (typeof window === "undefined") return;
 
   try {
-    const deja: string[] = JSON.parse(localStorage.getItem(CLE_ENVOYEES) ?? "[]");
+    const deja: string[] = JSON.parse(stockage.getItem(CLE_ENVOYEES) ?? "[]");
     if (deja.includes(etape)) return;
-    localStorage.setItem(CLE_ENVOYEES, JSON.stringify([...deja, etape]));
+    stockage.setItem(CLE_ENVOYEES, JSON.stringify([...deja, etape]));
 
     const corps = JSON.stringify({
       etape,
       visiteur: identifiant(),
-      source: localStorage.getItem(CLE_SOURCE) ?? undefined,
-      magasin: JSON.parse(localStorage.getItem("miam.reponses") ?? "{}")?.magasin,
+      source: stockage.getItem(CLE_SOURCE) ?? undefined,
+      magasin: JSON.parse(stockage.getItem("miam.reponses") ?? "{}")?.magasin,
     });
 
     // `sendBeacon` survit à une navigation immédiate — c'est exactement le cas

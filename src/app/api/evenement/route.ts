@@ -36,6 +36,13 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false }, { status: 400 });
     }
 
+    // Le paiement ne s'enregistre que depuis le webhook Stripe. Ouvert ici, n'importe
+    // qui pouvait poster des « paiements » sous la source de son choix — et c'est la
+    // source qui sert à rémunérer les créateurs.
+    if (etape === "paiement") {
+      return NextResponse.json({ ok: false }, { status: 403 });
+    }
+
     await sql(
       `insert into evenements (etape, visiteur, source, magasin_id)
        values ($1::etape_tunnel, $2, $3, $4)

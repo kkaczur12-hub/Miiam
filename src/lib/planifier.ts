@@ -100,6 +100,8 @@ export function planifier(
   };
   let meilleur: Essai | null = null;
   let retenu: Essai | null = null;
+  /** Le premier palier qui tient le budget au prix de l'enseigne, pour les enseignes chères. */
+  let retenuEnCaisse: Essai | null = null;
   /** Le palier le plus nourrissant, quand aucun ne tient le plancher calorique. */
   let plusNourrissant: Essai | null = null;
 
@@ -129,7 +131,11 @@ export function planifier(
   for (const pression of PALIERS) {
     const resultat = construireMenu(bibliotheque, reponses, semaine, [], pression, coefMagasin);
     const courses = listePour(resultat, coefMagasin, options.stock, options.coefPortion ?? 1);
-    const kcal = kcalDeLaSemaine(resultat);
+    // Les calories servies suivent les portions réellement achetées : la cible est déjà
+    // multipliée par l'appétit, la comparer à des portions qui ne le sont pas rejetait
+    // les semaines honnêtes d'une « grosse faim » et laissait passer une « petite faim »
+    // sous son plancher.
+    const kcal = kcalDeLaSemaine(resultat) * (options.coefPortion ?? 1);
     const essai = { resultat, courses, kcal };
 
     if (!plusNourrissant || kcal > plusNourrissant.kcal) plusNourrissant = essai;
@@ -162,11 +168,24 @@ export function planifier(
     // qui est le bon sens de l'erreur. Et dans une enseigne chère, l'écran dit franchement
     // qu'on dépasse et explique quoi changer.
     const coutNational = courses.resteAAcheter / (coefMagasin || 1);
-    if (!retenu && coutNational <= cible) {
-      retenu = essai;
-      if (!options.moinsCher) break;
+    if (!retenu && coutNational <= cible) retenu = essai;
+    if (!retenuEnCaisse && courses.resteAAcheter <= cible) retenuEnCaisse = essai;
+
+    // **Dans une enseigne chère, le panier national ne suffit pas.** Il tient le budget
+    // aux prix nationaux et le dépasse en caisse : on s'arrêtait là, et l'écran annonçait
+    // « au-dessus de ton budget » avec un minimum calculé sur les seuls paliers essayés.
+    // Mesuré chez Franprix, seul, 65 € : 72,10 € affichés et « minimum 72 € », quand un
+    // palier plus serré tenait à 56,51 €. On continue donc à descendre jusqu'à un panier
+    // qui tient en caisse. Dans les enseignes moins chères que la moyenne, le panier
+    // national tient toujours en caisse et rien ne change.
+    if (!options.moinsCher) {
+      if (retenu && retenu.courses.resteAAcheter <= cible) break;
+      if (retenuEnCaisse) break;
     }
   }
+
+  // Le panier national ne tient pas en caisse : on prend le premier qui y tient.
+  if (retenu && retenu.courses.resteAAcheter > cible && retenuEnCaisse) retenu = retenuEnCaisse;
 
   // Si aucun palier ne nourrit — profil très contraint, bibliothèque étroite — on
   // sert la semaine la plus copieuse plutôt que la moins chère. Mieux vaut annoncer
@@ -245,7 +264,9 @@ function listePour(
  * combien ça coûte vraiment, pourquoi, et quoi faire. Pas d'excuse, pas de jargon.
  */
 function messageDepassement(r: Reponses, cible: number, plancher: number): string {
-  const parPersonne = Math.ceil(plancher / r.foyer);
+  // Arrondi comme le total : « revient à 42 € — soit 43 € par personne » pour une
+  // personne seule se lisait comme une erreur de calcul.
+  const parPersonne = Math.round(plancher / r.foyer);
   const nbRepas = r.repas.length;
 
   const pistes: string[] = [];

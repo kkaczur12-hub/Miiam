@@ -7,6 +7,7 @@ import { stockComplet } from "./placard";
 import { lirePlatsBannis } from "./refus";
 import { lireReponses } from "./reponses";
 import type { LigneCourses, Magasin, Menu, Recipe } from "./types";
+import { stockage } from "./stockage";
 
 /** Un équivalent moins cher proposé sous un plat. `economie` est en euros sur la liste. */
 export interface PropositionEchange {
@@ -101,7 +102,7 @@ export function lireRemplacements(): Record<string, Remplacement> {
   if (typeof window === "undefined") return {};
   let brut: unknown;
   try {
-    brut = JSON.parse(window.localStorage.getItem(CLE_REMPLACEMENTS) ?? "{}");
+    brut = JSON.parse(stockage.getItem(CLE_REMPLACEMENTS) ?? "{}");
   } catch {
     return {};
   }
@@ -118,7 +119,7 @@ export function lireRemplacements(): Record<string, Remplacement> {
 }
 
 function ecrireRemplacements(r: Record<string, Remplacement>) {
-  window.localStorage.setItem(CLE_REMPLACEMENTS, JSON.stringify(r));
+  stockage.setItem(CLE_REMPLACEMENTS, JSON.stringify(r));
 }
 
 /**
@@ -162,13 +163,13 @@ export function echangerPlusieurs(paires: [string, string][]) {
  */
 export function modeEconomie(): boolean {
   if (typeof window === "undefined") return false;
-  return window.localStorage.getItem(CLE_ECONOMIE) === "1";
+  return stockage.getItem(CLE_ECONOMIE) === "1";
 }
 
 export function definirModeEconomie(actif: boolean) {
-  if (actif) window.localStorage.setItem(CLE_ECONOMIE, "1");
-  else window.localStorage.removeItem(CLE_ECONOMIE);
-  window.localStorage.removeItem(CLE_REMPLACEMENTS);
+  if (actif) stockage.setItem(CLE_ECONOMIE, "1");
+  else stockage.removeItem(CLE_ECONOMIE);
+  stockage.removeItem(CLE_REMPLACEMENTS);
 }
 
 /**
@@ -188,12 +189,12 @@ export function definirModeEconomie(actif: boolean) {
  */
 export function estAbonne(): boolean {
   if (typeof window === "undefined") return false;
-  return window.localStorage.getItem(CLE_ABONNE) === "1";
+  return stockage.getItem(CLE_ABONNE) === "1";
 }
 
 export function debutEssai(): Date | null {
   if (typeof window === "undefined") return null;
-  const brut = window.localStorage.getItem(CLE_ESSAI);
+  const brut = stockage.getItem(CLE_ESSAI);
   return brut ? new Date(brut) : null;
 }
 
@@ -229,7 +230,7 @@ export function estDebloque(): boolean {
 
 export function lireEmail(): string {
   if (typeof window === "undefined") return "";
-  return window.localStorage.getItem(CLE_EMAIL) ?? "";
+  return stockage.getItem(CLE_EMAIL) ?? "";
 }
 
 /**
@@ -237,9 +238,9 @@ export function lireEmail(): string {
  * champ à taper de tout le produit, et il n'arrive qu'après le résultat.
  */
 export function demarrerEssai(email: string) {
-  window.localStorage.setItem(CLE_EMAIL, email);
-  if (!window.localStorage.getItem(CLE_ESSAI)) {
-    window.localStorage.setItem(CLE_ESSAI, new Date().toISOString());
+  stockage.setItem(CLE_EMAIL, email);
+  if (!stockage.getItem(CLE_ESSAI)) {
+    stockage.setItem(CLE_ESSAI, new Date().toISOString());
   }
   poserCookieAcces();
 }
@@ -249,31 +250,74 @@ export function demarrerEssai(email: string) {
  * interroge Stripe sur l'identifiant de session, et n'ouvre que si c'est payé.
  * Sans cela, quelqu'un ouvrirait l'URL de succès à la main et débloquerait tout.
  */
-export async function verifierRetourPaiement(idSession: string): Promise<boolean> {
+export async function verifierRetourPaiement(
+  idSession: string
+): Promise<"ouvert" | "connexion" | "ferme"> {
   try {
     const r = await fetch(`/api/session?id=${encodeURIComponent(idSession)}`);
     const j = await r.json();
-    if (!j.ouvert) return false;
-    if (j.email) window.localStorage.setItem(CLE_EMAIL, j.email);
-    window.localStorage.setItem(CLE_ABONNE, "1");
-    if (j.formule) window.localStorage.setItem("miam.formule", j.formule);
+    // Payé depuis un autre navigateur, ou cookie perdu en route : le paiement est
+    // enregistré côté serveur, il suffit de se connecter pour le retrouver.
+    if (!j.ouvert) return j.connexion ? "connexion" : "ferme";
+    if (j.email) stockage.setItem(CLE_EMAIL, j.email);
+    stockage.setItem(CLE_ABONNE, "1");
+    if (j.formule) stockage.setItem("miam.formule", j.formule);
     poserCookieAcces();
-    return true;
+    window.dispatchEvent(new Event(EVENEMENT_ACCES));
+    return "ouvert";
   } catch {
-    return false;
+    return "ferme";
   }
 }
 
 export function activerAbonnement(formule: string) {
-  window.localStorage.setItem(CLE_ABONNE, "1");
-  window.localStorage.setItem("miam.formule", formule);
+  stockage.setItem(CLE_ABONNE, "1");
+  stockage.setItem("miam.formule", formule);
   poserCookieAcces();
 }
 
+/**
+ * Recopie dans le navigateur l'accès tel que le serveur le voit.
+ *
+ * Le miroir local était écrit une seule fois, à la connexion, et avec le mauvais
+ * geste : `demarrerEssai()` posait un essai local de trois jours même pour un abonné.
+ * Un abonné qui se connectait sur un nouveau téléphone se retrouvait verrouillé trois
+ * jours plus tard, renvoyé de `/debloquer` vers `/menu` et inversement. On recopie
+ * désormais l'état complet à chaque lecture du compte.
+ */
+export function synchroniserAcces(etat: {
+  connecte: boolean;
+  email: string;
+  abonnement: string | null;
+  abonnementActif: boolean;
+  essaiDebut: string | null;
+}) {
+  if (!etat.connecte || typeof window === "undefined") return;
+  try {
+    if (etat.email) stockage.setItem(CLE_EMAIL, etat.email);
+    if (etat.essaiDebut) stockage.setItem(CLE_ESSAI, etat.essaiDebut);
+    if (etat.abonnementActif) {
+      stockage.setItem(CLE_ABONNE, "1");
+      if (etat.abonnement) stockage.setItem("miam.formule", etat.abonnement);
+      poserCookieAcces();
+    } else {
+      stockage.removeItem(CLE_ABONNE);
+      stockage.removeItem("miam.formule");
+      if (!essaiActif()) document.cookie = "miam_abonne=; path=/; max-age=0; samesite=lax";
+    }
+    window.dispatchEvent(new Event(EVENEMENT_ACCES));
+  } catch {
+    // Stockage bloqué : le serveur reste l'autorité, l'affichage suivra au prochain essai.
+  }
+}
+
+/** Prévient les écrans ouverts que l'accès a changé. */
+const EVENEMENT_ACCES = "miam:acces";
+
 export function resilier() {
-  window.localStorage.removeItem(CLE_ABONNE);
-  window.localStorage.removeItem(CLE_ESSAI);
-  window.localStorage.removeItem("miam.formule");
+  stockage.removeItem(CLE_ABONNE);
+  stockage.removeItem(CLE_ESSAI);
+  stockage.removeItem("miam.formule");
   document.cookie = "miam_abonne=; path=/; max-age=0; samesite=lax";
 }
 
@@ -315,20 +359,25 @@ export function useAcces() {
   const [pret, setPret] = useState(false);
 
   useEffect(() => {
-    const fin = finEssai();
-    const restants = fin
-      ? Math.max(0, Math.ceil((fin.getTime() - Date.now()) / 86_400_000))
-      : 0;
-    setEtat({
-      debloque: estDebloque(),
-      abonne: estAbonne(),
-      essai: essaiActif(),
-      termine: essaiTermine(),
-      joursRestants: restants,
-      email: lireEmail(),
-      fin,
-    });
-    setPret(true);
+    const lire = () => {
+      const fin = finEssai();
+      const restants = fin
+        ? Math.max(0, Math.ceil((fin.getTime() - Date.now()) / 86_400_000))
+        : 0;
+      setEtat({
+        debloque: estDebloque(),
+        abonne: estAbonne(),
+        essai: essaiActif(),
+        termine: essaiTermine(),
+        joursRestants: restants,
+        email: lireEmail(),
+        fin,
+      });
+      setPret(true);
+    };
+    lire();
+    window.addEventListener(EVENEMENT_ACCES, lire);
+    return () => window.removeEventListener(EVENEMENT_ACCES, lire);
   }, []);
 
   return { ...etat, pret };
@@ -343,24 +392,59 @@ export function useAcces() {
 export function lireCoches(semaine: string): Record<string, boolean> {
   if (typeof window === "undefined") return {};
   try {
-    return JSON.parse(window.localStorage.getItem(`${CLE_COCHES}.${semaine}`) ?? "{}");
+    return JSON.parse(stockage.getItem(`${CLE_COCHES}.${semaine}`) ?? "{}");
   } catch {
     return {};
   }
 }
 
 export function ecrireCoches(semaine: string, c: Record<string, boolean>) {
-  window.localStorage.setItem(`${CLE_COCHES}.${semaine}`, JSON.stringify(c));
+  stockage.setItem(`${CLE_COCHES}.${semaine}`, JSON.stringify(c));
 }
 
 export function viderCoches(semaine: string) {
-  window.localStorage.removeItem(`${CLE_COCHES}.${semaine}`);
+  stockage.removeItem(`${CLE_COCHES}.${semaine}`);
 }
 
-/** Le lundi de la semaine affichée, au format ISO. C'est la graine du tirage. */
+/**
+ * Le lundi de la semaine affichée, au format ISO. C'est la graine du tirage.
+ *
+ * Une semaine choisie à la main (« semaine suivante », « revoir » une semaine passée)
+ * est rangée avec le lundi où elle a été choisie, et **elle expire quand le calendrier
+ * avance**. Rangée seule, elle ne suivait plus jamais le calendrier : après avoir
+ * revu une vieille semaine, on restait dessus pour toujours.
+ */
 export function lireSemaine(): string {
-  if (typeof window === "undefined") return lundiCourant();
-  return window.localStorage.getItem(CLE_SEMAINE) ?? lundiCourant();
+  const courant = lundiCourant();
+  if (typeof window === "undefined") return courant;
+  let brut: string | null = null;
+  try {
+    brut = stockage.getItem(CLE_SEMAINE);
+  } catch {
+    return courant;
+  }
+  if (!brut) return courant;
+  try {
+    const v = JSON.parse(brut) as { semaine?: string; pour?: string };
+    if (v && typeof v.semaine === "string" && v.pour === courant) return v.semaine;
+  } catch {
+    // L'ancien format, une date seule : valable tant qu'elle n'est pas dépassée.
+    if (/^\d{4}-\d{2}-\d{2}$/.test(brut) && brut >= courant) return brut;
+  }
+  return courant;
+}
+
+/** Pose la semaine affichée, jusqu'au prochain changement de semaine du calendrier. */
+export function choisirSemaine(semaine: string) {
+  try {
+    stockage.setItem(
+      CLE_SEMAINE,
+      JSON.stringify({ semaine, pour: lundiCourant() })
+    );
+    stockage.removeItem(CLE_REMPLACEMENTS);
+  } catch {
+    // Stockage bloqué : on reste sur la semaine du calendrier.
+  }
 }
 
 /**
@@ -369,16 +453,29 @@ export function lireSemaine(): string {
  * réellement — sans quoi le bouton ne ferait que recharger le même écran.
  */
 export function avancerSemaine() {
-  const d = new Date(`${lireSemaine()}T00:00:00`);
+  const d = new Date(`${lireSemaine()}T12:00:00`);
   d.setDate(d.getDate() + 7);
-  window.localStorage.setItem(CLE_SEMAINE, d.toISOString().slice(0, 10));
-  window.localStorage.removeItem(CLE_REMPLACEMENTS);
+  choisirSemaine(isoLocal(d));
+}
+
+/**
+ * La date en heure locale, jamais en UTC.
+ *
+ * `toISOString()` convertit en UTC : à Paris, entre minuit et deux heures, le lundi
+ * devenait le dimanche — autre graine, autre menu, autres cases cochées que dans la
+ * journée. Et chaque « semaine suivante » reculait d'un jour : lundi, dimanche,
+ * samedi…
+ */
+export function isoLocal(d: Date): string {
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const j = String(d.getDate()).padStart(2, "0");
+  return `${d.getFullYear()}-${m}-${j}`;
 }
 
 function lundiCourant(): string {
   const d = new Date();
   d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
-  return d.toISOString().slice(0, 10);
+  return isoLocal(d);
 }
 
 const CLE_CACHE = "miam.menu_cache";
@@ -391,7 +488,9 @@ function entreesMenu() {
     // On les fond ici plutôt que de les dupliquer dans les réponses.
     reponses: { ...lireReponses(), favoris: lireFavoris(), plats_bannis: lirePlatsBannis() },
     semaine: lireSemaine(),
-    stock: stockComplet(),
+    // Le stock de CETTE semaine : les restes d'une semaine rangée ne valent qu'à
+    // partir de la suivante.
+    stock: stockComplet(lireSemaine()),
     remplacements: lireRemplacements(),
     economie: modeEconomie(),
   };
@@ -420,7 +519,7 @@ interface CacheMenu {
 function lireCacheMenu(): CacheMenu | null {
   if (typeof window === "undefined") return null;
   try {
-    const brut = window.localStorage.getItem(CLE_CACHE);
+    const brut = stockage.getItem(CLE_CACHE);
     if (!brut) return null;
     const c = JSON.parse(brut) as CacheMenu;
     return c?.reponse?.menu ? c : null;
@@ -431,7 +530,7 @@ function lireCacheMenu(): CacheMenu | null {
 
 function ecrireCacheMenu(signature: string, reponse: ReponseMenu) {
   try {
-    window.localStorage.setItem(
+    stockage.setItem(
       CLE_CACHE,
       JSON.stringify({ signature, quand: Date.now(), reponse } satisfies CacheMenu)
     );

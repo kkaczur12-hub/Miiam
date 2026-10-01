@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { stockage } from "./stockage";
 
 const CLE = "miam.plats_bannis";
 
@@ -29,7 +30,7 @@ export interface PlatRefuse {
 function lireBrut(): PlatRefuse[] {
   if (typeof window === "undefined") return [];
   try {
-    const brut = JSON.parse(window.localStorage.getItem(CLE) ?? "[]");
+    const brut = JSON.parse(stockage.getItem(CLE) ?? "[]");
     if (!Array.isArray(brut)) return [];
     // Ancien format (de simples identifiants) : on le lit sans le perdre.
     return brut.map((x) => (typeof x === "string" ? { id: x, titre: "Plat refusé" } : x));
@@ -50,11 +51,11 @@ export function lirePlatsBannis(): string[] {
 export function bannirPlat(id: string, titre: string) {
   const actuels = lireBrut();
   if (actuels.some((p) => p.id === id)) return;
-  window.localStorage.setItem(CLE, JSON.stringify([...actuels, { id, titre }]));
+  stockage.setItem(CLE, JSON.stringify([...actuels, { id, titre }]));
 }
 
 export function reautoriserPlat(id: string) {
-  window.localStorage.setItem(CLE, JSON.stringify(lireBrut().filter((p) => p.id !== id)));
+  stockage.setItem(CLE, JSON.stringify(lireBrut().filter((p) => p.id !== id)));
 }
 
 export function usePlatsBannis() {

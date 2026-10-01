@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
-import { bibliotheque } from "@/lib/requetes";
+import { cookies } from "next/headers";
+import { coutPortion } from "@/lib/courses";
+import { bibliotheque, magasinParId } from "@/lib/requetes";
 
 export const dynamic = "force-dynamic";
 
@@ -10,6 +12,10 @@ export async function GET(req: Request) {
 
   const toutes = await bibliotheque();
   const voulus = new Set(slugs);
+  // Le prix de l'enseigne choisie, comme partout ailleurs : les favoris affichaient le
+  // prix national, différent de celui du même plat sur le menu.
+  const magasin = await magasinParId((await cookies()).get("miam_magasin")?.value ?? "");
+  const coef = magasin?.coef_prix ?? 1;
 
   return NextResponse.json({
     recettes: toutes
@@ -24,7 +30,7 @@ export async function GET(req: Request) {
         tags: r.tags,
         kcal_portion: r.kcal_portion,
         proteines_portion: r.proteines_portion,
-        cout_portion: r.cout_portion,
+        cout_portion: coutPortion(r, coef),
         image_url: r.image_url,
       })),
   });

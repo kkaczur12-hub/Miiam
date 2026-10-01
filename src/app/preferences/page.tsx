@@ -17,6 +17,7 @@ import {
   LIBELLE_MATERIEL,
   LIBELLE_OBJECTIF,
   LIBELLE_REGIME,
+  NOM_MAGASIN,
   type Allergene,
   type Ambiance,
   type Appetit,
@@ -48,6 +49,7 @@ export default function Preferences() {
   const [ingredients, setIngredients] = useState<IngredientBannissable[]>([]);
   const [articlesFrigo, setArticlesFrigo] = useState<IngredientBannissable[]>([]);
   const [nbPlacard, setNbPlacard] = useState(0);
+  const [plancher, setPlancher] = useState(30);
   const { bannis, reautoriser } = usePlatsBannis();
 
   useEffect(() => {
@@ -61,6 +63,23 @@ export default function Preferences() {
       .catch(() => setArticlesFrigo([]));
     setNbPlacard(Object.keys(lirePlacard()).length);
   }, []);
+
+  // Le même plancher que l'écran 3 du questionnaire. Borné à 30 € ici, le curseur
+  // laissait choisir un budget que le foyer ne peut pas atteindre, et que le
+  // questionnaire, lui, refusait.
+  useEffect(() => {
+    if (!pret) return;
+    const params = new URLSearchParams({
+      foyer: String(reponses.foyer),
+      repas: reponses.repas.join(","),
+      magasin: reponses.magasin,
+    });
+    fetch(`/api/budget?${params}`)
+      .then((r) => r.json())
+      .then((j) => setPlancher(Number(j.plancher) || 30))
+      .catch(() => setPlancher(30));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pret, reponses.foyer, reponses.repas.join(","), reponses.magasin]);
 
   if (!pret) return <main className="min-h-dvh bg-creme" />;
 
@@ -83,11 +102,11 @@ export default function Preferences() {
 
         <Section titre="Magasin">
           <Link
-            href="/"
+            href="/commencer?retour=/preferences"
             className="flex items-center justify-between rounded-carte bg-carte px-5 py-4 shadow-carte"
           >
-            <span className="font-medium capitalize text-texte">
-              {reponses.magasin || "Non choisi"}
+            <span className="font-medium text-texte">
+              {NOM_MAGASIN[reponses.magasin] ?? (reponses.magasin || "Non choisi")}
             </span>
             <span className="text-[0.9375rem] text-sapin underline underline-offset-4">
               Changer
@@ -103,7 +122,11 @@ export default function Preferences() {
                 multiple
                 titre={LIBELLE_CRENEAU[c]}
                 actif={reponses.repas.includes(c)}
-                onClick={() => modifier({ repas: bascule(reponses.repas, c) })}
+                // Jamais zéro repas : une semaine vide s'affichait « 0 € · pile dans ton budget ».
+                onClick={() => {
+                  const suivant = bascule(reponses.repas, c);
+                  if (suivant.length > 0) modifier({ repas: suivant });
+                }}
               />
             ))}
           </div>
@@ -160,13 +183,15 @@ export default function Preferences() {
 
         <Section titre="Budget par semaine et par personne">
           <div className="rounded-carte bg-carte px-5 py-6 shadow-carte">
-            <div className="chiffre text-center text-3xl text-sapin">{reponses.budget} €</div>
+            <div className="chiffre text-center text-3xl text-sapin">
+              {Math.max(reponses.budget, plancher)} €
+            </div>
             <input
               type="range"
-              min={30}
+              min={plancher}
               max={150}
               step={5}
-              value={reponses.budget}
+              value={Math.max(reponses.budget, plancher)}
               onChange={(e) => modifier({ budget: Number(e.target.value) })}
               aria-label="Budget par semaine et par personne"
               className="mt-5 h-2 w-full appearance-none rounded-full bg-menthe accent-sapin
@@ -175,6 +200,10 @@ export default function Preferences() {
                          [&::-webkit-slider-thumb]:border-4 [&::-webkit-slider-thumb]:border-carte
                          [&::-webkit-slider-thumb]:bg-sapin"
             />
+            <div className="mt-2 flex justify-between text-[0.8125rem] text-texte-doux">
+              <span>{plancher} €</span>
+              <span>150 €</span>
+            </div>
           </div>
         </Section>
 
@@ -186,7 +215,11 @@ export default function Preferences() {
                 multiple
                 titre={LIBELLE_MATERIEL[m]}
                 actif={reponses.equipement.includes(m)}
-                onClick={() => modifier({ equipement: bascule(reponses.equipement, m) })}
+                // Jamais zéro appareil : le matériel est un filtre dur, sans lui aucun dîner ne passe.
+                onClick={() => {
+                  const suivant = bascule(reponses.equipement, m);
+                  if (suivant.length > 0) modifier({ equipement: suivant });
+                }}
               />
             ))}
           </div>

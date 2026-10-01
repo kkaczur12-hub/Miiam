@@ -20,7 +20,17 @@ const EXTENSION: Record<string, string> = {};
  * endroit du produit où la palette est brisée, et c'est voulu : ce sont les
  * repères de la vraie vie.
  */
-export function GrilleMagasins({ magasins }: { magasins: Magasin[] }) {
+export function GrilleMagasins({
+  magasins,
+  retour,
+}: {
+  magasins: Magasin[];
+  /**
+   * Où revenir après le choix. Changer d'enseigne depuis le compte ou les préférences
+   * relançait tout le questionnaire, alors qu'on voulait juste changer de magasin.
+   */
+  retour?: string;
+}) {
   const router = useRouter();
   const [choisi, setChoisi] = useState<string | null>(null);
   // Les enseignes dont le logo n'a pas pu être chargé : on retombe alors sur le
@@ -29,14 +39,19 @@ export function GrilleMagasins({ magasins }: { magasins: Magasin[] }) {
 
   function choisir(id: string) {
     setChoisi(id);
-    ecrireReponses({ ...lireReponses(), magasin: id });
+    try {
+      ecrireReponses({ ...lireReponses(), magasin: id });
+    } catch {
+      // Stockage bloqué (navigation privée stricte) : le cookie ci-dessous porte
+      // quand même le choix, et le tunnel ne doit pas mourir sur son premier écran.
+    }
     // Doublé en cookie : les pages rendues côté serveur (la fiche recette) doivent
     // pouvoir appliquer le coefficient de l'enseigne. Sans ça, un plat affiché à
     // 2,20 € dans le menu apparaît à 2,59 € sur sa fiche, et le prix perd toute crédibilité.
     document.cookie = `miam_magasin=${id}; path=/; max-age=31536000; samesite=lax`;
-    suivre("magasin");
+    if (!retour) suivre("magasin");
     // Un battement pour que la sélection soit visible avant la transition.
-    setTimeout(() => router.push("/q/1"), 160);
+    setTimeout(() => router.push(retour ?? "/q/1"), 160);
   }
 
   return (

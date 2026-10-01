@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
-import { NOM_COOKIE, ouvrir } from "@/lib/comptes";
+import { JOURS_ESSAI, NOM_COOKIE, ouvrir, signatureDisponible } from "@/lib/comptes";
+import { one } from "@/lib/db";
 import { adresseSite } from "@/lib/site";
 import { FORMULES, prixDe, stripe, type IdFormule } from "@/lib/stripe";
 
@@ -23,11 +24,11 @@ export const dynamic = "force-dynamic";
  *    et abîme le compte ; une résiliation coûte zéro.
  */
 export async function POST(req: Request) {
-  const { formule, email, essai } = (await req.json()) as {
-    formule?: string;
-    email?: string;
-    essai?: number;
-  };
+  // `essai` n'est plus lu dans le corps : c'est le serveur qui décide s'il reste dû.
+  // Il venait du navigateur et filait tel quel dans `trial_period_days` — envoyer
+  // `essai: 730` donnait deux ans gratuits, et vider le localStorage un nouvel essai
+  // de trois jours à chaque fois.
+  const { formule } = ((await req.json().catch(() => null)) ?? {}) as { formule?: string };
 
   // L'identité vient du cookie de session, pas du corps de la requête.
   //
@@ -50,14 +51,71 @@ export async function POST(req: Request) {
   const prix = prixDe(id);
 
   if (!client || !prix) {
+    // Le détail technique va dans les journaux, pas sous les yeux d'un client.
+    console.error("[miiam] paiement non configuré : STRIPE_SECRET_KEY ou STRIPE_PRICE_* manquant.");
     return NextResponse.json(
-      {
-        erreur:
-          "Le paiement n'est pas encore activé. Renseigne STRIPE_SECRET_KEY et les identifiants de prix.",
-      },
+      { erreur: "Le paiement est momentanément indisponible. Réessaie dans quelques minutes." },
       { status: 503 }
     );
   }
+
+  // **Pas de paiement sans compte.**
+  //
+  // L'écran de déverrouillage continuait vers Stripe quand la création de compte
+  // échouait (base injoignable, secret absent). La carte était débitée, puis le retour
+  // ne pouvait ni écrire en base ni sceller de session : la personne avait payé et
+  // restait devant le mur, la pire panne que ce produit puisse avoir. Le produit
+  // gratuit marche toujours sans compte ; l'encaissement, lui, en exige un.
+  if (!compte || !signatureDisponible()) {
+    return NextResponse.json(
+      {
+        erreur: "Crée ton compte avant de payer : c'est lui qui débloque ta semaine.",
+        code: "compte",
+      },
+      { status: 401 }
+    );
+  }
+
+  let ligne: {
+    stripe_customer_id: string | null;
+    essai_debut: string | null;
+    abonnement_actif: boolean;
+    abonnement: string | null;
+  } | null;
+  try {
+    ligne = await one(
+      "select stripe_customer_id, essai_debut, abonnement_actif, abonnement from users where id = $1",
+      [compte.id]
+    );
+  } catch {
+    return NextResponse.json(
+      { erreur: "Le paiement est momentanément indisponible. Réessaie dans un instant." },
+      { status: 503 }
+    );
+  }
+  if (!ligne) {
+    return NextResponse.json(
+      { erreur: "Ton compte est introuvable. Reconnecte-toi.", code: "compte" },
+      { status: 401 }
+    );
+  }
+
+  // Un second abonnement en parallèle du premier, c'est deux prélèvements par mois et
+  // un litige garanti.
+  if (ligne.abonnement_actif) {
+    return NextResponse.json(
+      { erreur: "Ton abonnement est déjà actif.", code: "deja" },
+      { status: 409 }
+    );
+  }
+
+  // L'essai n'est dû qu'une fois par compte et par carte : jamais si l'essai a déjà
+  // commencé, jamais si ce compte a déjà un client Stripe (il a donc déjà payé ou
+  // essayé). C'est le serveur qui le sait — le navigateur n'en a qu'un miroir.
+  const essai =
+    FORMULES[id].mode === "subscription" && !ligne.essai_debut && !ligne.stripe_customer_id
+      ? JOURS_ESSAI
+      : 0;
 
   // L'origine de la requête reste le dernier recours : sur Vercel, elle vaut l'URL du
   // déploiement en cours, qui change à chaque commit et ne doit pas finir dans une URL
@@ -69,29 +127,40 @@ export async function POST(req: Request) {
     const session = await client.checkout.sessions.create({
       mode: config.mode,
       line_items: [{ price: prix, quantity: 1 }],
-      // L'e-mail du compte fait foi sur celui envoyé par le navigateur : c'est le
-      // compte qu'on déverrouille, pas une adresse saisie à la volée.
-      customer_email: compte?.email || email || undefined,
-      client_reference_id: compte?.id ?? undefined,
-      metadata: compte ? { compte_id: compte.id, compte_email: compte.email } : undefined,
-      // Sans cela, un paiement unique ne crée pas de client et on perd le lien
-      // entre l'e-mail et l'achat à vie.
-      customer_creation: config.mode === "payment" ? "always" : undefined,
-      // L'essai ne s'applique qu'aux abonnements, et seulement s'il reste dû :
-      // quelqu'un qui l'a déjà consommé est facturé immédiatement.
+      // Le client Stripe existant est réutilisé. En recréer un à chaque achat écrasait
+      // `stripe_customer_id`, et les événements de l'ancien abonnement (résiliation,
+      // impayé) ne retrouvaient plus personne : l'accès n'était jamais retiré.
+      customer: ligne.stripe_customer_id ?? undefined,
+      // L'e-mail du compte fait foi : c'est le compte qu'on déverrouille, pas une
+      // adresse saisie à la volée.
+      customer_email: ligne.stripe_customer_id ? undefined : compte.email,
+      // Obligatoire avec un client existant et la TVA automatique : sans adresse à
+      // jour, Stripe refuse de créer la session.
+      customer_update: ligne.stripe_customer_id ? { address: "auto" } : undefined,
+      client_reference_id: compte.id,
+      // La formule voyage avec le paiement : le webhook en a besoin dès la première
+      // seconde (le concours compte 1 ticket au mois, 5 à l'année), et
+      // `customer.subscription.updated` n'arrive qu'au premier changement.
+      metadata: { compte_id: compte.id, compte_email: compte.email, formule: id },
       subscription_data:
-        config.mode === "subscription" && essai && essai > 0
+        config.mode === "subscription"
           ? {
-              trial_period_days: essai,
-              trial_settings: {
-                end_behavior: { missing_payment_method: "cancel" },
-              },
+              metadata: { compte_id: compte.id, formule: id },
+              ...(essai > 0
+                ? {
+                    trial_period_days: essai,
+                    trial_settings: { end_behavior: { missing_payment_method: "cancel" as const } },
+                  }
+                : {}),
             }
           : undefined,
+      // Sans cela, un paiement unique ne crée pas de client et on perd le lien
+      // entre l'e-mail et l'achat à vie.
+      customer_creation:
+        config.mode === "payment" && !ligne.stripe_customer_id ? "always" : undefined,
       // La carte est enregistrée pendant l'essai, mais rien n'est débité :
       // c'est exactement ce que promet l'écran de déverrouillage.
-      payment_method_collection:
-        config.mode === "subscription" && essai && essai > 0 ? "always" : undefined,
+      payment_method_collection: config.mode === "subscription" && essai > 0 ? "always" : undefined,
       allow_promotion_codes: true,
       automatic_tax: { enabled: true },
       locale: "fr",

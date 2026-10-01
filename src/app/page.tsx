@@ -50,6 +50,9 @@ function lundiProchain(): string {
   return d.toISOString().slice(0, 10);
 }
 
+/** Le menu d'exemple du hero, calculé une fois par semaine et par instance. */
+let VITRINE: { lundi: string; exemple: ReturnType<typeof planifier> | null } | null = null;
+
 export default async function Accueil() {
   // La landing doit survivre à une base injoignable.
   //
@@ -101,16 +104,26 @@ export default async function Accueil() {
     // paquets entiers, et le plancher calorique de `planifier` toujours en vigueur. Rien
     // n'est arrondi vers le bas, rien n'est promis qu'un visiteur ne puisse obtenir en
     // posant son curseur au minimum.
-    for (const budget of [30, 35, 40, 45, 50]) {
-      const essai = planifier(
-        catalogue,
-        { ...REPONSES_DEFAUT, magasin: moinsChere?.id ?? "", foyer: 1, objectif: "petit_budget", budget },
-        lundi,
-        coef
-      );
-      if (!exemple || essai.courses.resteAAcheter < exemple.courses.resteAAcheter) {
-        exemple = essai;
+    //
+    // Le résultat est gardé en mémoire pour la semaine : la bibliothèque est figée dans
+    // le déploiement, donc cinq menus recomposés à chaque visite donnaient cinq fois le
+    // même chiffre — environ 200 ms de calcul par affichage de la seule page que voit
+    // un pic de trafic TikTok.
+    if (VITRINE?.lundi === lundi) {
+      exemple = VITRINE.exemple;
+    } else {
+      for (const budget of [30, 35, 40, 45, 50]) {
+        const essai = planifier(
+          catalogue,
+          { ...REPONSES_DEFAUT, magasin: moinsChere?.id ?? "", foyer: 1, objectif: "petit_budget", budget },
+          lundi,
+          coef
+        );
+        if (!exemple || essai.courses.resteAAcheter < exemple.courses.resteAAcheter) {
+          exemple = essai;
+        }
       }
+      VITRINE = { lundi, exemple };
     }
   } catch (e) {
     console.error(

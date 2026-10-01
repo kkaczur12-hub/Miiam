@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
-import { cookieSession, type SessionCompte } from "@/lib/comptes";
+import { cookies } from "next/headers";
+import { cookieSession, NOM_COOKIE, ouvrir, type SessionCompte } from "@/lib/comptes";
 import { sql } from "@/lib/db";
 import { stripe } from "@/lib/stripe";
 
@@ -24,77 +25,70 @@ export async function GET(req: Request) {
   const client = stripe();
   if (!client) return NextResponse.json({ ouvert: false }, { status: 503 });
 
+  // **Le retour de paiement n'ouvre que le compte de celui qui revient.**
+  //
+  // Cette route rattachait par l'e-mail quand aucun compte ne correspondait, et scellait
+  // une session pour la ligne trouvée. Deux conséquences, toutes deux reproduites :
+  // payer un essai à 0 € avec l'e-mail de quelqu'un d'autre rendait une session sur SON
+  // compte ; et l'URL de retour, gardée dans l'historique, rouvrait l'accès à volonté.
+  // On exige désormais que le compte du paiement soit celui du cookie. Si ce n'est pas
+  // le cas (autre navigateur, cookie perdu), rien n'est perdu : le webhook a inscrit le
+  // paiement en base, et se connecter suffit à le retrouver.
+  const moi = ouvrir((await cookies()).get(NOM_COOKIE)?.value);
+  if (!moi) return NextResponse.json({ ouvert: false, connexion: true });
+
   try {
     const session = await client.checkout.sessions.retrieve(id, {
       expand: ["subscription"],
     });
 
+    const compteId = session.client_reference_id ?? session.metadata?.compte_id ?? null;
+    if (!compteId || compteId !== moi.id) {
+      return NextResponse.json({ ouvert: false, connexion: true });
+    }
+
     const abo = session.subscription;
     const statutAbo = abo && typeof abo !== "string" ? abo.status : null;
 
+    // Pour un abonnement, seul le statut de l'abonnement compte. `payment_status`
+    // reste « paid » pour toujours une fois la première facture réglée : s'y fier
+    // rouvrait l'accès d'un abonné résilié qui retrouvait ce lien dans son historique.
     const ouvert =
-      session.payment_status === "paid" ||
-      statutAbo === "active" ||
-      statutAbo === "trialing";
+      session.mode === "payment"
+        ? session.payment_status === "paid"
+        : statutAbo === "active" || statutAbo === "trialing";
 
     if (!ouvert) return NextResponse.json({ ouvert: false });
 
-    const email = session.customer_details?.email ?? session.customer_email ?? null;
+    const email = moi.email;
     const clientId =
       typeof session.customer === "string" ? session.customer : session.customer?.id ?? null;
+    const formule =
+      session.mode === "payment" ? "vie" : (session.metadata?.formule ?? null);
+    const statut = session.mode === "payment" ? "paye" : statutAbo;
 
     // Le webhook fait foi sur la durée, mais il peut arriver après ce retour :
-    // on écrit ici aussi pour que le compte existe dès la première seconde.
-    //
-    // **L'identifiant de compte passe avant l'e-mail.** Stripe laisse le client modifier
-    // son adresse sur la page de paiement ; s'y fier faisait débiter quelqu'un et laisser
-    // son compte verrouillé, parce que l'abonnement atterrissait sur une autre ligne.
-    // `client_reference_id` est posé par nous et le client ne peut pas y toucher.
-    const compteId = session.client_reference_id ?? session.metadata?.compte_id ?? null;
-
-    // La ligne telle qu'elle est après écriture : c'est elle qui sert à re-sceller la
-    // session, plus bas. On la demande en `returning` plutôt que par une seconde requête.
+    // on écrit ici aussi pour que le compte soit ouvert dès la première seconde.
     const CHAMPS = "id, email, essai_debut, abonnement, abonnement_actif";
-    let ligne: Record<string, unknown> | null = null;
-
-    if (compteId) {
-      const r = await sql(
-        `update users
-         set stripe_customer_id = coalesce($2, stripe_customer_id),
-             abonnement_actif = true,
-             -- C'est ici que l'essai commence, pas à l'inscription : la carte vient
-             -- d'être enregistrée. Le coalesce protège un essai déjà entamé.
-             essai_debut = coalesce(essai_debut, now())
-         where id = $1
-         returning ${CHAMPS}`,
-        [compteId, clientId]
-      );
-      ligne = r[0] ?? null;
-    }
-
-    // Deux cas mènent ici : personne n'a de compte, ou l'identifiant de compte n'a
-    // retrouvé aucune ligne. Le second ne devrait pas arriver — cet identifiant vient
-    // de notre propre base — mais s'il arrivait, ne rien faire laisserait quelqu'un
-    // **payé et verrouillé**, qui est la pire panne que ce produit puisse avoir. On
-    // rattache alors par l'e-mail plutôt que de perdre le paiement.
-    if (!ligne && email) {
-      const r = await sql(
-        `insert into users (email, stripe_customer_id, abonnement_actif, essai_debut)
-         values ($1, $2, true, now())
-         on conflict (email) do update set
-           stripe_customer_id = coalesce(excluded.stripe_customer_id, users.stripe_customer_id),
+    const r = await sql(
+      `update users
+       set stripe_customer_id = coalesce($2, stripe_customer_id),
+           abonnement = coalesce($3, abonnement),
+           abonnement_statut = coalesce($4, abonnement_statut),
            abonnement_actif = true,
-           essai_debut = coalesce(users.essai_debut, excluded.essai_debut)
-         returning ${CHAMPS}`,
-        [email, clientId]
-      );
-      ligne = r[0] ?? null;
-    }
+           -- C'est ici que l'essai commence, pas à l'inscription : la carte vient
+           -- d'être enregistrée. Le coalesce protège un essai déjà entamé.
+           essai_debut = coalesce(essai_debut, now())
+       where id = $1
+       returning ${CHAMPS}`,
+      [moi.id, clientId, formule, statut]
+    );
+    const ligne: Record<string, unknown> | null = r[0] ?? null;
 
     const reponse = NextResponse.json({
       ouvert: true,
       email,
-      formule: session.mode === "payment" ? "vie" : null,
+      formule,
     });
 
     // **Re-sceller la session signée.** C'est le geste qui manquait, et c'est lui qui

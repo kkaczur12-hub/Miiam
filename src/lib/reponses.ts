@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { REPONSES_DEFAUT, type Reponses } from "./types";
+import { stockage } from "./stockage";
 
 const CLE = "miam.reponses";
 
@@ -12,7 +13,7 @@ const CLE = "miam.reponses";
 export function lireReponses(): Reponses {
   if (typeof window === "undefined") return REPONSES_DEFAUT;
   try {
-    const brut = window.localStorage.getItem(CLE);
+    const brut = stockage.getItem(CLE);
     if (!brut) return REPONSES_DEFAUT;
     // Fusion avec les valeurs par défaut : un ancien enregistrement à qui il manque
     // un champ ajouté depuis ne doit pas casser l'écran.
@@ -24,7 +25,12 @@ export function lireReponses(): Reponses {
 
 export function ecrireReponses(r: Reponses) {
   if (typeof window === "undefined") return;
-  window.localStorage.setItem(CLE, JSON.stringify(r));
+  stockage.setItem(CLE, JSON.stringify(r));
+  // L'appétit, doublé en cookie comme l'enseigne : la fiche recette est rendue côté
+  // serveur et doit afficher le même prix par portion que la carte du menu, qui en
+  // tient compte. Sans lui, une « grosse faim » voyait 2,20 € sur le menu et 1,91 €
+  // sur la fiche du même plat.
+  document.cookie = `miam_appetit=${r.appetit}; path=/; max-age=31536000; samesite=lax`;
 }
 
 export function useReponses() {
