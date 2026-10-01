@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
-import { JOURS_ESSAI, NOM_COOKIE, ouvrir, signatureDisponible } from "@/lib/comptes";
+import { NOM_COOKIE, ouvrir, signatureDisponible } from "@/lib/comptes";
 import { one } from "@/lib/db";
 import { adresseSite } from "@/lib/site";
 import { FORMULES, prixDe, stripe, type IdFormule } from "@/lib/stripe";
@@ -24,19 +24,11 @@ export const dynamic = "force-dynamic";
  *    et abîme le compte ; une résiliation coûte zéro.
  */
 export async function POST(req: Request) {
-  // `essai` n'est plus lu dans le corps : c'est le serveur qui décide s'il reste dû.
-  // Il venait du navigateur et filait tel quel dans `trial_period_days` — envoyer
-  // `essai: 730` donnait deux ans gratuits, et vider le localStorage un nouvel essai
-  // de trois jours à chaque fois.
-  const { formule, sansEssai } = ((await req.json().catch(() => null)) ?? {}) as {
-    formule?: string;
-    /**
-     * Renoncer à l'essai pour payer tout de suite. C'est la seule chose qu'on accepte du
-     * navigateur à ce sujet, parce qu'elle ne peut que rapprocher le paiement : elle sert
-     * à qui veut que ses tickets du concours comptent avant le tirage.
-     */
-    sansEssai?: boolean;
-  };
+  // Il n'y a plus d'essai gratuit : tout abonnement est payé à la souscription. Le
+  // premier menu, lui, reste gratuit et sans carte — c'est lui qui fait juger le produit.
+  // Le navigateur n'envoie que la formule ; rien de ce qu'il pourrait ajouter ne touche
+  // à la durée ou au prix.
+  const { formule } = ((await req.json().catch(() => null)) ?? {}) as { formule?: string };
 
   // L'identité vient du cookie de session, pas du corps de la requête.
   //
@@ -86,13 +78,12 @@ export async function POST(req: Request) {
 
   let ligne: {
     stripe_customer_id: string | null;
-    essai_debut: string | null;
     abonnement_actif: boolean;
     abonnement: string | null;
   } | null;
   try {
     ligne = await one(
-      "select stripe_customer_id, essai_debut, abonnement_actif, abonnement from users where id = $1",
+      "select stripe_customer_id, abonnement_actif, abonnement from users where id = $1",
       [compte.id]
     );
   } catch {
@@ -116,17 +107,6 @@ export async function POST(req: Request) {
       { status: 409 }
     );
   }
-
-  // L'essai n'est dû qu'une fois par compte et par carte : jamais si l'essai a déjà
-  // commencé, jamais si ce compte a déjà un client Stripe (il a donc déjà payé ou
-  // essayé). C'est le serveur qui le sait — le navigateur n'en a qu'un miroir.
-  const essai =
-    FORMULES[id].mode === "subscription" &&
-    !ligne.essai_debut &&
-    !ligne.stripe_customer_id &&
-    sansEssai !== true
-      ? JOURS_ESSAI
-      : 0;
 
   // L'origine de la requête reste le dernier recours : sur Vercel, elle vaut l'URL du
   // déploiement en cours, qui change à chaque commit et ne doit pas finir dans une URL
@@ -155,23 +135,12 @@ export async function POST(req: Request) {
       metadata: { compte_id: compte.id, compte_email: compte.email, formule: id },
       subscription_data:
         config.mode === "subscription"
-          ? {
-              metadata: { compte_id: compte.id, formule: id },
-              ...(essai > 0
-                ? {
-                    trial_period_days: essai,
-                    trial_settings: { end_behavior: { missing_payment_method: "cancel" as const } },
-                  }
-                : {}),
-            }
+          ? { metadata: { compte_id: compte.id, formule: id } }
           : undefined,
       // Sans cela, un paiement unique ne crée pas de client et on perd le lien
       // entre l'e-mail et l'achat à vie.
       customer_creation:
         config.mode === "payment" && !ligne.stripe_customer_id ? "always" : undefined,
-      // La carte est enregistrée pendant l'essai, mais rien n'est débité :
-      // c'est exactement ce que promet l'écran de déverrouillage.
-      payment_method_collection: config.mode === "subscription" && essai > 0 ? "always" : undefined,
       allow_promotion_codes: true,
       automatic_tax: { enabled: true },
       locale: "fr",

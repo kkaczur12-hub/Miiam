@@ -125,7 +125,7 @@ export function SectionHero({
             « +5 600 foyers nous font confiance » serait un mensonge. On ne montre
             que du vérifiable. */}
         <p className="mt-4 text-[0.875rem] text-texte-doux">
-          {nbRecettes > 0 && `${nbRecettes} recettes · `}essai gratuit 3 jours · résiliation
+          {nbRecettes > 0 && `${nbRecettes} recettes · `}sans engagement · résiliation
           en un clic
         </p>
       </div>

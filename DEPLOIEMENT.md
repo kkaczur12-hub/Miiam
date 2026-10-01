@@ -155,7 +155,7 @@ n'envoie d'e-mail aujourd'hui.
 Deux options, une demi-journée de travail :
 
 - **Stripe seul, gratuit et immédiat.** Settings → Subscriptions → activer
-  « Send emails about upcoming renewals » et le rappel de fin d'essai. Stripe
+  « Send emails about upcoming renewals ». Stripe
   envoie alors le rappel avant facturation. Ça suffit à tenir la promesse légale.
 - **Un vrai canal, pour la rétention.** [Resend](https://resend.com) (3 000
   e-mails gratuits par mois) ou [Brevo](https://brevo.com), français. Nécessaire

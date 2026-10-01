@@ -26,9 +26,9 @@ export const FAQ_ITEMS = [
       "D'un prix moyen au kilo par ingrédient, mis à jour chaque mois, et des valeurs nutritionnelles issues de la table CIQUAL de l'ANSES.",
   },
   {
-    question: "Faut-il une carte pour l'essai ?",
+    question: "Je peux essayer avant de payer ?",
     reponse:
-      "Ton e-mail suffit pour démarrer l'essai de 3 jours. Le moyen de paiement est demandé pour la suite, mais rien n'est débité avant la fin de l'essai, et tu es prévenu par e-mail avant.",
+      "Oui : ton menu de la semaine se génère gratuitement, sans carte, et tu vois les deux premiers jours en entier avec leurs prix. L'abonnement débloque le reste de la semaine, les recettes détaillées et la liste de courses. Sans engagement, résiliable en un clic.",
   },
   {
     question: "Est-ce que ça marche si je n'ai qu'une plaque ?",

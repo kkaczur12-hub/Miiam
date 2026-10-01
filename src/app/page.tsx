@@ -21,7 +21,7 @@ const SITE = adresseSite();
 export const metadata: Metadata = {
   title: "Miiam — menu de la semaine et liste de courses automatique",
   description:
-    "Ton menu de la semaine, le prix des courses avant d'achat et une liste de courses automatique triée par rayon. Comparé dans 9 enseignes. Essai gratuit 3 jours.",
+    "Ton menu de la semaine, le prix des courses avant d'achat et une liste de courses automatique triée par rayon. Comparé dans 9 enseignes. Premier menu gratuit, sans carte.",
   alternates: { canonical: SITE },
   openGraph: {
     title: "Miiam — menu de la semaine et liste de courses automatique",

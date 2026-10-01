@@ -17,7 +17,7 @@ export const dynamic = "force-dynamic";
  *
  * On ne fait jamais confiance au seul paramètre d'URL : c'est Stripe qu'on
  * interroge sur l'identifiant de session, et on n'ouvre l'accès que si la session
- * est réellement payée ou en essai.
+ * est réellement payée.
  */
 export async function GET(req: Request) {
   const id = new URL(req.url).searchParams.get("id");
@@ -77,10 +77,7 @@ export async function GET(req: Request) {
        set stripe_customer_id = coalesce($2, stripe_customer_id),
            abonnement = coalesce($3, abonnement),
            abonnement_statut = coalesce($4, abonnement_statut),
-           abonnement_actif = true,
-           -- C'est ici que l'essai commence, pas à l'inscription : la carte vient
-           -- d'être enregistrée. Le coalesce protège un essai déjà entamé.
-           essai_debut = coalesce(essai_debut, now())
+           abonnement_actif = true
        where id = $1
        returning ${CHAMPS}`,
       [moi.id, clientId, formule, statut]

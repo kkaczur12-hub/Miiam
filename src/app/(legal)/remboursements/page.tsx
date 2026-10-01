@@ -20,11 +20,10 @@ export default function Remboursements() {
 
       <div className="mt-6 space-y-6 text-[0.9375rem] leading-relaxed text-texte">
         <section>
-          <h2 className="text-lg text-sapin">L&apos;essai gratuit</h2>
+          <h2 className="text-lg text-sapin">Avant de payer</h2>
           <p className="mt-1 text-texte-doux">
-            Les 3 premiers jours sont gratuits. Tant que l&apos;essai n&apos;est pas terminé,
-            aucun montant n&apos;a été débité : il n&apos;y a donc rien à rembourser, seulement à
-            résilier avant la fin des 3 jours si tu ne veux pas continuer.
+            Il n&apos;y a pas d&apos;essai gratuit avec carte : ton premier menu de la semaine se
+            consulte gratuitement, sans moyen de paiement, pour juger avant de t&apos;abonner.
           </p>
         </section>
 

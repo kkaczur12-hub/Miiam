@@ -52,7 +52,7 @@ Si un écran a besoin d'être expliqué, il est raté.
 | `src/app/generation` | Écran 9 : l'attente de 4 s, volontaire |
 | `src/app/menu` | Écran 10 : le résultat, deux jours ouverts, le reste verrouillé |
 | `src/app/recette/[slug]` | Écran 11 : la fiche recette |
-| `src/app/debloquer` | Écran 12 : e-mail, formule, essai de 3 jours |
+| `src/app/debloquer` | Écran 12 : e-mail, formule, paiement (sans essai) |
 | `src/lib/planifier.ts` | La boucle qui fait tenir le budget |
 | `src/app/courses` | La liste de courses, réservée aux abonnés |
 | `src/lib/moteur.ts` | L'algorithme de sélection (PRD 3.3) |
@@ -113,8 +113,14 @@ Si un écran a besoin d'être expliqué, il est raté.
   garde la version verrouillée après un paiement, et l'écran des courses peint une liste
   vide avant que la vraie arrive — ce qui se lit comme une lenteur alors que c'est une
   donnée périmée.
-- **L'essai dure 3 jours.** Assez pour cuisiner deux dîners et faire une vraie course,
-  c'est-à-dire assez pour juger le produit sur ce qu'il promet.
+- **Il n'y a plus d'essai gratuit.** Décidé le 1er octobre 2026 par le propriétaire :
+  l'abonnement est débité à la souscription. Le premier menu, gratuit et sans carte
+  (deux jours entiers avec leurs prix), fait déjà juger le produit ; l'essai ajoutait une
+  seconde couche de gratuit, retardait les tickets du concours et produisait des « j'ai
+  oublié d'annuler » sur l'annuel. Le droit de rétractation de 14 jours s'affiche tel
+  quel, comme un droit légal — jamais comme un avantage maison, ce qui serait une
+  pratique commerciale trompeuse. Le code qui lit `essai_debut` reste pour les essais
+  ouverts avant cette date ; plus rien n'en démarre.
 - **Aucun menu de navigation avant le résultat.** La barre à quatre onglets
   (Plan · Préférences · Favoris · Compte) n'apparaît qu'à partir de l'écran du menu.
 - **La liste de courses doit s'ouvrir sans réseau.** C'est son lieu d'usage : un
@@ -153,9 +159,9 @@ Si un écran a besoin d'être expliqué, il est raté.
   `SESSION_SECRET`, l'inscription répond 503 avec le code `indisponible` et tout le
   parcours gratuit continue. Mais `/api/checkout` refuse sans compte : on continuait vers
   Stripe, la carte était débitée et rien ne pouvait se déverrouiller au retour.
-- **L'essai est décidé par le serveur.** `/api/checkout` ignore toute durée envoyée par
-  le navigateur (`essai: 730` donnait deux ans gratuits) et n'accorde les 3 jours que si
-  le compte n'a ni `essai_debut` ni client Stripe.
+- **Le navigateur n'envoie que la formule au paiement.** `/api/checkout` ignore tout le
+  reste : une durée d'essai venue du corps de la requête (`essai: 730`) donnait deux ans
+  gratuits.
 - **Le retour de Stripe n'ouvre que le compte du cookie.** `/api/session` exige que
   `client_reference_id` soit le compte connecté, et décide sur le statut de
   l'abonnement, jamais sur `payment_status` (resté « paid » après une résiliation).
@@ -199,9 +205,7 @@ abonné qui ne participe pas encore.
 - **Un essai annulé ou une carte refusée ne rapporte rien.** Les tickets payants ne
   comptent qu'avec un abonnement `active` au moment du tirage, et le script du tirage
   relit **chaque** abonnement chez Stripe (pas la base, qu'un webhook perdu laisserait
-  fausse). Quand l'essai finirait après le tirage, l'écran de déverrouillage propose
-  « payer maintenant, sans essai » (`sansEssai` : seul réglage d'essai accepté du
-  navigateur, parce qu'il ne peut que rapprocher le paiement).
+  fausse).
 - **Condition Instagram** : commenter la publication du concours en mentionnant au
   moins un ami (règlement, art. 3). Elle se vérifie à la main, pour le gagnant
   seulement : pseudo donné à l'inscription ou demandé par e-mail, sinon suppléant.

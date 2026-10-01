@@ -30,7 +30,7 @@ export default function Confidentialite() {
             Le questionnaire ne demande ni nom ni mot de passe. Il enregistre tes réponses
             (magasin, foyer, budget, équipement, régime et allergies, ambiances) dans ton
             navigateur, pour construire ton menu. Ton e-mail n&apos;est demandé qu&apos;au moment
-            de démarrer l&apos;essai gratuit ou de t&apos;abonner.
+            de créer ton compte ou de t&apos;abonner.
           </p>
         </section>
 

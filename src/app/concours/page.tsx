@@ -174,7 +174,7 @@ export default async function Concours() {
             },
             {
               titre: "Multiplie tes chances",
-              texte: `Abonne-toi : +${t.mensuel} au mois, +${t.annuel} à l'année, +${t.vie} à vie. Ils s'ajoutent au premier paiement — à la fin des 3 jours d'essai si tu le prends.`,
+              texte: `Abonne-toi : +${t.mensuel} au mois, +${t.annuel} à l'année, +${t.vie} à vie. Ils comptent dès le paiement.`,
             },
             {
               titre: `Rendez-vous le ${libelleTirage()}`,
@@ -307,8 +307,7 @@ function Reglement() {
             Toute personne inscrite reçoit {CONCOURS.ticketGratuit} ticket, gratuitement. Un
             abonnement payé et actif au moment du tirage en ajoute : formule mensuelle (4,99 €
             par mois) : +{t.mensuel} ; formule annuelle (39 € par an) : +{t.annuel} ; accès à vie
-            (79 €) : +{t.vie}. La période d&apos;essai gratuit n&apos;en ajoute pas : ils
-            s&apos;ajoutent au premier paiement. Un abonnement résilié, impayé ou remboursé avant
+            (79 €) : +{t.vie}. Ils comptent dès le paiement. Un abonnement résilié, impayé ou remboursé avant
             le tirage n&apos;en ajoute aucun ; un abonnement remboursé dans les 14 jours qui suivent
             le tirage, au titre du droit de rétractation, annule les tickets qu&apos;il avait
             apportés, et si c&apos;est le gagnant, le lot revient au premier suppléant. Chaque

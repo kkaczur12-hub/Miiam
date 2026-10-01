@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { CarteConcours, libelleTickets } from "@/components/Concours";
-import { concoursOuvert, dateTirage, ticketsFormule } from "@/lib/concours";
+import { concoursOuvert, ticketsFormule } from "@/lib/concours";
 import { BandeauRecettes } from "@/components/BandeauRecettes";
 import { Icone, type NomIcone } from "@/components/Icones";
 import { LogoMagasin } from "@/components/LogoMagasin";
@@ -16,7 +16,7 @@ import {
   LONGUEUR_MOT_DE_PASSE_MIN,
   useCompte,
 } from "@/lib/compte-client";
-import { demarrerEssai, JOURS_ESSAI, useAcces, useMenu } from "@/lib/menu-client";
+import { activerAbonnement, useMenu } from "@/lib/menu-client";
 import { lireIntention, oublierIntention, participer } from "@/lib/concours-client";
 import { suivre } from "@/lib/suivi";
 
@@ -87,7 +87,6 @@ const PREUVES: { icone: NomIcone; texte: string }[] = [
 
 export default function Debloquer() {
   const { data } = useMenu();
-  const acces = useAcces();
   const router = useRouter();
 
   const [email, setEmail] = useState("");
@@ -105,7 +104,6 @@ export default function Debloquer() {
   const [enCours, setEnCours] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
   const [concours, setConcours] = useState(false);
-  const [sansEssai, setSansEssai] = useState(false);
   const champEmail = useRef<HTMLInputElement>(null);
   const champMotDePasse = useRef<HTMLInputElement>(null);
   const zoneErreur = useRef<HTMLParagraphElement>(null);
@@ -166,24 +164,7 @@ export default function Debloquer() {
   // Toute la semaine, pas trois plats : le bandeau défile, donc il peut tout montrer.
   const photos = Object.values(data?.recettes ?? {});
 
-  // Un essai déjà consommé ne se represente pas : promettre « gratuit 3 jours » à
-  // quelqu'un qui vient de les épuiser serait un mensonge, et Stripe facturerait
-  // immédiatement. On bascule le discours sans changer l'écran.
-  const essaiDisponible = !acces.termine && !acces.abonne;
-
-  const finEssai = new Date();
-  finEssai.setDate(finEssai.getDate() + JOURS_ESSAI);
-  const dateFin = finEssai.toLocaleDateString("fr-FR", { day: "numeric", month: "long" });
   const choisie = FORMULES.find((f) => f.id === formule)!;
-  // L'accès à vie est un paiement unique : il n'a pas d'essai, il est débité tout de
-  // suite. L'écran promettait pourtant « 0 € aujourd'hui » quand on le choisissait.
-  const essaiPossible = essaiDisponible && formule !== "vie";
-  // Un essai qui finit après le tirage laisserait les tickets payants hors du tirage :
-  // ils ne comptent qu'une fois payés. On propose alors de payer tout de suite, sans
-  // l'imposer — l'essai reste le choix par défaut.
-  const finEssaiApresTirage =
-    concoursOuvert() && Date.now() + JOURS_ESSAI * 86_400_000 > dateTirage().getTime();
-  const essaiFormule = essaiPossible && !sansEssai;
 
   async function soumettre() {
     if (!emailValide) {
@@ -204,7 +185,7 @@ export default function Debloquer() {
     // C'est l'ordre qui compte : si l'on créait le compte au retour de Stripe, une
     // personne qui abandonne le paiement repartirait sans rien, et une personne dont le
     // webhook arrive en retard verrait un écran encore verrouillé. Le compte porte
-    // l'identité et le début de l'essai ; le paiement ne fait que s'y rattacher.
+    // l'identité ; le paiement ne fait que s'y rattacher.
     //
     // Le compte est indispensable pour payer : c'est lui que le paiement déverrouille.
     // On continuait sans lui quand la base ne répondait pas, et la personne payait
@@ -255,18 +236,17 @@ export default function Debloquer() {
       // irréversible : la variable est inlinée à la construction, donc l'oubli
       // n'aurait pas pu se corriger à chaud. La condition porte désormais aussi sur
       // `NODE_ENV`, ce qui rend cette branche morte dans toute construction déployée.
-      demarrerEssai(email.trim());
+      activerAbonnement(formule);
       suivre("essai");
       router.replace("/menu");
       return;
     }
 
     try {
-      // La durée de l'essai n'est plus envoyée : c'est le serveur qui sait s'il reste dû.
       const r = await fetch("/api/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ formule, sansEssai: essaiPossible && sansEssai }),
+        body: JSON.stringify({ formule }),
       });
       const json = await r.json();
       if (json.url) {
@@ -499,52 +479,24 @@ export default function Debloquer() {
             })}
           </div>
 
-          {essaiPossible && finEssaiApresTirage && (
-            <label className="mt-2.5 flex cursor-pointer items-start gap-3 rounded-douce border border-ambre/40 bg-ambre-pale px-3.5 py-3">
-              <input
-                type="checkbox"
-                checked={sansEssai}
-                onChange={(e) => setSansEssai(e.target.checked)}
-                className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-vert-vif)]"
-              />
-              <span className="text-[0.8125rem] leading-snug text-texte">
-                <span className="font-semibold">Payer maintenant, sans essai</span> : tes{" "}
-                {ticketsFormule(formule)} tickets comptent pour le tirage du{" "}
-                {dateTirage().toLocaleDateString("fr-FR", { day: "numeric", month: "long", timeZone: "Europe/Paris" })}.
-                Avec l&apos;essai, ils arriveraient après.
-              </span>
-            </label>
-          )}
-
           {/* La facturation en une ligne. Le détail complet noyait l'essentiel :
               aucun débit aujourd'hui, un e-mail avant, et la date exacte. */}
           <p className="mt-2.5 flex items-start gap-2 rounded-douce bg-menthe px-3.5 py-2.5 text-[0.8125rem] leading-snug text-sapin">
             <Icone nom="cadenas" className="mt-0.5 h-4 w-4 shrink-0" />
-            {essaiFormule ? (
-              <span>
-                <span className="font-semibold">Aucun débit aujourd&apos;hui.</span> Un e-mail
-                avant toute facturation, puis {choisie.prix} {choisie.periode} le {dateFin}.
-              </span>
-            ) : essaiPossible && sansEssai ? (
-              <span>
-                <span className="font-semibold">
-                  {choisie.prix} {choisie.periode}, débité aujourd&apos;hui.
-                </span>{" "}
-                Tes tickets comptent tout de suite.
-              </span>
-            ) : formule === "vie" ? (
-              <span>
-                <span className="font-semibold">79 € débités aujourd&apos;hui, une seule fois.</span>{" "}
-                Plus jamais rien à payer.
-              </span>
-            ) : (
-              <span>
-                <span className="font-semibold">
-                  {choisie.prix} {choisie.periode}, débité aujourd&apos;hui.
-                </span>{" "}
-                Tu as déjà utilisé ton essai gratuit.
-              </span>
-            )}
+            {/* Débité aujourd'hui, et la rétractation dite telle qu'elle est : un droit
+                prévu par la loi, pas un avantage maison — le présenter comme une offre
+                serait une pratique commerciale trompeuse. */}
+            <span>
+              <span className="font-semibold">
+                {formule === "vie"
+                  ? "79 € débités aujourd'hui, une seule fois."
+                  : `${choisie.prix} ${choisie.periode}, débité aujourd'hui.`}
+              </span>{" "}
+              {formule === "vie"
+                ? "Plus jamais rien à payer."
+                : "Sans engagement, résiliable en un clic."}{" "}
+              Droit de rétractation de 14 jours.
+            </span>
           </p>
 
           <CarteConcours formule={formule} coche={concours} onChange={setConcours} />
@@ -598,9 +550,7 @@ export default function Debloquer() {
                 {enCours ? "…" : `Débloquer mes ${nbRepas} repas`}
               </span>
               <span className="block text-[clamp(0.75rem,3.4vw,0.8125rem)] opacity-85">
-                {essaiFormule
-                  ? `Essai gratuit ${JOURS_ESSAI} j · 0 € aujourd'hui`
-                  : `${choisie.prix} ${choisie.periode}`}
+                {`${choisie.prix} ${choisie.periode}`}
               </span>
             </span>
             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-creme/20">
