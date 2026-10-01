@@ -202,6 +202,9 @@ abonné qui ne participe pas encore.
   fausse). Quand l'essai finirait après le tirage, l'écran de déverrouillage propose
   « payer maintenant, sans essai » (`sansEssai` : seul réglage d'essai accepté du
   navigateur, parce qu'il ne peut que rapprocher le paiement).
+- **Condition Instagram** : commenter la publication du concours en mentionnant au
+  moins un ami (règlement, art. 3). Elle se vérifie à la main, pour le gagnant
+  seulement : pseudo donné à l'inscription ou demandé par e-mail, sinon suppléant.
 - Le tirage : `npm run concours:tirage -- --essai` pour simuler, sans option pour
   consigner, **toujours avec `STRIPE_SECRET_KEY` de production**. Graine et participants vont dans `concours_tirages` : `--graine <hex>`
   rejoue un tirage à l'identique.
