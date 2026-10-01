@@ -51,7 +51,7 @@ export async function POST(req: Request) {
         const s = evenement.data.object;
 
         // Un moyen de paiement différé (SEPA…) termine la session avant d'avoir
-        // encaissé : « unpaid » n'ouvre rien. L'essai, lui, est « no_payment_required ».
+        // encaissé : « unpaid » n'ouvre rien.
         if (s.payment_status === "unpaid") break;
 
         const emailBrut = s.customer_details?.email ?? s.customer_email;
@@ -90,9 +90,7 @@ export async function POST(req: Request) {
              set stripe_customer_id = coalesce($2, stripe_customer_id),
                  abonnement = coalesce($3, abonnement),
                  abonnement_statut = coalesce($4, abonnement_statut),
-                 abonnement_actif = true,
-                 -- L'essai démarre à la confirmation du paiement, jamais à l'inscription.
-                 essai_debut = coalesce(essai_debut, now())
+                 abonnement_actif = true
              where id = $1
              returning id`,
             [compteId, clientId ?? null, formule, statut]
@@ -105,14 +103,13 @@ export async function POST(req: Request) {
         // refuse de la réclamer sans preuve — voir `inscrire()`.
         if (!rattache && email) {
           await sql(
-            `insert into users (email, stripe_customer_id, abonnement, abonnement_statut, abonnement_actif, essai_debut)
-             values ($1, $2, $3, $4, true, now())
+            `insert into users (email, stripe_customer_id, abonnement, abonnement_statut, abonnement_actif)
+             values ($1, $2, $3, $4, true)
              on conflict (email) do update set
                stripe_customer_id = coalesce(excluded.stripe_customer_id, users.stripe_customer_id),
                abonnement = coalesce(excluded.abonnement, users.abonnement),
                abonnement_statut = coalesce(excluded.abonnement_statut, users.abonnement_statut),
-               abonnement_actif = true,
-               essai_debut = coalesce(users.essai_debut, excluded.essai_debut)`,
+               abonnement_actif = true`,
             [email, clientId ?? null, formule, statut]
           );
         } else if (!rattache) {

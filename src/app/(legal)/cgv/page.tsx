@@ -5,7 +5,7 @@ import { LEGAL, emailContact, ouManquant } from "@/lib/legal";
 
 export const metadata: Metadata = {
   title: "Conditions générales de vente — Miiam",
-  description: "Conditions générales de vente de Miiam : formules, essai gratuit et résiliation.",
+  description: "Conditions générales de vente de Miiam : formules, paiement, rétractation et résiliation.",
   robots: { index: false, follow: true },
 };
 
@@ -57,11 +57,17 @@ export default function CGV() {
         </section>
 
         <section>
-          <h2 className="text-lg text-sapin">Essai gratuit</h2>
+          <h2 className="text-lg text-sapin">Paiement</h2>
           <p className="mt-1 text-texte-doux">
-            Un essai gratuit de 3 jours est proposé une fois par personne. Aucun débit n&apos;a
-            lieu pendant l&apos;essai. Un e-mail est envoyé avant le premier prélèvement, à la
-            fin des 3 jours, sauf résiliation avant cette date.
+            Le paiement est débité à la souscription, puis à chaque échéance pour les formules
+            mensuelle et annuelle. Il n&apos;y a pas de période d&apos;essai : le premier menu de la
+            semaine, avec ses deux premiers jours en entier, peut être consulté gratuitement et
+            sans moyen de paiement avant toute souscription. Tu disposes de 14 jours après le
+            premier paiement pour exercer ton droit de rétractation (voir la page{" "}
+            <Link href="/remboursements" className="underline underline-offset-4">
+              remboursements
+            </Link>
+            ).
           </p>
         </section>
 

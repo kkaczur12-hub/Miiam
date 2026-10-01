@@ -561,9 +561,7 @@ function EcranMenu() {
                   {acces.termine ? "Reprendre mon abonnement" : "Débloquer recettes & liste"}
                 </span>
                 <span className="block text-[clamp(0.75rem,3.4vw,0.8125rem)] opacity-85">
-                  {acces.termine
-                    ? "À partir de 3,25 € par mois"
-                    : `Essai gratuit ${JOURS_ESSAI} j · 0 € aujourd'hui`}
+                  Dès 3,25 €/mois · sans engagement
                 </span>
               </span>
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-creme/20">

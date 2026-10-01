@@ -20,7 +20,7 @@ export const FORMULES_PRIX = [
 ] as const;
 
 const PREUVES: { icone: NomIcone; texte: string }[] = [
-  { icone: "horloge", texte: "Essai gratuit 3 jours" },
+  { icone: "horloge", texte: "Premier menu gratuit" },
   { icone: "coche", texte: "Résiliation en un clic" },
   { icone: "cadenasOuvert", texte: "Sans engagement" },
 ];
@@ -37,7 +37,7 @@ export function SectionPrix() {
         Combien ça coûte
       </h2>
       <p className="mt-2 text-center text-texte-doux">
-        3 jours d&apos;essai gratuit, puis l&apos;une de ces trois formules.
+        Ton premier menu est gratuit. Pour la semaine entière, l&apos;une de ces trois formules.
       </p>
 
       <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">

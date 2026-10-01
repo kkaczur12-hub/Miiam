@@ -97,12 +97,8 @@ a) LA TVA DOIT ÊTRE « INCLUSE », JAMAIS « EN SUPPLÉMENT ».
    La promesse du produit est un prix : l'afficher puis en débiter un autre est
    exactement ce qu'il ne faut pas faire.
 
-b) NE METS AUCUNE PÉRIODE D'ESSAI SUR LES TARIFS.
-   L'essai de 3 jours est appliqué par l'application au moment de créer la
-   session de paiement, et seulement si la personne n'en a pas déjà consommé un.
-   Un essai posé sur le tarif s'appliquerait à tout le monde, y compris à
-   quelqu'un qui revient — et il redonnerait trois jours gratuits à chaque
-   passage.
+b) NE METS AUCUNE PÉRIODE D'ESSAI, NI SUR LES TARIFS NI AILLEURS.
+   Miiam n'a pas d'essai gratuit : l'abonnement est débité à la souscription.
 
 c) LE TARIF « À VIE » EST UN PAIEMENT UNIQUE, PAS UN ABONNEMENT.
    L'application l'appelle en mode paiement. Créé comme abonnement, la session
