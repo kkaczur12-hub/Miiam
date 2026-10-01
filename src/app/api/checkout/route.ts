@@ -28,7 +28,15 @@ export async function POST(req: Request) {
   // Il venait du navigateur et filait tel quel dans `trial_period_days` — envoyer
   // `essai: 730` donnait deux ans gratuits, et vider le localStorage un nouvel essai
   // de trois jours à chaque fois.
-  const { formule } = ((await req.json().catch(() => null)) ?? {}) as { formule?: string };
+  const { formule, sansEssai } = ((await req.json().catch(() => null)) ?? {}) as {
+    formule?: string;
+    /**
+     * Renoncer à l'essai pour payer tout de suite. C'est la seule chose qu'on accepte du
+     * navigateur à ce sujet, parce qu'elle ne peut que rapprocher le paiement : elle sert
+     * à qui veut que ses tickets du concours comptent avant le tirage.
+     */
+    sansEssai?: boolean;
+  };
 
   // L'identité vient du cookie de session, pas du corps de la requête.
   //
@@ -113,7 +121,10 @@ export async function POST(req: Request) {
   // commencé, jamais si ce compte a déjà un client Stripe (il a donc déjà payé ou
   // essayé). C'est le serveur qui le sait — le navigateur n'en a qu'un miroir.
   const essai =
-    FORMULES[id].mode === "subscription" && !ligne.essai_debut && !ligne.stripe_customer_id
+    FORMULES[id].mode === "subscription" &&
+    !ligne.essai_debut &&
+    !ligne.stripe_customer_id &&
+    sansEssai !== true
       ? JOURS_ESSAI
       : 0;
 

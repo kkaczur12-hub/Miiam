@@ -57,9 +57,19 @@ async function main() {
     process.exit(1);
   }
 
+  if (!process.env.STRIPE_SECRET_KEY) {
+    console.warn(
+      "⚠ STRIPE_SECRET_KEY absente : les abonnements sont lus en base, sans vérification chez Stripe.\n" +
+        "  Pour le vrai tirage, lance-le avec la clé de production."
+    );
+  }
+
   const lignes = await participants();
   const complets = [];
-  for (const l of lignes) complets.push({ ...(await completerDepuisStripe(l)), instagram: l.instagram });
+  // Chaque abonnement est relu chez Stripe au moment du tirage : c'est Stripe, pas notre
+  // base, qui sait si l'essai a été annulé ou si la carte est passée.
+  for (const l of lignes)
+    complets.push({ ...(await completerDepuisStripe(l, { force: true })), instagram: l.instagram });
 
   // Trié par identifiant : l'ordre fait partie du calcul, il doit être reproductible.
   const pool_: Ticketé[] = complets

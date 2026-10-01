@@ -196,8 +196,14 @@ abonné qui ne participe pas encore.
 - Le schéma du concours s'applique tout seul (`src/lib/schema.ts`, idempotent, copie
   de la migration 0005) : un déploiement en avance sur `npm run migrate` ne casse
   jamais le webhook Stripe.
+- **Un essai annulé ou une carte refusée ne rapporte rien.** Les tickets payants ne
+  comptent qu'avec un abonnement `active` au moment du tirage, et le script du tirage
+  relit **chaque** abonnement chez Stripe (pas la base, qu'un webhook perdu laisserait
+  fausse). Quand l'essai finirait après le tirage, l'écran de déverrouillage propose
+  « payer maintenant, sans essai » (`sansEssai` : seul réglage d'essai accepté du
+  navigateur, parce qu'il ne peut que rapprocher le paiement).
 - Le tirage : `npm run concours:tirage -- --essai` pour simuler, sans option pour
-  consigner. Graine et participants vont dans `concours_tirages` : `--graine <hex>`
+  consigner, **toujours avec `STRIPE_SECRET_KEY` de production**. Graine et participants vont dans `concours_tirages` : `--graine <hex>`
   rejoue un tirage à l'identique.
 
 ## Scripts de génération

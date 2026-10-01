@@ -29,9 +29,15 @@ const CHAMPS =
  * demande à Stripe que dans ce cas précis, et on écrit la réponse pour ne plus jamais
  * redemander.
  */
-export async function completerDepuisStripe(l: LigneAbonnement): Promise<LigneAbonnement> {
+export async function completerDepuisStripe(
+  l: LigneAbonnement,
+  { force = false }: { force?: boolean } = {}
+): Promise<LigneAbonnement> {
   if (l.abonnement === "vie") return l;
-  if (l.abonnement && l.abonnement_statut) return l;
+  // `force` : le tirage relit **toujours** Stripe, même quand la base croit savoir. Un
+  // webhook perdu laisserait sinon « active » quelqu'un qui a annulé son essai ou dont
+  // la carte a été refusée — et ses tickets payants compteraient sans avoir été payés.
+  if (!force && l.abonnement && l.abonnement_statut) return l;
   if (!l.stripe_customer_id) return l;
   const client = stripe();
   if (!client) return l;
