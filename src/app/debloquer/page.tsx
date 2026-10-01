@@ -466,7 +466,7 @@ export default function Debloquer() {
                     {concoursOuvert() && (
                       <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-ambre-pale px-2 py-0.5 text-[0.6875rem] font-bold text-ambre">
                         <Icone nom="cadeau" className="h-3 w-3" />
-                        {libelleTickets(ticketsFormule(f.id))} iPhone
+                        +{libelleTickets(ticketsFormule(f.id))} iPhone
                       </span>
                     )}
                     {/* Le prix par semaine, l'ancrage du PRD. « Environ » parce

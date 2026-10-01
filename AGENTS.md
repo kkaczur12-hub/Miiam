@@ -179,17 +179,20 @@ Si un écran a besoin d'être expliqué, il est raté.
 ## Le concours Instagram
 
 `/concours` est la page de la bio Instagram : lot, chances, règlement complet. On s'y
-inscrit avec un compte, par une case explicite (18 ans + règlement), sur l'écran de
+inscrit avec un compte, par une case explicite (18 ans + règlement) : gratuitement sur
+`/concours` même, sur l'écran de
 déverrouillage, sur le compte, ou dans la question posée une fois sur le menu à un
 abonné qui ne participe pas encore.
 
 - Les tickets ne sont **jamais stockés** : `ticketsPour()` (`src/lib/concours.ts`) les
-  calcule sur l'abonnement **payé** au moment où on les lit — mensuel 1, annuel 5, à vie
-  15. L'essai n'en donne pas. C'est pour ça que `users.abonnement_statut` existe.
+  calcule au moment où on les lit : **1 ticket offert à tout inscrit**, sans paiement
+  (c'est ce qui rend le jeu sans obligation d'achat), plus ceux de l'abonnement **payé** —
+  +1 au mois, +5 à l'année, +15 à vie. L'essai n'en ajoute pas. C'est pour ça que `users.abonnement_statut` existe.
 - Le lot (un iPhone 18 Pro 256 Go, 1 479 € au prix Apple France) et sa valeur sont dans
   `CONCOURS` ; `npm run verif:legal` bloque tant qu'ils manquent. Le compte Instagram est
-  facultatif. Aucune photo ni logo Apple : le téléphone est dessiné
-  (`ConcoursVisuels.tsx`) — nommer le lot est permis, utiliser leurs visuels non.
+  facultatif. Jamais de photo officielle ni de logo Apple (réservés à la presse) :
+  `CONCOURS.photoLot` accueille la photo du vrai lot prise par l'organisateur, et à
+  défaut `ConcoursVisuels.tsx` le dessine.
 - Le schéma du concours s'applique tout seul (`src/lib/schema.ts`, idempotent, copie
   de la migration 0005) : un déploiement en avance sur `npm run migrate` ne casse
   jamais le webhook Stripe.

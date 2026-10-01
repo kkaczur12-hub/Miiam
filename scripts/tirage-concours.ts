@@ -14,7 +14,8 @@
  *
  * **Les tickets sont comptés maintenant**, pas à l'inscription : abonnement payé et
  * actif à l'instant du tirage, relu chez Stripe quand la base ne connaît pas le statut.
- * Mensuel 1, annuel 5, à vie 15 — voir `src/lib/concours.ts`.
+ * 1 ticket offert à chaque inscrit, plus 1 au mois, 5 à l'année, 15 à vie — voir
+ * `src/lib/concours.ts`.
  *
  * Avec la base de production : DATABASE_URL="…" STRIPE_SECRET_KEY="…" npx tsx …
  */
@@ -103,7 +104,7 @@ async function main() {
   for (const g of gagnants) {
     const role = g.place === 1 ? "GAGNANT   " : `suppléant ${g.place - 1}`;
     console.log(
-      `  ${role}  ${g.email}  ${g.instagram ? "@" + g.instagram : ""}  (${g.formule}, ${g.tickets} ticket${g.tickets > 1 ? "s" : ""})`
+      `  ${role}  ${g.email}  ${g.instagram ? "@" + g.instagram : ""}  (${g.formule ?? "gratuit"}, ${g.tickets} ticket${g.tickets > 1 ? "s" : ""})`
     );
   }
 
