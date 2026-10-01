@@ -129,6 +129,15 @@ Crée un point de terminaison :
     invoice.payment_failed
 
 ═══════════════════════════════════════════════════════════════════════
+4 bis. ESPACE CLIENT (Customer portal) — c'est lui qui résilie
+═══════════════════════════════════════════════════════════════════════
+
+Rien à faire : au premier clic sur « Gérer ou résilier mon abonnement », la route
+/api/portail crée elle-même la configuration du portail si le compte n'en a pas
+(résiliation en fin de période, moyen de paiement, factures). Tu peux la retoucher
+ensuite dans Settings → Billing → Customer portal.
+
+═══════════════════════════════════════════════════════════════════════
 5. CE QUE TU ME RENVOIES
 ═══════════════════════════════════════════════════════════════════════
 

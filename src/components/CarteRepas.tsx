@@ -79,7 +79,10 @@ export function CarteRepas({
             ))}
           </div>
 
-          <div className="flex items-end gap-3 text-[0.8125rem] text-texte-doux">
+          {/* Chaque élément de cette ligne reste d'un bloc, quitte à passer à la ligne
+              entier : sur un téléphone, « à réchauffer », « 2 pers. » et le prix se
+              cassaient chacun en deux, et « 1,55 » se retrouvait sans son « € ». */}
+          <div className="flex flex-wrap items-end gap-x-3 gap-y-1 whitespace-nowrap text-[0.8125rem] text-texte-doux">
             <span className="flex items-center gap-1">
               <Icone nom="horloge" className="h-3.5 w-3.5" />
               {origine === "reste" ? "à réchauffer" : `${temps} min`}
@@ -105,7 +108,7 @@ export function CarteRepas({
           type="button"
           onClick={onEchanger}
           disabled={occupe}
-          className="flex w-full items-center gap-2 border-t border-menthe-trait bg-menthe/70 px-3.5 py-2.5 text-left transition-colors active:bg-menthe"
+          className="flex min-h-11 w-full items-center gap-2 border-t border-menthe-trait bg-menthe/70 px-3.5 py-2.5 text-left transition-colors active:bg-menthe"
         >
           <Icone nom="flecheBas" className="h-4 w-4 shrink-0 text-vert-vif" />
           <span className="min-w-0 flex-1 text-[0.8125rem] leading-snug text-texte">
@@ -127,7 +130,7 @@ export function CarteRepas({
             type="button"
             onClick={onChanger}
             disabled={occupe}
-            className="flex flex-1 items-center justify-center gap-1.5 py-2.5 text-[0.8125rem] font-medium text-texte-doux transition-colors active:bg-creme"
+            className="flex flex-1 min-h-11 items-center justify-center gap-1.5 py-2.5 text-[0.8125rem] font-medium text-texte-doux transition-colors active:bg-creme"
           >
             <Icone nom="recharger" className="h-3.5 w-3.5" />
             Changer
@@ -140,7 +143,7 @@ export function CarteRepas({
               // Un refus est définitif : on le dit au survol comme au lecteur d'écran,
               // pour que personne ne le découvre après coup.
               title="Ce plat ne te sera plus jamais proposé"
-              className="flex flex-1 items-center justify-center gap-1.5 border-l border-trait py-2.5 text-[0.8125rem] font-medium text-texte-doux transition-colors active:bg-creme"
+              className="flex min-h-11 flex-1 items-center justify-center gap-1.5 border-l border-trait py-2.5 text-[0.8125rem] font-medium text-texte-doux transition-colors active:bg-creme"
             >
               <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M18 6L6 18M6 6l12 12" />

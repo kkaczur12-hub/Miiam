@@ -368,3 +368,16 @@ export interface LigneCourses {
   /** Grammes pris dans le placard ou déclarés au vide-frigo. */
   prisAuPlacard?: number;
 }
+
+/** Les identifiants d'enseigne ne sont pas des noms : « superu » s'affichait « Superu ». */
+export const NOM_MAGASIN: Record<string, string> = {
+  lidl: "Lidl",
+  carrefour: "Carrefour",
+  leclerc: "E.Leclerc",
+  auchan: "Auchan",
+  intermarche: "Intermarché",
+  aldi: "Aldi",
+  superu: "Super U",
+  grandfrais: "Grand Frais",
+  franprix: "Franprix",
+};

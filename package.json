@@ -15,7 +15,8 @@
     "verif": "tsx scripts/verif-profils.ts",
     "verif:legal": "tsx scripts/verif-legal.ts",
     "images": "tsx scripts/gen-images.ts && npm run export",
-    "marque": "tsx scripts/gen-marque.ts"
+    "marque": "tsx scripts/gen-marque.ts",
+    "concours:tirage": "tsx scripts/tirage-concours.ts"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

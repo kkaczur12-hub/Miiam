@@ -8,6 +8,7 @@ import { BandeauHorsLigne, BarreActivite } from "@/components/BarreActivite";
 import { BarreOnglets } from "@/components/BarreOnglets";
 import { CarteRepas } from "@/components/CarteRepas";
 import { ComparateurMagasins } from "@/components/ComparateurMagasins";
+import { InvitationConcours } from "@/components/Concours";
 import { Confettis, consommerConfettis } from "@/components/Confettis";
 import { Icone } from "@/components/Icones";
 import { LogoMagasin } from "@/components/LogoMagasin";
@@ -31,6 +32,7 @@ import {
   type ReponseMenu,
 } from "@/lib/menu-client";
 import { bannirPlat, reautoriserPlat } from "@/lib/refus";
+import { useCompte } from "@/lib/compte-client";
 import { lireReponses } from "@/lib/reponses";
 import { suivre } from "@/lib/suivi";
 
@@ -64,6 +66,9 @@ export default function PageMenu() {
 function EcranMenu() {
   const { data, erreur, chargement, occupe, horsLigne, recharger } = useMenu();
   const acces = useAcces();
+  // Relit le compte au serveur et recopie l'accès dans le navigateur : c'est ce qui
+  // remet d'aplomb un abonné connecté sur un nouvel appareil, ou une résiliation.
+  useCompte();
   const router = useRouter();
   const params = useSearchParams();
   const [feter, setFeter] = useState(false);
@@ -97,10 +102,16 @@ function EcranMenu() {
     const idSession = params.get("session");
     if (params.get("paiement") !== "ok" || !idSession || paiementTraite.current) return;
     paiementTraite.current = true;
-    verifierRetourPaiement(idSession).then(async (ouvert) => {
+    verifierRetourPaiement(idSession).then(async (issue) => {
+      // Payé depuis un autre navigateur, ou cookie perdu dans un aller-retour
+      // d'application : le paiement est en base, il suffit de se reconnecter.
+      if (issue === "connexion") {
+        router.replace("/debloquer?connexion=paiement");
+        return;
+      }
       router.replace("/menu");
-      if (!ouvert) return;
-      suivre("paiement");
+      if (issue !== "ouvert") return;
+      // Le paiement lui-même est compté par le webhook Stripe, seule source fiable.
       setFeter(true);
       router.refresh();
       await recharger();
@@ -455,23 +466,32 @@ function EcranMenu() {
           </div>
 
           {verrouille && joursCaches > 0 && (
-            <div className="relative mt-5">
-              {/* Un aperçu volontairement tronqué : on prouve que la suite existe. */}
-              <div className="space-y-2.5" aria-hidden>
-                {menu.jours.slice(2).map((jour) => (
-                  <div
-                    key={jour.jour}
-                    className="flex items-center gap-3 rounded-carte bg-carte p-3 shadow-carte"
-                  >
-                    <span className="h-14 w-[72px] shrink-0 rounded-xl bg-creme-profond" />
-                    <span className="flex-1 space-y-2">
-                      <span className="block h-3 w-3/4 rounded-full bg-creme-profond" />
-                      <span className="block h-3 w-1/2 rounded-full bg-creme-profond" />
+            <div className="mt-6 space-y-2.5">
+              {/* Les jours cachés se nomment, avec leur cadenas.
+                  C'était trois cartes grises vides, identiques au squelette de
+                  chargement : on lisait une page qui n'avait pas fini de charger, pas un
+                  contenu réservé. Le nom du jour et le nombre de repas ne révèlent rien
+                  de payant, et ils prouvent que la suite existe. */}
+              {menu.jours.slice(2).map((jour) => (
+                <Link
+                  key={jour.jour}
+                  href="/debloquer"
+                  className="flex items-center gap-3 rounded-carte border border-dashed border-trait bg-carte/70 px-4 py-3.5"
+                >
+                  <span className="rounded-full bg-creme-profond px-2.5 py-1 text-[0.625rem] font-bold tracking-wider text-texte-doux">
+                    {ABREGE[jour.jour]}
+                  </span>
+                  <span className="flex-1">
+                    <span className="block font-semibold text-sapin">{JOURS[jour.jour]}</span>
+                    <span className="block text-[0.8125rem] text-texte-doux">
+                      {jour.repas.length} repas prêts
                     </span>
-                  </div>
-                ))}
-              </div>
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-creme to-transparent" />
+                  </span>
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-menthe text-sapin">
+                    <Icone nom="cadenas" className="h-4 w-4" />
+                  </span>
+                </Link>
+              ))}
             </div>
           )}
 
@@ -511,7 +531,7 @@ function EcranMenu() {
                   seconde personne voit son menu se refermer sans un mot, ce qui se lit
                   comme une panne plutôt que comme une fin d'essai. */}
               <p className="text-lg font-semibold leading-tight text-sapin">
-                {acces.termine ? "Ton essai est terminé" : "Ta semaine est prête"}
+                {acces.termine ? "Ton essai est terminé" : "Débloque toute ta semaine"}
               </p>
             </div>
 
@@ -527,25 +547,20 @@ function EcranMenu() {
               )}
             </p>
 
-            <button
-              type="button"
-              onClick={semaineSuivante}
-              className="mx-auto mt-3 flex items-center gap-2 py-1.5 text-[0.9375rem] font-semibold text-vert-vif"
-            >
-              <Icone nom="recharger" className="h-4 w-4" />
-              Régénérer la semaine
-            </button>
-
+            {/* Plus de « Régénérer la semaine » ici : verrouillé, il menait tout droit à
+                l'écran de paiement. Un bouton qui ne fait pas ce qu'il dit coûte plus de
+                confiance qu'il ne rapporte de clics, et il grandissait d'autant un
+                panneau qui cache déjà la moitié du menu. */}
             <Link
               href="/debloquer"
-              className="action mt-2 flex w-full items-center gap-3 rounded-full py-3.5 pl-5 pr-3 text-creme"
+              className="action mt-3.5 flex w-full items-center gap-3 rounded-full py-3.5 pl-5 pr-3 text-creme"
             >
               <Icone nom="cadenas" className="h-5 w-5 shrink-0" />
-              <span className="flex-1 text-center">
-                <span className="block text-[1.0625rem] font-semibold">
+              <span className="min-w-0 flex-1 whitespace-nowrap text-center">
+                <span className="block text-[clamp(0.9375rem,4.3vw,1.0625rem)] font-semibold">
                   {acces.termine ? "Reprendre mon abonnement" : "Débloquer recettes & liste"}
                 </span>
-                <span className="block text-[0.8125rem] opacity-85">
+                <span className="block text-[clamp(0.75rem,3.4vw,0.8125rem)] opacity-85">
                   {acces.termine
                     ? "À partir de 3,25 € par mois"
                     : `Essai gratuit ${JOURS_ESSAI} j · 0 € aujourd'hui`}
@@ -562,6 +577,7 @@ function EcranMenu() {
       )}
 
       {!verrouille && <BarreOnglets />}
+      {!verrouille && acces.pret && <InvitationConcours />}
     </>
   );
 }

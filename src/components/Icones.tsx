@@ -27,12 +27,21 @@ export type NomIcone =
   | "cadenasOuvert"
   | "coche"
   | "flecheBas"
-  | "feuille";
+  | "feuille"
+  | "cadeau";
 
 export function Icone({ nom, className = "h-5 w-5" }: { nom: NomIcone; className?: string }) {
   const c = { ...T, className, viewBox: "0 0 24 24" };
 
   switch (nom) {
+    case "cadeau":
+      return (
+        <svg {...c}>
+          <rect x="3.5" y="8.5" width="17" height="4" rx="1" />
+          <path d="M5 12.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-6.5M12 8.5v12" />
+          <path d="M12 8.5S10.8 4 8.3 4a2 2 0 0 0 0 4.5H12zM12 8.5S13.2 4 15.7 4a2 2 0 0 1 0 4.5H12z" />
+        </svg>
+      );
     case "assiette":
       return (
         <svg {...c}>

@@ -1,6 +1,7 @@
 "use client";
 
 import type { LigneCourses, Rayon } from "./types";
+import { stockage } from "./stockage";
 
 /**
  * Le placard : ce qui reste d'une semaine sur l'autre.
@@ -54,26 +55,68 @@ export function seConserve(rayon: Rayon): boolean {
 /** Le stock, en grammes par slug d'ingrédient. */
 export type Placard = Record<string, number>;
 
-export function lirePlacard(): Placard {
-  if (typeof window === "undefined") return {};
+/**
+ * Le placard est daté.
+ *
+ * Il était un seul stock, écrit dès « J'ai fait mes courses ». Or le stock fait partie
+ * des entrées du menu : la semaine qu'on venait d'acheter se recalculait aussitôt avec
+ * ses propres restes déduits — autres recettes, liste à 32 € au lieu de 41 €, douze
+ * lignes devenues « déjà chez toi ». Appuyer une seconde fois vidait le placard un peu
+ * plus.
+ *
+ * On garde donc deux photos : le stock **d'avant** la semaine rangée, qui reste celui
+ * de cette semaine-là, et celui **d'après**, qui ne vaut qu'à partir de la suivante.
+ */
+interface PlacardDate {
+  semaine: string;
+  avant: Placard;
+  apres: Placard;
+}
+
+const CLE_DATE = "miam.placard.v2";
+
+function lireDate(): PlacardDate | null {
   try {
-    return JSON.parse(window.localStorage.getItem(CLE) ?? "{}");
+    const v = JSON.parse(stockage.getItem(CLE_DATE) ?? "null") as PlacardDate | null;
+    return v && typeof v.semaine === "string" ? v : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Le stock disponible pour une semaine donnée. */
+export function lirePlacardPour(semaine: string): Placard {
+  if (typeof window === "undefined") return {};
+  const d = lireDate();
+  if (d) return semaine > d.semaine ? d.apres : d.avant;
+  // L'ancien format, un stock sans date : on le prend tel quel.
+  try {
+    return JSON.parse(stockage.getItem(CLE) ?? "{}");
   } catch {
     return {};
   }
 }
 
-export function ecrirePlacard(p: Placard) {
-  if (typeof window === "undefined") return;
+/** Le stock le plus récent, pour l'afficher dans les préférences. */
+export function lirePlacard(): Placard {
+  if (typeof window === "undefined") return {};
+  const d = lireDate();
+  if (d) return d.apres;
+  return lirePlacardPour("");
+}
+
+function sansMiettes(p: Placard): Placard {
   // On ne garde pas les miettes : sous 5 g, ce n'est plus du stock, c'est du bruit
   // qui ferait afficher « il te reste 2 g de farine ».
-  const propre = Object.fromEntries(Object.entries(p).filter(([, g]) => g >= 5));
-  window.localStorage.setItem(CLE, JSON.stringify(propre));
+  return Object.fromEntries(Object.entries(p).filter(([, g]) => g >= 5));
 }
 
 export function viderPlacard() {
   if (typeof window === "undefined") return;
-  window.localStorage.removeItem(CLE);
+  try {
+    stockage.removeItem(CLE);
+    stockage.removeItem(CLE_DATE);
+  } catch {}
 }
 
 /**
@@ -88,11 +131,12 @@ export function viderPlacard() {
  * acheté — et une ligne déjà couverte par le stock ne doit pas le compter deux fois.
  */
 export function restesApresCourses(
+  base: Placard,
   lignes: LigneCourses[],
   utilise: Record<string, number>,
   stockUtilise: Record<string, number>
 ): Placard {
-  const placard = lirePlacard();
+  const placard = { ...base };
 
   const frigo = new Set(lireVideFrigo());
 
@@ -119,7 +163,7 @@ export function restesApresCourses(
 export function lireVideFrigo(): string[] {
   if (typeof window === "undefined") return [];
   try {
-    return JSON.parse(window.localStorage.getItem(CLE_FRIGO) ?? "[]");
+    return JSON.parse(stockage.getItem(CLE_FRIGO) ?? "[]");
   } catch {
     return [];
   }
@@ -127,7 +171,9 @@ export function lireVideFrigo(): string[] {
 
 export function ecrireVideFrigo(ids: string[]) {
   if (typeof window === "undefined") return;
-  window.localStorage.setItem(CLE_FRIGO, JSON.stringify(ids));
+  try {
+    stockage.setItem(CLE_FRIGO, JSON.stringify(ids));
+  } catch {}
 }
 
 /**
@@ -135,19 +181,29 @@ export function ecrireVideFrigo(ids: string[]) {
  * traitées comme couvrant tout le besoin. Les deux se fondent en une seule notion —
  * « ça, je l'ai déjà » — parce que la liste de courses n'a pas à savoir d'où ça vient.
  */
-export function stockComplet(): Record<string, number> {
-  const stock = { ...lirePlacard() };
+export function stockComplet(semaine: string): Record<string, number> {
+  const stock = { ...lirePlacardPour(semaine) };
   for (const id of lireVideFrigo()) stock[id] = COUVRE_TOUT;
   return stock;
 }
 
-/** Enregistre les restes et rend le placard mis à jour. */
+/**
+ * Enregistre les restes de la semaine `semaine` et rend le placard mis à jour.
+ *
+ * On repart toujours du stock d'avant cette semaine : appuyer deux fois sur le bouton
+ * ne compte donc pas deux fois la consommation.
+ */
 export function rangerLesCourses(
+  semaine: string,
   lignes: LigneCourses[],
   utilise: Record<string, number>,
   stockUtilise: Record<string, number>
 ): Placard {
-  const p = restesApresCourses(lignes, utilise, stockUtilise);
-  ecrirePlacard(p);
-  return p;
+  const avant = lirePlacardPour(semaine);
+  const apres = sansMiettes(restesApresCourses(avant, lignes, utilise, stockUtilise));
+  try {
+    stockage.setItem(CLE_DATE, JSON.stringify({ semaine, avant, apres }));
+    stockage.removeItem(CLE);
+  } catch {}
+  return apres;
 }

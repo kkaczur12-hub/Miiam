@@ -62,7 +62,7 @@ export function Annulation({
           action.annuler();
           onFini();
         }}
-        className="flex shrink-0 items-center gap-1.5 rounded-full bg-creme/15 px-3.5 py-1.5 text-[0.875rem] font-semibold"
+        className="flex min-h-11 shrink-0 items-center gap-1.5 rounded-full bg-creme/15 px-4 py-2 text-[0.875rem] font-semibold"
       >
         <Icone nom="recharger" className="h-3.5 w-3.5" />
         Annuler

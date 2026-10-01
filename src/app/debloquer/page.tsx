@@ -2,7 +2,9 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState, useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
+import { CarteConcours, libelleTickets } from "@/components/Concours";
+import { concoursOuvert, ticketsFormule } from "@/lib/concours";
 import { BandeauRecettes } from "@/components/BandeauRecettes";
 import { Icone, type NomIcone } from "@/components/Icones";
 import { LogoMagasin } from "@/components/LogoMagasin";
@@ -15,6 +17,7 @@ import {
   useCompte,
 } from "@/lib/compte-client";
 import { demarrerEssai, JOURS_ESSAI, useAcces, useMenu } from "@/lib/menu-client";
+import { lireIntention, oublierIntention, participer } from "@/lib/concours-client";
 import { suivre } from "@/lib/suivi";
 
 /**
@@ -101,6 +104,29 @@ export default function Debloquer() {
   const [formule, setFormule] = useState<string>("annuel");
   const [enCours, setEnCours] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
+  const [concours, setConcours] = useState(false);
+  const champEmail = useRef<HTMLInputElement>(null);
+  const champMotDePasse = useRef<HTMLInputElement>(null);
+  const zoneErreur = useRef<HTMLParagraphElement>(null);
+
+  // Venu de `/concours` en ayant dit « je participe » : on lui rend sa réponse.
+  // Revenu de Stripe sans session (autre navigateur, cookie perdu) : son paiement est
+  // enregistré, il lui suffit de se connecter.
+  useEffect(() => {
+    if (lireIntention()) setConcours(true);
+    const p = new URLSearchParams(window.location.search);
+    if (p.get("connexion")) setConnexion(true);
+    if (p.get("connexion") === "paiement") {
+      setErreur("Ton paiement est bien enregistré. Connecte-toi pour retrouver ta semaine.");
+    }
+  }, []);
+
+  // L'erreur s'affichait sous les formules, souvent cachée par le bouton fixe : on
+  // tapait, rien ne se passait, et le message attendait hors de l'écran. On l'amène
+  // à la vue.
+  useEffect(() => {
+    if (erreur) zoneErreur.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+  }, [erreur]);
 
   // La même règle que `maquettePaiement()` côté serveur, réécrite ici plutôt
   // qu'importée : `comptes.ts` fait du crypto Node, et cet écran est un composant
@@ -145,17 +171,22 @@ export default function Debloquer() {
   const essaiDisponible = !acces.termine && !acces.abonne;
 
   const finEssai = new Date();
-  finEssai.setDate(finEssai.getDate() + (essaiDisponible ? JOURS_ESSAI : 0));
+  finEssai.setDate(finEssai.getDate() + JOURS_ESSAI);
   const dateFin = finEssai.toLocaleDateString("fr-FR", { day: "numeric", month: "long" });
   const choisie = FORMULES.find((f) => f.id === formule)!;
+  // L'accès à vie est un paiement unique : il n'a pas d'essai, il est débité tout de
+  // suite. L'écran promettait pourtant « 0 € aujourd'hui » quand on le choisissait.
+  const essaiFormule = essaiDisponible && formule !== "vie";
 
   async function soumettre() {
     if (!emailValide) {
       setErreur("Il manque une adresse valide.");
+      champEmail.current?.focus();
       return;
     }
     if (!motDePasseValide) {
       setErreur(`Le mot de passe fait au moins ${LONGUEUR_MOT_DE_PASSE_MIN} caractères.`);
+      champMotDePasse.current?.focus();
       return;
     }
     setEnCours(true);
@@ -168,24 +199,33 @@ export default function Debloquer() {
     // webhook arrive en retard verrait un écran encore verrouillé. Le compte porte
     // l'identité et le début de l'essai ; le paiement ne fait que s'y rattacher.
     //
-    // Si les comptes ne sont pas configurés sur ce serveur — pas de secret de signature,
-    // pas de base — on continue sans compte plutôt que de bloquer la vente. Le produit
-    // marchait sans compte avant, il doit continuer.
+    // Le compte est indispensable pour payer : c'est lui que le paiement déverrouille.
+    // On continuait sans lui quand la base ne répondait pas, et la personne payait
+    // pour rester devant le mur. On le dit maintenant, et on ne débite rien.
     const issue = connexion
       ? await connecter(email.trim(), motDePasse)
       : await inscrire(email.trim(), motDePasse);
 
-    if (!issue.ok && issue.code !== "indisponible") {
+    // Seule exception : la maquette de développement, qui n'encaisse rien.
+    if (!issue.ok && !(maquette && issue.code === "indisponible")) {
       // Un e-mail déjà pris n'est pas une erreur, c'est quelqu'un qui revient : on
       // l'emmène sur la connexion au lieu de le laisser buter sur un message.
-      if (issue.code === "existe") {
+      if (issue.code === "existe" && !connexion) {
         setConnexion(true);
         setErreur("Tu as déjà un compte. Entre ton mot de passe pour te connecter.");
+        champMotDePasse.current?.focus();
       } else {
         setErreur(issue.message);
       }
       setEnCours(false);
       return;
+    }
+
+    // Le tirage, si la case est cochée. Une inscription au concours qui échoue ne
+    // doit jamais bloquer le paiement : on la retentera depuis le menu.
+    if (concours && issue.ok) {
+      const r = await participer();
+      if (r.ok) oublierIntention();
     }
 
     if (issue.ok && issue.etat.debloque && issue.etat.abonnementActif) {
@@ -214,21 +254,27 @@ export default function Debloquer() {
       return;
     }
 
-    const r = await fetch("/api/checkout", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        formule,
-        email: email.trim(),
-        essai: essaiDisponible ? JOURS_ESSAI : 0,
-      }),
-    });
-    const json = await r.json();
-    if (json.url) window.location.href = json.url;
-    else {
+    try {
+      // La durée de l'essai n'est plus envoyée : c'est le serveur qui sait s'il reste dû.
+      const r = await fetch("/api/checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ formule }),
+      });
+      const json = await r.json();
+      if (json.url) {
+        window.location.href = json.url;
+        return;
+      }
+      if (json.code === "deja") {
+        router.replace("/menu");
+        return;
+      }
       setErreur(json.erreur ?? "Le paiement n'a pas pu démarrer.");
-      setEnCours(false);
+    } catch {
+      setErreur("Pas de réseau. Vérifie ta connexion et réessaie.");
     }
+    setEnCours(false);
   }
 
   return (
@@ -329,6 +375,7 @@ export default function Debloquer() {
           </div>
 
           <input
+            ref={champEmail}
             type="email"
             inputMode="email"
             autoComplete="email"
@@ -348,6 +395,7 @@ export default function Debloquer() {
               « current-password » il propose celui qu'il a enregistré. Se tromper de
               valeur fait remplir le champ avec le mauvais, ou rien du tout. */}
           <input
+            ref={champMotDePasse}
             type="password"
             autoComplete={connexion ? "current-password" : "new-password"}
             placeholder={connexion ? "Ton mot de passe" : `Un mot de passe (${LONGUEUR_MOT_DE_PASSE_MIN} caractères)`}
@@ -413,6 +461,14 @@ export default function Debloquer() {
                         </span>
                       )}
                     </span>
+                    {/* Les tickets du concours, sur chaque formule : c'est ce qui fait
+                        passer du mensuel à l'annuel pendant le concours. */}
+                    {concoursOuvert() && (
+                      <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-ambre-pale px-2 py-0.5 text-[0.6875rem] font-bold text-ambre">
+                        <Icone nom="cadeau" className="h-3 w-3" />
+                        {libelleTickets(ticketsFormule(f.id))} iPhone
+                      </span>
+                    )}
                     {/* Le prix par semaine, l'ancrage du PRD. « Environ » parce
                         qu'un mois ne fait pas quatre semaines rondes — et écrire
                         un chiffre faux sur un écran de paiement se paie cher. */}
@@ -440,10 +496,15 @@ export default function Debloquer() {
               aucun débit aujourd'hui, un e-mail avant, et la date exacte. */}
           <p className="mt-2.5 flex items-start gap-2 rounded-douce bg-menthe px-3.5 py-2.5 text-[0.8125rem] leading-snug text-sapin">
             <Icone nom="cadenas" className="mt-0.5 h-4 w-4 shrink-0" />
-            {essaiDisponible ? (
+            {essaiFormule ? (
               <span>
                 <span className="font-semibold">Aucun débit aujourd&apos;hui.</span> Un e-mail
                 avant toute facturation, puis {choisie.prix} {choisie.periode} le {dateFin}.
+              </span>
+            ) : formule === "vie" ? (
+              <span>
+                <span className="font-semibold">79 € débités aujourd&apos;hui, une seule fois.</span>{" "}
+                Plus jamais rien à payer.
               </span>
             ) : (
               <span>
@@ -455,7 +516,15 @@ export default function Debloquer() {
             )}
           </p>
 
-          {erreur && <p className="mt-2.5 text-center text-[0.9375rem] text-corail">{erreur}</p>}
+          <CarteConcours formule={formule} coche={concours} onChange={setConcours} />
+
+          <p
+            ref={zoneErreur}
+            role="alert"
+            className={erreur ? "mt-2.5 rounded-douce bg-corail-pale px-3.5 py-2.5 text-center text-[0.9375rem] text-corail" : "sr-only"}
+          >
+            {erreur}
+          </p>
 
           <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[0.75rem] text-texte-doux">
             {PREUVES.map((p) => (
@@ -466,6 +535,17 @@ export default function Debloquer() {
             ))}
           </div>
 
+          <p className="mt-3 text-center text-[0.75rem] leading-snug text-texte-doux">
+            En continuant, tu acceptes les{" "}
+            <Link href="/cgv" className="underline underline-offset-2">
+              conditions de vente
+            </Link>{" "}
+            et la{" "}
+            <Link href="/confidentialite" className="underline underline-offset-2">
+              politique de confidentialité
+            </Link>
+            .
+          </p>
         </div>
       </main>
 
@@ -480,12 +560,14 @@ export default function Debloquer() {
             className="action flex w-full items-center gap-3 rounded-full py-3.5 pl-5 pr-3 text-creme transition-transform active:scale-[0.985] disabled:opacity-50"
           >
             <Icone nom="cadenasOuvert" className="h-5 w-5 shrink-0" />
-            <span className="flex-1 text-center">
-              <span className="block text-[1.0625rem] font-semibold">
+            {/* Sur un iPhone SE, le libellé se cassait sur quatre lignes : la taille suit
+                la largeur de l'écran, et rien ne passe à la ligne. */}
+            <span className="min-w-0 flex-1 whitespace-nowrap text-center">
+              <span className="block text-[clamp(0.9375rem,4.3vw,1.0625rem)] font-semibold">
                 {enCours ? "…" : `Débloquer mes ${nbRepas} repas`}
               </span>
-              <span className="block text-[0.8125rem] opacity-85">
-                {essaiDisponible
+              <span className="block text-[clamp(0.75rem,3.4vw,0.8125rem)] opacity-85">
+                {essaiFormule
                   ? `Essai gratuit ${JOURS_ESSAI} j · 0 € aujourd'hui`
                   : `${choisie.prix} ${choisie.periode}`}
               </span>

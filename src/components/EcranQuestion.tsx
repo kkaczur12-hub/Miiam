@@ -41,8 +41,11 @@ export function EcranQuestion({
 
       <div className="mx-auto w-full max-w-md flex-1 px-5 pb-32">
         <div className="flex h-12 items-center">
+          {/* `replace` : revenir en arrière ne doit pas empiler une page de plus, sinon
+              le bouton retour du téléphone, juste après, ramène… en avant. */}
           <Link
             href={precedent}
+            replace
             aria-label="Revenir à la question précédente"
             className="-ml-2 flex h-10 w-10 items-center justify-center rounded-full text-texte-doux transition-colors hover:bg-creme-profond"
           >

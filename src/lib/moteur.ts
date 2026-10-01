@@ -377,6 +377,21 @@ function tirerDiners<T extends Recipe>(candidats: T[], kcalVisees: number, r: Re
     }
   }
 
+  // Toujours trop court : on resert un plat déjà choisi plutôt que de laisser des soirs
+  // vides. Avec deux dîners compatibles (air fryer, végétarien, sans gluten, sans
+  // lactose), le jeudi et le vendredi restaient sans dîner — donc aussi sans le
+  // déjeuner du lendemain. Manger deux fois le même plat dans la semaine vaut mieux que
+  // ne rien manger ; l'alerte affichée dit déjà pourquoi le choix est si étroit. Jamais
+  // le même plat deux soirs de suite.
+  if (choisis.length < NB_JOURS && notes.length > 1) {
+    const reserve = notes.map((n) => n.rec);
+    for (let i = 0, garde = 0; choisis.length < NB_JOURS && garde < 50; i++, garde++) {
+      const rec = reserve[i % reserve.length];
+      if (rec.id === choisis.at(-1)?.id) continue;
+      choisis.push(rec);
+    }
+  }
+
   return choisis;
 }
 

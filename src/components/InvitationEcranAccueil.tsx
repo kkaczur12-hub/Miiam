@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { stockage } from "@/lib/stockage";
 
 const CLE = "miam.invitation-accueil";
 
@@ -15,7 +16,7 @@ export function InvitationEcranAccueil() {
   const [ios, setIos] = useState(false);
 
   useEffect(() => {
-    if (window.localStorage.getItem(CLE) === "vu") return;
+    if (stockage.getItem(CLE) === "vu") return;
 
     // Déjà installé : inutile de le demander.
     const installe =
@@ -33,7 +34,7 @@ export function InvitationEcranAccueil() {
   if (!visible) return null;
 
   function fermer() {
-    window.localStorage.setItem(CLE, "vu");
+    stockage.setItem(CLE, "vu");
     setVisible(false);
   }
 

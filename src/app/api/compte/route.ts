@@ -48,7 +48,15 @@ export async function GET() {
 
   // On tente de rafraîchir depuis la base : c'est ce qui raccourcit le délai entre une
   // résiliation et sa prise d'effet. Si la base ne répond pas, le cookie fait foi.
-  const frais = (await rafraichir(session.id)) ?? session;
+  const lu = await rafraichir(session.id);
+  if (lu === null) {
+    // Le compte a été supprimé : la session meurt avec lui.
+    const res = NextResponse.json({ connecte: false });
+    const c = cookieEffacement();
+    res.cookies.set(c.name, c.value, c.options);
+    return res;
+  }
+  const frais = lu ?? session;
   const res = NextResponse.json(reponse(frais));
   const c = cookieSession(frais);
   res.cookies.set(c.name, c.value, c.options);

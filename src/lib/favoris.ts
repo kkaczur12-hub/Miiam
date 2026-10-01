@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { stockage } from "./stockage";
 
 const CLE = "miam.favoris";
 
@@ -8,7 +9,7 @@ const CLE = "miam.favoris";
 export function lireFavoris(): string[] {
   if (typeof window === "undefined") return [];
   try {
-    return JSON.parse(window.localStorage.getItem(CLE) ?? "[]");
+    return JSON.parse(stockage.getItem(CLE) ?? "[]");
   } catch {
     return [];
   }
@@ -33,7 +34,7 @@ export function useFavoris() {
       const suivant = precedent.includes(slug)
         ? precedent.filter((s) => s !== slug)
         : [...precedent, slug];
-      window.localStorage.setItem(CLE, JSON.stringify(suivant));
+      stockage.setItem(CLE, JSON.stringify(suivant));
       return suivant;
     });
   }, []);

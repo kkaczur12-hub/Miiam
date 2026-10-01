@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { demarrerEssai, resilier } from "./menu-client";
+import { resilier, synchroniserAcces } from "./menu-client";
 
 /**
  * Le compte, côté navigateur.
@@ -75,8 +75,8 @@ async function appeler(corps: Record<string, unknown>): Promise<Issue> {
     const etat = versEtat(j);
 
     // Le miroir local : c'est lui que lisent les écrans, et il ne peut accorder que ce
-    // que le serveur vient d'accorder.
-    if (etat.debloque && etat.email) demarrerEssai(etat.email);
+    // que le serveur vient d'accorder — ni plus, ni moins.
+    synchroniserAcces(etat);
 
     return { ok: true, etat };
   } catch {
@@ -118,7 +118,9 @@ export function useCompte() {
   const relire = useCallback(async () => {
     try {
       const r = await fetch("/api/compte");
-      setEtat(versEtat((await r.json()) as ReponseCompte));
+      const e = versEtat((await r.json()) as ReponseCompte);
+      synchroniserAcces(e);
+      setEtat(e);
     } catch {
       setEtat(ABSENT);
     } finally {

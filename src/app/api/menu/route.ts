@@ -1,9 +1,9 @@
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
-import { accesServeur, NOM_COOKIE } from "@/lib/comptes";
+import { accesServeur, cookieEffacement, NOM_COOKIE, renouveler } from "@/lib/comptes";
 import { construireListe, coutPortion, type RecetteAvecIngredients, type RepasPourCourses } from "@/lib/courses";
 import { ECHANGE_GAIN_MIN, filtresDurs, remplacer, remplacerMoinsCher, remplacerPar } from "@/lib/moteur";
-import { kcalCible } from "@/lib/nutrition";
+import { kcalCible, partJournee } from "@/lib/nutrition";
 import { planifier } from "@/lib/planifier";
 import { profilServe, reserveAuxPetitsBudgets } from "@/lib/ordinaire";
 import { bibliotheque, magasinParId, magasins } from "@/lib/requetes";
@@ -27,9 +27,11 @@ type Remplacement = { clics?: number; cible?: string };
 export async function POST(req: Request) {
   // L'accès se lit sur la session signée : c'est elle qui décide si le détail de la
   // liste de courses peut quitter le serveur.
-  const acces = accesServeur((await cookies()).get(NOM_COOKIE)?.value);
+  const cookie = (await cookies()).get(NOM_COOKIE)?.value;
+  const acces = accesServeur(cookie);
 
-  const corps = (await req.json()) as {
+  // Un corps illisible est une erreur de l'appelant, pas une panne du serveur.
+  const corps = (await req.json().catch(() => null)) as {
     reponses?: Partial<Reponses>;
     semaine?: string;
     remplacements?: Record<string, Remplacement>;
@@ -42,7 +44,10 @@ export async function POST(req: Request) {
      * dans le navigateur, comme le reste des réponses.
      */
     stock?: Record<string, number>;
-  };
+  } | null;
+  if (!corps || typeof corps !== "object") {
+    return NextResponse.json({ erreur: "Requête illisible." }, { status: 400 });
+  }
 
   const reponses: Reponses = { ...REPONSES_DEFAUT, ...corps.reponses };
 
@@ -107,9 +112,13 @@ export async function POST(req: Request) {
     for (let garde = 0; garde < 10; garde++) {
       const dem = demandes[courante.id];
       if (!dem || typeof dem !== "object") break;
+      // Une cible déjà servie ailleurs dans la semaine est refusée : sans ce contrôle,
+      // deux « Changer » sur deux dîners pouvaient tomber sur le même plat.
       const suivante =
         typeof dem.cible === "string"
-          ? remplacerPar(ajustees, reponses, courante, dem.cible)
+          ? utilisees.includes(dem.cible)
+            ? null
+            : remplacerPar(ajustees, reponses, courante, dem.cible)
           : typeof dem.clics === "number" && dem.clics > 0
             ? remplacer(ajustees, reponses, courante, utilisees, dem.clics - 1)
             : null;
@@ -117,7 +126,11 @@ export async function POST(req: Request) {
       vus.add(suivante.id);
       courante = suivante;
     }
-    if (courante.id !== idOrigine) substitutions.set(idOrigine, courante);
+    if (courante.id !== idOrigine) {
+      substitutions.set(idOrigine, courante);
+      // Le remplaçant est désormais dans la semaine : il ne peut plus en remplacer un autre.
+      utilisees.push(courante.id);
+    }
   }
 
   const finales = new Map(recettes);
@@ -156,7 +169,10 @@ export async function POST(req: Request) {
       for (const p of j.repas) {
         if (p.origine !== "cuisine") continue;
         const rec = essais.get(p.recipe_id) ?? finales.get(p.recipe_id);
-        if (rec) pourCourses.push({ recette: rec, portions: p.portions });
+        // L'appétit s'applique ici comme dans `planifier` : sans lui, un seul échange
+        // faisait acheter 15 % de moins à une « grosse faim », et les économies
+        // annoncées comparaient deux listes qui ne mesuraient pas la même chose.
+        if (rec) pourCourses.push({ recette: rec, portions: p.portions * coefAppetit });
       }
     return construireListe(pourCourses, coef, stock);
   };
@@ -193,7 +209,11 @@ export async function POST(req: Request) {
   // très bas sans qu'aucune étape n'ait l'air abusive. On borne donc la SEMAINE,
   // pas l'assiette : dès qu'elle descend sous 92 % de la cible calorique, plus
   // aucune proposition n'apparaît. La chaîne s'arrête d'elle-même.
-  const cibleSemaine = kcalCible(reponses.objectif) * NB_JOURS;
+  // La cible porte sur les repas planifiés et sur l'appétit, comme le plancher de
+  // `planifier`. Comptée sur la journée entière, elle n'était jamais atteinte dès qu'on
+  // ne prenait pas les trois repas — et aucune proposition n'apparaissait jamais.
+  const cibleSemaine =
+    kcalCible(reponses.objectif, reponses.appetit) * partJournee(reponses.repas) * NB_JOURS;
   let kcalCourante = joursFinaux.reduce((s, j) => s + j.kcal, 0);
   const planchersKcal = cibleSemaine * 0.92;
 
@@ -315,7 +335,7 @@ export async function POST(req: Request) {
         }
       : { actif: false as const };
 
-  return NextResponse.json({
+  const reponse = NextResponse.json({
     comparaison,
     echanges,
     economie,
@@ -379,6 +399,17 @@ export async function POST(req: Request) {
     magasin,
     alerte,
   });
+
+  // Le menu est l'écran qu'un abonné ouvre le plus : c'est ici que sa session se
+  // prolonge, et pas seulement sur l'écran du compte qu'il ne revisite jamais.
+  const renouvele = await renouveler(cookie);
+  if (renouvele === "effacer") {
+    const c = cookieEffacement();
+    reponse.cookies.set(c.name, c.value, c.options);
+  } else if (renouvele) {
+    reponse.cookies.set(renouvele.name, renouvele.value, renouvele.options);
+  }
+  return reponse;
 }
 
 /** Les familles de protéines qu'on achète au rayon frais, celles qui font la note. */

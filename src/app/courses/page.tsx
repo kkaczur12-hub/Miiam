@@ -164,6 +164,7 @@ export default function Courses() {
    */
   function ranger() {
     rangerLesCourses(
+      semaine!,
       data!.courses.lignes,
       data!.courses.besoins ?? {},
       data!.courses.prisAuStock ?? {}

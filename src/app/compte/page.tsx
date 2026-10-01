@@ -4,13 +4,16 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { BarreOnglets } from "@/components/BarreOnglets";
+import { BlocConcours } from "@/components/Concours";
 import { Logo } from "@/components/Logo";
 import { Icone } from "@/components/Icones";
 import { euros } from "@/lib/courses";
 import { libelleSemaine, lireHistorique, type SemainePassee } from "@/lib/historique";
 import { deconnecter, useCompte } from "@/lib/compte-client";
-import { avancerSemaine, estDebloque, useAcces, resilier } from "@/lib/menu-client";
+import { avancerSemaine, choisirSemaine, estDebloque, useAcces, resilier } from "@/lib/menu-client";
 import { lireReponses } from "@/lib/reponses";
+import { NOM_MAGASIN } from "@/lib/types";
+import { stockage } from "@/lib/stockage";
 
 const LIBELLE_FORMULE: Record<string, string> = {
   annuel: "Abonnement annuel — 39 € par an",
@@ -26,14 +29,27 @@ export default function Compte() {
   const [formule, setFormule] = useState<string | null>(null);
   const [magasin, setMagasin] = useState("");
   const [confirmation, setConfirmation] = useState(false);
+  const [portail, setPortail] = useState<{ enCours: boolean; erreur: string | null }>({
+    enCours: false,
+    erreur: null,
+  });
   const [historique, setHistorique] = useState<SemainePassee[]>([]);
 
   useEffect(() => {
-    setAbonne(estDebloque());
-    setFormule(window.localStorage.getItem("miam.formule"));
     setMagasin(lireReponses().magasin);
     setHistorique(lireHistorique());
   }, []);
+
+  // L'abonnement se relit à chaque changement d'accès : `useCompte` recopie l'état du
+  // serveur dans le navigateur, et cet écran doit refléter le résultat, pas la valeur
+  // d'avant la relecture.
+  useEffect(() => {
+    if (!acces.pret) return;
+    setAbonne(estDebloque());
+    try {
+      setFormule(stockage.getItem("miam.formule"));
+    } catch {}
+  }, [acces.pret, acces.debloque, acces.abonne]);
 
   /**
    * Revenir sur une semaine passée. On ne stocke pas les menus, seulement leur
@@ -42,19 +58,41 @@ export default function Compte() {
    * identique — c'est la contrepartie assumée de ne rien stocker.
    */
   function revoir(semaine: string) {
-    window.localStorage.setItem("miam.semaine", semaine);
-    window.localStorage.removeItem("miam.remplacements");
+    choisirSemaine(semaine);
     router.push("/menu");
   }
 
-  function resiliation() {
-    // « Résiliable en un clic » : on tient la promesse, sans écran de rétention,
-    // sans question, sans délai. Un client qui résilie coûte zéro ;
-    // un client qui conteste son prélèvement coûte 15 € et abîme le compte bancaire.
-    resilier();
-    setAbonne(false);
-    setFormule(null);
-    setConfirmation(false);
+  /**
+   * Résilier pour de vrai.
+   *
+   * Ce bouton effaçait des drapeaux dans le navigateur et affichait « résilié » :
+   * aucun appel ne partait, Stripe continuait de prélever. On ouvre désormais l'espace
+   * client Stripe, qui résilie réellement ; le webhook referme l'accès à la fin de la
+   * période déjà payée. Toujours sans écran de rétention : un client qui résilie coûte
+   * zéro, un client qui conteste son prélèvement coûte 15 € et abîme le compte.
+   */
+  async function resiliation() {
+    setPortail({ enCours: true, erreur: null });
+    try {
+      const r = await fetch("/api/portail", { method: "POST" });
+      const j = await r.json();
+      if (j.url) {
+        window.location.href = j.url;
+        return;
+      }
+      // Sans paiement configuré (développement local), la résiliation ne peut être que locale.
+      if (r.status === 503 && process.env.NODE_ENV !== "production") {
+        resilier();
+        setAbonne(false);
+        setFormule(null);
+        setConfirmation(false);
+        setPortail({ enCours: false, erreur: null });
+        return;
+      }
+      setPortail({ enCours: false, erreur: j.erreur ?? "L'espace d'abonnement n'a pas pu s'ouvrir." });
+    } catch {
+      setPortail({ enCours: false, erreur: "Pas de réseau. Réessaie dans un instant." });
+    }
   }
 
   /**
@@ -106,9 +144,10 @@ export default function Compte() {
                     <button
                       type="button"
                       onClick={resiliation}
-                      className="flex-1 rounded-full bg-corail py-3 font-semibold text-white"
+                      disabled={portail.enCours}
+                      className="flex-1 rounded-full bg-corail py-3 font-semibold text-white disabled:opacity-50"
                     >
-                      Confirmer
+                      {portail.enCours ? "…" : "Confirmer"}
                     </button>
                     <button
                       type="button"
@@ -126,9 +165,12 @@ export default function Compte() {
                   >
                     {acces.essai && !acces.abonne
                       ? "Arrêter l'essai"
-                      : "Résilier mon abonnement"}
+                      : "Gérer ou résilier mon abonnement"}
                   </button>
                 ))}
+              {portail.erreur && (
+                <p className="mt-2 text-[0.875rem] text-corail">{portail.erreur}</p>
+              )}
             </>
           ) : (
             <>
@@ -170,9 +212,9 @@ export default function Compte() {
           <p className="text-[0.75rem] font-bold uppercase tracking-wider text-texte-doux">
             Magasin
           </p>
-          <p className="mt-1.5 text-lg capitalize text-texte">{magasin || "Non choisi"}</p>
+          <p className="mt-1.5 text-lg text-texte">{NOM_MAGASIN[magasin] ?? (magasin || "Non choisi")}</p>
           <Link
-            href="/"
+            href="/commencer?retour=/compte"
             className="mt-3 inline-block text-[0.9375rem] text-sapin underline underline-offset-4"
           >
             Changer de magasin
@@ -193,6 +235,8 @@ export default function Compte() {
             <path d="M9 18l6-6-6-6" />
           </svg>
         </Link>
+
+        <BlocConcours />
 
         <button
           type="button"

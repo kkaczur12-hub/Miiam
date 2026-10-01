@@ -13,7 +13,17 @@
  *
  * Usage : npx tsx scripts/verif-legal.ts   (ou npm run verif:legal)
  */
+import { CONCOURS_MANQUANT, concoursOuvert } from "../src/lib/concours";
 import { LEGAL, MANQUANTES } from "../src/lib/legal";
+
+// Le concours tant qu'il est ouvert : un règlement sans lot ni organisateur identifié
+// n'est pas un règlement, et c'est la page qu'Instagram enverra à tout le monde.
+if (concoursOuvert() && CONCOURS_MANQUANT.length > 0) {
+  console.error("\n✗ Le règlement du concours est incomplet, dans src/lib/concours.ts :\n");
+  for (const m of CONCOURS_MANQUANT) console.error(`   · ${m}`);
+  console.error("");
+  if (MANQUANTES.length === 0) process.exit(1);
+}
 
 const LIBELLES: Record<string, string> = {
   raisonSociale: "la raison sociale, telle qu'immatriculée",

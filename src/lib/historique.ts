@@ -1,6 +1,7 @@
 "use client";
 
 import type { Menu } from "./types";
+import { stockage } from "./stockage";
 
 const CLE = "miam.historique";
 const MAX = 12;
@@ -32,7 +33,7 @@ export interface SemainePassee {
 export function lireHistorique(): SemainePassee[] {
   if (typeof window === "undefined") return [];
   try {
-    return JSON.parse(window.localStorage.getItem(CLE) ?? "[]");
+    return JSON.parse(stockage.getItem(CLE) ?? "[]");
   } catch {
     return [];
   }
@@ -56,7 +57,7 @@ export function noterSemaine(
     vueLe: new Date().toISOString(),
   };
   const suivant = [entree, ...actuel].slice(0, MAX);
-  window.localStorage.setItem(CLE, JSON.stringify(suivant));
+  stockage.setItem(CLE, JSON.stringify(suivant));
 }
 
 /** « Lundi 17 août » — on parle en dates, pas en identifiants ISO. */
