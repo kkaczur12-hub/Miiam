@@ -14,7 +14,7 @@
  *
  * **Les tickets sont comptés maintenant**, pas à l'inscription : abonnement payé et
  * actif à l'instant du tirage, relu chez Stripe quand la base ne connaît pas le statut.
- * Mensuel 1, annuel 5, à vie 5 — voir `src/lib/concours.ts`.
+ * Mensuel 1, annuel 5, à vie 15 — voir `src/lib/concours.ts`.
  *
  * Avec la base de production : DATABASE_URL="…" STRIPE_SECRET_KEY="…" npx tsx …
  */

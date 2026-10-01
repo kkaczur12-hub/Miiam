@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { CarteConcours } from "@/components/Concours";
+import { CarteConcours, libelleTickets } from "@/components/Concours";
+import { concoursOuvert, ticketsFormule } from "@/lib/concours";
 import { BandeauRecettes } from "@/components/BandeauRecettes";
 import { Icone, type NomIcone } from "@/components/Icones";
 import { LogoMagasin } from "@/components/LogoMagasin";
@@ -170,9 +171,12 @@ export default function Debloquer() {
   const essaiDisponible = !acces.termine && !acces.abonne;
 
   const finEssai = new Date();
-  finEssai.setDate(finEssai.getDate() + (essaiDisponible ? JOURS_ESSAI : 0));
+  finEssai.setDate(finEssai.getDate() + JOURS_ESSAI);
   const dateFin = finEssai.toLocaleDateString("fr-FR", { day: "numeric", month: "long" });
   const choisie = FORMULES.find((f) => f.id === formule)!;
+  // L'accès à vie est un paiement unique : il n'a pas d'essai, il est débité tout de
+  // suite. L'écran promettait pourtant « 0 € aujourd'hui » quand on le choisissait.
+  const essaiFormule = essaiDisponible && formule !== "vie";
 
   async function soumettre() {
     if (!emailValide) {
@@ -457,6 +461,14 @@ export default function Debloquer() {
                         </span>
                       )}
                     </span>
+                    {/* Les tickets du concours, sur chaque formule : c'est ce qui fait
+                        passer du mensuel à l'annuel pendant le concours. */}
+                    {concoursOuvert() && (
+                      <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-ambre-pale px-2 py-0.5 text-[0.6875rem] font-bold text-ambre">
+                        <Icone nom="cadeau" className="h-3 w-3" />
+                        {libelleTickets(ticketsFormule(f.id))} iPhone
+                      </span>
+                    )}
                     {/* Le prix par semaine, l'ancrage du PRD. « Environ » parce
                         qu'un mois ne fait pas quatre semaines rondes — et écrire
                         un chiffre faux sur un écran de paiement se paie cher. */}
@@ -484,10 +496,15 @@ export default function Debloquer() {
               aucun débit aujourd'hui, un e-mail avant, et la date exacte. */}
           <p className="mt-2.5 flex items-start gap-2 rounded-douce bg-menthe px-3.5 py-2.5 text-[0.8125rem] leading-snug text-sapin">
             <Icone nom="cadenas" className="mt-0.5 h-4 w-4 shrink-0" />
-            {essaiDisponible ? (
+            {essaiFormule ? (
               <span>
                 <span className="font-semibold">Aucun débit aujourd&apos;hui.</span> Un e-mail
                 avant toute facturation, puis {choisie.prix} {choisie.periode} le {dateFin}.
+              </span>
+            ) : formule === "vie" ? (
+              <span>
+                <span className="font-semibold">79 € débités aujourd&apos;hui, une seule fois.</span>{" "}
+                Plus jamais rien à payer.
               </span>
             ) : (
               <span>
@@ -550,7 +567,7 @@ export default function Debloquer() {
                 {enCours ? "…" : `Débloquer mes ${nbRepas} repas`}
               </span>
               <span className="block text-[clamp(0.75rem,3.4vw,0.8125rem)] opacity-85">
-                {essaiDisponible
+                {essaiFormule
                   ? `Essai gratuit ${JOURS_ESSAI} j · 0 € aujourd'hui`
                   : `${choisie.prix} ${choisie.periode}`}
               </span>

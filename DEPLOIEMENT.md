@@ -117,11 +117,11 @@ recette, et que les photos se chargent.
    `customer.subscription.deleted`, `invoice.payment_failed`.
    Copier le secret `whsec_…`.
 
-5 bis. **L'espace client** : Settings → Billing → Customer portal, activé avec
-   « Cancel subscriptions ». C'est lui qu'ouvre « Gérer ou résilier mon abonnement ».
+5 bis. **L'espace client** se configure tout seul au premier usage (voir STRIPE.md).
 
-5 ter. **La migration 0005** (statut d'abonnement et concours) :
-   `DATABASE_URL="…" npm run migrate`, avec la chaîne de `.env.supabase`.
+5 ter. **La migration 0005** (statut d'abonnement et concours) s'applique d'elle-même
+   au premier appel qui en a besoin (`src/lib/schema.ts`). La lancer à la main reste
+   propre et sans effet de bord : `DATABASE_URL="…" npm run migrate`.
 
 6. Compléter les variables sur Vercel, puis **passer `NEXT_PUBLIC_PAYWALL_MOCK` à `0`** :
 

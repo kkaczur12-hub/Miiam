@@ -20,8 +20,8 @@ export const dynamic = "force-dynamic";
  * `customer.subscription.updated` / `deleted` referme l'accès à la fin de la période
  * payée.
  *
- * À activer une fois dans le tableau de bord Stripe : Settings → Billing → Customer
- * portal, avec « Cancel subscriptions » autorisé.
+ * Le portail n'a pas besoin d'être configuré à la main : s'il n'existe pas encore sur le
+ * compte Stripe, la route en crée un, avec la résiliation à la fin de la période payée.
  */
 export async function POST(req: Request) {
   const compte = ouvrir((await cookies()).get(NOM_COOKIE)?.value);
@@ -44,12 +44,33 @@ export async function POST(req: Request) {
     }
 
     const site = adresseSite() || new URL(req.url).origin.replace(/\/$/, "");
-    const portail = await client.billingPortal.sessions.create({
-      customer: ligne.stripe_customer_id,
-      return_url: `${site}/compte`,
-      locale: "fr",
-    });
-    return NextResponse.json({ url: portail.url });
+    const ouvrirPortail = (configuration?: string) =>
+      client.billingPortal.sessions.create({
+        customer: ligne.stripe_customer_id!,
+        return_url: `${site}/compte`,
+        locale: "fr",
+        configuration,
+      });
+
+    try {
+      return NextResponse.json({ url: (await ouvrirPortail()).url });
+    } catch (e) {
+      // Pas encore de portail configuré sur le compte Stripe : on le crée nous-mêmes,
+      // avec la résiliation en fin de période, plutôt que de laisser le bouton en
+      // erreur jusqu'à ce que quelqu'un pense à cocher une case dans le tableau de bord.
+      if (!/configuration/i.test((e as Error).message)) throw e;
+      const config = await client.billingPortal.configurations.create({
+        business_profile: { headline: "Miiam — ton abonnement" },
+        default_return_url: `${site}/compte`,
+        features: {
+          subscription_cancel: { enabled: true, mode: "at_period_end" },
+          payment_method_update: { enabled: true },
+          invoice_history: { enabled: true },
+          customer_update: { enabled: true, allowed_updates: ["email", "address"] },
+        },
+      });
+      return NextResponse.json({ url: (await ouvrirPortail(config.id)).url });
+    }
   } catch (e) {
     console.error("[miiam] portail Stripe :", (e as Error).message);
     return NextResponse.json(

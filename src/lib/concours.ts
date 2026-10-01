@@ -6,6 +6,7 @@
  * cinq fois plus de chances. Le nombre de tickets n'est jamais stocké : il se calcule
  * au moment du tirage, sur l'abonnement réellement payé à cet instant. Le figer à
  * l'inscription aurait compté cinq tickets à quelqu'un qui résilie le lendemain.
+ * L'accès à vie, payé 79 € d'un coup, en donne quinze.
  *
  * **Pourquoi l'essai ne donne pas de ticket.** L'essai de trois jours n'a rien coûté :
  * la promesse est « abonne-toi », pas « ouvre un essai ». Les tickets s'allument au
@@ -45,21 +46,26 @@ export const CONCOURS = {
    * cartes cadeaux ». Tant qu'il est vide, l'interface parle du « lot du concours » et
    * `npm run verif:legal` refuse de laisser passer — un règlement sans lot n'en est pas un.
    */
-  lot: null as ARemplir,
-  /** Valeur commerciale du lot en euros TTC, obligatoire dans le règlement. */
-  valeurLot: null as ARemplir,
-  /** Le compte Instagram qui organise, avec l'arobase. Exemple : « @miiam.fr ». */
+  lot: "un iPhone 18 Pro 256 Go" as ARemplir,
+  /**
+   * Valeur commerciale du lot en euros TTC, obligatoire dans le règlement : le prix
+   * public de l'Apple Store France, relevé le 1er octobre 2026.
+   */
+  valeurLot: "1 479" as ARemplir,
+  /**
+   * Le compte Instagram qui organise, avec l'arobase. Exemple : « @miiam.fr ».
+   * Facultatif : sans lui, l'annonce du gagnant se fait par e-mail seulement.
+   */
   instagram: null as ARemplir,
 
   /** Les tickets par formule payée. L'essai et le gratuit n'en donnent pas. */
-  tickets: { mensuel: 1, annuel: 5, vie: 5 } as Record<string, number>,
+  tickets: { mensuel: 1, annuel: 5, vie: 15 } as Record<string, number>,
 } as const;
 
 /** Ce qui manque encore au règlement, pour `scripts/verif-legal.ts`. */
 export const CONCOURS_MANQUANT: string[] = [
   CONCOURS.lot ? null : "CONCOURS.lot (le lot, en une phrase)",
   CONCOURS.valeurLot ? null : "CONCOURS.valeurLot (sa valeur en euros TTC)",
-  CONCOURS.instagram ? null : "CONCOURS.instagram (le compte organisateur)",
 ].filter((x): x is string => x !== null);
 
 export function dateTirage(): Date {

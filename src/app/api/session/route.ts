@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
 import { cookieSession, NOM_COOKIE, ouvrir, type SessionCompte } from "@/lib/comptes";
 import { sql } from "@/lib/db";
+import { schemaPret } from "@/lib/schema";
 import { stripe } from "@/lib/stripe";
 
 export const dynamic = "force-dynamic";
@@ -38,6 +39,7 @@ export async function GET(req: Request) {
   if (!moi) return NextResponse.json({ ouvert: false, connexion: true });
 
   try {
+    await schemaPret();
     const session = await client.checkout.sessions.retrieve(id, {
       expand: ["subscription"],
     });

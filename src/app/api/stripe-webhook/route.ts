@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import type Stripe from "stripe";
 import { normaliserEmail } from "@/lib/comptes";
 import { sql } from "@/lib/db";
+import { schemaPret } from "@/lib/schema";
 import { stripe } from "@/lib/stripe";
 
 export const dynamic = "force-dynamic";
@@ -44,6 +45,7 @@ export async function POST(req: Request) {
   }
 
   try {
+    await schemaPret();
     switch (evenement.type) {
       case "checkout.session.completed": {
         const s = evenement.data.object;

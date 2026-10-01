@@ -132,13 +132,10 @@ Crée un point de terminaison :
 4 bis. ESPACE CLIENT (Customer portal) — c'est lui qui résilie
 ═══════════════════════════════════════════════════════════════════════
 
-Settings → Billing → Customer portal. Active-le et autorise :
-  - « Cancel subscriptions », à la fin de la période en cours ;
-  - « Update payment methods » ;
-  - « Invoice history ».
-Le bouton « Gérer ou résilier mon abonnement » de l'écran Compte ouvre ce portail
-(route /api/portail). Sans cette activation, il répond une erreur et personne ne
-peut résilier en ligne — ce que la loi impose depuis 2022.
+Rien à faire : au premier clic sur « Gérer ou résilier mon abonnement », la route
+/api/portail crée elle-même la configuration du portail si le compte n'en a pas
+(résiliation en fin de période, moyen de paiement, factures). Tu peux la retoucher
+ensuite dans Settings → Billing → Customer portal.
 
 ═══════════════════════════════════════════════════════════════════════
 5. CE QUE TU ME RENVOIES

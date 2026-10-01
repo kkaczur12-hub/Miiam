@@ -185,9 +185,14 @@ abonné qui ne participe pas encore.
 
 - Les tickets ne sont **jamais stockés** : `ticketsPour()` (`src/lib/concours.ts`) les
   calcule sur l'abonnement **payé** au moment où on les lit — mensuel 1, annuel 5, à vie
-  5. L'essai n'en donne pas. C'est pour ça que `users.abonnement_statut` existe.
-- Le lot, sa valeur et le compte Instagram sont à remplir dans `CONCOURS` ;
-  `npm run verif:legal` bloque tant qu'ils manquent.
+  15. L'essai n'en donne pas. C'est pour ça que `users.abonnement_statut` existe.
+- Le lot (un iPhone 18 Pro 256 Go, 1 479 € au prix Apple France) et sa valeur sont dans
+  `CONCOURS` ; `npm run verif:legal` bloque tant qu'ils manquent. Le compte Instagram est
+  facultatif. Aucune photo ni logo Apple : le téléphone est dessiné
+  (`ConcoursVisuels.tsx`) — nommer le lot est permis, utiliser leurs visuels non.
+- Le schéma du concours s'applique tout seul (`src/lib/schema.ts`, idempotent, copie
+  de la migration 0005) : un déploiement en avance sur `npm run migrate` ne casse
+  jamais le webhook Stripe.
 - Le tirage : `npm run concours:tirage -- --essai` pour simuler, sans option pour
   consigner. Graine et participants vont dans `concours_tirages` : `--graine <hex>`
   rejoue un tirage à l'identique.

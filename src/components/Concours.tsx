@@ -69,23 +69,17 @@ export function CarteConcours({
           <p className="text-[0.6875rem] font-bold uppercase tracking-wider text-ambre">
             Concours · {libelleTirageCourt()}
           </p>
-          <p className="mt-0.5 text-[0.9375rem] font-semibold leading-snug text-texte">
-            Abonne-toi et tente de gagner {libelleLot()}.
+          <p className="mt-0.5 text-[1rem] font-semibold leading-snug text-texte">
+            Abonne-toi et tente de gagner {libelleLot()}
+            {CONCOURS.valeurLot && <span className="text-texte-doux"> ({CONCOURS.valeurLot} €)</span>}.
           </p>
           <p className="mt-1 text-[0.8125rem] leading-snug text-texte-doux">
-            {formule === "mensuel" ? (
-              <>
-                Mensuel : <b className="text-texte">{libelleTickets(tickets)}</b>. L&apos;annuel
-                en donne <b className="text-texte">{CONCOURS.tickets.annuel}</b>, cinq fois plus
-                de chances.
-              </>
-            ) : (
-              <>
-                {formule === "annuel" ? "Annuel" : "À vie"} :{" "}
-                <b className="text-texte">{libelleTickets(tickets)}</b>, cinq fois plus de
-                chances qu&apos;au mois.
-              </>
-            )}
+            Avec la formule choisie : <b className="text-texte">{libelleTickets(tickets)}</b>
+            {formule === "mensuel"
+              ? `. L'annuel en donne ${CONCOURS.tickets.annuel}, l'accès à vie ${CONCOURS.tickets.vie}.`
+              : formule === "annuel"
+                ? `, ${CONCOURS.tickets.annuel} fois plus de chances qu'au mois. À vie : ${CONCOURS.tickets.vie}.`
+                : `, le maximum : ${CONCOURS.tickets.vie} fois plus de chances qu'au mois.`}
           </p>
         </div>
       </div>
@@ -185,16 +179,17 @@ export function InvitationConcours() {
               </p>
             </div>
             <p className="mt-3 text-[0.9375rem] leading-snug text-texte-doux">
-              Tente de gagner <span className="font-semibold text-texte">{libelleLot()}</span>.
-              Tirage au sort le {libelleTirage()}
+              Tente de gagner <span className="font-semibold text-texte">{libelleLot()}</span>
+              {CONCOURS.valeurLot ? ` (${CONCOURS.valeurLot} €)` : ""}, rien qu&apos;avec ton
+              abonnement. Tirage au sort le {libelleTirage()}
               {CONCOURS.instagram ? `, annoncé sur ${CONCOURS.instagram}` : ""}.
             </p>
             <p className="mt-2 rounded-douce bg-menthe px-3.5 py-2.5 text-[0.875rem] leading-snug text-sapin">
               {c.formule === "mensuel"
-                ? `Ton abonnement mensuel vaut ${libelleTickets(CONCOURS.tickets.mensuel)}. Passe à l'annuel pour en avoir ${CONCOURS.tickets.annuel}.`
+                ? `Ton abonnement mensuel vaut ${libelleTickets(CONCOURS.tickets.mensuel)}. L'annuel en donne ${CONCOURS.tickets.annuel}, l'accès à vie ${CONCOURS.tickets.vie}.`
                 : c.formule
-                  ? `Ton abonnement vaut ${libelleTickets(ticketsFormule(c.formule))} : cinq fois plus de chances qu'au mois.`
-                  : `Mensuel : 1 ticket. Annuel : ${CONCOURS.tickets.annuel} tickets.`}
+                  ? `Ton abonnement vaut ${libelleTickets(ticketsFormule(c.formule))}, ${ticketsFormule(c.formule)} fois plus de chances qu'au mois.`
+                  : `Mensuel : 1 ticket. Annuel : ${CONCOURS.tickets.annuel}. À vie : ${CONCOURS.tickets.vie}.`}
               {c.statut === "trialing" && " Ils s'activent au premier paiement, à la fin de l'essai."}
             </p>
 
@@ -279,8 +274,10 @@ export function BlocConcours() {
             {c.tickets === 0 &&
               (c.statut === "trialing"
                 ? " Tes tickets s'activent au premier paiement, à la fin de ton essai."
-                : " Il faut un abonnement payé pour avoir des tickets : 1 au mois, 5 à l'année.")}
-            {c.formule === "mensuel" && c.tickets > 0 && " Passe à l'annuel pour en avoir 5."}
+                : ` Il faut un abonnement payé pour avoir des tickets : ${CONCOURS.tickets.mensuel} au mois, ${CONCOURS.tickets.annuel} à l'année, ${CONCOURS.tickets.vie} à vie.`)}
+            {c.formule === "mensuel" &&
+              c.tickets > 0 &&
+              ` Passe à l'annuel pour en avoir ${CONCOURS.tickets.annuel}.`}
           </p>
           {c.tickets === 0 && c.statut !== "trialing" && (
             <Link
@@ -305,7 +302,8 @@ export function BlocConcours() {
         <>
           <p className="mt-1.5 text-lg text-sapin">Tente de gagner {libelleLot()}</p>
           <p className="mt-1 text-[0.9375rem] leading-snug text-texte-doux">
-            Tirage le {libelleTirage()}. Mensuel : 1 ticket, annuel : 5 tickets.
+            Tirage le {libelleTirage()}. Mensuel : {CONCOURS.tickets.mensuel} ticket, annuel :{" "}
+            {CONCOURS.tickets.annuel}, à vie : {CONCOURS.tickets.vie}.
           </p>
           <input
             type="text"

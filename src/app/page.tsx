@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BandeauConcours } from "@/components/BandeauConcours";
 import { EnTeteLanding } from "@/components/EnTeteLanding";
 import { PiedDePage } from "@/components/PiedDePage";
 import { SectionCommentCaMarche } from "@/components/SectionCommentCaMarche";
@@ -8,11 +9,10 @@ import { FAQ_ITEMS, SectionFAQ } from "@/components/SectionFAQ";
 import { SectionHero } from "@/components/SectionHero";
 import { FORMULES_PRIX, SectionPrix } from "@/components/SectionPrix";
 import { SectionRecettesEnvie } from "@/components/SectionRecettesEnvie";
-import { coutPortion } from "@/lib/courses";
-import { planifier } from "@/lib/planifier";
+import type { planifier } from "@/lib/planifier";
 import { bibliotheque, magasins } from "@/lib/requetes";
 import { adresseSite } from "@/lib/site";
-import { REPONSES_DEFAUT } from "@/lib/types";
+import { semaineVitrine } from "@/lib/vitrine";
 
 export const dynamic = "force-dynamic";
 
@@ -43,16 +43,6 @@ export const metadata: Metadata = {
  * de vraies recettes et de vrais prix chargés en base pour l'aperçu du menu et
  * la maquette de téléphone.
  */
-/** Le lundi de la semaine en cours : la graine du menu d'exemple. */
-function lundiProchain(): string {
-  const d = new Date();
-  d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
-  return d.toISOString().slice(0, 10);
-}
-
-/** Le menu d'exemple du hero, calculé une fois par semaine et par instance. */
-let VITRINE: { lundi: string; exemple: ReturnType<typeof planifier> | null } | null = null;
-
 export default async function Accueil() {
   // La landing doit survivre à une base injoignable.
   //
@@ -73,58 +63,10 @@ export default async function Accueil() {
     biblio = await bibliotheque();
     listeMagasins = await magasins();
 
-    // Le chiffre du hero est CALCULÉ, pas écrit à la main.
-    //
-    // C'est le prix réel d'une semaine complète pour une personne, dans l'enseigne la
-    // moins chère : on compose vraiment le menu, on monte la vraie liste de courses avec
-    // ses paquets entiers, et on affiche ce qu'elle coûte. Un chiffre d'accroche saisi en
-    // dur vieillirait au premier changement de prix, et surtout il serait démenti par le
-    // premier menu généré — c'est-à-dire trente secondes plus tard, sur la seule promesse
-    // que ce produit vend.
-    moinsChere = [...listeMagasins].sort((a, b) => a.coef_prix - b.coef_prix)[0];
-    const coef = moinsChere?.coef_prix ?? 1;
-    const catalogue = biblio.map((r) => ({ ...r, cout_portion: coutPortion(r, coef) }));
-    const lundi = lundiProchain();
-
-    // On cherche la semaine la moins chère, on ne prend pas la première venue.
-    //
-    // Le budget demandé était 200 € : le moteur n'avait donc **aucune raison
-    // d'économiser** et rendait son optimum libre, autour de 50 €. L'accroche annonçait
-    // ainsi vingt pour cent de plus que ce que le produit sait faire — la seule promesse
-    // qu'il vend, sous-vendue par le réglage de sa propre vitrine.
-    //
-    // On balaie plusieurs paliers et on garde le panier le plus bas. Le balayage n'est
-    // pas de la coquetterie : la recherche n'est pas monotone. Mesuré sur cette
-    // bibliothèque, demander 25 € rend un panier à 42,70 € là où demander 30 € le rend à
-    // 39,04 € — parce qu'une contrainte intenable fait renoncer le moteur à des paliers
-    // intermédiaires qu'il aurait acceptés. Un seul budget écrit en dur tomberait juste
-    // aujourd'hui et faux au prochain lot de recettes.
-    //
-    // Le chiffre obtenu reste une semaine réelle : quinze repas, la vraie liste avec ses
-    // paquets entiers, et le plancher calorique de `planifier` toujours en vigueur. Rien
-    // n'est arrondi vers le bas, rien n'est promis qu'un visiteur ne puisse obtenir en
-    // posant son curseur au minimum.
-    //
-    // Le résultat est gardé en mémoire pour la semaine : la bibliothèque est figée dans
-    // le déploiement, donc cinq menus recomposés à chaque visite donnaient cinq fois le
-    // même chiffre — environ 200 ms de calcul par affichage de la seule page que voit
-    // un pic de trafic TikTok.
-    if (VITRINE?.lundi === lundi) {
-      exemple = VITRINE.exemple;
-    } else {
-      for (const budget of [30, 35, 40, 45, 50]) {
-        const essai = planifier(
-          catalogue,
-          { ...REPONSES_DEFAUT, magasin: moinsChere?.id ?? "", foyer: 1, objectif: "petit_budget", budget },
-          lundi,
-          coef
-        );
-        if (!exemple || essai.courses.resteAAcheter < exemple.courses.resteAAcheter) {
-          exemple = essai;
-        }
-      }
-      VITRINE = { lundi, exemple };
-    }
+    // Le chiffre du hero est calculé, jamais écrit à la main : voir `src/lib/vitrine.ts`.
+    const v = semaineVitrine(biblio, listeMagasins);
+    exemple = v.exemple;
+    moinsChere = v.magasin;
   } catch (e) {
     console.error(
       "[miiam] la landing s'affiche sans les chiffres : la base est injoignable —",
@@ -200,6 +142,7 @@ export default async function Accueil() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="flex-1">
+        <BandeauConcours />
         <EnTeteLanding />
         <SectionHero
           repas={pourMaquette}

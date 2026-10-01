@@ -1,4 +1,5 @@
 import { one, sql } from "./db";
+import { schemaPret } from "./schema";
 import { stripe } from "./stripe";
 import { CONCOURS, ticketsPour } from "./concours";
 
@@ -68,6 +69,7 @@ export interface EtatParticipation {
 }
 
 export async function etatParticipation(userId: string): Promise<EtatParticipation | null> {
+  await schemaPret();
   const brute = await one<LigneAbonnement>(`select ${CHAMPS} from users where id = $1`, [userId]);
   if (!brute) return null;
   const l = await completerDepuisStripe(brute);
@@ -93,6 +95,7 @@ export function nettoyerInstagram(brut: unknown): string | null {
 }
 
 export async function inscrireAuConcours(userId: string, instagram: string | null) {
+  await schemaPret();
   await sql(
     `insert into concours_participants (user_id, concours, instagram)
      values ($1, $2, $3)
@@ -111,6 +114,7 @@ export async function quitterLeConcours(userId: string) {
 
 /** Les participants avec leurs lignes d'abonnement, pour le tirage. */
 export async function participants(): Promise<(LigneAbonnement & { instagram: string | null; inscrit_le: string })[]> {
+  await schemaPret();
   return sql(
     `select u.id, u.email, u.stripe_customer_id, u.abonnement, u.abonnement_actif,
             u.abonnement_statut, p.instagram, p.inscrit_le

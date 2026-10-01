@@ -3,85 +3,172 @@ import Link from "next/link";
 import { ActionConcours } from "@/components/ActionConcours";
 import { Icone } from "@/components/Icones";
 import { Logo } from "@/components/Logo";
-import { Mascotte } from "@/components/Mascotte";
+import { CompteARebours, IllustrationTelephone } from "@/components/ConcoursVisuels";
 import { CONCOURS, concoursOuvert, libelleTirage } from "@/lib/concours";
+import { euros } from "@/lib/courses";
 import { LEGAL, ouManquant } from "@/lib/legal";
+import { bibliotheque, magasins } from "@/lib/requetes";
+import { semaineVitrine } from "@/lib/vitrine";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Concours Miiam — tente de gagner avec ton abonnement",
-  description:
-    "Le grand tirage Miiam : abonne-toi et participe. 1 ticket au mois, 5 tickets à l'année. Règlement complet.",
+  title: `Gagne ${CONCOURS.lot ?? "le lot"} — le grand tirage Miiam`,
+  description: `Abonne-toi à Miiam et tente de gagner ${CONCOURS.lot ?? "le lot"}. 1 ticket au mois, 5 à l'année, 15 à vie. Tirage le ${libelleTirage()}.`,
 };
 
 /**
  * Le concours, la page que la bio Instagram envoie à tout le monde.
  *
- * Trois choses dans l'ordre où on les cherche en arrivant d'Instagram : ce qu'on
- * gagne, comment on participe, combien de chances on a. Puis le règlement complet,
- * sur la même page : il doit être accessible gratuitement et sans compte, et une page
- * séparée que personne n'ouvre ne protège ni l'organisateur ni les participants.
+ * Dans l'ordre où on se pose les questions en arrivant d'Instagram : qu'est-ce qu'on
+ * gagne, jusqu'à quand, combien de chances j'ai, et pourquoi l'abonnement vaut le coup
+ * même sans gagner — c'est lui qui fait économiser sur les courses dès la première
+ * semaine. Puis le règlement complet, sur la même page : il doit être accessible
+ * gratuitement et sans compte.
+ *
+ * Le chiffre des courses est celui de l'accueil, calculé sur une vraie semaine
+ * (`src/lib/vitrine.ts`) : un concours ne justifie pas d'inventer un prix.
  */
-export default function Concours() {
+export default async function Concours() {
   const ouvert = concoursOuvert();
   const lot = CONCOURS.lot;
+  const t = CONCOURS.tickets;
+
+  let prixSemaine: number | null = null;
+  let enseigne = "";
+  try {
+    const v = semaineVitrine(await bibliotheque(), await magasins());
+    prixSemaine = v.exemple?.courses.resteAAcheter ?? null;
+    enseigne = v.magasin?.nom ?? "";
+  } catch {
+    // Sans la bibliothèque, on retire le chiffre plutôt que d'en inventer un.
+  }
+
+  const formules = [
+    { id: "mensuel", nom: "Mensuel", prix: "4,99 €", periode: "par mois", tickets: t.mensuel },
+    { id: "annuel", nom: "Annuel", prix: "39 €", periode: "par an", tickets: t.annuel, populaire: true },
+    { id: "vie", nom: "À vie", prix: "79 €", periode: "une seule fois", tickets: t.vie },
+  ];
 
   return (
-    <main className="mx-auto w-full max-w-md flex-1 pb-16">
-      <header className="relative overflow-hidden bg-sapin px-5 pb-10 pt-6 text-creme">
-        <Link href="/" aria-label="Accueil Miiam">
+    <main className="mx-auto w-full max-w-md flex-1 pb-40">
+      {/* Le lot, en grand. C'est la seule chose qu'on lit en arrivant d'une story. */}
+      <header className="relative overflow-hidden bg-sapin px-5 pb-12 pt-6 text-creme">
+        <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-vert-vif/40 blur-3xl" aria-hidden />
+        <Link href="/" aria-label="Accueil Miiam" className="relative">
           <Logo className="text-[1.75rem] text-creme" />
         </Link>
 
-        <p className="mt-8 text-[0.75rem] font-bold uppercase tracking-[0.18em] text-ambre-pale">
-          Concours Instagram
-        </p>
-        <h1 className="mt-2 text-[2.25rem] leading-[1.05]">
-          {lot ? <>Tente de gagner {lot}</> : <>Le grand tirage Miiam</>}
-        </h1>
-        <p className="manuscrit mt-2 text-[1.5rem] text-creme/85">
-          {ouvert ? `Tirage le ${libelleTirage()}.` : "Les inscriptions sont closes."}
-        </p>
-        <Mascotte
-          pose="neutre-clair"
-          taille="petite"
-          className="pointer-events-none absolute right-5 top-4"
-        />
+        <div className="relative mt-6 flex items-center gap-3">
+          <div className="min-w-0 flex-1">
+            <p className="inline-flex items-center gap-1.5 rounded-full bg-corail px-3 py-1 text-[0.6875rem] font-bold uppercase tracking-[0.14em] text-white">
+              <Icone nom="cadeau" className="h-3.5 w-3.5" />
+              Concours
+            </p>
+            <h1 className="mt-3 text-[2.5rem] leading-[0.98]">
+              Gagne {lot ? lot.replace(/^un /, "un\u00a0") : "le lot"}
+            </h1>
+            {CONCOURS.valeurLot && (
+              <p className="mt-2 text-[0.9375rem] text-creme/80">
+                Valeur <span className="font-semibold text-creme">{CONCOURS.valeurLot} €</span>
+              </p>
+            )}
+          </div>
+          <IllustrationTelephone className="h-[11.5rem] w-[5.6rem] shrink-0" />
+        </div>
+
+        {ouvert ? (
+          <div className="relative mt-6">
+            <p className="text-[0.8125rem] font-semibold text-creme/80">
+              Tirage le {libelleTirage()} — plus que :
+            </p>
+            <div className="mt-2">
+              <CompteARebours clair />
+            </div>
+          </div>
+        ) : (
+          <p className="manuscrit relative mt-5 text-[1.5rem] text-creme/85">
+            Les inscriptions sont closes.
+          </p>
+        )}
       </header>
 
       <div className="px-5">
-        {/* Les chances, chiffrées. C'est la seule question qu'on se pose vraiment. */}
-        <div className="relative z-10 -mt-5 grid grid-cols-2 gap-3">
-          <div className="rounded-carte bg-carte p-4 shadow-carte">
-            <p className="text-[0.75rem] font-bold uppercase tracking-wider text-texte-doux">
-              Mensuel
-            </p>
-            <p className="chiffre mt-1 whitespace-nowrap text-[1.5rem] leading-none text-sapin">1 ticket</p>
-            <p className="mt-1.5 text-[0.8125rem] text-texte-doux">4,99 € par mois</p>
+        {/* Les chances. Le multiplicateur est ce qui fait choisir la formule. */}
+        <section className="relative z-10 -mt-6 rounded-carte bg-carte p-4 shadow-carte">
+          <p className="text-center text-[0.75rem] font-bold uppercase tracking-wider text-texte-doux">
+            Tes tickets pour le tirage
+          </p>
+          <div className="mt-3 grid grid-cols-3 gap-2">
+            {formules.map((f) => (
+              <div
+                key={f.id}
+                className={`relative flex flex-col items-center rounded-douce px-1.5 pb-3 pt-4 text-center ${
+                  f.populaire ? "border-2 border-vert-vif bg-menthe" : "border border-trait bg-creme"
+                }`}
+              >
+                {f.populaire && (
+                  <span className="absolute -top-2.5 whitespace-nowrap rounded-full bg-vert-vif px-2 py-0.5 text-[0.625rem] font-bold text-creme">
+                    Conseillé
+                  </span>
+                )}
+                <span className="text-[0.75rem] font-bold uppercase tracking-wide text-sapin">{f.nom}</span>
+                <span className="chiffre mt-1.5 text-[2rem] leading-none text-sapin">{f.tickets}</span>
+                <span className="text-[0.75rem] text-texte-doux">
+                  ticket{f.tickets > 1 ? "s" : ""}
+                </span>
+                <span className="mt-2 whitespace-nowrap text-[0.75rem] font-semibold text-texte">{f.prix}</span>
+                <span className="whitespace-nowrap text-[0.6875rem] text-texte-doux">{f.periode}</span>
+              </div>
+            ))}
           </div>
-          <div className="relative rounded-carte border-2 border-vert-vif bg-menthe p-4 shadow-carte">
-            <span className="absolute -top-2.5 right-3 rounded-full bg-corail px-2 py-0.5 text-[0.6875rem] font-bold text-white">
-              ×5 chances
-            </span>
-            <p className="text-[0.75rem] font-bold uppercase tracking-wider text-sapin">Annuel</p>
-            <p className="chiffre mt-1 whitespace-nowrap text-[1.5rem] leading-none text-sapin">5 tickets</p>
-            <p className="mt-1.5 text-[0.8125rem] text-texte-doux">39 € par an</p>
-          </div>
-        </div>
+          <p className="mt-3 text-center text-[0.8125rem] leading-snug text-texte-doux">
+            À vie, c&apos;est <span className="font-semibold text-corail">{t.vie / t.mensuel} fois plus de chances</span>{" "}
+            qu&apos;au mois. Chaque ticket a la même chance d&apos;être tiré.
+          </p>
+        </section>
+
+        {/* Pourquoi s'abonner même sans gagner : l'argent économisé chaque semaine. */}
+        <section className="mt-5 rounded-carte bg-ambre-pale p-5">
+          <p className="flex items-center gap-2 font-semibold text-sapin">
+            <Icone nom="euro" className="h-5 w-5 text-ambre" />
+            Et même sans gagner, tu gagnes.
+          </p>
+          <p className="mt-2 text-[0.9375rem] leading-snug text-texte">
+            {prixSemaine !== null ? (
+              <>
+                Miiam compose ta semaine selon ton budget :{" "}
+                <span className="font-semibold">15 repas pour {euros(prixSemaine, 0)} de courses</span>
+                {enseigne ? ` chez ${enseigne}` : ""}, liste triée par rayon, le même panier comparé
+                dans 9 enseignes.
+              </>
+            ) : (
+              <>
+                Miiam compose ta semaine selon ton budget, avec ta liste de courses triée par rayon et
+                le même panier comparé dans 9 enseignes.
+              </>
+            )}
+          </p>
+          <p className="mt-2 text-[0.9375rem] leading-snug text-texte">
+            L&apos;annuel revient à <span className="font-semibold">0,75 € par semaine</span> : moins
+            qu&apos;un café, pour savoir avant d&apos;entrer au magasin ce que tu vas payer.
+          </p>
+        </section>
 
         <ol className="mt-6 space-y-3">
           {[
             {
-              titre: "Génère ton menu",
-              texte: "Gratuit, en une minute : ton magasin, ton budget, tes goûts.",
+              titre: "Génère ton menu, gratuitement",
+              texte: "Une minute : ton magasin, ton budget, tes goûts. Sans carte.",
             },
             {
               titre: "Abonne-toi et coche « je participe »",
-              texte: "Les tickets s'activent au premier paiement — à la fin de l'essai de 3 jours si tu le prends.",
+              texte: "Tes tickets s'activent au premier paiement — à la fin des 3 jours d'essai si tu le prends.",
             },
             {
-              titre: `Tirage le ${libelleTirage()}`,
-              texte: `Au hasard, parmi tous les tickets.${
-                CONCOURS.instagram ? ` Résultat annoncé sur ${CONCOURS.instagram},` : ""
+              titre: `Rendez-vous le ${libelleTirage()}`,
+              texte: `Tirage au hasard parmi tous les tickets.${
+                CONCOURS.instagram ? ` Résultat en live sur ${CONCOURS.instagram},` : ""
               } le gagnant est prévenu par e-mail.`,
             },
           ].map((e, i) => (
@@ -101,7 +188,39 @@ export default function Concours() {
 
         <ActionConcours ouvert={ouvert} />
 
-        <p className="mt-3 flex items-center justify-center gap-1.5 text-center text-[0.8125rem] text-texte-doux">
+        <section className="mt-10">
+          <h2 className="text-[1.375rem] text-sapin">Les questions qu&apos;on nous pose</h2>
+          <div className="mt-3 space-y-2">
+            {[
+              {
+                q: "Je peux participer gratuitement ?",
+                r: "Le tirage est réservé aux abonnés : c'est un cadeau pour celles et ceux qui nous font confiance. Le menu, lui, reste gratuit à découvrir, sans carte.",
+              },
+              {
+                q: "Comment augmenter mes chances ?",
+                r: `Avec la formule : ${t.mensuel} ticket au mois, ${t.annuel} à l'année, ${t.vie} avec l'accès à vie. Passer à l'annuel ou à vie avant le tirage augmente tes tickets.`,
+              },
+              {
+                q: "Et si je résilie ?",
+                r: "Tu peux résilier en un clic depuis ton compte. Un abonnement résilié avant le tirage ne donne pas de ticket.",
+              },
+              {
+                q: "Le tirage est-il vraiment au hasard ?",
+                r: "Oui, par un programme dont la graine aléatoire et la liste des tickets sont conservées : on peut rejouer le tirage et retomber sur le même gagnant.",
+              },
+            ].map((f) => (
+              <details key={f.q} className="group rounded-douce bg-carte px-4 py-3 shadow-carte">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-3 font-semibold text-sapin">
+                  {f.q}
+                  <span className="text-texte-doux transition-transform group-open:rotate-45">+</span>
+                </summary>
+                <p className="mt-2 text-[0.9375rem] leading-snug text-texte-doux">{f.r}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <p className="mt-6 flex items-center justify-center gap-1.5 text-center text-[0.8125rem] text-texte-doux">
           <Icone nom="coche" className="h-4 w-4 text-vert-vif" />
           Résiliation en un clic, à tout moment.
         </p>
