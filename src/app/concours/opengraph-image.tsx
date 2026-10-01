@@ -50,15 +50,15 @@ export default function Image() {
             {`Gagne ${CONCOURS.lot ?? "le lot"}`}
           </div>
           <div style={{ fontSize: 36, marginTop: 20, color: "#fbeed6" }}>
-            {`${CONCOURS.valeurLot ? `Valeur ${CONCOURS.valeurLot} € · ` : ""}tirage le ${libelleTirageCourt()}`}
+            {`${CONCOURS.valeurLot ? `Valeur ${CONCOURS.valeurLot} € · ` : ""}participation gratuite · tirage le ${libelleTirageCourt()}`}
           </div>
         </div>
 
         <div style={{ display: "flex", gap: 20 }}>
           {[
-            { n: t.mensuel, l: "au mois" },
-            { n: t.annuel, l: "à l'année" },
-            { n: t.vie, l: "à vie" },
+            { n: `${CONCOURS.ticketGratuit}`, l: "ticket offert" },
+            { n: `+${t.annuel}`, l: "à l'année" },
+            { n: `+${t.vie}`, l: "à vie" },
           ].map((x) => (
             <div
               key={x.l}
@@ -71,8 +71,8 @@ export default function Image() {
                 padding: "16px 28px",
               }}
             >
-              <span style={{ fontSize: 48, fontWeight: 800 }}>{String(x.n)}</span>
-              <span style={{ fontSize: 26, opacity: 0.85 }}>{`ticket${x.n > 1 ? "s" : ""} ${x.l}`}</span>
+              <span style={{ fontSize: 48, fontWeight: 800 }}>{x.n}</span>
+              <span style={{ fontSize: 26, opacity: 0.85 }}>{x.l}</span>
             </div>
           ))}
         </div>

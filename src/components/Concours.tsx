@@ -1,8 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
 import { Icone } from "@/components/Icones";
+import { connecter, inscrire, LONGUEUR_MOT_DE_PASSE_MIN } from "@/lib/compte-client";
 import {
   CONCOURS,
   concoursOuvert,
@@ -10,10 +12,12 @@ import {
   libelleTirage,
   libelleTirageCourt,
   ticketsFormule,
+  totalAvec,
 } from "@/lib/concours";
 import {
   aRefuse,
   noterRefus,
+  oublierIntention,
   participer,
   quitter,
   useConcours,
@@ -24,9 +28,15 @@ export function libelleTickets(n: number): string {
   return `${n} ticket${n > 1 ? "s" : ""}`;
 }
 
+const T = CONCOURS.tickets;
+const GRATUIT = CONCOURS.ticketGratuit;
+
+/** « +1 au mois, +5 à l'année, +15 à vie » — la phrase qui fait monter en gamme. */
+export const PHRASE_BONUS = `+${T.mensuel} au mois, +${T.annuel} à l'année, +${T.vie} à vie`;
+
 /**
- * La phrase de consentement, la même partout : sur la case de l'écran de paiement,
- * sous le bouton de la feuille d'invitation et sur le compte.
+ * La phrase de consentement, la même partout : sur l'inscription gratuite, sur la case
+ * de l'écran de paiement, sous le bouton de la feuille d'invitation et sur le compte.
  */
 function Consentement() {
   return (
@@ -57,7 +67,6 @@ export function CarteConcours({
   onChange: (v: boolean) => void;
 }) {
   if (!concoursOuvert()) return null;
-  const tickets = ticketsFormule(formule);
 
   return (
     <div className="mt-3 overflow-hidden rounded-douce border-2 border-ambre/30 bg-ambre-pale">
@@ -70,16 +79,13 @@ export function CarteConcours({
             Concours · {libelleTirageCourt()}
           </p>
           <p className="mt-0.5 text-[1rem] font-semibold leading-snug text-texte">
-            Abonne-toi et tente de gagner {libelleLot()}
+            Tente de gagner {libelleLot()}
             {CONCOURS.valeurLot && <span className="text-texte-doux"> ({CONCOURS.valeurLot} €)</span>}.
           </p>
           <p className="mt-1 text-[0.8125rem] leading-snug text-texte-doux">
-            Avec la formule choisie : <b className="text-texte">{libelleTickets(tickets)}</b>
-            {formule === "mensuel"
-              ? `. L'annuel en donne ${CONCOURS.tickets.annuel}, l'accès à vie ${CONCOURS.tickets.vie}.`
-              : formule === "annuel"
-                ? `, ${CONCOURS.tickets.annuel} fois plus de chances qu'au mois. À vie : ${CONCOURS.tickets.vie}.`
-                : `, le maximum : ${CONCOURS.tickets.vie} fois plus de chances qu'au mois.`}
+            Avec cette formule :{" "}
+            <b className="text-texte">{libelleTickets(totalAvec(formule))}</b> au lieu de{" "}
+            {GRATUIT}, soit {totalAvec(formule)} fois plus de chances qu&apos;en gratuit.
           </p>
         </div>
       </div>
@@ -100,11 +106,181 @@ export function CarteConcours({
 }
 
 /**
- * La question posée à un abonné qui ne participe pas encore.
+ * L'inscription gratuite au tirage : un compte, une case, un ticket.
  *
- * Elle apparaît une fois sur le menu — juste après le paiement, ou à la première
- * ouverture pour un abonné de plus longue date — et « Non merci » est retenu : on ne
- * harcèle pas quelqu'un qui a déjà répondu.
+ * C'est le chemin de la bio Instagram. On ne demande rien d'autre que le compte — pas de
+ * carte, pas de questionnaire — et on propose ensuite, sans l'imposer, de découvrir son
+ * menu ou d'ajouter des tickets. Quelqu'un qui a déjà un compte se connecte au même
+ * endroit plutôt que de buter sur « cet e-mail existe déjà ».
+ */
+export function InscriptionConcours({ onFait }: { onFait: () => void }) {
+  const [email, setEmail] = useState("");
+  const [motDePasse, setMotDePasse] = useState("");
+  const [connexion, setConnexion] = useState(false);
+  const [accepte, setAccepte] = useState(false);
+  const [enCours, setEnCours] = useState(false);
+  const [erreur, setErreur] = useState<string | null>(null);
+  const champEmail = useRef<HTMLInputElement>(null);
+
+  async function envoyer() {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim())) {
+      setErreur("Il manque une adresse e-mail valide.");
+      champEmail.current?.focus();
+      return;
+    }
+    if (motDePasse.length < LONGUEUR_MOT_DE_PASSE_MIN) {
+      setErreur(`Le mot de passe fait au moins ${LONGUEUR_MOT_DE_PASSE_MIN} caractères.`);
+      return;
+    }
+    if (!accepte) {
+      setErreur("Coche la case pour confirmer ta participation.");
+      return;
+    }
+    setEnCours(true);
+    setErreur(null);
+    const compte = connexion
+      ? await connecter(email.trim(), motDePasse)
+      : await inscrire(email.trim(), motDePasse);
+    if (!compte.ok) {
+      setEnCours(false);
+      if (compte.code === "existe" && !connexion) {
+        setConnexion(true);
+        setErreur("Tu as déjà un compte : entre ton mot de passe pour participer.");
+      } else {
+        setErreur(compte.message);
+      }
+      return;
+    }
+    const r = await participer();
+    setEnCours(false);
+    if (!r.ok) {
+      setErreur(r.message);
+      return;
+    }
+    oublierIntention();
+    onFait();
+  }
+
+  return (
+    <div id="participer" className="scroll-mt-6 rounded-carte border-2 border-vert-vif bg-carte p-5 shadow-carte">
+      <p className="text-[0.75rem] font-bold uppercase tracking-wider text-vert-vif">
+        Participation gratuite
+      </p>
+      <p className="mt-1 text-xl font-semibold leading-tight text-sapin">
+        Ton ticket offert en 20 secondes
+      </p>
+      <p className="mt-1 text-[0.875rem] leading-snug text-texte-doux">
+        Sans carte, sans abonnement. Juste ton compte Miiam.
+      </p>
+
+      <input
+        ref={champEmail}
+        type="email"
+        inputMode="email"
+        autoComplete="email"
+        placeholder="Ton e-mail"
+        aria-label="Ton e-mail"
+        value={email}
+        onChange={(e) => {
+          setEmail(e.target.value);
+          setErreur(null);
+        }}
+        className="mt-4 h-13 w-full rounded-full border border-trait bg-creme px-5 py-3.5 text-base text-texte outline-none placeholder:text-texte-doux focus:border-vert-vif"
+      />
+      <input
+        type="password"
+        autoComplete={connexion ? "current-password" : "new-password"}
+        placeholder={connexion ? "Ton mot de passe" : `Un mot de passe (${LONGUEUR_MOT_DE_PASSE_MIN} caractères)`}
+        aria-label="Mot de passe"
+        value={motDePasse}
+        onChange={(e) => {
+          setMotDePasse(e.target.value);
+          setErreur(null);
+        }}
+        className="mt-2.5 h-13 w-full rounded-full border border-trait bg-creme px-5 py-3.5 text-base text-texte outline-none placeholder:text-texte-doux focus:border-vert-vif"
+      />
+
+      <label className="mt-3 flex cursor-pointer items-start gap-3">
+        <input
+          type="checkbox"
+          checked={accepte}
+          onChange={(e) => {
+            setAccepte(e.target.checked);
+            setErreur(null);
+          }}
+          className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-vert-vif)]"
+        />
+        <span className="text-[0.875rem] leading-snug text-texte">
+          <Consentement />
+        </span>
+      </label>
+
+      {erreur && (
+        <p role="alert" className="mt-3 rounded-douce bg-corail-pale px-3.5 py-2.5 text-center text-[0.875rem] text-corail">
+          {erreur}
+        </p>
+      )}
+
+      <button
+        type="button"
+        onClick={envoyer}
+        disabled={enCours}
+        className="action mt-4 h-14 w-full rounded-full text-[1.0625rem] font-semibold text-creme disabled:opacity-50"
+      >
+        {enCours ? "…" : "Je récupère mon ticket gratuit"}
+      </button>
+      <button
+        type="button"
+        onClick={() => {
+          setConnexion(!connexion);
+          setErreur(null);
+        }}
+        className="mt-2 h-10 w-full text-center text-[0.875rem] text-texte-doux underline underline-offset-4"
+      >
+        {connexion ? "Je n'ai pas encore de compte" : "J'ai déjà un compte"}
+      </button>
+    </div>
+  );
+}
+
+/**
+ * Après l'inscription gratuite : le ticket est là, et on montre les deux suites
+ * possibles — découvrir le produit, ou multiplier ses chances.
+ */
+export function MerciConcours({ tickets }: { tickets: number }) {
+  const router = useRouter();
+  return (
+    <div className="rounded-carte bg-carte p-5 text-center shadow-carte animate-monte">
+      <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-menthe text-sapin">
+        <Icone nom="coche" className="h-7 w-7" />
+      </span>
+      <p className="mt-3 text-xl font-semibold text-sapin">
+        C&apos;est noté, tu as {libelleTickets(tickets)} !
+      </p>
+      <p className="mt-1.5 text-[0.9375rem] leading-snug text-texte-doux">
+        Tirage le {libelleTirage()}. Tu veux plus de chances ? Abonne-toi : {PHRASE_BONUS}.
+      </p>
+      <button
+        type="button"
+        onClick={() => router.push("/commencer")}
+        className="action mt-4 h-14 w-full rounded-full font-semibold text-creme"
+      >
+        Découvrir mon menu de la semaine
+      </button>
+      <Link
+        href="/debloquer"
+        className="mt-2 flex h-12 w-full items-center justify-center rounded-full border border-trait font-semibold text-sapin"
+      >
+        Ajouter des tickets
+      </Link>
+    </div>
+  );
+}
+
+/**
+ * La question posée une fois sur le menu à quelqu'un de connecté qui ne participe pas
+ * encore — juste après le paiement, ou à la première ouverture. « Non merci » est
+ * retenu : on ne harcèle pas quelqu'un qui a déjà répondu.
  */
 export function InvitationConcours() {
   const c = useConcours();
@@ -120,7 +296,8 @@ export function InvitationConcours() {
 
   if (ferme && !fait) return null;
 
-  const tickets = c.tickets || ticketsFormule(c.formule);
+  const enEssai = c.statut === "trialing";
+  const total = c.tickets || totalAvec(c.formule);
 
   async function oui() {
     setEnCours(true);
@@ -153,9 +330,9 @@ export function InvitationConcours() {
               C&apos;est noté, tu participes !
             </p>
             <p className="mt-1.5 text-center text-[0.9375rem] leading-snug text-texte-doux">
-              {tickets > 0
-                ? `Tu as ${libelleTickets(tickets)} pour le tirage du ${libelleTirage()}.`
-                : `Tes tickets s'activent au premier paiement, à la fin de ton essai. Tirage le ${libelleTirage()}.`}
+              Tu as {libelleTickets(c.tickets || GRATUIT)} pour le tirage du {libelleTirage()}.
+              {enEssai &&
+                ` Les ${ticketsFormule(c.formule)} de ta formule s'ajoutent au premier paiement, à la fin de l'essai.`}
             </p>
             <button
               type="button"
@@ -180,17 +357,15 @@ export function InvitationConcours() {
             </div>
             <p className="mt-3 text-[0.9375rem] leading-snug text-texte-doux">
               Tente de gagner <span className="font-semibold text-texte">{libelleLot()}</span>
-              {CONCOURS.valeurLot ? ` (${CONCOURS.valeurLot} €)` : ""}, rien qu&apos;avec ton
-              abonnement. Tirage au sort le {libelleTirage()}
+              {CONCOURS.valeurLot ? ` (${CONCOURS.valeurLot} €)` : ""}. Tirage au sort le{" "}
+              {libelleTirage()}
               {CONCOURS.instagram ? `, annoncé sur ${CONCOURS.instagram}` : ""}.
             </p>
             <p className="mt-2 rounded-douce bg-menthe px-3.5 py-2.5 text-[0.875rem] leading-snug text-sapin">
-              {c.formule === "mensuel"
-                ? `Ton abonnement mensuel vaut ${libelleTickets(CONCOURS.tickets.mensuel)}. L'annuel en donne ${CONCOURS.tickets.annuel}, l'accès à vie ${CONCOURS.tickets.vie}.`
-                : c.formule
-                  ? `Ton abonnement vaut ${libelleTickets(ticketsFormule(c.formule))}, ${ticketsFormule(c.formule)} fois plus de chances qu'au mois.`
-                  : `Mensuel : 1 ticket. Annuel : ${CONCOURS.tickets.annuel}. À vie : ${CONCOURS.tickets.vie}.`}
-              {c.statut === "trialing" && " Ils s'activent au premier paiement, à la fin de l'essai."}
+              {c.formule
+                ? `Avec ton abonnement : ${libelleTickets(total)}, ${total} fois plus de chances qu'en gratuit.`
+                : `${libelleTickets(GRATUIT)} offert. Abonné : ${PHRASE_BONUS}.`}
+              {enEssai && " Ceux de ta formule s'ajoutent au premier paiement, à la fin de l'essai."}
             </p>
 
             {erreur && <p className="mt-2 text-center text-[0.875rem] text-corail">{erreur}</p>}
@@ -237,6 +412,9 @@ export function BlocConcours() {
   if (!c.pret || !c.connecte || c.indisponible) return null;
   if (!c.ouvert && !c.participe) return null;
 
+  // Les tickets de la formule ne sont pas encore comptés : gratuit, ou essai en cours.
+  const sansBonus = c.tickets <= GRATUIT;
+
   async function rejoindre() {
     if (!accepte) {
       setErreur("Coche la case pour confirmer.");
@@ -267,24 +445,24 @@ export function BlocConcours() {
       {c.participe ? (
         <>
           <p className="mt-1.5 text-lg text-sapin">
-            {c.tickets > 0 ? `Tu participes avec ${libelleTickets(c.tickets)}` : "Tu participes au tirage"}
+            Tu participes avec {libelleTickets(c.tickets || GRATUIT)}
           </p>
           <p className="mt-1 text-[0.9375rem] leading-snug text-texte-doux">
             Tirage le {libelleTirage()}.{CONCOURS.lot && ` Lot : ${CONCOURS.lot}.`}
-            {c.tickets === 0 &&
+            {sansBonus &&
               (c.statut === "trialing"
-                ? " Tes tickets s'activent au premier paiement, à la fin de ton essai."
-                : ` Il faut un abonnement payé pour avoir des tickets : ${CONCOURS.tickets.mensuel} au mois, ${CONCOURS.tickets.annuel} à l'année, ${CONCOURS.tickets.vie} à vie.`)}
+                ? ` Les ${ticketsFormule(c.formule)} de ta formule s'ajoutent au premier paiement, à la fin de ton essai.`
+                : ` Plus de chances en t'abonnant : ${PHRASE_BONUS}.`)}
             {c.formule === "mensuel" &&
-              c.tickets > 0 &&
-              ` Passe à l'annuel pour en avoir ${CONCOURS.tickets.annuel}.`}
+              !sansBonus &&
+              ` Passe à l'annuel pour en avoir ${totalAvec("annuel")}.`}
           </p>
-          {c.tickets === 0 && c.statut !== "trialing" && (
+          {sansBonus && c.statut !== "trialing" && c.ouvert && (
             <Link
               href="/debloquer"
               className="action mt-3 flex h-12 w-full items-center justify-center rounded-full font-semibold text-creme"
             >
-              M&apos;abonner pour avoir mes tickets
+              Ajouter des tickets
             </Link>
           )}
           {c.ouvert && (
@@ -302,8 +480,8 @@ export function BlocConcours() {
         <>
           <p className="mt-1.5 text-lg text-sapin">Tente de gagner {libelleLot()}</p>
           <p className="mt-1 text-[0.9375rem] leading-snug text-texte-doux">
-            Tirage le {libelleTirage()}. Mensuel : {CONCOURS.tickets.mensuel} ticket, annuel :{" "}
-            {CONCOURS.tickets.annuel}, à vie : {CONCOURS.tickets.vie}.
+            Tirage le {libelleTirage()}. {libelleTickets(GRATUIT)} offert, et {PHRASE_BONUS} avec un
+            abonnement.
           </p>
           <input
             type="text"
@@ -337,7 +515,7 @@ export function BlocConcours() {
             disabled={enCours}
             className="action mt-3 h-12 w-full rounded-full font-semibold text-creme disabled:opacity-50"
           >
-            Je participe
+            Je participe gratuitement
           </button>
         </>
       )}

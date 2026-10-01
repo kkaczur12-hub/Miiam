@@ -1,22 +1,23 @@
 /**
  * Le concours Instagram.
  *
- * **Le principe.** On s'inscrit au tirage depuis l'application, avec un compte. Un
- * ticket se gagne en payant un abonnement : le mensuel en donne un, l'annuel cinq —
- * cinq fois plus de chances. Le nombre de tickets n'est jamais stocké : il se calcule
+ * **Le principe.** On s'inscrit au tirage depuis l'application, avec un compte, et
+ * **l'inscription seule donne un ticket**, sans rien payer. L'abonnement en ajoute :
+ * +1 au mois, +5 à l'année, +15 à vie. Le nombre de tickets n'est jamais stocké : il se calcule
  * au moment du tirage, sur l'abonnement réellement payé à cet instant. Le figer à
  * l'inscription aurait compté cinq tickets à quelqu'un qui résilie le lendemain.
- * L'accès à vie, payé 79 € d'un coup, en donne quinze.
+ * L'accès à vie, payé 79 € d'un coup, en ajoute quinze.
  *
- * **Pourquoi l'essai ne donne pas de ticket.** L'essai de trois jours n'a rien coûté :
- * la promesse est « abonne-toi », pas « ouvre un essai ». Les tickets s'allument au
- * premier paiement — trois jours après l'inscription si on prend l'essai. On le dit
+ * **Pourquoi l'essai n'ajoute pas de ticket.** L'essai de trois jours n'a rien coûté :
+ * il laisse le ticket gratuit, et les tickets de la formule s'allument au premier
+ * paiement — trois jours après l'inscription si on prend l'essai. On le dit
  * à l'écran, avec la date limite qui en découle, pour que personne ne le découvre le
  * jour du tirage.
  *
- * **Le cadre légal (France).** Depuis la loi Hamon de 2014, une loterie commerciale
- * peut être réservée aux clients (art. L121-20 du Code de la consommation), à
- * condition de ne pas être une pratique déloyale : règles claires, accessibles et
+ * **Le cadre légal (France).** Le ticket gratuit fait de ce jeu une loterie sans
+ * obligation d'achat, le cas le plus sûr. Même sans lui, la loi Hamon de 2014 l'aurait
+ * permise (art. L121-20 du Code de la consommation), à condition de ne pas être une
+ * pratique déloyale : règles claires, accessibles et
  * gratuites, lot décrit, modalités du tirage connues d'avance. D'où le règlement
  * complet sur `/concours`, la case « 18 ans et règlement accepté » horodatée en base,
  * et un tirage rejouable (`scripts/tirage-concours.ts`).
@@ -57,8 +58,23 @@ export const CONCOURS = {
    * Facultatif : sans lui, l'annonce du gagnant se fait par e-mail seulement.
    */
   instagram: null as ARemplir,
+  /**
+   * Ta propre photo du lot, déposée dans `public/` (par exemple
+   * `public/concours/iphone.jpg` → "/concours/iphone.jpg"). Fond transparent ou uni,
+   * format portrait. Tant qu'elle est vide, la page montre un dessin du téléphone.
+   * Jamais une photo officielle d'Apple : elles sont réservées à la presse.
+   */
+  photoLot: null as ARemplir,
 
-  /** Les tickets par formule payée. L'essai et le gratuit n'en donnent pas. */
+  /**
+   * Le ticket offert à toute personne inscrite, sans rien payer.
+   *
+   * C'est aussi ce qui rend le jeu ouvert à tous : une participation gratuite existe,
+   * l'abonnement ne fait qu'ajouter des chances.
+   */
+  ticketGratuit: 1,
+
+  /** Les tickets **en plus** du ticket gratuit, par formule payée. L'essai n'en ajoute pas. */
   tickets: { mensuel: 1, annuel: 5, vie: 15 } as Record<string, number>,
 } as const;
 
@@ -119,12 +135,26 @@ export function ticketsPour(u: {
   abonnement_actif: boolean;
   abonnement_statut: string | null;
 }): number {
+  return CONCOURS.ticketGratuit + bonusPaye(u);
+}
+
+/** Les tickets ajoutés par un abonnement **payé** : actif, et sorti de l'essai. */
+function bonusPaye(u: {
+  abonnement: string | null;
+  abonnement_actif: boolean;
+  abonnement_statut: string | null;
+}): number {
   if (!u.abonnement_actif || !u.abonnement) return 0;
   if (u.abonnement !== "vie" && u.abonnement_statut !== "active") return 0;
   return CONCOURS.tickets[u.abonnement] ?? 0;
 }
 
-/** Les tickets qu'une formule donnera une fois payée — pour l'affichage avant paiement. */
+/** Les tickets qu'une formule ajoute une fois payée — pour l'affichage avant paiement. */
 export function ticketsFormule(formule: string | null): number {
   return formule ? (CONCOURS.tickets[formule] ?? 0) : 0;
+}
+
+/** Le total avec une formule donnée : le ticket gratuit plus ceux de la formule. */
+export function totalAvec(formule: string | null): number {
+  return CONCOURS.ticketGratuit + ticketsFormule(formule);
 }

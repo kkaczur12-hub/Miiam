@@ -3,8 +3,8 @@ import Link from "next/link";
 import { ActionConcours } from "@/components/ActionConcours";
 import { Icone } from "@/components/Icones";
 import { Logo } from "@/components/Logo";
-import { CompteARebours, IllustrationTelephone } from "@/components/ConcoursVisuels";
-import { CONCOURS, concoursOuvert, libelleTirage } from "@/lib/concours";
+import { CompteARebours, ImageLot } from "@/components/ConcoursVisuels";
+import { CONCOURS, concoursOuvert, libelleTirage, totalAvec } from "@/lib/concours";
 import { euros } from "@/lib/courses";
 import { LEGAL, ouManquant } from "@/lib/legal";
 import { bibliotheque, magasins } from "@/lib/requetes";
@@ -14,7 +14,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: `Gagne ${CONCOURS.lot ?? "le lot"} — le grand tirage Miiam`,
-  description: `Abonne-toi à Miiam et tente de gagner ${CONCOURS.lot ?? "le lot"}. 1 ticket au mois, 5 à l'année, 15 à vie. Tirage le ${libelleTirage()}.`,
+  description: `Participe gratuitement et tente de gagner ${CONCOURS.lot ?? "le lot"}. 1 ticket offert, jusqu'à ${totalAvec("vie")} avec un abonnement. Tirage le ${libelleTirage()}.`,
 };
 
 /**
@@ -45,9 +45,10 @@ export default async function Concours() {
   }
 
   const formules = [
-    { id: "mensuel", nom: "Mensuel", prix: "4,99 €", periode: "par mois", tickets: t.mensuel },
-    { id: "annuel", nom: "Annuel", prix: "39 €", periode: "par an", tickets: t.annuel, populaire: true },
-    { id: "vie", nom: "À vie", prix: "79 €", periode: "une seule fois", tickets: t.vie },
+    { id: "gratuit", nom: "Gratuit", prix: "0 €", periode: "juste un compte", tickets: CONCOURS.ticketGratuit },
+    { id: "mensuel", nom: "Mensuel", prix: "4,99 €", periode: "par mois", tickets: totalAvec("mensuel") },
+    { id: "annuel", nom: "Annuel", prix: "39 €", periode: "par an", tickets: totalAvec("annuel"), populaire: true },
+    { id: "vie", nom: "À vie", prix: "79 €", periode: "une fois", tickets: totalAvec("vie") },
   ];
 
   return (
@@ -73,8 +74,12 @@ export default async function Concours() {
                 Valeur <span className="font-semibold text-creme">{CONCOURS.valeurLot} €</span>
               </p>
             )}
+            <p className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-creme/12 px-3 py-1.5 text-[0.8125rem] font-semibold text-creme">
+              <Icone nom="coche" className="h-4 w-4 text-ambre-pale" />
+              Participation gratuite
+            </p>
           </div>
-          <IllustrationTelephone className="h-[11.5rem] w-[5.6rem] shrink-0" />
+          <ImageLot className="h-[12.5rem] w-[6.25rem] shrink-0" />
         </div>
 
         {ouvert ? (
@@ -99,7 +104,7 @@ export default async function Concours() {
           <p className="text-center text-[0.75rem] font-bold uppercase tracking-wider text-texte-doux">
             Tes tickets pour le tirage
           </p>
-          <div className="mt-3 grid grid-cols-3 gap-2">
+          <div className="mt-4 grid grid-cols-2 gap-2.5">
             {formules.map((f) => (
               <div
                 key={f.id}
@@ -123,8 +128,9 @@ export default async function Concours() {
             ))}
           </div>
           <p className="mt-3 text-center text-[0.8125rem] leading-snug text-texte-doux">
-            À vie, c&apos;est <span className="font-semibold text-corail">{t.vie / t.mensuel} fois plus de chances</span>{" "}
-            qu&apos;au mois. Chaque ticket a la même chance d&apos;être tiré.
+            Le ticket gratuit, tout le monde l&apos;a. Avec l&apos;accès à vie, c&apos;est{" "}
+            <span className="font-semibold text-corail">{totalAvec("vie")} fois plus de chances</span>.
+            Chaque ticket a la même chance d&apos;être tiré.
           </p>
         </section>
 
@@ -158,12 +164,12 @@ export default async function Concours() {
         <ol className="mt-6 space-y-3">
           {[
             {
-              titre: "Génère ton menu, gratuitement",
-              texte: "Une minute : ton magasin, ton budget, tes goûts. Sans carte.",
+              titre: "Crée ton compte : 1 ticket offert",
+              texte: "Ton e-mail, un mot de passe, une case. Sans carte, sans abonnement.",
             },
             {
-              titre: "Abonne-toi et coche « je participe »",
-              texte: "Tes tickets s'activent au premier paiement — à la fin des 3 jours d'essai si tu le prends.",
+              titre: "Multiplie tes chances",
+              texte: `Abonne-toi : +${t.mensuel} au mois, +${t.annuel} à l'année, +${t.vie} à vie. Ils s'ajoutent au premier paiement — à la fin des 3 jours d'essai si tu le prends.`,
             },
             {
               titre: `Rendez-vous le ${libelleTirage()}`,
@@ -193,16 +199,16 @@ export default async function Concours() {
           <div className="mt-3 space-y-2">
             {[
               {
-                q: "Je peux participer gratuitement ?",
-                r: "Le tirage est réservé aux abonnés : c'est un cadeau pour celles et ceux qui nous font confiance. Le menu, lui, reste gratuit à découvrir, sans carte.",
+                q: "C'est vraiment gratuit ?",
+                r: "Oui. Créer ton compte te donne 1 ticket, sans carte et sans abonnement. Tu peux même découvrir ton menu de la semaine gratuitement.",
               },
               {
                 q: "Comment augmenter mes chances ?",
-                r: `Avec la formule : ${t.mensuel} ticket au mois, ${t.annuel} à l'année, ${t.vie} avec l'accès à vie. Passer à l'annuel ou à vie avant le tirage augmente tes tickets.`,
+                r: `En t'abonnant : +${t.mensuel} ticket au mois (${totalAvec("mensuel")} au total), +${t.annuel} à l'année (${totalAvec("annuel")}), +${t.vie} avec l'accès à vie (${totalAvec("vie")}).`,
               },
               {
                 q: "Et si je résilie ?",
-                r: "Tu peux résilier en un clic depuis ton compte. Un abonnement résilié avant le tirage ne donne pas de ticket.",
+                r: "Tu peux résilier en un clic depuis ton compte. Tu gardes ton ticket gratuit ; les tickets de l'abonnement ne comptent que s'il est payé et actif au moment du tirage.",
               },
               {
                 q: "Le tirage est-il vraiment au hasard ?",
@@ -266,7 +272,8 @@ function Reglement() {
           <p className={article}>
             Toute personne physique majeure résidant en France, titulaire d&apos;un compte{" "}
             {LEGAL.marque}, qui s&apos;est inscrite au tirage depuis l&apos;application en
-            acceptant le présent règlement. Une seule participation par personne : plusieurs
+            acceptant le présent règlement. La participation est gratuite et sans obligation
+            d&apos;achat. Une seule participation par personne : plusieurs
             comptes au nom d&apos;une même personne entraînent l&apos;annulation de toutes ses
             participations. Les membres de l&apos;organisation sont exclus.
           </p>
@@ -275,14 +282,12 @@ function Reglement() {
         <div>
           <h3 className="font-semibold text-sapin">4. Tickets et chances de gain</h3>
           <p className={article}>
-            La participation est réservée aux abonnés. Le nombre de tickets dépend de
-            l&apos;abonnement payé et actif au moment du tirage : formule mensuelle (4,99 € par
-            mois) : {t.mensuel} ticket ; formule annuelle (39 € par an) : {t.annuel} tickets ;
-            accès à vie (79 €) : {t.vie} tickets. La période d&apos;essai gratuit ne donne pas de
-            ticket : ils s&apos;activent au premier paiement. Un abonnement résilié, impayé ou
-            remboursé avant le tirage ne donne aucun ticket. Chaque ticket a la même chance
-            d&apos;être tiré : avec {t.annuel} tickets, on a {t.annuel / t.mensuel} fois plus de chances
-            qu&apos;avec {t.mensuel}.
+            Toute personne inscrite reçoit {CONCOURS.ticketGratuit} ticket, gratuitement. Un
+            abonnement payé et actif au moment du tirage en ajoute : formule mensuelle (4,99 €
+            par mois) : +{t.mensuel} ; formule annuelle (39 € par an) : +{t.annuel} ; accès à vie
+            (79 €) : +{t.vie}. La période d&apos;essai gratuit n&apos;en ajoute pas : ils
+            s&apos;ajoutent au premier paiement. Un abonnement résilié, impayé ou remboursé avant
+            le tirage n&apos;en ajoute aucun. Chaque ticket a la même chance d&apos;être tiré.
           </p>
         </div>
 
