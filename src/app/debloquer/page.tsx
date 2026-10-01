@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { CarteConcours, libelleTickets } from "@/components/Concours";
-import { concoursOuvert, ticketsFormule } from "@/lib/concours";
+import { concoursOuvert, dateTirage, ticketsFormule } from "@/lib/concours";
 import { BandeauRecettes } from "@/components/BandeauRecettes";
 import { Icone, type NomIcone } from "@/components/Icones";
 import { LogoMagasin } from "@/components/LogoMagasin";
@@ -105,6 +105,7 @@ export default function Debloquer() {
   const [enCours, setEnCours] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
   const [concours, setConcours] = useState(false);
+  const [sansEssai, setSansEssai] = useState(false);
   const champEmail = useRef<HTMLInputElement>(null);
   const champMotDePasse = useRef<HTMLInputElement>(null);
   const zoneErreur = useRef<HTMLParagraphElement>(null);
@@ -176,7 +177,13 @@ export default function Debloquer() {
   const choisie = FORMULES.find((f) => f.id === formule)!;
   // L'accès à vie est un paiement unique : il n'a pas d'essai, il est débité tout de
   // suite. L'écran promettait pourtant « 0 € aujourd'hui » quand on le choisissait.
-  const essaiFormule = essaiDisponible && formule !== "vie";
+  const essaiPossible = essaiDisponible && formule !== "vie";
+  // Un essai qui finit après le tirage laisserait les tickets payants hors du tirage :
+  // ils ne comptent qu'une fois payés. On propose alors de payer tout de suite, sans
+  // l'imposer — l'essai reste le choix par défaut.
+  const finEssaiApresTirage =
+    concoursOuvert() && Date.now() + JOURS_ESSAI * 86_400_000 > dateTirage().getTime();
+  const essaiFormule = essaiPossible && !sansEssai;
 
   async function soumettre() {
     if (!emailValide) {
@@ -259,7 +266,7 @@ export default function Debloquer() {
       const r = await fetch("/api/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ formule }),
+        body: JSON.stringify({ formule, sansEssai: essaiPossible && sansEssai }),
       });
       const json = await r.json();
       if (json.url) {
@@ -492,6 +499,23 @@ export default function Debloquer() {
             })}
           </div>
 
+          {essaiPossible && finEssaiApresTirage && (
+            <label className="mt-2.5 flex cursor-pointer items-start gap-3 rounded-douce border border-ambre/40 bg-ambre-pale px-3.5 py-3">
+              <input
+                type="checkbox"
+                checked={sansEssai}
+                onChange={(e) => setSansEssai(e.target.checked)}
+                className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-vert-vif)]"
+              />
+              <span className="text-[0.8125rem] leading-snug text-texte">
+                <span className="font-semibold">Payer maintenant, sans essai</span> : tes{" "}
+                {ticketsFormule(formule)} tickets comptent pour le tirage du{" "}
+                {dateTirage().toLocaleDateString("fr-FR", { day: "numeric", month: "long", timeZone: "Europe/Paris" })}.
+                Avec l&apos;essai, ils arriveraient après.
+              </span>
+            </label>
+          )}
+
           {/* La facturation en une ligne. Le détail complet noyait l'essentiel :
               aucun débit aujourd'hui, un e-mail avant, et la date exacte. */}
           <p className="mt-2.5 flex items-start gap-2 rounded-douce bg-menthe px-3.5 py-2.5 text-[0.8125rem] leading-snug text-sapin">
@@ -500,6 +524,13 @@ export default function Debloquer() {
               <span>
                 <span className="font-semibold">Aucun débit aujourd&apos;hui.</span> Un e-mail
                 avant toute facturation, puis {choisie.prix} {choisie.periode} le {dateFin}.
+              </span>
+            ) : essaiPossible && sansEssai ? (
+              <span>
+                <span className="font-semibold">
+                  {choisie.prix} {choisie.periode}, débité aujourd&apos;hui.
+                </span>{" "}
+                Tes tickets comptent tout de suite.
               </span>
             ) : formule === "vie" ? (
               <span>

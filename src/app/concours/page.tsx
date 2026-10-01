@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ActionConcours } from "@/components/ActionConcours";
+import { OuvrirReglement } from "@/components/OuvrirReglement";
 import { Icone } from "@/components/Icones";
 import { Logo } from "@/components/Logo";
 import { CompteARebours, ImageLot } from "@/components/ConcoursVisuels";
@@ -242,15 +243,27 @@ function Reglement() {
   const t = CONCOURS.tickets;
   const article = "mt-1 text-texte-doux";
   return (
-    <section id="reglement" className="lecture mt-12 scroll-mt-6">
-      <h2 className="text-[1.5rem] text-sapin">Règlement du jeu</h2>
-      <p className="mt-1 text-[0.875rem] text-texte-doux">
+    // Replié par défaut et en petit : il doit être là, complet et gratuit, mais il n'a
+    // pas à occuper six écrans d'une page dont le rôle est de donner envie. Il s'ouvre
+    // tout seul quand on arrive par un lien « règlement » (`OuvrirReglement`).
+    <details id="reglement" className="lecture group mt-10 scroll-mt-6 rounded-douce border border-trait bg-carte/60 px-4 py-3">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-[0.875rem] font-semibold text-texte-doux">
+        <span>Règlement du jeu</span>
+        <span className="text-[0.75rem] font-normal underline underline-offset-2 group-open:hidden">
+          Lire
+        </span>
+        <span className="hidden text-[0.75rem] font-normal underline underline-offset-2 group-open:inline">
+          Fermer
+        </span>
+      </summary>
+      <OuvrirReglement />
+      <p className="mt-2 text-[0.75rem] text-texte-doux">
         {CONCOURS.nom} — consultable gratuitement sur cette page, à tout moment.
       </p>
 
-      <div className="mt-5 space-y-5 text-[0.9375rem] leading-relaxed text-texte">
+      <div className="mt-3 space-y-3 text-[0.75rem] leading-relaxed text-texte">
         <div>
-          <h3 className="font-semibold text-sapin">1. Organisateur</h3>
+          <h3 className="text-[0.8125rem] font-semibold text-sapin">1. Organisateur</h3>
           <p className={article}>
             Le jeu est organisé par {ouManquant(LEGAL.raisonSociale, "raison sociale")} (
             {ouManquant(LEGAL.formeJuridique, "forme juridique")}, SIREN{" "}
@@ -260,7 +273,7 @@ function Reglement() {
         </div>
 
         <div>
-          <h3 className="font-semibold text-sapin">2. Durée</h3>
+          <h3 className="text-[0.8125rem] font-semibold text-sapin">2. Durée</h3>
           <p className={article}>
             Les inscriptions sont ouvertes dès la publication de ce règlement et jusqu&apos;au{" "}
             {libelleTirage()} (heure de Paris), moment du tirage au sort.
@@ -268,7 +281,7 @@ function Reglement() {
         </div>
 
         <div>
-          <h3 className="font-semibold text-sapin">3. Qui peut participer</h3>
+          <h3 className="text-[0.8125rem] font-semibold text-sapin">3. Qui peut participer</h3>
           <p className={article}>
             Toute personne physique majeure résidant en France, titulaire d&apos;un compte{" "}
             {LEGAL.marque}, qui s&apos;est inscrite au tirage depuis l&apos;application en
@@ -280,19 +293,22 @@ function Reglement() {
         </div>
 
         <div>
-          <h3 className="font-semibold text-sapin">4. Tickets et chances de gain</h3>
+          <h3 className="text-[0.8125rem] font-semibold text-sapin">4. Tickets et chances de gain</h3>
           <p className={article}>
             Toute personne inscrite reçoit {CONCOURS.ticketGratuit} ticket, gratuitement. Un
             abonnement payé et actif au moment du tirage en ajoute : formule mensuelle (4,99 €
             par mois) : +{t.mensuel} ; formule annuelle (39 € par an) : +{t.annuel} ; accès à vie
             (79 €) : +{t.vie}. La période d&apos;essai gratuit n&apos;en ajoute pas : ils
             s&apos;ajoutent au premier paiement. Un abonnement résilié, impayé ou remboursé avant
-            le tirage n&apos;en ajoute aucun. Chaque ticket a la même chance d&apos;être tiré.
+            le tirage n&apos;en ajoute aucun ; un abonnement remboursé dans les 14 jours qui suivent
+            le tirage, au titre du droit de rétractation, annule les tickets qu&apos;il avait
+            apportés, et si c&apos;est le gagnant, le lot revient au premier suppléant. Chaque
+            ticket a la même chance d&apos;être tiré.
           </p>
         </div>
 
         <div>
-          <h3 className="font-semibold text-sapin">5. Le lot</h3>
+          <h3 className="text-[0.8125rem] font-semibold text-sapin">5. Le lot</h3>
           <p className={article}>
             Un gagnant remporte : {ouManquant(CONCOURS.lot, "lot")}, d&apos;une valeur
             commerciale de {ouManquant(CONCOURS.valeurLot, "valeur du lot")} € TTC. Le lot est
@@ -302,7 +318,7 @@ function Reglement() {
         </div>
 
         <div>
-          <h3 className="font-semibold text-sapin">6. Le tirage</h3>
+          <h3 className="text-[0.8125rem] font-semibold text-sapin">6. Le tirage</h3>
           <p className={article}>
             Le tirage est effectué le {libelleTirage()} par un programme informatique, parmi
             l&apos;ensemble des tickets valides à cet instant. Il utilise une graine aléatoire
@@ -313,7 +329,7 @@ function Reglement() {
         </div>
 
         <div>
-          <h3 className="font-semibold text-sapin">7. Annonce et remise du lot</h3>
+          <h3 className="text-[0.8125rem] font-semibold text-sapin">7. Annonce et remise du lot</h3>
           <p className={article}>
             Le gagnant est prévenu par e-mail à l&apos;adresse de son compte dans les 7 jours
             suivant le tirage
@@ -326,7 +342,7 @@ function Reglement() {
         </div>
 
         <div>
-          <h3 className="font-semibold text-sapin">8. Données personnelles</h3>
+          <h3 className="text-[0.8125rem] font-semibold text-sapin">8. Données personnelles</h3>
           <p className={article}>
             Le tirage utilise l&apos;e-mail du compte, l&apos;abonnement et, si tu l&apos;as
             donné, ton pseudo Instagram. Ces données servent uniquement au déroulement du jeu
@@ -340,7 +356,7 @@ function Reglement() {
         </div>
 
         <div>
-          <h3 className="font-semibold text-sapin">9. Instagram</h3>
+          <h3 className="text-[0.8125rem] font-semibold text-sapin">9. Instagram</h3>
           <p className={article}>
             Ce jeu n&apos;est ni organisé, ni parrainé, ni géré par Instagram ou Meta, qui ne
             peuvent être tenus pour responsables de son déroulement. Les participants
@@ -349,7 +365,7 @@ function Reglement() {
         </div>
 
         <div>
-          <h3 className="font-semibold text-sapin">10. Litiges</h3>
+          <h3 className="text-[0.8125rem] font-semibold text-sapin">10. Litiges</h3>
           <p className={article}>
             Le présent règlement est soumis au droit français. La participation vaut
             acceptation pleine et entière du règlement. Toute réclamation doit être adressée à
@@ -361,6 +377,6 @@ function Reglement() {
           </p>
         </div>
       </div>
-    </section>
+    </details>
   );
 }
