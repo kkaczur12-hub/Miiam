@@ -10,6 +10,7 @@
  * ne suit un planning. On ne planifie donc pas ce qu'on sait ne pas être suivi.
  */
 export const NB_JOURS = 5;
+export const NB_ETAPES = 7;
 
 export const NOMS_JOURS = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi"] as const;
 

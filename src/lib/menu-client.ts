@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { lireParcoursMenu, useParcoursMenu } from "./parcours-menu";
 import { lireFavoris } from "./favoris";
 import { noterSemaine } from "./historique";
 import { stockComplet } from "./placard";
@@ -539,6 +540,7 @@ function ecrireCacheMenu(signature: string, reponse: ReponseMenu) {
 }
 
 export function useMenu() {
+  const parcours = useParcoursMenu();
   const [data, setData] = useState<ReponseMenu | null>(null);
   const [erreur, setErreur] = useState<string | null>(null);
   const [chargement, setChargement] = useState(true);
@@ -553,6 +555,7 @@ export function useMenu() {
   const [horsLigne, setHorsLigne] = useState(false);
 
   const charger = useCallback(async (silencieux = false) => {
+    if (!lireParcoursMenu().existe) return;
     const entrees = entreesMenu();
     const corps = JSON.stringify(entrees);
     // La signature du cache inclut l'état d'accès, la requête non.
@@ -615,6 +618,13 @@ export function useMenu() {
   }, []);
 
   useEffect(() => {
+    if (!parcours.pret) return;
+    if (!parcours.existe) {
+      setData(null);
+      setChargement(false);
+      setOccupe(false);
+      return;
+    }
     // Le cache d'abord, s'il correspond exactement : l'écran est peint avant même
     // que la requête ne parte, et le réseau ne fait plus que confirmer.
     const cache = lireCacheMenu();
@@ -626,10 +636,10 @@ export function useMenu() {
       setChargement(false);
     }
     charger(Boolean(cache && exact));
-  }, [charger]);
+  }, [charger, parcours.existe, parcours.pret]);
 
   const recharger = useCallback(() => charger(true), [charger]);
-  return { data, erreur, chargement, occupe, horsLigne, recharger };
+  return { data, erreur, chargement, occupe, horsLigne, recharger, parcours };
 }
 
 export { NOMS_JOURS as JOURS } from "./types";

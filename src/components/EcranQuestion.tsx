@@ -4,7 +4,9 @@ import Link from "next/link";
 import { useEffect, useRef, type ReactNode } from "react";
 import { BarreBas, Bouton } from "./Bouton";
 
-export const NB_ETAPES = 7;
+import { NB_ETAPES } from "@/lib/types";
+
+export { NB_ETAPES };
 
 export type NavigationQuestion = {
   suivant: () => void;
