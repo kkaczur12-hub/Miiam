@@ -1,0 +1,199 @@
+/* Le mur crème et sa branche existaient dans le premier écran. La photo du plat,
+   bien réelle et prise dans les jours visibles, ouvre le cadre à droite. */
+.scene {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: .8rem 1.25rem 2.45rem;
+  color: var(--color-sapin);
+  background: #e8dcc5 url("/fonds/fond-menu.jpg") right 12% / cover no-repeat;
+}
+
+.scene::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, transparent 72%, var(--color-creme) 100%),
+    linear-gradient(90deg, rgb(250 245 236 / 87%) 0%, rgb(250 245 236 / 82%) 39%, rgb(250 245 236 / 56%) 58%, transparent 82%);
+  pointer-events: none;
+}
+
+.photo {
+  position: absolute;
+  inset: 0 0 0 auto;
+  z-index: -2;
+  width: 77%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 54% 54%;
+  mask-image: linear-gradient(90deg, transparent 5%, rgb(0 0 0 / 60%) 44%, #000 72%);
+  transform-origin: 100% 58%;
+}
+
+.rail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: .5rem;
+}
+
+.surtitre {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 2rem;
+  font-size: .6875rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.surtitre svg { flex: 0 0 auto; }
+
+.preference {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 2.75rem;
+  padding: .375rem .65rem;
+  border: 1px solid rgb(19 58 43 / 20%);
+  border-radius: .65rem;
+  background: #faf5ec;
+  color: var(--color-sapin);
+  font-size: .8125rem;
+  font-weight: 700;
+}
+.preference:hover { background: white; }
+
+.intro { margin-top: .55rem; }
+.titre {
+  max-width: 13ch;
+  font-family: "Miiam Editorial", Georgia, serif;
+  font-size: clamp(2.33rem, 10.7vw, 3.75rem);
+  font-weight: 740;
+  line-height: .96;
+  letter-spacing: -.06em;
+}
+.titre span, .titre em { display: block; }
+.titre em {
+  color: var(--color-sapin-clair);
+  font-weight: 630;
+  font-style: normal;
+}
+
+.detail {
+  margin-top: .62rem;
+  max-width: 13rem;
+  line-height: 1.35;
+  font-size: .875rem;
+  font-weight: 600;
+  color: #274137;
+}
+
+.ticket {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid #dcd7c8;
+  border-radius: 1rem;
+  background: #fffcf5;
+  box-shadow: 0 14px 28px -17px rgb(19 58 43 / 34%), 0 2px 6px rgb(19 58 43 / 6%);
+}
+.ticketEntete { padding: .85rem .875rem .65rem; }
+.ticketMontants {
+  display: grid;
+  align-items: end;
+  grid-template-columns: minmax(0, 1fr) minmax(5.2rem, .51fr);
+  column-gap: .65rem;
+}
+.ticketTitre {
+  font-size: .6875rem;
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--color-sapin);
+}
+.ticketSomme {
+  margin-top: .2rem;
+  color: var(--color-sapin);
+  font-size: clamp(2.15rem, 8.9vw, 3.15rem);
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+.ticketCible {
+  border-inline-start: 1px solid #e6decc;
+  padding-inline-start: .65rem;
+  color: var(--color-sapin);
+}
+.ticketCible dt { font-size: .7rem; font-weight: 650; line-height: 1.2; color: #4b5c53; }
+.ticketCible dd { margin-top: .2rem; font-size: clamp(1.12rem, 4.7vw, 1.55rem); line-height: 1.05; }
+.ticketCaveat {
+  margin-top: .25rem;
+  color: #536158;
+  font-size: .71rem;
+  line-height: 1.38;
+}
+.ticketPied { border-top: 1px dashed #ded4c2; padding: .62rem .875rem 0; }
+.jauge {
+  overflow: hidden;
+  height: 5px;
+  border-radius: 2rem;
+  background: #e8dfce;
+}
+.jauge div { height: 100%; border-radius: inherit; transform-origin: left center; }
+.actions { margin-top: .75rem; }
+.actions a { touch-action: manipulation; }
+.fleche { display: inline-flex; }
+
+.etale {
+  font-family: "Miiam Editorial", Georgia, serif;
+  font-weight: 750;
+  letter-spacing: -.045em;
+}
+
+@media (min-width: 40rem) {
+  .scene { border-radius: 1rem 1rem 0 0; margin-top: 1.15rem; }
+  .scene, .ticketEntete, .ticketPied { padding-inline: 1.25rem; }
+  .detail { max-width: 15rem; }
+}
+
+@media (max-width: 22rem) {
+  .scene { padding-inline: 1rem; }
+  .ticketMontants { column-gap: .5rem; }
+  .ticketTitre { letter-spacing: .04em; }
+  .ticketSomme { font-size: clamp(1.85rem, 9.7vw, 2.15rem); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .photo { animation: entreePlat 690ms cubic-bezier(.15, .75, .2, 1) both; }
+  .titre span, .titre em { animation: leverLettre 470ms cubic-bezier(.17, .75, .21, 1) both; }
+  .titre em { animation-delay: 65ms; }
+  .ticket { animation: poserTicket 520ms 100ms cubic-bezier(.17, .75, .21, 1) both; }
+  .jauge div { animation: remplir 510ms 240ms cubic-bezier(.16, .7, .23, 1) both; transition: width 260ms ease; }
+  .fleche { animation: inviter 410ms 350ms ease-out both; transition: transform 180ms ease; }
+  .actions a:hover .fleche { transform: translateY(2px); }
+}
+
+@keyframes entreePlat {
+  from { transform: scale(1.08); opacity: .68; }
+  to { transform: scale(1); opacity: 1; }
+}
+@keyframes leverLettre {
+  from { opacity: .25; transform: translateY(9px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes poserTicket {
+  from { transform: translateY(10px); }
+  to { transform: none; }
+}
+@keyframes remplir {
+  from { transform: scaleX(.05); }
+  to { transform: scaleX(1); }
+}
+@keyframes inviter {
+  from { opacity: .65; transform: translateY(-3px); }
+  to { opacity: 1; transform: none; }
+}
