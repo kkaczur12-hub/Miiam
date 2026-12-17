@@ -8,7 +8,7 @@ export const FAQ_ITEMS = [
   {
     question: "Le prix affiché est-il celui que je paie en caisse ?",
     reponse:
-      "C’est une estimation du panier. Miiam part de prix moyens par ingrédient, les ajuste à l’enseigne et compte les paquets entiers à acheter, pas seulement les grammes dans l’assiette. Le total peut varier en magasin.",
+      "C’est une estimation du panier. Miiam part de prix de référence et compte les paquets entiers à acheter. Un coefficient permet d’estimer le même panier dans chaque enseigne. Ce ne sont ni les prix en direct ni les promotions de ton magasin.",
   },
   {
     question: "Est-ce que ça marche avec mon magasin ?",

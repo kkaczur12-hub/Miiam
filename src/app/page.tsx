@@ -7,6 +7,7 @@ import { SectionCTAFinal } from "@/components/SectionCTAFinal";
 import { SectionEnseignes } from "@/components/SectionEnseignes";
 import { FAQ_ITEMS, SectionFAQ } from "@/components/SectionFAQ";
 import { SectionHero } from "@/components/SectionHero";
+import { SectionPanierPreuve } from "@/components/SectionPanierPreuve";
 import { FORMULES_PRIX, SectionPrix } from "@/components/SectionPrix";
 import { SectionRecettesEnvie } from "@/components/SectionRecettesEnvie";
 import type { planifier } from "@/lib/planifier";
@@ -153,6 +154,7 @@ export default async function Accueil() {
         />
         {listeMagasins.length > 0 && <SectionEnseignes magasins={listeMagasins} />}
         <SectionCommentCaMarche />
+        <SectionPanierPreuve exemple={exemple} enseigne={moinsChere?.nom ?? ""} />
         {pourEnvie.length > 0 && <SectionRecettesEnvie recettes={pourEnvie} />}
         <SectionPrix />
         <SectionFAQ />

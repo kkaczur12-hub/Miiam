@@ -30,7 +30,7 @@ export function ComparateurMagasins({
 }: {
   comparaison: LigneComparaison[];
   magasinActuel: string | null;
-  onChangement: () => void;
+  onChangement: () => void | Promise<void>;
   compact?: boolean;
 }) {
   const [ouvert, setOuvert] = useState(!compact);
@@ -44,12 +44,19 @@ export function ComparateurMagasins({
   const dejaAuMoinsCher = actuel?.id === moinsCher.id;
 
   async function choisir(id: string) {
-    if (id === magasinActuel) return;
+    if (id === magasinActuel || enCours !== null) return;
     setEnCours(id);
-    ecrireReponses({ ...lireReponses(), magasin: id });
-    document.cookie = `miam_magasin=${id}; path=/; max-age=31536000; samesite=lax`;
-    await onChangement();
-    setEnCours(null);
+    try {
+      ecrireReponses({ ...lireReponses(), magasin: id });
+      try {
+        document.cookie = `miam_magasin=${id}; path=/; max-age=31536000; samesite=lax`;
+      } catch {
+        // Le choix reste dans le stockage utilisé par le menu.
+      }
+      await onChangement();
+    } finally {
+      setEnCours(null);
+    }
   }
 
   // En mode compact, on ne montre rien si la personne est déjà au moins cher ou si
@@ -65,7 +72,7 @@ export function ComparateurMagasins({
           <Pastille id={moinsCher.id} couleur={moinsCher.couleur} nom={moinsCher.nom} />
           <span className="min-w-0 flex-1">
             <span className="block font-semibold text-texte">
-              {dejaAuMoinsCher ? "Tu es déjà au moins cher" : "Comparer les enseignes"}
+              {dejaAuMoinsCher ? "Estimation la plus basse ici" : "Comparer les enseignes"}
             </span>
             <span className="block text-[0.9375rem] text-texte-doux">
               Voir ce panier dans les {comparaison.length} enseignes
@@ -89,15 +96,15 @@ export function ComparateurMagasins({
           {economie >= 3 && !dejaAuMoinsCher ? (
             <>
               <span className="block font-semibold text-texte">
-                {euros(economie, 0)} de moins chez {moinsCher.nom}
+                {euros(economie, 0)} de moins estimés chez {moinsCher.nom}
               </span>
               <span className="block text-[0.9375rem] text-texte-doux">
-                Le même panier y coûte {euros(moinsCher.total)}
+                Même panier estimé à {euros(moinsCher.total)}
               </span>
             </>
           ) : (
             <>
-              <span className="block font-semibold text-texte">Où faire ces courses</span>
+              <span className="block font-semibold text-texte">Comparer les estimations</span>
               <span className="block text-[0.9375rem] text-texte-doux">
                 Le même panier dans les {comparaison.length} enseignes
               </span>
@@ -134,7 +141,7 @@ export function ComparateurMagasins({
                       {m.nom}
                       {i === 0 && (
                         <span className="ml-2 rounded-full bg-sapin px-2 py-0.5 text-[0.625rem] font-bold uppercase tracking-wider text-creme">
-                          moins cher
+                          estimation basse
                         </span>
                       )}
                     </span>

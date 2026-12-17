@@ -1,0 +1,74 @@
+{
+  "source": "Insee",
+  "mesure": "Prix moyens mensuels au détail en France métropolitaine (euros par kilogramme)",
+  "mois": "2026-11",
+  "consulteLe": "2026-12-17",
+  "url": "https://www.insee.fr/fr/plan-du-site/famille-bdm/103157792",
+  "releves": [
+    {
+      "slug": "banane",
+      "serie": "000641432",
+      "prixKg": 2.1
+    },
+    {
+      "slug": "carotte",
+      "serie": "000641422",
+      "prixKg": 2.1
+    },
+    {
+      "slug": "champignon-de-paris",
+      "serie": "000641423",
+      "prixKg": 6.63
+    },
+    {
+      "slug": "citron",
+      "serie": "000641434",
+      "prixKg": 3.87
+    },
+    {
+      "slug": "courgette",
+      "serie": "000641425",
+      "prixKg": 2.89
+    },
+    {
+      "slug": "endive",
+      "serie": "000641426",
+      "prixKg": 4.34
+    },
+    {
+      "slug": "haricot-vert-frais",
+      "serie": "000641359",
+      "prixKg": 7.43
+    },
+    {
+      "slug": "oignon",
+      "serie": "000641427",
+      "prixKg": 2.82
+    },
+    {
+      "slug": "orange",
+      "serie": "000641365",
+      "prixKg": 2.8
+    },
+    {
+      "slug": "poire",
+      "serie": "000641369",
+      "prixKg": 3.99
+    },
+    {
+      "slug": "poireau",
+      "serie": "000641428",
+      "prixKg": 3.04
+    },
+    {
+      "slug": "pomme",
+      "serie": "000641367",
+      "prixKg": 3.14
+    },
+    {
+      "slug": "tomate",
+      "serie": "000641429",
+      "prixKg": 4.24
+    }
+  ]
+}

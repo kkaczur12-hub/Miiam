@@ -10,7 +10,8 @@ type Plan = ReturnType<typeof planifier>;
 
 let CACHE: {
   lundi: string;
-  nb: number;
+  catalogue: RecetteAvecIngredients[];
+  enseignes: Magasin[];
   valeur: { exemple: Plan | null; magasin: Magasin | undefined };
 } | null = null;
 
@@ -33,11 +34,13 @@ export function semaineVitrine(
   // dur vieillirait au premier changement de prix, et surtout il serait démenti par le
   // premier menu généré — c'est-à-dire trente secondes plus tard, sur la seule promesse
   // que ce produit vend.
+  if (!biblio.length || !listeMagasins.length) return { exemple: null, magasin: undefined };
+  const lundi = lundiCourant();
+  if (CACHE?.lundi === lundi && CACHE.catalogue === biblio && CACHE.enseignes === listeMagasins) return CACHE.valeur;
+
   const moinsChere = [...listeMagasins].sort((a, b) => a.coef_prix - b.coef_prix)[0];
   const coef = moinsChere?.coef_prix ?? 1;
   const catalogue = biblio.map((r) => ({ ...r, cout_portion: coutPortion(r, coef) }));
-  const lundi = lundiCourant();
-
   // On cherche la semaine la moins chère, on ne prend pas la première venue.
   //
   // Le budget demandé était 200 € : le moteur n'avait donc **aucune raison
@@ -61,8 +64,6 @@ export function semaineVitrine(
   // le déploiement, donc cinq menus recomposés à chaque visite donnaient cinq fois le
   // même chiffre — environ 200 ms de calcul par affichage de la seule page que voit
   // un pic de trafic TikTok.
-  if (CACHE?.lundi === lundi && CACHE.nb === biblio.length) return CACHE.valeur;
-
   let exemple: Plan | null = null;
   for (const budget of [30, 35, 40, 45, 50]) {
     const essai = planifier(
@@ -74,6 +75,6 @@ export function semaineVitrine(
     if (!exemple || essai.courses.resteAAcheter < exemple.courses.resteAAcheter) exemple = essai;
   }
   const valeur = { exemple, magasin: moinsChere };
-  CACHE = { lundi, nb: biblio.length, valeur };
+  CACHE = { lundi, catalogue: biblio, enseignes: listeMagasins, valeur };
   return valeur;
 }

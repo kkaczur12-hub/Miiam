@@ -1,4 +1,6 @@
 import bibliothequeFigee from "../../data/bibliotheque.json";
+import prixInsee from "../../data/prix/referentiel-insee.json";
+import { appliquerPrixReference } from "./prix-reference";
 import type { RecetteAvecIngredients } from "./courses";
 import type { Magasin } from "./types";
 
@@ -38,6 +40,7 @@ interface BibliothequeFigee {
 }
 
 const donnees = bibliothequeFigee as unknown as BibliothequeFigee;
+const recettesAuPrixDeReference = appliquerPrixReference(donnees.recettes, prixInsee.releves);
 
 /**
  * Indexé une seule fois par process, à la première demande.
@@ -47,7 +50,7 @@ const donnees = bibliothequeFigee as unknown as BibliothequeFigee;
  * leur position, donc un ordre instable donnerait deux menus différents au même profil.
  */
 const parSlug: Map<string, RecetteAvecIngredients> = new Map(
-  donnees.recettes.map((r) => [r.slug, r])
+  recettesAuPrixDeReference.map((r) => [r.slug, r])
 );
 
 /**
@@ -58,7 +61,7 @@ const parSlug: Map<string, RecetteAvecIngredients> = new Map(
  * bibliothèque redeviendrait distante, la signature n'aurait pas à rebouger.
  */
 export async function bibliotheque(): Promise<RecetteAvecIngredients[]> {
-  return donnees.recettes;
+  return recettesAuPrixDeReference;
 }
 
 export async function recetteParSlug(slug: string): Promise<RecetteAvecIngredients | null> {

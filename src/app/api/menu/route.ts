@@ -163,7 +163,7 @@ export async function POST(req: Request) {
 
   // La liste de courses est recalculée après les remplacements, sinon elle
   // décrirait un menu que la personne ne voit plus à l'écran.
-  const listeDe = (essais: Map<string, RecetteAvecIngredients> = new Map()) => {
+  const listeDe = (essais: Map<string, RecetteAvecIngredients> = new Map(), coefficient = coef) => {
     const pourCourses: RepasPourCourses[] = [];
     for (const j of joursFinaux)
       for (const p of j.repas) {
@@ -174,7 +174,7 @@ export async function POST(req: Request) {
         // annoncées comparaient deux listes qui ne mesuraient pas la même chose.
         if (rec) pourCourses.push({ recette: rec, portions: p.portions * coefAppetit });
       }
-    return construireListe(pourCourses, coef, stock);
+    return construireListe(pourCourses, coefficient, stock);
   };
   const courses = substitutions.size ? listeDe() : plan.courses;
 
@@ -297,23 +297,16 @@ export async function POST(req: Request) {
       else tempsEconomise += duree;
     }
 
-  // Le même panier, chiffré dans les neuf enseignes.
-  //
-  // Le calcul est exact, pas approché : le coefficient d'enseigne s'applique au prix
-  // au kilo, jamais aux quantités, et les quantités sont déjà arrondies au format
-  // d'achat. Le total est donc rigoureusement proportionnel au coefficient.
-  //
-  // On compare bien le MÊME panier — « ces courses-là, ailleurs » — et pas un autre
-  // menu qu'on aurait composé pour une autre enseigne. C'est la seule comparaison
-  // qui réponde à la question que se pose la personne devant son écran.
+  // On revalorise le même panier avec le coefficient de chaque enseigne.
+  // Le prix est arrondi par ligne ; multiplier le total déjà arrondi produit
+  // des écarts de centimes avec le ticket. Ce ne sont pas des prix en direct.
   const toutesEnseignes = await magasins();
-  const baseNationale = courses.resteAAcheter / coef;
   const comparaison = toutesEnseignes
     .map((m) => ({
       id: m.id,
       nom: m.nom,
       couleur: m.couleur,
-      total: Math.round(baseNationale * m.coef_prix * 100) / 100,
+      total: m.coef_prix === coef ? courses.resteAAcheter : listeDe(undefined, m.coef_prix).resteAAcheter,
     }))
     .sort((a, b) => a.total - b.total);
 
