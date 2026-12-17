@@ -3,7 +3,7 @@ export const FAQ_ITEMS = [
   {
     question: "Qu’est-ce qui est gratuit ?",
     reponse:
-      "Tu peux générer ton premier menu sans compte ni carte. Les deux premiers jours s’affichent en entier avec leurs prix. Une formule payante débloque le reste, les recettes détaillées et la liste de courses.",
+      "Tu peux générer ton premier menu sans compte ni carte. Tu vois les menus des deux premiers jours et leurs prix. Une formule payante débloque le reste, les recettes détaillées et la liste de courses.",
   },
   {
     question: "Le prix affiché est-il celui que je paie en caisse ?",

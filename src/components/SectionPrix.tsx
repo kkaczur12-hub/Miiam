@@ -121,7 +121,7 @@ export function SectionPrix() {
             </svg>
             <div>
               <p className="text-[1rem] font-bold text-sapin">Fais ton premier menu gratuitement.</p>
-              <p className="mt-0.5 text-sm text-texte-doux">Deux jours en entier, avec les prix. Pas de carte à sortir.</p>
+              <p className="mt-0.5 text-sm text-texte-doux">Deux jours de menus et leurs prix, sans carte.</p>
             </div>
           </div>
           <Link

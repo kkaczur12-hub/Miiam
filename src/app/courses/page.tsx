@@ -10,10 +10,10 @@ import { Icone } from "@/components/Icones";
 import { LogoMagasin } from "@/components/LogoMagasin";
 import { Mascotte } from "@/components/Mascotte";
 import { NotePrix } from "@/components/NotePrix";
+import { PreparationSemaine } from "@/components/PreparationSemaine";
 import { VideFrigo } from "@/components/VideFrigo";
 import { euros } from "@/lib/courses";
 import { ecrireCoches, estDebloque, lireCoches, lireSemaine, useMenu, viderCoches } from "@/lib/menu-client";
-import { rangerLesCourses, seConserve } from "@/lib/placard";
 import { LIBELLE_RAYON, ORDRE_RAYONS, type LigneCourses, type Rayon } from "@/lib/types";
 
 type Filtre = "a-prendre" | "tout" | "caddie";
@@ -60,7 +60,6 @@ export default function Courses() {
   const [articlesFrigo, setArticlesFrigo] = useState<
     { id: string; slug: string; nom: string; emoji: string }[]
   >([]);
-  const [range, setRange] = useState(false);
   const [filtre, setFiltre] = useState<Filtre>("a-prendre");
   const [rayonChoisi, setRayonChoisi] = useState<Rayon | "tous">("tous");
   const [annulation, setAnnulation] = useState<Annulation | null>(null);
@@ -165,9 +164,6 @@ export default function Courses() {
   const fini = achetables.length > 0 && reste.length === 0;
   const restantEstime = Math.round(reste.reduce((s, l) => s + l.prix, 0) * 100) / 100;
   const nbMarques = lignes.filter((l) => coches[l.ingredient_id]).length;
-  const reportables = lignes.filter(
-    (l) => aAcheter(l) && seConserve(l.rayon) && l.quantite_g > 0
-  ).length;
 
   const visibles = filtre === "tout"
     ? lignes
@@ -223,12 +219,6 @@ export default function Courses() {
     if (!annulation) return;
     sauvegarder(annulation.avant);
     setAnnulation(null);
-  }
-
-  function ranger() {
-    if (!semaine) return;
-    rangerLesCourses(semaine, lignes, courses.besoins ?? {}, courses.prisAuStock ?? {});
-    setRange(true);
   }
 
   async function partager() {
@@ -470,6 +460,18 @@ export default function Courses() {
           </div>
         </section>
 
+        {!horsLigne && (
+          <PreparationSemaine
+            key={semaine}
+            semaine={semaine}
+            lignes={lignes}
+            coches={coches}
+            besoins={courses.besoins ?? {}}
+            prisAuStock={courses.prisAuStock ?? {}}
+            disabled={occupe}
+          />
+        )}
+
         <section aria-labelledby="titre-placard-courses" className="mt-7 border-t border-trait pt-4">
           <h2 id="titre-placard-courses" className="scroll-mt-5 text-[1.25rem] text-sapin">Avant et après les courses</h2>
           {horsLigne ? (
@@ -483,29 +485,6 @@ export default function Courses() {
               <span aria-hidden="true"><Icone nom="coche" className="mt-0.5 h-4 w-4" /></span>
               <span>Ton stock couvre <strong>{euros(courses.economiePlacard)}</strong> de ce panier estimé.</span>
             </p>
-          )}
-
-          {reportables > 0 && (
-            <div className="mt-3 rounded-[0.875rem] border border-trait bg-carte p-4">
-              {range ? (
-                <p role="status" className="flex items-start gap-2 text-sm font-semibold leading-snug text-sapin">
-                  <span aria-hidden="true"><Icone nom="coche" className="h-5 w-5" /></span>
-                  Restes enregistrés pour la prochaine liste.
-                </p>
-              ) : (
-                <>
-                  <p className="text-sm font-bold text-sapin">Tes courses sont terminées&nbsp;?</p>
-                  <p className="mt-1 text-sm leading-snug text-texte-doux">
-                    Quand tu as terminé, Miiam estime ce qu’il reste des paquets qui se conservent
-                    pour ne pas te les faire racheter à la prochaine liste.
-                  </p>
-                  <button type="button" onClick={ranger} disabled={occupe} className={`${BOUTON} mt-3 w-full`}>
-                    <span aria-hidden="true"><Icone nom="panier" className="h-4 w-4" /></span>
-                    J’ai fait mes courses
-                  </button>
-                </>
-              )}
-            </div>
           )}
         </section>
 

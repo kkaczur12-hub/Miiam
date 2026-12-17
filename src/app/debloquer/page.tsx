@@ -7,6 +7,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { CarteConcours } from "@/components/Concours";
 import { Icone, type NomIcone } from "@/components/Icones";
 import { Logo } from "@/components/Logo";
+import { SectionFormulesVisuel } from "@/components/SectionFormulesVisuel";
 import {
   connecter,
   inscrire,
@@ -285,79 +286,33 @@ export default function Debloquer() {
         <Logo className="text-sapin" />
       </header>
 
-      <div className="mt-5 grid items-start gap-5 lg:mt-8 lg:grid-cols-[minmax(0,0.93fr)_minmax(0,1.07fr)] lg:gap-9">
-        <div>
-          <p className="flex items-center gap-2 text-[0.6875rem] font-bold tracking-[0.13em] uppercase">
+      <div className="mt-3 grid items-start gap-3 lg:mt-8 lg:grid-cols-[minmax(0,0.94fr)_minmax(0,1.06fr)] lg:gap-8">
+        <div className="min-w-0">
+          <p className="flex items-center gap-1.5 text-[0.6875rem] font-bold tracking-[0.12em] uppercase">
             <span className="h-2 w-2 rounded-full border border-sapin bg-[#d5fa79]" aria-hidden="true" />
             {reprise ? "Accès au menu" : "La semaine complète"}
           </p>
-          <h1 className="mt-2 text-[clamp(2.2rem,7.8vw,4.2rem)] leading-[1.01] font-semibold tracking-[-0.056em] text-balance" style={{ fontFamily: "var(--font-miiam-editorial, Georgia)" }}>
-            {reprise ? "Retrouve ton accès." : "Ton menu entier. Ta liste prête."}
+          <h1 className="mt-1 text-[clamp(1.95rem,7.3vw,4.2rem)] leading-[1.01] font-semibold tracking-[-0.056em] text-balance lg:mt-2" style={{ fontFamily: "var(--font-miiam-editorial, Georgia)" }}>
+            {reprise ? "Retrouve ton accès." : nbRepas > 0 ? "Ta semaine est prête." : "Ton menu entier."}
           </h1>
 
           {reprise ? (
             <p className="mt-2 max-w-[44ch] text-[0.9375rem] leading-relaxed text-texte-doux">
               Connecte-toi avec l’adresse du compte utilisé pour le paiement. Ce formulaire ne lance pas de nouveau paiement.
             </p>
-          ) : (
+          ) : doitPayer ? (
             <>
-              <div className="mt-4 grid overflow-hidden rounded-[0.875rem] border border-[#d9dfd0] bg-[#fffcf4]">
-                <div className="flex items-center gap-3 border-b border-[#d9dfd0] px-3.5 py-3 sm:px-4">
-                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-[#cadbc9] bg-[#edf2e4]" aria-hidden="true">
-                    <Icone nom="cadenasOuvert" className="h-4 w-4" />
-                  </span>
-                  <div>
-                    <h2 className="text-sm tracking-normal">Déjà gratuit</h2>
-                    <p className="mt-0.5 text-[0.8125rem] leading-snug text-texte-doux">
-                      Les deux premiers jours et le budget estimé.
-                    </p>
-                  </div>
-                </div>
-                <div className="p-3.5 sm:px-4">
-                  <h2 className="text-sm tracking-normal">{dejaActif ? "Inclus dans ton accès" : "Avec une formule"}</h2>
-                  <ul className="mt-2 space-y-1.5" role="list">
-                    {INCLUS.map(({ icone, texte }) => (
-                      <li key={texte} className="flex items-start gap-2 text-[0.8125rem] leading-snug">
-                        <span className="mt-[0.07rem] shrink-0 text-vert-vif" aria-hidden="true">
-                          <Icone nom={icone} className="h-4 w-4" />
-                        </span>
-                        {texte}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+              <p className="mt-1.5 text-[0.8125rem] leading-snug text-texte-doux sm:text-sm">
+                Deux jours de menus et leurs prix, sans carte.
+              </p>
+              <div className="mt-2.5 lg:mt-5" data-paywall-hero>
+                <SectionFormulesVisuel />
               </div>
-
-              {nbRepas > 0 && montantPanier !== undefined && Number.isFinite(montantPanier) && (
-                <div className="mt-3 flex min-w-0 items-center justify-between gap-3 rounded-[0.875rem] border border-[#d9dfd0] bg-[#edf0e3] px-3.5 py-2.5 sm:px-4">
-                  <div className="min-w-0">
-                    <p className="text-xs font-bold">{nbRepas} repas dans ton plan</p>
-                    <p className="mt-0.5 text-[0.8125rem] leading-snug text-texte-doux">
-                      Panier estimé {magasin ? `chez ${magasin}` : "pour la semaine"}{" "}
-                      <b className="whitespace-nowrap text-sapin">{euros(montantPanier)}</b>
-                    </p>
-                  </div>
-                  {photos.length > 0 && (
-                    <div className="hidden shrink-0 gap-1 min-[360px]:flex" aria-hidden="true">
-                      {photos.map((r) => (
-                        <Image
-                          key={r.id || r.slug}
-                          src={r.image_url!}
-                          alt=""
-                          width={36}
-                          height={36}
-                          className="h-8 w-8 rounded-md object-cover min-[410px]:h-9 min-[410px]:w-9"
-                        />
-                      ))}
-                    </div>
-                  )}
-                </div>
-              )}
             </>
-          )}
+          ) : null}
         </div>
 
-        <form className="min-w-0 space-y-4 rounded-[1rem] border border-[#d9dfd0] bg-[#fffcf4] p-3.5 sm:p-5" noValidate onSubmit={(e) => void soumettre(e)}>
+        <form className="min-w-0 space-y-3 rounded-[1rem] border border-[#d9dfd0] bg-[#fffcf4] p-3 sm:space-y-4 sm:p-5" noValidate onSubmit={(e) => void soumettre(e)}>
           {retour === "paiement-annule" && !dejaActif && (
             <p role="status" className="rounded-lg border border-[#e4d7b6] bg-[#fbf1db] px-3 py-2.5 text-[0.8125rem] leading-relaxed text-sapin">
               De retour de Stripe. Tu peux reprendre le paiement ou retourner à ton menu gratuit.
@@ -365,33 +320,44 @@ export default function Debloquer() {
           )}
 
           {doitPayer && (
-            <fieldset disabled={enCours} aria-describedby={incident?.cible === "formule" ? "debloquer-erreur" : "formule-info"}>
+            <fieldset
+              className="min-w-0"
+              disabled={enCours}
+              aria-describedby={incident?.cible === "formule" ? "debloquer-erreur" : "formule-info"}
+            >
               <legend className="flex items-center gap-2 text-base font-extrabold tracking-[-0.025em]">
                 <Numero n="1" /> Choisis ta formule
               </legend>
-              <p id="formule-info" className="mt-1 text-[0.8125rem] leading-snug text-texte-doux">
-                Même accès avec les trois formules. Sans période d’essai.
+              <p id="formule-info" className="mt-1 text-[0.75rem] leading-snug text-texte-doux sm:text-[0.8125rem]">
+                Même accès pour les trois formules. Sans période d’essai.
               </p>
-              <div className="mt-2.5 grid gap-1.5">
+              <div data-paywall-prices className="mt-2 grid grid-cols-3 gap-1.5 sm:gap-2">
                 {FORMULES.map((f, index) => (
-                  <label key={f.id} className="flex min-h-[3.1rem] cursor-pointer items-center gap-2.5 rounded-[0.625rem] border border-[#d6ded1] bg-[#fffdf8] px-3 py-2 text-sapin transition-colors hover:border-vert-vif has-checked:border-[#2f7d4f] has-checked:bg-[#edf5df] sm:gap-3">
-                    <input
-                      type="radio"
-                      name="formule"
-                      ref={index === 0 ? champFormule : undefined}
-                      value={f.id}
-                      checked={formule === f.id}
-                      aria-invalid={incident?.cible === "formule" || undefined}
-                      onChange={() => { setFormule(f.id); setIncident(null); }}
-                      className="h-[1.125rem] w-[1.125rem] shrink-0 accent-[#2f7d4f]"
-                    />
-                    <span className="flex min-w-0 flex-1 items-baseline justify-between gap-2">
-                      <span className="text-sm font-bold">{f.nom}</span>
-                      <span className="text-right leading-none">
-                        <strong className="chiffre text-[1.08rem] whitespace-nowrap">{f.prix}</strong>{" "}
-                        <span className="text-[0.75rem] text-texte-doux">{f.periode}</span>
-                      </span>
+                  <label
+                    key={f.id}
+                    data-paywall-plan={f.id}
+                    className={[
+                      "flex min-h-[5.375rem] min-w-0 cursor-pointer flex-col justify-center rounded-[0.625rem] border border-[#d6ded1] px-1.5 py-2 text-sapin transition-colors hover:border-vert-vif has-checked:border-[#2f7d4f] has-checked:bg-[#e6f4ce] sm:min-h-24 sm:px-3",
+                      f.id === "mensuel" ? "bg-[#faf3e6]" : f.id === "annuel" ? "bg-[#f2f3e5]" : "bg-[#faeee6]",
+                    ].join(" ")}
+                  >
+                    <span className="flex min-w-0 flex-wrap items-center justify-between gap-0.5 sm:gap-1">
+                      <span className="text-[0.6875rem] font-bold leading-tight sm:text-sm">{f.nom}</span>
+                      <input
+                        type="radio"
+                        name="formule"
+                        ref={index === 0 ? champFormule : undefined}
+                        value={f.id}
+                        checked={formule === f.id}
+                        aria-invalid={incident?.cible === "formule" || undefined}
+                        onChange={() => { setFormule(f.id); setIncident(null); }}
+                        className="h-3.5 w-3.5 shrink-0 accent-[#2f7d4f] sm:h-4 sm:w-4"
+                      />
                     </span>
+                    <strong className="chiffre mt-1.5 block text-[clamp(1.09rem,5.25vw,1.7rem)] leading-none whitespace-nowrap">
+                      {f.prix}
+                    </strong>
+                    <span className="mt-0.5 block text-[0.6875rem] leading-tight text-texte-doux sm:text-[0.75rem]">{f.periode}</span>
                   </label>
                 ))}
               </div>
@@ -399,6 +365,50 @@ export default function Debloquer() {
                 <p id="debloquer-erreur" role="alert" className={`mt-2 ${MESSAGE_ERREUR}`}>{incident.message}</p>
               )}
             </fieldset>
+          )}
+
+          {!reprise && (
+            <div className="grid gap-2.5 rounded-[0.75rem] border border-[#d9dfd0] bg-[#f7f5eb] p-3 sm:px-4">
+              <div>
+                <h2 className="text-[0.8125rem] tracking-normal">{dejaActif ? "Inclus dans ton accès" : "Ce que tu débloques"}</h2>
+                <ul className="mt-1.5 grid gap-1.5" role="list">
+                  {INCLUS.map(({ icone, texte }) => (
+                    <li key={texte} className="flex items-start gap-1.5 text-[0.75rem] leading-snug sm:text-[0.8125rem]">
+                      <span className="mt-[0.04rem] shrink-0 text-vert-vif" aria-hidden="true">
+                        <Icone nom={icone} className="h-3.5 w-3.5" />
+                      </span>
+                      {texte}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {nbRepas > 0 && montantPanier !== undefined && Number.isFinite(montantPanier) && (
+                <div className="flex min-w-0 items-center justify-between gap-2 border-t border-[#d9dfd0] pt-2">
+                  <div className="min-w-0">
+                    <p className="text-[0.75rem] font-bold">{nbRepas} repas dans ton plan</p>
+                    <p className="mt-0.5 text-[0.75rem] leading-snug text-texte-doux">
+                      Panier de courses estimé {magasin ? `chez ${magasin}` : "pour la semaine"}{" "}
+                      <b className="whitespace-nowrap text-sapin">{euros(montantPanier)}</b>
+                    </p>
+                  </div>
+                  {photos.length > 0 && (
+                    <div className="hidden shrink-0 gap-1 min-[360px]:flex" aria-hidden="true">
+                      {photos.slice(0, 2).map((r) => (
+                        <Image
+                          key={r.id || r.slug}
+                          src={r.image_url!}
+                          alt=""
+                          width={36}
+                          height={36}
+                          className="h-7 w-7 rounded-md object-cover min-[410px]:h-8 min-[410px]:w-8"
+                        />
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
           )}
 
           <fieldset disabled={enCours} className="min-w-0">
