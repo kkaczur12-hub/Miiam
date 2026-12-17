@@ -29,7 +29,7 @@ const caveat = Caveat({
 export const metadata: Metadata = {
   title: "Miiam — ton menu de la semaine en 30 secondes",
   description:
-    "Ton menu de la semaine, le coût affiché en gros, les macros exactes et la liste de courses triée par rayon. Adapté à ton magasin.",
+    "Ton menu de la semaine, le coût affiché en gros, les repères nutritionnels et la liste de courses triée par rayon. Adapté à ton magasin.",
   manifest: "/manifest.webmanifest",
   icons: {
     icon: [
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     statusBarStyle: "default",
   },
   openGraph: {
-    title: "Miiam — je mange bien toute la semaine pour 12 €",
+    title: "Miiam — tes menus, ton budget",
     description: "Ton menu de la semaine en 30 secondes, avec le prix et la liste de courses.",
     type: "website",
   },

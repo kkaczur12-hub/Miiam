@@ -116,16 +116,28 @@ export function Confettis({ actif }: { actif: boolean }) {
 }
 
 const CLE_FETE = "miam.feter";
+let feteEnMemoire = false;
 
-/** Appelé par l'écran de génération : la prochaine ouverture du menu sera fêtée. */
+/** Une décoration ne doit jamais bloquer la navigation. */
 export function demanderConfettis() {
-  if (typeof window !== "undefined") window.sessionStorage.setItem(CLE_FETE, "1");
+  if (typeof window === "undefined") return;
+  feteEnMemoire = true;
+  try {
+    window.sessionStorage.setItem(CLE_FETE, "1");
+  } catch {
+    // Une navigation interne conserve le signal en mémoire.
+  }
 }
 
-/** Consomme la demande — une seule fois, d'où le retrait immédiat. */
 export function consommerConfettis(): boolean {
   if (typeof window === "undefined") return false;
-  const veut = window.sessionStorage.getItem(CLE_FETE) === "1";
-  if (veut) window.sessionStorage.removeItem(CLE_FETE);
-  return veut;
+  const enMemoire = feteEnMemoire;
+  feteEnMemoire = false;
+  try {
+    const veut = window.sessionStorage.getItem(CLE_FETE) === "1";
+    if (veut) window.sessionStorage.removeItem(CLE_FETE);
+    return enMemoire || veut;
+  } catch {
+    return enMemoire;
+  }
 }

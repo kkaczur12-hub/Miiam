@@ -1,51 +1,30 @@
 import Link from "next/link";
 import { Mascotte } from "@/components/Mascotte";
-import { ApparitionScroll } from "@/components/ApparitionScroll";
+import s from "./ParcoursLanding.module.css";
 
-/**
- * Le rappel d'action final : un bloc sapin qui tranche avec le crème du reste
- * de la page, pour que le dernier geste avant le pied de page soit sans
- * ambiguïté. Un seul bouton, qui mène au tunnel — jamais de formulaire ici.
- */
 export function SectionCTAFinal() {
   return (
-    <section className="mx-auto w-full max-w-6xl px-5 py-10 sm:px-8">
-      <ApparitionScroll className="relative overflow-hidden rounded-carte bg-sapin px-6 py-10 sm:px-14 sm:py-14">
-        <div className="relative z-10 flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <h2 className="text-[1.875rem] leading-tight text-creme sm:text-[2.25rem]">
-              Ta semaine est prête.
-            </h2>
-            <p className="manuscrit mt-1 text-[1.5rem] text-creme/80">
-              Il ne reste plus qu&apos;à cuisiner.
-            </p>
-
-            <Link
-              href="/commencer"
-              className="mt-6 flex h-14 w-full max-w-xs items-center justify-center gap-2 rounded-full bg-creme font-semibold text-sapin transition-transform active:scale-[0.985]"
-            >
-              Commencer gratuitement
-              <svg
-                viewBox="0 0 24 24"
-                className="h-5 w-5"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden
-              >
-                <path d="M5 12h14M13 6l6 6-6 6" />
-              </svg>
-            </Link>
-          </div>
-
-          {/* La variante à contour crème, obligatoire ici : le fond est vert sapin, et la
-              pose normale s'y noierait — seul le corps crème surnage, l'anse disparaît.
-              Masquée sur téléphone, où l'espace va au bouton. */}
-          <Mascotte pose="neutre-clair" taille="grande" className="hidden shrink-0 sm:block" />
+    <section className={s.fin} aria-labelledby="titre-action">
+      <div className={s.fond}>
+        <div className={s.panier} aria-hidden="true">
+          <svg viewBox="0 0 220 166" fill="none" stroke="currentColor" strokeLinecap="round" strokeWidth="3.5">
+            <path d="M37 69 21 59m26-3-7-13M32 84l-15-1m158-48 5-15m7 25 14-10m-9 24 16-2" />
+            <path d="M63 152q35 8 95 1" opacity=".55" />
+          </svg>
+          <Mascotte pose="neutre-clair" taille="grande" />
         </div>
-      </ApparitionScroll>
+        <div className={s.texte}>
+          <h2 id="titre-action">On mange quoi <span>lundi&nbsp;?</span></h2>
+          <Link href="/commencer" className={s.bouton}>
+            Créer mon menu
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M4 12h16M14 6l6 6-6 6" />
+            </svg>
+          </Link>
+          <p>2 jours de menus gratuits · Sans carte</p>
+        </div>
+      </div>
     </section>
   );
 }

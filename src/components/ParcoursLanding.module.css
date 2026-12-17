@@ -1,0 +1,218 @@
+.parcours, .fin {
+  --citron: #d5fa79;
+  --papier: var(--color-creme);
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  color: var(--color-sapin);
+}
+
+.parcours {
+  position: relative;
+  padding-block: 2rem;
+  scroll-margin-top: 2rem;
+}
+
+.entete p {
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.entete h2, .texte h2 {
+  font-size: clamp(2rem, 6vw, 3.65rem);
+  margin-top: .5rem;
+  line-height: 1.08;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+
+.etapes {
+  display: grid;
+  margin-top: 1.75rem;
+}
+
+.etapes li {
+  border-top: 1px solid rgb(19 58 43 / 18%);
+  display: grid;
+  align-items: center;
+  grid-template-columns: min(25vw, 7rem) 1fr;
+  padding-block: 1.5rem;
+  gap: clamp(.85rem, 4vw, 1.5rem);
+}
+
+.etapes svg {
+  width: 100%;
+  height: auto;
+}
+
+.etapes h3 {
+  font-size: clamp(1.075rem, 3.4vw, 1.45rem);
+  line-height: 1.18;
+  letter-spacing: -.04em;
+}
+
+.etapes h3 span {
+  color: var(--color-vert-vif);
+  font-size: .85em;
+  font-variant-numeric: tabular-nums;
+}
+
+.etapes p {
+  color: var(--color-texte-doux);
+  line-height: 1.48;
+  font-size: .9375rem;
+  margin-top: .45rem;
+  text-wrap: pretty;
+}
+
+/* Case native : la pause fonctionne même sans JavaScript. */
+.pause, .controle { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pause, .controle {
+    display: grid;
+    place-items: center;
+    position: absolute;
+    top: 1.15rem;
+    right: 1.25rem;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+  }
+
+  .pause { opacity: 0; cursor: pointer; z-index: 1; }
+  .controle { border: 1px solid rgb(19 58 43 / 20%); }
+  .pause:focus-visible + .controle { outline: 2px solid currentColor; outline-offset: 3px; }
+  .pause:hover + .controle { background: var(--citron); }
+  .controle path:last-child, .pause:checked + .controle path:first-child { display: none; }
+  .pause:checked + .controle path:last-child { display: block; }
+
+  .curseur { animation: ajuster 6s ease-in-out infinite; }
+  .couvercle { animation: soulever 6s ease-in-out infinite; transform-origin: 72px 61px; }
+  .fumee { animation: echapper 6s ease-in-out infinite; }
+  .coche {
+    stroke-dasharray: 1;
+    animation: cocher 6s ease-in-out infinite;
+  }
+  .coche:nth-last-child(2) { animation-delay: .32s; }
+  .coche:last-child { animation-delay: .64s; }
+  .pause:checked ~ .etapes * { animation-play-state: paused; }
+}
+
+/* Trois temps sur une mesure commune : curseur, vapeur, puis ticket coché. */
+@keyframes ajuster {
+  0%, 27%, 100% { transform: translateX(0); }
+  9% { transform: translateX(22px); }
+  19% { transform: translateX(-18px); }
+}
+
+@keyframes soulever {
+  0%, 30%, 59%, 100% { transform: translateY(0); }
+  39%, 48% { transform: translateY(-17px) rotate(7deg); }
+}
+
+@keyframes echapper {
+  0%, 33%, 57%, 100% { opacity: 0; transform: translateY(22px); }
+  43% { opacity: 1; transform: translateY(16px); }
+  54% { opacity: 0; transform: translateY(-9px); }
+}
+
+@keyframes cocher {
+  0%, 57% { stroke-dashoffset: 1; }
+  63%, 86% { stroke-dashoffset: 0; }
+  91%, 100% { stroke-dashoffset: -1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fumee { display: none; }
+}
+
+.fin { padding-block: 2.5rem; }
+
+.fond {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: .75rem;
+  padding: 2rem 1rem 2.5rem;
+  background: var(--color-sapin);
+  color: var(--papier);
+  text-align: center;
+  border-radius: 1.5rem;
+}
+
+.panier {
+  display: grid;
+  place-items: center;
+  position: relative;
+  width: 7rem;
+  aspect-ratio: 220 / 166;
+  flex-shrink: 0;
+  color: var(--citron);
+}
+
+.panier svg { position: absolute; width: 100%; }
+.panier img { position: absolute; max-height: 80%; transform: rotate(7deg); }
+
+.texte { width: 100%; }
+.texte h2 span { color: var(--citron); white-space: nowrap; }
+
+.bouton {
+  margin: 1.5rem auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 3.5rem;
+  max-width: 20rem;
+  padding: .8rem 1rem;
+  color: var(--color-sapin);
+  background: var(--citron);
+  border-radius: .875rem;
+  font-weight: 700;
+  transition: background-color .18s ease, transform .18s ease;
+}
+
+.bouton svg { transition: transform .18s ease; }
+.bouton:hover { background: #e1ffa0; }
+.bouton:hover svg { transform: translateX(3px); }
+.bouton:active { transform: scale(.98); }
+.bouton:focus-visible { outline: 2px solid var(--papier); outline-offset: 4px; }
+
+.texte p {
+  color: rgb(250 245 236 / 87%);
+  font-size: .8125rem;
+  margin-top: .8rem;
+  text-wrap: balance;
+}
+
+@media (min-width: 40rem) {
+  .parcours, .fin { padding-inline: 2rem; }
+  .parcours { padding-block: 4rem; }
+  .controle, .pause { right: 2rem; top: 4rem; }
+  .entete { text-align: center; }
+  .etapes { margin-top: 2.75rem; }
+  .etapes li { gap: 2rem; }
+  .etapes p { font-size: 1rem; }
+  .fond {
+    gap: 1rem;
+    text-align: left;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    padding: clamp(2.5rem, 6vw, 4.5rem);
+  }
+  .panier { width: clamp(10rem, 24vw, 15rem); }
+  .texte { width: auto; }
+  .bouton { margin-left: 0; }
+  .texte p { max-width: 20rem; text-align: center; }
+}
+
+@media (min-width: 50rem) {
+  .etapes { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+  .etapes li { display: flex; flex-direction: column; padding: 1.25rem 0 0; gap: 1.5rem; text-align: center; }
+  .etapes svg { max-width: 10.25rem; }
+  .etapes p { max-width: 21rem; margin-inline: auto; }
+}

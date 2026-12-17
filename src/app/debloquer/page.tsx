@@ -75,7 +75,7 @@ const FORMULES = [
     prix: "79 €",
     periode: "une fois",
     semaine: "payé une seule fois",
-    equivalent: "rentabilisé en 2 ans",
+    equivalent: "sans renouvellement",
   },
 ] as const;
 

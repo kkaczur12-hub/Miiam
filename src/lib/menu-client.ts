@@ -513,8 +513,7 @@ interface CacheMenu {
  *
  * La signature est l'ensemble des entrées du calcul. Si elle correspond, le
  * contenu est exact et on peut peindre l'écran immédiatement, sans attendre le
- * réseau. Si elle diffère, le cache est périmé : on ne l'affiche que si le réseau
- * est vraiment tombé, et l'écran le dit alors franchement.
+ * réseau. Si elle diffère, le cache ne correspond plus aux choix ou à l’accès et reste masqué.
  */
 function lireCacheMenu(): CacheMenu | null {
   if (typeof window === "undefined") return null;
@@ -567,14 +566,16 @@ export function useMenu() {
     const signature = `${corps}|${estDebloque() ? "debloque" : "verrouille"}`;
     setOccupe(true);
     if (!silencieux) setChargement(true);
+    let requeteAAbouti = false;
     try {
       const r = await fetch("/api/menu", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: corps,
       });
+      requeteAAbouti = true;
       const json = await r.json();
-      if (!r.ok) throw new Error(json.erreur ?? "Génération impossible");
+      if (!r.ok) throw new Error(typeof json.erreur === "string" ? json.erreur : "Génération impossible");
       const reponse = json as ReponseMenu;
       setData(reponse);
       setErreur(null);
@@ -591,15 +592,21 @@ export function useMenu() {
         Object.values(reponse.recettes).map((r) => r.titre)
       );
     } catch (e) {
-      // Réseau tombé. Un menu de la veille vaut infiniment mieux qu'un écran vide
-      // quand on est devant le rayon : on le montre, et on le signale.
       const cache = lireCacheMenu();
-      if (cache) {
+      if (!requeteAAbouti && cache?.signature === signature) {
         setData(cache.reponse);
         setHorsLigne(true);
         setErreur(null);
       } else {
-        setErreur((e as Error).message);
+        setData(null);
+        setHorsLigne(false);
+        setErreur(
+          !requeteAAbouti
+            ? "Connexion indisponible. Réessaie sans refaire tes choix."
+            : e instanceof Error && !(e instanceof SyntaxError)
+              ? e.message
+              : "Le menu n’a pas pu être chargé. Réessaie dans un instant."
+        );
       }
     } finally {
       setChargement(false);
@@ -621,7 +628,8 @@ export function useMenu() {
     charger(Boolean(cache && exact));
   }, [charger]);
 
-  return { data, erreur, chargement, occupe, horsLigne, recharger: () => charger(true) };
+  const recharger = useCallback(() => charger(true), [charger]);
+  return { data, erreur, chargement, occupe, horsLigne, recharger };
 }
 
 export { NOMS_JOURS as JOURS } from "./types";
