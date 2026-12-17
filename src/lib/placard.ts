@@ -67,34 +67,104 @@ export type Placard = Record<string, number>;
  * On garde donc deux photos : le stock **d'avant** la semaine rangée, qui reste celui
  * de cette semaine-là, et celui **d'après**, qui ne vaut qu'à partir de la suivante.
  */
-interface PlacardDate {
+export interface ProduitReport {
+  id: string;
+  nom: string;
+  emoji: string;
+  grammes: number;
+  /** L'unité interne des volumes est le millilitre. */
+  unite?: "ml";
+}
+
+interface PlacardOrigine {
   semaine: string;
   avant: Placard;
   apres: Placard;
+  report?: ProduitReport[];
+}
+
+interface PlacardDate extends PlacardOrigine {
+  /** Dernière photo, sans chaînage d'annulations. null = premier report. */
+  precedent?: PlacardOrigine | null;
 }
 
 const CLE_DATE = "miam.placard.v2";
 
-function lireDate(): PlacardDate | null {
+function lundiValide(iso: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return false;
+  const jour = new Date(`${iso}T12:00:00Z`);
+  return !Number.isNaN(jour.getTime()) && jour.toISOString().slice(0, 10) === iso && jour.getUTCDay() === 1;
+}
+
+function validerStock(v: unknown): Placard | null {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return null;
+  return Object.fromEntries(
+    Object.entries(v).filter(([, n]) => typeof n === "number" && Number.isFinite(n) && n > 0),
+  );
+}
+
+function validerProduits(v: unknown): ProduitReport[] | undefined {
+  if (!Array.isArray(v)) return undefined;
+  const produits: ProduitReport[] = [];
+  const vus = new Set<string>();
+  for (const p of v) {
+    if (!p || typeof p !== "object" || typeof p.id !== "string" || !p.id || vus.has(p.id) ||
+      typeof p.nom !== "string" || !p.nom || typeof p.emoji !== "string" ||
+      !Number.isInteger(p.grammes) || p.grammes < 5 || p.grammes > 50_000 ||
+      (p.unite !== undefined && p.unite !== "ml")
+    ) return undefined;
+    vus.add(p.id);
+    produits.push({ id: p.id, nom: p.nom, emoji: p.emoji, grammes: p.grammes, ...(p.unite === "ml" ? { unite: "ml" } : {}) });
+  }
+  return produits.length > 0 ? produits : undefined;
+}
+
+function validerDate(v: unknown): PlacardOrigine | null {
+  if (!v || typeof v !== "object" || !("semaine" in v) || typeof v.semaine !== "string" || !lundiValide(v.semaine)) return null;
+  const avant = validerStock("avant" in v ? v.avant : null);
+  const apres = validerStock("apres" in v ? v.apres : null);
+  if (!avant || !apres) return null;
+  const report = validerProduits("report" in v ? v.report : null);
+  return { semaine: v.semaine, avant, apres, ...(report ? { report } : {}) };
+}
+
+function lireDate(brut = stockage.getItem(CLE_DATE)): PlacardDate | null {
   try {
-    const v = JSON.parse(stockage.getItem(CLE_DATE) ?? "null") as PlacardDate | null;
-    return v && typeof v.semaine === "string" ? v : null;
+    const valeur: unknown = JSON.parse(brut ?? "null");
+    const v = validerDate(valeur);
+    if (!v || !valeur || typeof valeur !== "object" || !("precedent" in valeur)) return v;
+    if (valeur.precedent === null) return { ...v, precedent: null };
+    const precedent = validerDate(valeur.precedent);
+    return precedent && precedent.semaine < v.semaine ? { ...v, precedent } : v;
   } catch {
     return null;
   }
+}
+
+function lireStockAncien(brut = stockage.getItem(CLE)): Placard {
+  try {
+    return validerStock(JSON.parse(brut ?? "{}")) ?? {};
+  } catch {
+    return {};
+  }
+}
+
+function stockPourDate(d: PlacardDate, semaine: string): Placard {
+  if (semaine < d.semaine && d.precedent) {
+    // Quand B est préparée à l'avance, sa photo d'avant contient les restes
+    // de A. Revoir A ne doit pas lui déduire ses propres restes.
+    return semaine > d.precedent.semaine ? d.precedent.apres : d.precedent.avant;
+  }
+  return semaine > d.semaine ? d.apres : d.avant;
 }
 
 /** Le stock disponible pour une semaine donnée. */
 export function lirePlacardPour(semaine: string): Placard {
   if (typeof window === "undefined") return {};
   const d = lireDate();
-  if (d) return semaine > d.semaine ? d.apres : d.avant;
+  if (d) return stockPourDate(d, semaine);
   // L'ancien format, un stock sans date : on le prend tel quel.
-  try {
-    return JSON.parse(stockage.getItem(CLE) ?? "{}");
-  } catch {
-    return {};
-  }
+  return lireStockAncien();
 }
 
 /** Le stock le plus récent, pour l'afficher dans les préférences. */
@@ -163,7 +233,8 @@ export function restesApresCourses(
 export function lireVideFrigo(): string[] {
   if (typeof window === "undefined") return [];
   try {
-    return JSON.parse(stockage.getItem(CLE_FRIGO) ?? "[]");
+    const v: unknown = JSON.parse(stockage.getItem(CLE_FRIGO) ?? "[]");
+    return Array.isArray(v) ? v.filter((id): id is string => typeof id === "string") : [];
   } catch {
     return [];
   }
@@ -206,4 +277,75 @@ export function rangerLesCourses(
     stockage.removeItem(CLE);
   } catch {}
   return apres;
+}
+
+
+function lireBrouillon() {
+  const date = stockage.getItem(CLE_DATE);
+  const ancien = stockage.getItem(CLE);
+  const frigo = stockage.getItem(CLE_FRIGO);
+  return { date, ancien, empreinte: JSON.stringify([date, ancien, frigo]) };
+}
+
+function reportPersistant(date: string | null): boolean {
+  if (date === null || typeof window === "undefined") return false;
+  try {
+    // Lecture seule : le wrapper reste responsable de toute écriture et
+    // l'état mémoire marche même si le navigateur bloque le stockage.
+    return window.localStorage.getItem(CLE_DATE) === date;
+  } catch {
+    return false;
+  }
+}
+
+/** Un report n'a d'effet que sur les semaines ouvertes après cette date. */
+export function lirePreparationSemaine(semaine: string) {
+  const { date, ancien, empreinte } = lireBrouillon();
+  const d = lireDate(date);
+  const courant = d?.semaine === semaine ? d : null;
+  return {
+    empreinte,
+    dernier: d?.semaine ?? null,
+    avant: d ? stockPourDate(d, semaine) : lireStockAncien(ancien),
+    report: courant?.report ?? null,
+    persistant: reportPersistant(date),
+    annulationPossible: !!courant?.report && courant.precedent !== undefined,
+  };
+}
+
+/**
+ * Le report enregistre en une seule écriture la photo d'avant et celle d'après.
+ * La liste actuelle continue à lire la photo d'avant, y compris si on la recharge.
+ */
+export function enregistrerPreparationSemaine(
+  semaine: string,
+  empreinte: string,
+  apres: Placard,
+  produits: readonly ProduitReport[],
+): boolean {
+  if (typeof window === "undefined" || !lundiValide(semaine)) return false;
+  const brouillon = lireBrouillon();
+  if (empreinte !== brouillon.empreinte) return false;
+  const d = lireDate(brouillon.date);
+  if (d && d.semaine >= semaine) return false;
+  const report = validerProduits(produits);
+  const stock = validerStock(apres);
+  if (!report || !stock || report.some((p) => p.grammes > (Object.hasOwn(stock, p.id) ? stock[p.id] : 0))) return false;
+  const avant = d?.apres ?? lireStockAncien(brouillon.ancien);
+  const precedent = d ? validerDate(d) : null;
+  stockage.setItem(CLE_DATE, JSON.stringify({ semaine, avant, apres: stock, report, precedent } satisfies PlacardDate));
+  // L'ancien stock reste intact. Si c'est le premier report, undo y revient.
+  return true;
+}
+
+/** Ne jamais remettre un ancien placard par-dessus un report plus récent. */
+export function annulerPreparationSemaine(semaine: string, empreinte: string): boolean {
+  if (typeof window === "undefined") return false;
+  const brouillon = lireBrouillon();
+  if (empreinte !== brouillon.empreinte) return false;
+  const d = lireDate(brouillon.date);
+  if (!d || d.semaine !== semaine || !d.report || d.precedent === undefined) return false;
+  if (d.precedent) stockage.setItem(CLE_DATE, JSON.stringify(d.precedent));
+  else stockage.removeItem(CLE_DATE);
+  return true;
 }
