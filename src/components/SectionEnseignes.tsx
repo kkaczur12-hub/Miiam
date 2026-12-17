@@ -17,7 +17,7 @@ export function SectionEnseignes({ magasins }: { magasins: Magasin[] }) {
         id="enseignes-titre"
         className="text-center text-[0.8125rem] font-semibold uppercase tracking-[0.14em] text-texte-doux"
       >
-        Le même panier comparé dans ces 9 enseignes
+        Le même panier estimé dans ces {magasins.length} enseignes
       </p>
       <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-7 gap-y-6 sm:gap-x-10">
         {magasins.map((m) => (
