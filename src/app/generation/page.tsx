@@ -9,7 +9,7 @@ import { Mascotte } from "@/components/Mascotte";
 const ETAPES = [
   "Analyse de ton budget",
   "Création de ton plan de repas",
-  "Génération de ta liste de courses",
+  "Calcul du panier estimé",
 ];
 
 /**
@@ -38,12 +38,13 @@ export default function Generation() {
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center px-8">
       <Logo className="h-7 w-auto text-sapin opacity-60" />
+      <h1 className="sr-only">On prépare ton menu</h1>
 
       {/* Les quatre secondes d'attente sont volontaires : elles donnent au résultat le
           poids d'un travail. Autant les meubler avec quelqu'un plutôt qu'avec du vide. */}
       <Mascotte pose="content" taille="grande" className="mt-8" />
 
-      <div className="mt-12 w-full max-w-xs space-y-5">
+      <div className="mt-12 w-full max-w-xs space-y-5" role="status" aria-label="Préparation de ton menu">
         {ETAPES.map((texte, i) => {
           const faite = i < etape;
           const enCours = i === etape;
@@ -79,7 +80,7 @@ function Pastille({ faite, enCours }: { faite: boolean; enCours: boolean }) {
   if (enCours)
     return (
       <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-2 border-menthe-trait">
-        <span className="h-3 w-3 animate-spin rounded-full border-2 border-sapin border-t-transparent" />
+        <span className="h-3 w-3 motion-safe:animate-spin rounded-full border-2 border-sapin border-t-transparent" />
       </span>
     );
 

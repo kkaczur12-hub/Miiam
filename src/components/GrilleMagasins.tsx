@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState, useTransition } from "react";
 import { lireReponses, ecrireReponses } from "@/lib/reponses";
 import { suivre } from "@/lib/suivi";
 import type { Magasin } from "@/lib/types";
@@ -13,8 +13,7 @@ import type { Magasin } from "@/lib/types";
 const EXTENSION: Record<string, string> = {};
 
 /**
- * Écran 1. La page d'accueil EST le choix du magasin : pas de présentation,
- * pas de navigation. On touche un logo et on est parti.
+ * Premier écran du questionnaire. Un tap sur un logo suffit pour continuer.
  *
  * Les enseignes gardent leur vraie couleur sur une carte blanche. C'est le seul
  * endroit du produit où la palette est brisée, et c'est voulu : ce sont les
@@ -32,37 +31,52 @@ export function GrilleMagasins({
   retour?: string;
 }) {
   const router = useRouter();
+  const [navigationEnCours, naviguer] = useTransition();
+  const choixEnCours = useRef(false);
   const [choisi, setChoisi] = useState<string | null>(null);
   // Les enseignes dont le logo n'a pas pu être chargé : on retombe alors sur le
   // monogramme, jamais sur une icône d'image cassée.
   const [sansLogo, setSansLogo] = useState<Record<string, true>>({});
 
+  useEffect(() => {
+    // En cas de retour ou de transition interrompue, la grille redevient cliquable.
+    if (navigationEnCours || choisi === null) return;
+    choixEnCours.current = false;
+    setChoisi(null);
+  }, [choisi, navigationEnCours]);
+
   function choisir(id: string) {
+    // Le ref agit dès le premier tap, même avant le rendu qui désactive les boutons.
+    if (choixEnCours.current) return;
+    choixEnCours.current = true;
     setChoisi(id);
     try {
       ecrireReponses({ ...lireReponses(), magasin: id });
     } catch {
-      // Stockage bloqué (navigation privée stricte) : le cookie ci-dessous porte
-      // quand même le choix, et le tunnel ne doit pas mourir sur son premier écran.
+      // Si le navigateur refuse les cookies, le choix reste dans le stockage client.
     }
     // Doublé en cookie : les pages rendues côté serveur (la fiche recette) doivent
     // pouvoir appliquer le coefficient de l'enseigne. Sans ça, un plat affiché à
     // 2,20 € dans le menu apparaît à 2,59 € sur sa fiche, et le prix perd toute crédibilité.
-    document.cookie = `miam_magasin=${id}; path=/; max-age=31536000; samesite=lax`;
+    try {
+      document.cookie = `miam_magasin=${id}; path=/; max-age=31536000; samesite=lax`;
+    } catch {
+      // Les cookies ne doivent pas empêcher d'ouvrir la question suivante.
+    }
     if (!retour) suivre("magasin");
-    // Un battement pour que la sélection soit visible avant la transition.
-    setTimeout(() => router.push(retour ?? "/q/1"), 160);
+    naviguer(() => router.push(retour ?? "/q/1"));
   }
 
   return (
-    <div className="grid grid-cols-3 gap-3">
+    <div className="grid grid-cols-3 gap-3" aria-busy={choisi !== null}>
       {magasins.map((m) => (
         <button
           key={m.id}
           type="button"
           onClick={() => choisir(m.id)}
           aria-label={`Faire mes courses chez ${m.nom}`}
-          className={`flex aspect-square flex-col items-center justify-center rounded-douce border bg-carte p-2 shadow-carte transition-all active:scale-[0.97] ${
+          disabled={choisi !== null}
+          className={`flex aspect-square flex-col items-center justify-center rounded-douce border bg-carte p-2 shadow-carte transition-all enabled:active:scale-[0.97] ${
             choisi === m.id ? "border-sapin ring-2 ring-sapin" : "border-trait"
           }`}
         >

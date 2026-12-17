@@ -1,51 +1,123 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { use, useEffect, useState } from "react";
-import { Choix, EcranQuestion, NB_ETAPES } from "@/components/EcranQuestion";
+import { use, useEffect, useRef, useState, useTransition } from "react";
+import { BarreProgression, Choix, EcranQuestion, NB_ETAPES, type NavigationQuestion } from "@/components/EcranQuestion";
 import { Icone } from "@/components/Icones";
 import { bascule, useReponses } from "@/lib/reponses";
 import { suivre } from "@/lib/suivi";
 import {
   NB_JOURS,
+  REPONSES_DEFAUT,
+  LIBELLE_ALLERGENE,
   LIBELLE_AMBIANCE,
   LIBELLE_MATERIEL,
   LIBELLE_OBJECTIF,
   LIBELLE_REGIME,
   type Ambiance,
+  type Allergene,
   type Creneau,
   type Materiel,
   type Objectif,
   type Regime,
+  type Reponses,
 } from "@/lib/types";
 
 export default function Questionnaire({ params }: { params: Promise<{ etape: string }> }) {
   const { etape: brut } = use(params);
   const etape = Math.min(Math.max(parseInt(brut, 10) || 1, 1), NB_ETAPES);
   const router = useRouter();
-  const { reponses, modifier, pret } = useReponses();
+  const { reponses: enregistrees, modifier, pret } = useReponses();
+  const [transition, demarrerTransition] = useTransition();
+  const [retourEnCours, setRetourEnCours] = useState(false);
+  const verrouNavigation = useRef(false);
+  const finDuRetour = useRef<number | null>(null);
+  // Une ancienne réponse locale peut avoir un champ manquant ou nul.
+  const reponses: Reponses = {
+    ...enregistrees,
+    repas: Array.isArray(enregistrees.repas) ? enregistrees.repas : REPONSES_DEFAUT.repas,
+    equipement: Array.isArray(enregistrees.equipement) ? enregistrees.equipement : REPONSES_DEFAUT.equipement,
+    regime: Array.isArray(enregistrees.regime) ? enregistrees.regime : REPONSES_DEFAUT.regime,
+    allergies: Array.isArray(enregistrees.allergies) ? enregistrees.allergies : REPONSES_DEFAUT.allergies,
+    ambiances: Array.isArray(enregistrees.ambiances) ? enregistrees.ambiances : REPONSES_DEFAUT.ambiances,
+    foyer: Number.isFinite(enregistrees.foyer) ? Math.min(8, Math.max(1, Math.round(enregistrees.foyer))) : REPONSES_DEFAUT.foyer,
+  };
+  const pageCorrigee = !pret ? null
+    : etape > 1 && reponses.repas.length === 0 ? "/q/1"
+    : etape > 4 && reponses.equipement.length === 0 ? "/q/4"
+    : String(etape) !== brut ? `/q/${etape}`
+    : null;
 
-  // L'URL doit dire la vérité sur ce qu'elle montre.
-  //
-  // Le numéro d'étape était borné en silence : `/q/99` affichait la septième question et
-  // `/q/abc` la première, en gardant leur adresse. La barre de progression indiquait donc
-  // « 7 / 7 » sous une URL qui promet autre chose, et un lien partagé ou un doigt qui
-  // ripe menaient à un état incohérent. On corrige l'adresse plutôt que de la subir.
   useEffect(() => {
-    if (String(etape) !== brut) router.replace(`/q/${etape}`);
-  }, [etape, brut, router]);
+    if (pageCorrigee) router.replace(pageCorrigee);
+  }, [pageCorrigee, router]);
 
-  // Tant que le localStorage n'est pas lu, on n'affiche rien : montrer les valeurs
-  // par défaut puis les remplacer ferait clignoter les choix déjà faits.
-  if (!pret) return <div className="min-h-dvh bg-creme" />;
+  useEffect(() => {
+    if (!transition && !retourEnCours) verrouNavigation.current = false;
+  }, [etape, transition, retourEnCours]);
+
+  useEffect(() => {
+    function retourConfirme() {
+      if (finDuRetour.current === null) return;
+      window.clearTimeout(finDuRetour.current);
+      finDuRetour.current = null;
+      setRetourEnCours(false);
+    }
+
+    window.addEventListener("popstate", retourConfirme);
+    return () => {
+      window.removeEventListener("popstate", retourConfirme);
+      if (finDuRetour.current !== null) window.clearTimeout(finDuRetour.current);
+      finDuRetour.current = null;
+      verrouNavigation.current = false;
+    };
+  }, []);
+
+  // Ne pas faire clignoter les valeurs par défaut à la place des choix déjà faits.
+  if (!pret || pageCorrigee) {
+    return (
+      <main className="min-h-dvh" aria-busy="true">
+        <BarreProgression etape={etape} />
+        <p role="status" className="mx-auto max-w-md px-5 pt-12 text-texte-doux">
+          On retrouve tes réponses…
+        </p>
+      </main>
+    );
+  }
 
   const suivant = () => {
-    if (etape >= NB_ETAPES) {
-      suivre("questionnaire");
-      router.push("/generation");
+    if (verrouNavigation.current) return;
+    verrouNavigation.current = true;
+    demarrerTransition(() => {
+      if (etape >= NB_ETAPES) {
+        suivre("questionnaire");
+        router.push("/generation");
+      } else {
+        router.push(`/q/${etape + 1}`);
+      }
+    });
+  };
+  const revenir = () => {
+    if (verrouNavigation.current) return;
+    verrouNavigation.current = true;
+    const precedent = etape === 1 ? "/commencer" : `/q/${etape - 1}`;
+    if (estEntreePrecedente(precedent)) {
+      setRetourEnCours(true);
+      // Si le navigateur ne confirme pas le retour, le bouton redevient utilisable.
+      finDuRetour.current = window.setTimeout(() => {
+        finDuRetour.current = null;
+        setRetourEnCours(false);
+      }, 1200);
+      router.back();
       return;
     }
-    router.push(`/q/${etape + 1}`);
+    // Un lien d'entrée directe ne doit pas faire revenir sur un site externe.
+    demarrerTransition(() => router.replace(precedent));
+  };
+  const navigation: NavigationQuestion = {
+    suivant,
+    revenir,
+    navigationEnCours: transition || retourEnCours,
   };
 
   switch (etape) {
@@ -53,15 +125,16 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
     case 1: {
       const REPAS: { id: Creneau; titre: string; emoji: string; detail: string }[] = [
         { id: "petit_dejeuner", titre: "Petit-déjeuner", emoji: "🥣", detail: "Deux ou trois options, en rotation" },
-        { id: "dejeuner", titre: "Déjeuner", emoji: "🥗", detail: "Les restes du dîner de la veille" },
-        { id: "diner", titre: "Dîner", emoji: "🍽️", detail: "Cuisiné le soir, en double" },
+        { id: "dejeuner", titre: "Déjeuner", emoji: "🥗", detail: reponses.repas.includes("diner") ? "Un déjeuner frais ou les restes du dîner" : "Des déjeuners à préparer à l’avance" },
+        { id: "diner", titre: "Dîner", emoji: "🍽️", detail: reponses.repas.includes("dejeuner") ? "En double quand il sert aussi le lendemain" : "Cuisiné le soir, juste les portions qu’il faut" },
       ];
       return (
         <EcranQuestion
           etape={1}
           question="Quels repas veux-tu ?"
-          suivant={suivant}
+          {...navigation}
           peutContinuer={reponses.repas.length > 0}
+          pourquoiBloque="Choisis au moins un repas."
         >
           <div className="space-y-3">
             {REPAS.map((r) => (
@@ -83,16 +156,16 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
     // -----------------------------------------------------------------------
     case 2:
       return (
-        <EcranQuestion etape={2} question="Vous êtes combien ?" suivant={suivant}>
-          <div className="flex items-center justify-center gap-8 rounded-carte bg-carte py-10 shadow-carte">
+        <EcranQuestion etape={2} question="Vous êtes combien ?" aide="On ajuste les portions et le panier." {...navigation}>
+          <div className="flex min-w-0 items-center justify-center gap-[clamp(0.75rem,6vw,2rem)] rounded-carte bg-carte px-3 py-8 shadow-carte">
             <BoutonRond
               signe="−"
               label="Une personne de moins"
               disabled={reponses.foyer <= 1}
               onClick={() => modifier({ foyer: Math.max(1, reponses.foyer - 1) })}
             />
-            <div className="w-24 text-center">
-              <div className="chiffre text-[4.5rem] leading-none text-sapin">{reponses.foyer}</div>
+            <div className="w-24 min-w-0 text-center" aria-live="polite" aria-atomic="true">
+              <div className="chiffre text-[clamp(3rem,15vw,4.5rem)] leading-none text-sapin">{reponses.foyer}</div>
               <div className="mt-1 text-sm text-texte-doux">
                 {reponses.foyer > 1 ? "personnes" : "personne"}
               </div>
@@ -109,7 +182,14 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
 
     // -----------------------------------------------------------------------
     case 3:
-      return <EcranBudget />;
+      return (
+        <EcranBudget
+          key={JSON.stringify([reponses.foyer, reponses.repas, reponses.magasin])}
+          reponses={reponses}
+          modifier={modifier}
+          navigation={navigation}
+        />
+      );
 
     // -----------------------------------------------------------------------
     case 4: {
@@ -126,8 +206,9 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
           etape={4}
           question="Qu'est-ce que tu as pour cuisiner ?"
           rassurance="On ne te proposera que des recettes faisables chez toi."
-          suivant={suivant}
+          {...navigation}
           peutContinuer={reponses.equipement.length > 0}
+          pourquoiBloque="Choisis au moins un équipement."
         >
           <div className="space-y-3">
             {MATERIELS.map((m) => (
@@ -154,7 +235,7 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
         { id: "petit_budget", emoji: "💸", detail: "Le moins cher possible, sans manger triste" },
       ];
       return (
-        <EcranQuestion etape={5} question="Ton objectif ?" suivant={suivant}>
+        <EcranQuestion etape={5} question="Ton objectif ?" {...navigation}>
           <div className="space-y-3">
             {OBJECTIFS.map((o) => (
               <Choix
@@ -183,12 +264,8 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
         <EcranQuestion
           etape={6}
           question="Régime ou allergies ?"
-          // Le nombre est calculé, pas écrit : il valait « 21 » — un reste de l'époque
-          // où la semaine faisait sept jours — alors qu'elle en fait cinq, et que le
-          // total dépend en plus des repas choisis à la première question. Trois repas
-          // par jour font 15, deux en font 10.
-          rassurance={`Toujours respecté, sur les ${reponses.repas.length * NB_JOURS} repas de la semaine.`}
-          suivant={suivant}
+          aide="Facultatif. Indique ce qui doit rester hors de ton menu."
+          {...navigation}
         >
           <div className="space-y-3">
             <Choix
@@ -208,6 +285,37 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
               />
             ))}
           </div>
+          <details className="group mt-4 rounded-douce border border-trait bg-carte px-4">
+            <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 py-3 font-semibold text-sapin [&::-webkit-details-marker]:hidden">
+              <span>Allergènes à écarter{reponses.allergies.length > 0 ? ` (${reponses.allergies.length})` : ""}</span>
+              <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180">
+                <path d="m3.5 6 4.5 4 4.5-4" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </summary>
+            <div className="border-t border-trait pb-4 pt-3">
+              <p className="mb-3 text-sm text-texte-doux">
+                On filtre les recettes d’après les ingrédients renseignés. Vérifie aussi les étiquettes des produits.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {(Object.keys(LIBELLE_ALLERGENE) as Allergene[]).map((allergene) => {
+                  const actif = reponses.allergies.includes(allergene);
+                  return (
+                    <button
+                      key={allergene}
+                      type="button"
+                      aria-pressed={actif}
+                      onClick={() => modifier({ allergies: bascule(reponses.allergies, allergene) })}
+                      className={`min-h-11 rounded-douce border px-3 py-2 text-sm font-medium ${
+                        actif ? "border-sapin bg-sapin text-creme" : "border-trait bg-creme text-sapin"
+                      }`}
+                    >
+                      {LIBELLE_ALLERGENE[allergene]}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          </details>
         </EcranQuestion>
       );
     }
@@ -229,7 +337,7 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
           etape={7}
           question="Quelle ambiance ?"
           aide="Jusqu'à trois."
-          suivant={suivant}
+          {...navigation}
           libelleSuivant="Voir mon menu"
         >
           <div className="grid grid-cols-2 gap-3">
@@ -242,11 +350,11 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
                   onClick={() => modifier({ ambiances: bascule(reponses.ambiances, a.id, 3) })}
                   aria-pressed={actif}
                   disabled={!actif && plein}
-                  className={`flex flex-col items-start gap-2 rounded-douce border px-4 py-4 text-left transition-all active:scale-[0.99] disabled:opacity-40 ${
+                  className={`flex min-w-0 flex-col items-start gap-2 rounded-douce border px-3 py-4 text-left transition-[transform,background-color,border-color] active:scale-[0.99] disabled:opacity-40 sm:px-4 ${
                     actif ? "border-sapin bg-menthe" : "border-trait bg-carte"
                   }`}
                 >
-                  <span className="text-2xl leading-none">{a.emoji}</span>
+                  <span aria-hidden="true" className="text-2xl leading-none">{a.emoji}</span>
                   <span className={`font-semibold ${actif ? "text-sapin" : "text-texte"}`}>
                     {LIBELLE_AMBIANCE[a.id]}
                   </span>
@@ -257,7 +365,8 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
           <button
             type="button"
             onClick={() => modifier({ ambiances: [] })}
-            className="mt-4 w-full py-2 text-center text-[0.9375rem] text-texte-doux underline underline-offset-4"
+            aria-pressed={reponses.ambiances.length === 0}
+            className="mt-4 min-h-11 w-full py-2 text-center text-[0.9375rem] text-texte-doux underline underline-offset-4 aria-pressed:font-semibold"
           >
             Peu importe
           </button>
@@ -267,138 +376,183 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
   }
 }
 
-/**
- * Écran 3 — le budget.
- *
- * Le curseur ne descend pas sous le minimum réellement atteignable pour ce foyer.
- * Avant, il allait jusqu'à 30 € quelle que soit la configuration : quelqu'un de seul
- * qui voulait ses trois repas choisissait 30 € et recevait un menu à 75 €. Promettre
- * un prix au premier écran pour le démentir au dixième, c'est casser la seule chose
- * que ce produit vend.
- *
- * Le minimum vient du serveur, qui compose vraiment le menu le moins cher possible
- * pour ce profil. Ce n'est pas une estimation : c'est le résultat de l'algorithme.
- */
-function EcranBudget() {
-  const router = useRouter();
-  const { reponses, modifier, pret } = useReponses();
-  const [plancher, setPlancher] = useState<number | null>(null);
+/** Ne reculer dans l'historique que si l'entrée précédente est bien celle du tunnel. */
+function estEntreePrecedente(chemin: string) {
+  const navigateur = window as Window & {
+    navigation?: {
+      currentEntry: { index: number } | null;
+      entries: () => { index: number; url: string | null }[];
+    };
+  };
+  const navigation = navigateur.navigation;
+  const index = navigation?.currentEntry?.index;
+  if (index === undefined || index < 1) return false;
+  const url = navigation?.entries().find((entree) => entree.index === index - 1)?.url;
+  return !!url && new URL(url).pathname === chemin;
+}
+
+type EstimationBudget =
+  | { etat: "attente" | "indisponible" }
+  | { etat: "prete"; minimum: number };
+
+function EcranBudget({
+  reponses,
+  modifier,
+  navigation,
+}: {
+  reponses: Reponses;
+  modifier: (patch: Partial<Reponses>) => void;
+  navigation: NavigationQuestion;
+}) {
+  const [estimation, setEstimation] = useState<EstimationBudget>({ etat: "attente" });
+  const [tentative, setTentative] = useState(0);
+  const recherche = new URLSearchParams({
+    foyer: String(reponses.foyer),
+    repas: reponses.repas.join(","),
+    magasin: reponses.magasin,
+  }).toString();
 
   useEffect(() => {
-    if (!pret) return;
-    const params = new URLSearchParams({
-      foyer: String(reponses.foyer),
-      repas: reponses.repas.join(","),
-      magasin: reponses.magasin,
-    });
-    fetch(`/api/budget?${params}`)
-      .then((r) => r.json())
-      .then((j) => {
-        const p = Number(j.plancher) || 30;
-        setPlancher(p);
-        // On remonte le curseur si la valeur retenue n'est plus atteignable —
-        // typiquement quand la personne revient en arrière et réduit le foyer.
-        if (reponses.budget < p) modifier({ budget: Math.min(150, p + 10) });
-      })
-      .catch(() => setPlancher(30));
-    // On ne veut relancer que si le foyer ou les repas changent.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pret, reponses.foyer, reponses.repas.join(",")]);
+    const controleur = new AbortController();
+    const { signal } = controleur;
+    setEstimation({ etat: "attente" });
+    const delai = window.setTimeout(() => {
+      setEstimation({ etat: "indisponible" });
+      controleur.abort();
+    }, 5000);
 
-  const min = plancher ?? 30;
-  const valeur = Math.max(reponses.budget, min);
-  const nbRepas = reponses.repas.length;
+    fetch(`/api/budget?${recherche}`, { signal, cache: "no-store" })
+      .then(async (reponse) => {
+        if (!reponse.ok) throw new Error("Budget indisponible");
+        const minimum: unknown = (await reponse.json())?.plancher;
+        if (typeof minimum !== "number" || !Number.isSafeInteger(minimum) || minimum < 1) {
+          throw new Error("Estimation invalide");
+        }
+        if (!signal.aborted) setEstimation({ etat: "prete", minimum: Math.ceil(minimum / 5) * 5 });
+      })
+      .catch(() => {
+        if (!signal.aborted) setEstimation({ etat: "indisponible" });
+      })
+      .finally(() => window.clearTimeout(delai));
+
+    return () => {
+      window.clearTimeout(delai);
+      controleur.abort();
+    };
+  }, [recherche, tentative]);
+
+  const attente = estimation.etat === "attente";
+  const plancher = estimation.etat === "prete" ? estimation.minimum : null;
+  const budgetEnregistre = Number.isFinite(reponses.budget) ? reponses.budget : REPONSES_DEFAUT.budget;
+  const min = plancher ?? Math.min(30, Math.max(5, Math.floor(budgetEnregistre / 5) * 5));
+  const max = min >= 150 ? min + 25 : 150;
+  const valeur = Math.min(max, Math.max(min, Math.round(budgetEnregistre / 5) * 5));
+  const nbRepas = reponses.repas.length * NB_JOURS;
+
+  function valider() {
+    if (attente || navigation.navigationEnCours) return;
+    // Une réponse tardive ne modifie jamais à elle seule le budget enregistré.
+    // On n'enregistre le montant affiché qu'au moment où la personne le valide.
+    if (valeur !== reponses.budget) modifier({ budget: valeur });
+    navigation.suivant();
+  }
 
   return (
     <EcranQuestion
       etape={3}
       question="Quel est ton budget ?"
-      aide="Par semaine et par personne."
-      rassurance="Jusqu'à 25 % d'économies par rapport à tes courses habituelles."
-      suivant={() => router.push("/q/4")}
+      aide={`Par semaine et par personne · ${nbRepas} repas prévus.`}
+      {...navigation}
+      suivant={valider}
+      peutContinuer={!attente}
     >
-      <div className="rounded-carte bg-carte px-5 py-8 shadow-carte">
-        <div className="text-center">
-          <span className="chiffre text-[4rem] leading-none text-sapin">{valeur}</span>
+      <div className="rounded-carte bg-carte px-5 py-6 shadow-carte">
+        <p className="text-center">
+          <span className="chiffre text-[clamp(2.75rem,13vw,4rem)] leading-none text-sapin">{valeur}</span>
           <span className="chiffre ml-1 text-3xl text-sapin">€</span>
-        </div>
-
-        <div className="mt-2 text-center text-[0.9375rem] text-texte-doux">
-          soit <span className="chiffre text-texte">{(valeur / (nbRepas * NB_JOURS)).toFixed(2).replace(".", ",")} €</span> le repas
-        </div>
-
+        </p>
+        <p className="mt-2 text-center text-[0.9375rem] text-texte-doux">
+          soit <span className="chiffre text-texte">{(valeur / nbRepas).toFixed(2).replace(".", ",")} €</span> par repas
+        </p>
         <input
           type="range"
           min={min}
-          max={150}
+          max={max}
           step={5}
           value={valeur}
-          onChange={(e) => modifier({ budget: Number(e.target.value) })}
+          disabled={attente}
+          onChange={(e) => modifier({ budget: e.target.valueAsNumber })}
           aria-label="Budget par semaine et par personne"
-          className="mt-7 h-2 w-full cursor-pointer appearance-none rounded-full bg-menthe accent-sapin
-                     [&::-webkit-slider-thumb]:h-8 [&::-webkit-slider-thumb]:w-8
+          aria-valuetext={`${valeur} euros par semaine et par personne`}
+          className="mt-4 block h-11 w-full cursor-pointer touch-pan-y appearance-none bg-transparent accent-sapin disabled:cursor-wait disabled:opacity-45
+                     [&::-webkit-slider-runnable-track]:h-2 [&::-webkit-slider-runnable-track]:rounded-full [&::-webkit-slider-runnable-track]:bg-menthe
+                     [&::-webkit-slider-thumb]:-mt-3 [&::-webkit-slider-thumb]:size-8
                      [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full
                      [&::-webkit-slider-thumb]:border-4 [&::-webkit-slider-thumb]:border-carte
-                     [&::-webkit-slider-thumb]:bg-sapin [&::-webkit-slider-thumb]:shadow-carte"
+                     [&::-webkit-slider-thumb]:bg-sapin [&::-webkit-slider-thumb]:shadow-carte
+                     [&::-moz-range-track]:h-2 [&::-moz-range-track]:rounded-full [&::-moz-range-track]:bg-menthe
+                     [&::-moz-range-thumb]:size-6 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-4
+                     [&::-moz-range-thumb]:border-carte [&::-moz-range-thumb]:bg-sapin [&::-moz-range-thumb]:shadow-carte"
         />
-        <div className="mt-2 flex justify-between text-sm text-texte-doux">
-          <span>{min} €</span>
-          <span>150 €</span>
-        </div>
+        {attente ? (
+          <p role="status" className="text-sm text-texte-doux">On estime le minimum pour ton foyer…</p>
+        ) : (
+          <div className="flex justify-between gap-2 text-sm text-texte-doux">
+            <span>{plancher !== null ? "Minimum estimé : " : ""}{min} €</span>
+            <span className="shrink-0">{max} €</span>
+          </div>
+        )}
       </div>
-
-      {/* Le raccourci étudiant.
-          Pas une question de plus — le tunnel en compte sept, et la huitième
-          coûterait plus d'abandons qu'elle ne rapporterait. La puce règle d'un geste
-          le budget au plancher et le prix comme objectif, et elle autorise les plats
-          ordinaires : pâtes au steak haché, jambon-purée.
-
-          Elle ne touche **pas** au matériel, et c'était une erreur de le faire.
-          Présumer « plaque et micro-ondes » supprimait d'un coup les 110 dîners au
-          four : mesuré, le panier montait de 53,96 € à 58,18 €. Le raccourci censé
-          faire baisser le prix le faisait monter. Le matériel se demande à l'écran
-          suivant, et c'est à la personne de répondre. */}
+      {estimation.etat === "indisponible" && (
+        <div className="mt-3 rounded-douce border border-trait bg-carte px-4 pt-3">
+          <p role="status" className="text-sm text-texte-doux">
+            Le minimum n’est pas disponible. Tu peux continuer avec un budget indicatif.
+          </p>
+          <button
+            type="button"
+            className="min-h-11 text-sm font-semibold text-sapin underline underline-offset-4"
+            onClick={() => {
+              setEstimation({ etat: "attente" });
+              setTentative((n) => n + 1);
+            }}
+          >
+            Réessayer
+          </button>
+        </div>
+      )}
       <button
         type="button"
+        disabled={attente}
         onClick={() =>
           modifier(
             reponses.etudiant
               ? { etudiant: false }
-              : { etudiant: true, budget: min, objectif: "petit_budget" }
+              : { etudiant: true, ...(plancher !== null ? { budget: plancher } : {}), objectif: "petit_budget" }
           )
         }
         aria-pressed={reponses.etudiant}
-        className={`mt-4 flex w-full items-center gap-3 rounded-carte border px-4 py-3.5 text-left transition-colors ${
+        className={`mt-4 flex min-w-0 w-full items-center gap-3 rounded-carte border px-4 py-3.5 text-left transition-colors ${
           reponses.etudiant
             ? "border-vert-vif bg-menthe"
             : "border-trait bg-carte shadow-carte"
         }`}
       >
-        <span className="text-2xl" aria-hidden>
-          🎓
-        </span>
+        <span className="shrink-0 text-2xl" aria-hidden="true">🎓</span>
         <span className="min-w-0 flex-1">
           <span className="block font-semibold text-texte">Je suis étudiant</span>
           <span className="block text-[0.9375rem] leading-snug text-texte-doux">
-            {reponses.etudiant
-              ? `Budget au minimum (${min} €) et plats simples et pas chers.`
-              : "On descend au prix le plus bas qu'on sache faire."}
+            {reponses.etudiant || plancher === null
+              ? "On privilégie les plats simples et économiques."
+              : `Passe au minimum estimé (${plancher} €) et privilégie les plats économiques.`}
           </span>
         </span>
         {reponses.etudiant && (
           <Icone nom="coche" className="h-5 w-5 shrink-0 text-vert-vif" />
         )}
       </button>
-
-      {plancher !== null && plancher > 30 && (
-        <p className="mt-4 text-[0.9375rem] leading-snug text-texte-doux">
-          En dessous de <span className="font-semibold text-texte">{plancher} €</span>, on ne
-          peut pas tenir {nbRepas === 3 ? "trois repas par jour" : `${nbRepas} repas par jour`} pour{" "}
-          {reponses.foyer === 1 ? "une personne" : `${reponses.foyer} personnes`} sans mentir sur
-          le contenu du panier
-          {reponses.foyer === 1
-            ? " — seul, on achète des paquets entiers pour des portions uniques."
-            : "."}
+      {plancher !== null && (
+        <p className="mt-4 text-sm leading-snug text-texte-doux">
+          Ce minimum est un repère. Le coût du panier est recalculé avec ton menu et le matériel dont tu disposes.
         </p>
       )}
     </EcranQuestion>
@@ -422,7 +576,7 @@ function BoutonRond({
       onClick={onClick}
       disabled={disabled}
       aria-label={label}
-      className="flex h-14 w-14 items-center justify-center rounded-full border border-trait bg-creme text-2xl text-sapin transition-all active:scale-95 disabled:opacity-30"
+      className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-trait bg-creme text-2xl text-sapin transition-transform active:scale-95 disabled:opacity-30"
     >
       {signe}
     </button>

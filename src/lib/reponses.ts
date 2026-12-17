@@ -30,7 +30,11 @@ export function ecrireReponses(r: Reponses) {
   // serveur et doit afficher le même prix par portion que la carte du menu, qui en
   // tient compte. Sans lui, une « grosse faim » voyait 2,20 € sur le menu et 1,91 €
   // sur la fiche du même plat.
-  document.cookie = `miam_appetit=${r.appetit}; path=/; max-age=31536000; samesite=lax`;
+  try {
+    document.cookie = `miam_appetit=${r.appetit}; path=/; max-age=31536000; samesite=lax`;
+  } catch {
+    // Le cookie affine la fiche recette ; les réponses restent disponibles en mémoire.
+  }
 }
 
 export function useReponses() {

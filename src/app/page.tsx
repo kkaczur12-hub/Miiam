@@ -21,12 +21,12 @@ const SITE = adresseSite();
 export const metadata: Metadata = {
   title: "Miiam — menu de la semaine et liste de courses automatique",
   description:
-    "Ton menu de la semaine, le prix des courses avant d'achat et une liste de courses automatique triée par rayon. Comparé dans 9 enseignes. Premier menu gratuit, sans carte.",
+    "Ton menu de la semaine, une estimation du panier avant de faire les courses et une liste de courses automatique triée par rayon. Comparé dans 9 enseignes. Deux jours à découvrir gratuitement, sans carte.",
   alternates: { canonical: SITE },
   openGraph: {
     title: "Miiam — menu de la semaine et liste de courses automatique",
     description:
-      "15 repas pour la semaine, le prix des courses avant d'acheter, une liste de courses automatique triée par rayon, comparée dans 9 enseignes.",
+      "Jusqu’à 15 repas pour la semaine, le prix des courses avant d'acheter, une liste de courses automatique triée par rayon, comparée dans 9 enseignes.",
     type: "website",
     url: SITE,
   },
@@ -115,14 +115,14 @@ export default async function Accueil() {
         applicationCategory: "LifestyleApplication",
         operatingSystem: "Web",
         description:
-          "Générateur de menu de la semaine : 15 repas, prix des courses avant d'achat, liste de courses automatique triée par rayon, comparée dans 9 enseignes.",
+          "Générateur de menu de la semaine : jusqu’à 15 repas, prix des courses avant d'achat, liste de courses automatique triée par rayon, comparée dans 9 enseignes.",
         offers: FORMULES_PRIX.map((f) => ({
           "@type": "Offer",
           name:
             f.id === "annuel" ? "Formule annuelle" : f.id === "mensuel" ? "Formule mensuelle" : "Formule à vie",
           price: f.prix.replace("€", "").replace(",", ".").trim(),
           priceCurrency: "EUR",
-          category: f.periode.includes("mois") ? "subscription" : "one time purchase",
+          category: f.id === "vie" ? "one time purchase" : "subscription",
         })),
       },
       {
@@ -141,9 +141,9 @@ export default async function Accueil() {
       {/* eslint-disable-next-line react/no-danger */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <div className="flex-1">
-        <BandeauConcours />
+      <div className="miiam-home flex-1">
         <EnTeteLanding />
+        <main id="contenu">
         <SectionHero
           repas={pourMaquette}
           prixExemple={exemple?.courses.resteAAcheter ?? null}
@@ -157,6 +157,8 @@ export default async function Accueil() {
         <SectionPrix />
         <SectionFAQ />
         <SectionCTAFinal />
+        <BandeauConcours />
+        </main>
         <PiedDePage />
       </div>
     </>

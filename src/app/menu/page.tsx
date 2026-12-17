@@ -77,8 +77,8 @@ function EcranMenu() {
   // On ne consomme la demande qu'une fois le menu réellement à l'écran : des
   // confettis qui tombent sur un squelette de chargement fêtent le vide.
   useEffect(() => {
-    if (!chargement && consommerConfettis()) setFeter(true);
-  }, [chargement]);
+    if (!chargement && data && !erreur && consommerConfettis()) setFeter(true);
+  }, [chargement, data, erreur]);
 
   // Le retour de Stripe. Sans ce contrôle, quelqu'un qui vient de payer revient
   // sur un écran encore verrouillé : le webhook confirme le paiement côté serveur
@@ -121,10 +121,10 @@ function EcranMenu() {
   // Les deux dernières mesures du tunnel. « mur » ne se déclenche que si la
   // personne voit vraiment le verrou : c'est le dénominateur du taux de paiement.
   useEffect(() => {
-    if (chargement || !acces.pret) return;
+    if (chargement || !acces.pret || !data || erreur || horsLigne) return;
     suivre("menu");
     if (!acces.debloque) suivre("mur");
-  }, [chargement, acces.pret, acces.debloque]);
+  }, [chargement, acces.pret, acces.debloque, data, erreur, horsLigne]);
 
   if (chargement && !data) return <Squelette />;
 
@@ -133,10 +133,11 @@ function EcranMenu() {
       <main className="flex min-h-dvh flex-col items-center justify-center px-8 text-center">
         <p className="text-texte-doux">{erreur ?? "Une erreur est survenue."}</p>
         <button
-          onClick={() => router.push("/")}
-          className="action mt-6 rounded-full px-6 py-3 font-semibold text-creme"
+          onClick={() => void recharger()}
+          disabled={occupe}
+          className="action mt-6 rounded-full px-6 py-3 font-semibold text-creme disabled:opacity-60"
         >
-          Recommencer
+          {occupe ? "Nouvelle tentative…" : "Réessayer"}
         </button>
       </main>
     );
@@ -556,12 +557,12 @@ function EcranMenu() {
               className="action mt-3.5 flex w-full items-center gap-3 rounded-full py-3.5 pl-5 pr-3 text-creme"
             >
               <Icone nom="cadenas" className="h-5 w-5 shrink-0" />
-              <span className="min-w-0 flex-1 whitespace-nowrap text-center">
+              <span className="min-w-0 flex-1 text-center">
                 <span className="block text-[clamp(0.9375rem,4.3vw,1.0625rem)] font-semibold">
                   {acces.termine ? "Reprendre mon abonnement" : "Débloquer recettes & liste"}
                 </span>
                 <span className="block text-[clamp(0.75rem,3.4vw,0.8125rem)] opacity-85">
-                  Dès 3,25 €/mois · sans engagement
+                  39 € / an ou 4,99 € / mois
                 </span>
               </span>
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-creme/20">

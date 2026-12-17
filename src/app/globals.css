@@ -1,4 +1,21 @@
 @import "tailwindcss";
+@font-face {
+  font-family: "Miiam Editorial";
+  src: url("/miiam/fraunces-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+.miiam-home {
+  --font-miiam-editorial: "Miiam Editorial", Georgia, serif;
+}
+
+.miiam-home :focus-visible {
+  outline: 2px solid #2f7d4f;
+  outline-offset: 4px;
+}
+
 
 /* ---------------------------------------------------------------------------
    MIAM — direction artistique

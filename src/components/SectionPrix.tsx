@@ -1,77 +1,148 @@
-import { ApparitionScroll } from "@/components/ApparitionScroll";
-import { Icone, type NomIcone } from "@/components/Icones";
+import Link from "next/link";
 
-/**
- * Les trois formules. Le montant réellement débité reste en gros, l'équivalent
- * hebdomadaire juste à côté dans la même taille — comme sur l'écran de
- * déverrouillage (`src/app/debloquer/page.tsx`), pour ne jamais dire deux
- * choses différentes du même prix à deux endroits du produit.
- */
+/** Les montants débités restent visibles. Les équivalents ne sont pas un rythme de facturation. */
 export const FORMULES_PRIX = [
   {
     id: "annuel",
+    nom: "Annuel",
     prix: "39 €",
     periode: "/ an",
     semaine: "0,75 € par semaine",
-    badge: "Le plus choisi",
+    cadence: "Facturé une fois par an.",
   },
-  { id: "mensuel", prix: "4,99 €", periode: "/ mois", semaine: "1,15 € par semaine" },
-  { id: "vie", prix: "79 €", periode: "une fois", semaine: "payé une seule fois" },
+  {
+    id: "mensuel",
+    nom: "Mensuel",
+    prix: "4,99 €",
+    periode: "/ mois",
+    semaine: "1,15 € par semaine",
+    cadence: "Facturé chaque mois.",
+  },
+  {
+    id: "vie",
+    nom: "À vie",
+    prix: "79 €",
+    periode: "une fois",
+    semaine: "Payé une seule fois",
+    cadence: "Pas de renouvellement.",
+  },
 ] as const;
 
-const PREUVES: { icone: NomIcone; texte: string }[] = [
-  { icone: "horloge", texte: "Premier menu gratuit" },
-  { icone: "coche", texte: "Résiliation en un clic" },
-  { icone: "cadenasOuvert", texte: "Sans engagement" },
-];
-
-/**
- * Purement informatif : aucun bouton de paiement ici. La landing ne
- * court-circuite jamais le tunnel (magasin → questionnaire → menu → mur) ;
- * les appels à l'action de cette page ramènent tous vers `/commencer`.
- */
 export function SectionPrix() {
   return (
-    <section id="tarifs" className="mx-auto w-full max-w-3xl scroll-mt-6 px-5 py-16 sm:px-8" aria-labelledby="prix-titre">
-      <h2 id="prix-titre" className="text-center text-[1.875rem] text-sapin sm:text-[2.25rem]">
-        Combien ça coûte
-      </h2>
-      <p className="mt-2 text-center text-texte-doux">
-        Ton premier menu est gratuit. Pour la semaine entière, l&apos;une de ces trois formules.
-      </p>
+    <section
+      id="tarifs"
+      className="scroll-mt-24 border-y border-[#d9dfd0] bg-[#edf0e3] px-5 py-16 sm:px-8 lg:py-24"
+      aria-labelledby="prix-titre"
+    >
+      <div className="mx-auto w-full max-w-6xl">
+        <p className="flex items-center gap-2 text-[0.75rem] font-bold tracking-[0.14em] text-sapin uppercase">
+          <span className="h-px w-5 bg-current" aria-hidden />
+          Les formules
+        </p>
 
-      <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
-        {FORMULES_PRIX.map((f, i) => (
-          <ApparitionScroll
-            key={f.id}
-            delai={i * 90}
-            className={`rounded-carte border-2 px-5 py-5 text-center ${
-              "badge" in f && f.badge ? "border-vert-vif bg-menthe" : "border-trait bg-carte"
-            }`}
+        <div className="mt-4 grid items-end gap-4 lg:grid-cols-[1.4fr_1fr] lg:gap-10">
+          <h2
+            id="prix-titre"
+            className="max-w-[16ch] text-[clamp(2.15rem,4.7vw,3.8rem)] leading-[1.02] tracking-[-0.055em] text-sapin"
           >
-            {"badge" in f && f.badge ? (
-              <span className="rounded-full bg-corail px-2.5 py-0.5 text-[0.6875rem] font-bold text-white">
-                {f.badge}
-              </span>
-            ) : (
-              <span className="inline-block h-[1.375rem]" aria-hidden />
-            )}
-            <p className="mt-2 flex items-baseline justify-center gap-1.5">
-              <span className="chiffre text-[1.75rem] leading-none text-sapin">{f.prix}</span>
-              <span className="text-[0.9375rem] text-texte-doux">{f.periode}</span>
-            </p>
-            <p className="mt-1 text-[0.875rem] font-semibold text-vert-vif">{f.semaine}</p>
-          </ApparitionScroll>
-        ))}
-      </div>
+            D&apos;abord ton menu.
+            <br className="max-sm:hidden" /> Ensuite, à toi de voir.
+          </h2>
+          <p className="max-w-[39ch] text-[1rem] leading-relaxed text-texte-doux lg:justify-self-end">
+            La formule payante débloque la semaine complète, les recettes détaillées et ta
+            liste de courses triée par rayon.
+          </p>
+        </div>
 
-      <div className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[0.75rem] text-texte-doux">
-        {PREUVES.map((p) => (
-          <span key={p.texte} className="flex items-center gap-1.5">
-            <Icone nom={p.icone} className="h-3.5 w-3.5 text-vert-vif" />
-            {p.texte}
-          </span>
-        ))}
+        <div className="mt-8 grid gap-3 md:grid-cols-3 lg:mt-10 lg:gap-4">
+          {FORMULES_PRIX.map((f) => {
+            const annuel = f.id === "annuel";
+            return (
+              <article
+                key={f.id}
+                className={[
+                  "flex min-w-0 flex-col rounded-[0.875rem] border px-5 py-5 sm:px-6 sm:py-6 lg:px-7",
+                  annuel
+                    ? "border-sapin bg-sapin text-creme"
+                    : "border-[#d7dfd1] bg-[#fbf8ef] text-sapin",
+                ].join(" ")}
+              >
+                <div className="flex min-h-7 flex-wrap items-center justify-between gap-2">
+                  <h3 className="text-[1.125rem] tracking-[-0.025em]">{f.nom}</h3>
+                  {annuel && (
+                    <span className="rounded-[0.3rem] bg-[#e2ee97] px-2 py-1 text-[0.6875rem] font-bold whitespace-nowrap text-sapin">
+                      −20,88 €*
+                    </span>
+                  )}
+                </div>
+                <p className="mt-4 flex flex-wrap items-baseline gap-x-2">
+                  <span className="chiffre text-[clamp(2.3rem,4.45vw,3.75rem)] leading-none whitespace-nowrap">
+                    {f.prix}
+                  </span>
+                  <span className={annuel ? "text-sm text-creme/85" : "text-sm text-texte-doux"}>
+                    {f.periode}
+                  </span>
+                </p>
+                <p className={annuel ? "mt-2 text-sm text-creme/85" : "mt-2 text-sm text-texte-doux"}>
+                  {f.id === "vie" ? f.semaine : `Soit environ ${f.semaine}`}
+                </p>
+                <p
+                  className={[
+                    "mt-5 border-t border-dashed pt-3 text-[0.8125rem] font-semibold",
+                    annuel ? "border-creme/30 text-creme" : "border-[#cfd8cb] text-sapin",
+                  ].join(" ")}
+                >
+                  {f.cadence}
+                </p>
+              </article>
+            );
+          })}
+        </div>
+
+        <p className="mt-3 text-[0.8125rem] leading-relaxed text-texte-doux">
+          * 39 € par an contre 59,88 € pour 12 mois à 4,99 €. Les formules payantes sont débitées à la souscription, sans période d&apos;essai.
+        </p>
+
+        <div className="mt-6 grid items-center gap-4 rounded-[0.875rem] border border-[#d7dfd1] bg-[#fbf8ef] p-5 sm:grid-cols-[1fr_auto] sm:px-6">
+          <div className="flex items-start gap-3">
+            <svg
+              viewBox="0 0 24 24"
+              className="mt-0.5 h-5 w-5 shrink-0 text-sapin"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.75"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="8.5" />
+              <path d="m8 12 2.7 2.7L16 9.5" />
+            </svg>
+            <div>
+              <p className="text-[1rem] font-bold text-sapin">Fais ton premier menu gratuitement.</p>
+              <p className="mt-0.5 text-sm text-texte-doux">Deux jours en entier, avec les prix. Pas de carte à sortir.</p>
+            </div>
+          </div>
+          <Link
+            href="/commencer"
+            className="inline-flex min-h-12 items-center justify-center gap-3 rounded-[0.625rem] bg-[#133a2b] px-5 py-2.5 text-center text-sm font-bold text-creme transition-colors hover:bg-[#1d5440]"
+          >
+            Créer mon menu gratuit
+            <svg
+              viewBox="0 0 24 24"
+              className="h-[1.125rem] w-[1.125rem] shrink-0"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.75"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14m-6-6 6 6-6 6" />
+            </svg>
+          </Link>
+        </div>
       </div>
     </section>
   );

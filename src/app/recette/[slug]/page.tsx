@@ -15,8 +15,9 @@ export const dynamic = "force-dynamic";
  * Écran 11 — la fiche recette.
  * Photo, titre, étiquettes, puis six chiffres qui se lisent d'un coup d'œil.
  */
-export default async function FicheRecette({ params }: PageProps<"/recette/[slug]">) {
+export default async function FicheRecette({ params, searchParams }: PageProps<"/recette/[slug]">) {
   const { slug } = await params;
+  const depuisAccueil = (await searchParams).depuis === "accueil";
   const r = await recetteParSlug(slug);
   if (!r) notFound();
 
@@ -78,8 +79,8 @@ export default async function FicheRecette({ params }: PageProps<"/recette/[slug
         {/* Les deux boutons flottants respectent l'encoche : posés à 16 px du haut, ils
             passaient sous la barre d'état une fois l'app installée sur l'écran d'accueil. */}
         <Link
-          href="/menu"
-          aria-label="Revenir au menu"
+          href={depuisAccueil ? "/#recettes-titre" : "/menu"}
+          aria-label={depuisAccueil ? "Revenir aux recettes de l’accueil" : "Revenir au menu"}
           className="absolute left-4 flex h-10 w-10 items-center justify-center rounded-full bg-creme/90 text-sapin shadow-carte backdrop-blur"
           style={{ top: "max(1rem, env(safe-area-inset-top))" }}
         >

@@ -1,89 +1,34 @@
 import Link from "next/link";
-import { ApparitionScroll } from "@/components/ApparitionScroll";
-import { Icone } from "@/components/Icones";
 import type { RepasMaquette } from "@/components/MaquetteTelephone";
-import { COULEUR_AMBIANCE } from "@/lib/couleurs";
 import { euros } from "@/lib/courses";
-import { LIBELLE_AMBIANCE } from "@/lib/types";
 
-/**
- * De vraies recettes, tirées de la bibliothèque en base — jamais un prix ou un
- * temps inventé. Chaque carte pointe vers sa fiche recette : c'est aussi ce qui
- * relie la landing aux 520 pages indexées du sitemap.
- */
 export function SectionRecettesEnvie({ recettes }: { recettes: RepasMaquette[] }) {
   if (recettes.length === 0) return null;
-
   return (
-    <section className="mx-auto w-full max-w-3xl px-5 py-16 sm:px-8" aria-labelledby="recettes-titre">
-      <h2 id="recettes-titre" className="text-[1.875rem] leading-tight text-sapin sm:text-[2.25rem]">
-        Des repas que tu auras
-        <br className="hidden sm:block" /> vraiment envie de cuisiner.
-      </h2>
-      <p className="mt-2 text-texte-doux">
-        Des idées de repas pour la semaine, avec leur prix par personne.
-      </p>
-
-      <ul className="mt-8 space-y-3">
-        {recettes.map((r, i) => {
-          const temps = r.temps_prep_min + r.temps_cuisson_min;
-          return (
-            <li key={r.slug}>
-              <ApparitionScroll delai={i * 60}>
-                <Link
-                  href={`/recette/${r.slug}`}
-                  className="flex items-center gap-3.5 rounded-carte bg-carte p-3 shadow-carte transition-transform active:scale-[0.985]"
-                >
-                  <span className="h-16 w-16 shrink-0 overflow-hidden rounded-2xl bg-creme-profond">
-                    {r.image_url ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={r.image_url}
-                        alt={r.titre}
-                        loading="lazy"
-                        className="h-full w-full object-cover"
-                      />
-                    ) : null}
-                  </span>
-
-                  <span className="min-w-0 flex-1">
-                    <span className="block truncate font-semibold text-texte">{r.titre}</span>
-                    <span className="mt-1 flex flex-wrap items-center gap-1.5 text-[0.8125rem] text-texte-doux">
-                      <span className="flex items-center gap-1">
-                        <Icone nom="horloge" className="h-3.5 w-3.5" />
-                        {temps} min
-                      </span>
-                      {r.tags[0] && (
-                        <span className={`rounded-full px-2 py-0.5 text-[0.75rem] font-medium ${COULEUR_AMBIANCE[r.tags[0]]}`}>
-                          {LIBELLE_AMBIANCE[r.tags[0]]}
-                        </span>
-                      )}
-                    </span>
-                  </span>
-
-                  <span className="flex shrink-0 items-center gap-1.5">
-                    <span className="chiffre text-[1.1875rem] leading-none text-sapin">
-                      {euros(r.cout_portion)}
-                    </span>
-                    <svg
-                      viewBox="0 0 24 24"
-                      className="h-4 w-4 text-texte-doux"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden
-                    >
-                      <path d="M9 18l6-6-6-6" />
-                    </svg>
-                  </span>
-                </Link>
-              </ApparitionScroll>
+    <section className="border-y border-sapin/10 bg-[#f7ecdb] py-14 sm:py-22" aria-labelledby="recettes-titre">
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <p className="mb-3 text-xs font-bold tracking-[0.15em] text-sapin uppercase">Dans l’assiette</p>
+        <div className="mb-7 grid gap-3 md:grid-cols-[1.4fr_1fr] md:items-end">
+          <h2 id="recettes-titre" className="scroll-mt-6 text-[clamp(2.4rem,6.1vw,4.7rem)] leading-[0.99] font-semibold text-sapin" style={{ fontFamily: "var(--font-miiam-editorial, Georgia)" }}>Petit budget.<br />Vrai bon dîner.</h2>
+          <p className="max-w-[33ch] text-base text-texte-doux md:justify-self-end">Des idées tirées de la bibliothèque Miiam. Le prix à la portion est indicatif, pas le total du panier.</p>
+        </div>
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {recettes.slice(0, 6).map((r) => (
+            <li key={r.slug} className="min-w-0">
+              <Link href={`/recette/${r.slug}?depuis=accueil`} className="group flex h-full min-h-28 gap-3 overflow-hidden rounded-xl border border-sapin/10 bg-creme p-2 text-sapin transition-colors hover:bg-[#fffaf2]">
+                <span className="relative block w-[31%] max-w-25 min-w-16 shrink-0 self-stretch overflow-hidden rounded-lg bg-creme-profond">
+                  {r.image_url && <img src={r.image_url} alt="" width={100} height={100} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 motion-safe:group-hover:scale-105" />}
+                </span>
+                <span className="flex min-w-0 flex-1 flex-col self-center py-1">
+                  <span className="text-[0.95rem] leading-tight font-bold">{r.titre}</span>
+                  <span className="mt-1 text-[0.8rem] leading-snug text-texte-doux">{r.temps_prep_min + r.temps_cuisson_min} min · {euros(r.cout_portion)} / portion</span>
+                </span>
+                <span aria-hidden className="mr-1 self-center text-lg">↗</span>
+              </Link>
             </li>
-          );
-        })}
-      </ul>
+          ))}
+        </ul>
+      </div>
     </section>
   );
 }
