@@ -5,6 +5,7 @@ import { use, useEffect, useRef, useState, useTransition } from "react";
 import { BarreProgression, Choix, EcranQuestion, NB_ETAPES, type NavigationQuestion } from "@/components/EcranQuestion";
 import { Icone } from "@/components/Icones";
 import { bascule, useReponses } from "@/lib/reponses";
+import { useParcoursMenu, validerEtapeMenu } from "@/lib/parcours-menu";
 import { suivre } from "@/lib/suivi";
 import {
   NB_JOURS,
@@ -27,6 +28,7 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
   const { etape: brut } = use(params);
   const etape = Math.min(Math.max(parseInt(brut, 10) || 1, 1), NB_ETAPES);
   const router = useRouter();
+  const parcours = useParcoursMenu(etape);
   const { reponses: enregistrees, modifier, pret } = useReponses();
   const [transition, demarrerTransition] = useTransition();
   const [retourEnCours, setRetourEnCours] = useState(false);
@@ -42,7 +44,9 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
     ambiances: Array.isArray(enregistrees.ambiances) ? enregistrees.ambiances : REPONSES_DEFAUT.ambiances,
     foyer: Number.isFinite(enregistrees.foyer) ? Math.min(8, Math.max(1, Math.round(enregistrees.foyer))) : REPONSES_DEFAUT.foyer,
   };
-  const pageCorrigee = !pret ? null
+  const pageCorrigee = !pret || !parcours.pret ? null
+    : !parcours.commence ? "/commencer"
+    : !parcours.existe && etape > Math.max(0, parcours.derniere) + 1 ? parcours.reprendre
     : etape > 1 && reponses.repas.length === 0 ? "/q/1"
     : etape > 4 && reponses.equipement.length === 0 ? "/q/4"
     : String(etape) !== brut ? `/q/${etape}`
@@ -74,7 +78,7 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
   }, []);
 
   // Ne pas faire clignoter les valeurs par défaut à la place des choix déjà faits.
-  if (!pret || pageCorrigee) {
+  if (!pret || !parcours.pret || pageCorrigee) {
     return (
       <main className="min-h-dvh" aria-busy="true">
         <BarreProgression etape={etape} />
@@ -86,7 +90,7 @@ export default function Questionnaire({ params }: { params: Promise<{ etape: str
   }
 
   const suivant = () => {
-    if (verrouNavigation.current) return;
+    if (verrouNavigation.current || !validerEtapeMenu(etape)) return;
     verrouNavigation.current = true;
     demarrerTransition(() => {
       if (etape >= NB_ETAPES) {

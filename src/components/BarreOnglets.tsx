@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useParcoursMenu } from "@/lib/parcours-menu";
 
 /**
  * Après le résultat, quatre entrées et pas une de plus.
@@ -16,7 +17,7 @@ import { usePathname } from "next/navigation";
  * et se retrouvent très bien depuis le compte et depuis l'en-tête du plan.
  */
 const ONGLETS = [
-  { href: "/menu", libelle: "Plan", icone: PlanIcone },
+  { href: "/menu", libelle: "Mon menu", icone: PlanIcone },
   { href: "/courses", libelle: "Courses", icone: PanierIcone },
   { href: "/favoris", libelle: "Favoris", icone: CoeurIcone },
   { href: "/compte", libelle: "Compte", icone: CompteIcone },
@@ -24,22 +25,26 @@ const ONGLETS = [
 
 export function BarreOnglets() {
   const chemin = usePathname();
+  const parcours = useParcoursMenu(chemin);
+  const liens = parcours.pret && !parcours.existe
+    ? ONGLETS.filter((lien) => lien.href !== "/courses").map((lien) => lien.href === "/menu" ? { ...lien, href: parcours.reprendre, libelle: parcours.commence ? "Reprendre" : "Créer un menu" } : lien)
+    : ONGLETS;
 
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-trait bg-creme/90 backdrop-blur-md zone-sure">
+    <nav aria-label="Navigation Miiam" className="fixed inset-x-0 bottom-0 z-30 border-t border-sapin/10 bg-creme/95 backdrop-blur-md zone-sure">
       <div className="mx-auto flex w-full max-w-md">
-        {ONGLETS.map(({ href, libelle, icone: Icone }) => {
+        {liens.map(({ href, libelle, icone: Icone }) => {
           const actif = chemin === href || chemin.startsWith(`${href}/`);
           return (
             <Link
               key={href}
               href={href}
               aria-current={actif ? "page" : undefined}
-              className={`flex flex-1 flex-col items-center gap-1 pt-2.5 text-[0.6875rem] transition-colors ${
+              className={`flex min-w-0 flex-1 flex-col items-center gap-0.5 pt-1.5 text-center text-[0.6875rem] transition-colors ${
                 actif ? "text-sapin" : "text-texte-doux"
               }`}
             >
-              <Icone actif={actif} />
+              <span aria-hidden="true" className={`grid h-7 w-11 place-items-center rounded-full ${actif ? "bg-[#d5fa79]" : ""}`}><Icone actif={actif} /></span>
               <span className={actif ? "font-semibold" : ""}>{libelle}</span>
             </Link>
           );

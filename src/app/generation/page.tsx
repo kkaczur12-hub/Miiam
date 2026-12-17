@@ -3,6 +3,8 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Confettis, demanderConfettis } from "@/components/Confettis";
+import { EcranSansMenu } from "@/components/EcranSansMenu";
+import { useParcoursMenu } from "@/lib/parcours-menu";
 import { Logo } from "@/components/Logo";
 import { Mascotte } from "@/components/Mascotte";
 
@@ -19,9 +21,11 @@ const ETAPES = [
  */
 export default function Generation() {
   const router = useRouter();
+  const parcours = useParcoursMenu();
   const [etape, setEtape] = useState(0);
 
   useEffect(() => {
+    if (!parcours.pret || !parcours.existe) return;
     const minuteries = [
       setTimeout(() => setEtape(1), 1300),
       setTimeout(() => setEtape(2), 2600),
@@ -33,7 +37,10 @@ export default function Generation() {
       }, 4400),
     ];
     return () => minuteries.forEach(clearTimeout);
-  }, [router]);
+  }, [router, parcours.pret, parcours.existe]);
+
+  if (!parcours.pret) return <main className="min-h-dvh bg-creme" aria-busy="true" />;
+  if (!parcours.existe) return <EcranSansMenu {...parcours} />;
 
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center px-8">

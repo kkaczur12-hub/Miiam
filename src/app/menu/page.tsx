@@ -13,6 +13,7 @@ import { Confettis, consommerConfettis } from "@/components/Confettis";
 import { Icone } from "@/components/Icones";
 import { LogoMagasin } from "@/components/LogoMagasin";
 import { InvitationEcranAccueil } from "@/components/InvitationEcranAccueil";
+import { EcranSansMenu } from "@/components/EcranSansMenu";
 import { NotePrix } from "@/components/NotePrix";
 import { euros } from "@/lib/courses";
 import {
@@ -69,11 +70,11 @@ export default function PageMenu() {
 }
 
 function EcranMenu() {
-  const { data, erreur, chargement, occupe, horsLigne, recharger } = useMenu();
+  const { data, erreur, chargement, occupe, horsLigne, recharger, parcours } = useMenu();
   const acces = useAcces();
   // Relit le compte au serveur et recopie l'accès dans le navigateur : c'est ce qui
   // remet d'aplomb un abonné connecté sur un nouvel appareil, ou une résiliation.
-  useCompte();
+  const compte = useCompte();
   const router = useRouter();
   const params = useSearchParams();
   const [feter, setFeter] = useState(false);
@@ -131,6 +132,10 @@ function EcranMenu() {
     if (!acces.debloque) suivre("mur");
   }, [chargement, acces.pret, acces.debloque, data, erreur, horsLigne]);
 
+  if (!parcours.pret || (params.get("paiement") === "ok" && params.get("session") && !parcours.existe)) {
+    return <Squelette />;
+  }
+  if (!parcours.existe) return <EcranSansMenu {...parcours} abonne={compte.debloque} />;
   if (!acces.pret || (chargement && !data)) return <Squelette />;
 
   if (erreur || !data) {

@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, useTransition } from "react";
 import { lireReponses, ecrireReponses } from "@/lib/reponses";
+import { commencerParcoursMenu } from "@/lib/parcours-menu";
 import { suivre } from "@/lib/suivi";
 import type { Magasin } from "@/lib/types";
 
@@ -63,7 +64,10 @@ export function GrilleMagasins({
     } catch {
       // Les cookies ne doivent pas empêcher d'ouvrir la question suivante.
     }
-    if (!retour) suivre("magasin");
+    if (!retour) {
+      commencerParcoursMenu();
+      suivre("magasin");
+    }
     naviguer(() => router.push(retour ?? "/q/1"));
   }
 
