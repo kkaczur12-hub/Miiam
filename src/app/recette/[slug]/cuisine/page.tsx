@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 import { accesServeur, NOM_COOKIE } from "@/lib/comptes";
 import { notFound, redirect } from "next/navigation";
-import { formaterQuantite } from "@/lib/courses";
+import { contexteRecette, ingredientPourUnePart, quantiteRecette, urlRecette } from "../portions";
 import { recetteParSlug } from "@/lib/requetes";
 import type { Etape } from "@/lib/types";
 import { ModeCuisine } from "./ModeCuisine";
@@ -18,13 +18,14 @@ export const dynamic = "force-dynamic";
  * dans le HTML avant que l'accès ne soit vérifié : pas de filtre CSS, pas d'étapes
  * envoyées puis masquées.
  */
-export default async function PageCuisine({ params }: PageProps<"/recette/[slug]/cuisine">) {
+export default async function PageCuisine({ params, searchParams }: PageProps<"/recette/[slug]/cuisine">) {
   const { slug } = await params;
 
   // Le contrôle d'abord, la base ensuite : inutile de charger la bibliothèque
   // pour quelqu'un qu'on va rediriger.
   // Même règle qu'ailleurs : la session signée, pas le cookie falsifiable.
-  const { debloque } = accesServeur((await cookies()).get(NOM_COOKIE)?.value);
+  const jar = await cookies();
+  const { debloque } = accesServeur(jar.get(NOM_COOKIE)?.value);
   if (!debloque) redirect("/debloquer");
 
   const r = await recetteParSlug(slug);
@@ -37,20 +38,24 @@ export default async function PageCuisine({ params }: PageProps<"/recette/[slug]
 
   // Les quantités sont mises en forme ici : le composant client n'a pas besoin
   // des 25 champs d'un ingrédient pour afficher « 320 g ».
-  const ingredients = r.ingredients.map(({ ingredient, quantite_g }) => ({
-    emoji: ingredient.emoji,
-    nom: ingredient.nom,
-    quantite: formaterQuantite(ingredient, quantite_g),
-  }));
+  const base = r.portions_base || 2;
+  const { origine, portions, coefficient } = contexteRecette(
+    await searchParams, jar.get("miam_appetit")?.value, base,
+  );
+  const ingredients = r.ingredients.map((ligne) => {
+    const i = ingredientPourUnePart(ligne, base, coefficient);
+    return { emoji: i.emoji, nom: i.nom, quantite: quantiteRecette(i, portions) };
+  });
 
   return (
     <ModeCuisine
-      slug={r.slug}
+      fiche={urlRecette(r.slug, origine, portions)}
       titre={r.titre}
       etapes={etapes}
       astuce={r.astuce}
       ingredients={ingredients}
-      portions={r.portions_base}
+      portions={portions}
+      baseSiAjuste={portions !== base || coefficient !== 1 ? base : undefined}
     />
   );
 }

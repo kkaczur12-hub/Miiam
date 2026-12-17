@@ -1,0 +1,206 @@
+.mode,
+.fin {
+  --edito: "Miiam Editorial", Georgia, serif;
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: var(--color-creme);
+  color: var(--color-sapin);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mode > :not(dialog) {
+  width: min(100%, 38rem);
+  padding-inline: clamp(1rem, 5vw, 2rem);
+}
+
+.entete {
+  flex: none;
+  padding-top: max(.85rem, env(safe-area-inset-top));
+}
+
+.outils,
+.outils > :is(button, a),
+.lancer,
+.etape,
+.pied > div,
+.suivante,
+.precedente,
+.panneau header {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+
+.outils h1 {
+  flex: 1;
+  min-width: 0;
+  font-size: .99rem;
+  font-weight: 700;
+  letter-spacing: -.025em;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.outils > :is(button, a) {
+  flex: none;
+  justify-content: center;
+  height: 2.75rem;
+  min-width: 2.75rem;
+  gap: .35rem;
+  background: #fffcf6;
+  border: 1px solid #133a2b30;
+  border-radius: .75rem;
+  font-size: .82rem;
+  font-weight: 600;
+}
+
+.outils > button { padding: .5rem .7rem; }
+.mode button { cursor: pointer; }
+.progression { display: flex; gap: .25rem; margin-top: 1.05rem; }
+.progression span { flex: 1; background: #133a2b1f; height: .33rem; border-radius: .15rem; }
+.progression span[data-passe="true"] { background: var(--color-vert-vif); }
+
+.lecture {
+  flex: 1;
+  min-height: 0;
+  padding-block: clamp(1rem, 4.5vh, 3rem) 1rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.etape,
+.panneau header {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  color: var(--color-texte-doux);
+  font-size: .95rem;
+  line-height: 1.25;
+}
+
+.etape h2,
+.panneau h2,
+.fin h1 {
+  font-family: var(--edito);
+  font-weight: 600;
+  letter-spacing: -.04em;
+  line-height: 1.1;
+  font-size: clamp(1.7rem, 6.7vw, 2.15rem);
+  color: var(--color-sapin);
+}
+
+.instruction {
+  margin-top: 1.25rem;
+  font-size: clamp(1.6rem, 6.4vw, 2.1rem);
+  line-height: 1.31;
+  font-weight: 500;
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+.rappel,
+.pied p {
+  margin-top: .9rem;
+  color: var(--color-texte-doux);
+  font-size: .87rem;
+  line-height: 1.45;
+}
+
+.lancer,
+.suivante,
+.precedente {
+  min-height: 3.65rem;
+  border-radius: .85rem;
+  justify-content: center;
+  line-height: 1.25;
+  font-size: 1.05rem;
+  font-weight: 650;
+  transition: background-color .15s, transform .15s;
+}
+
+.lancer {
+  flex-wrap: wrap;
+  gap: .45rem;
+  width: 100%;
+  padding: .85rem .65rem;
+  border: 1px solid #133a2b1f;
+  background-color: #d5fa79;
+  font-size: .975rem;
+}
+
+.lancer span {
+  border-left: 1px solid #133a2b61;
+  padding-left: .55rem;
+  white-space: nowrap;
+}
+
+.autres {
+  overflow-x: auto;
+  overscroll-behavior: contain;
+  flex: none;
+  padding-block: .4rem;
+}
+
+.pied {
+  flex: none;
+  padding-block: .8rem max(1rem, env(safe-area-inset-bottom));
+}
+
+.pied p { margin: 0 0 .55rem; }
+.suivante { width: 100%; padding: .6rem; background: var(--color-sapin); color: var(--color-creme); }
+.precedente { min-width: 3.65rem; background: #fffcf6; border: 1px solid #133a2b30; }
+.suivante:hover { background-color: var(--color-sapin-clair); }
+.suivante:active, .lancer:active { transform: scale(.99); }
+.precedente:disabled { cursor: default; opacity: .44; }
+
+.dialogue {
+  position: fixed;
+  inset: auto 0 0;
+  margin: auto;
+  width: min(100%, 38rem);
+  max-width: 100%;
+  max-height: 90dvh;
+  background: #fffcf6;
+  color: var(--color-sapin);
+  border-radius: 1.1rem 1.1rem 0 0;
+  overflow: hidden;
+}
+
+.dialogue::backdrop {
+  background: #0b241a70;
+}
+
+.panneau {
+  padding: 1.35rem 1.2rem max(1rem, env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: .9rem;
+  max-height: 90dvh;
+}
+
+.panneau ul { overflow-y: auto; overscroll-behavior: contain; }
+.panneau h2 { font-size: 1.7rem; }
+.panneau header, .panneau button { flex-shrink: 0; }
+
+.fin {
+  padding: 1.8rem 1.4rem;
+  overflow-y: auto;
+  text-align: center;
+}
+.fin > div { margin-block: auto; }
+.fin h1 { font-size: clamp(2.6rem, 8vw, 4rem); }
+
+@media (max-height: 32rem) {
+  .entete { padding-top: max(.3rem, env(safe-area-inset-top)); }
+  .progression { margin-top: .45rem; }
+  .lecture { padding-block: .7rem; }
+  .instruction { font-size: 1.35rem; margin-top: .7rem; }
+  .etape h2 { font-size: 1.45rem; }
+  .pied { padding-block: .3rem max(.4rem, env(safe-area-inset-bottom)); }
+  .pied > div > button { min-height: 2.8rem; }
+}

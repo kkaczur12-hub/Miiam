@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Icone } from "@/components/Icones";
 import { compteARebours, dureeDeLEtape } from "@/lib/minuteur";
 import type { Etape } from "@/lib/types";
+import styles from "./cuisine.module.css";
 
 export interface IngredientCuisine {
   emoji: string;
@@ -33,14 +34,16 @@ interface MinuteurActif {
  * pour rien.
  */
 export function ModeCuisine({
-  slug,
+  fiche,
+  baseSiAjuste,
   titre,
   etapes,
   astuce,
   ingredients,
   portions,
 }: {
-  slug: string;
+  fiche: string;
+  baseSiAjuste?: number;
   titre: string;
   etapes: Etape[];
   astuce: string | null;
@@ -153,6 +156,8 @@ export function ModeCuisine({
 
   function suivante() {
     if (derniere) {
+      // Une alarme invisible ne doit pas retentir sur l’écran de fin.
+      setMinuteurs([]);
       setDureeReelle(Date.now() - debut);
       setFini(true);
       return;
@@ -161,76 +166,47 @@ export function ModeCuisine({
   }
 
   if (fini) {
-    return <EcranFin slug={slug} millisecondes={dureeReelle} />;
+    return <EcranFin fiche={fiche} millisecondes={dureeReelle} />;
   }
 
-  const progression = ((index + 1) / total) * 100;
-
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-creme">
-      {/* ---------------------------------------------------------- en-tête */}
-      <header className="shrink-0 px-4 pt-3">
-        <div className="mx-auto flex w-full max-w-md items-center gap-3">
-          <Link
-            href={`/recette/${slug}`}
-            aria-label="Quitter le mode cuisine"
-            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-texte-doux"
-          >
-            <svg
-              viewBox="0 0 24 24"
-              className="h-5 w-5"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M15 18l-6-6 6-6" />
+    <main className={styles.mode}>
+      <header className={styles.entete}>
+        <div className={styles.outils}>
+          <Link href={fiche} aria-label="Quitter le mode cuisine">
+            <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+              <path d="M20 12H4m7-7-7 7 7 7" />
             </svg>
           </Link>
-
-          <p className="min-w-0 flex-1 truncate text-center text-[0.9375rem] text-texte-doux">
-            {titre}
-          </p>
-
-          <button
-            type="button"
-            onClick={() => setPanneau((v) => !v)}
-            aria-expanded={panneau}
-            aria-label="Voir les ingrédients"
-            className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full transition-colors ${
-              panneau ? "bg-sapin text-creme" : "bg-carte text-sapin shadow-carte"
-            }`}
-          >
-            <Icone nom="panier" className="h-5 w-5" />
+          <h1>{titre}</h1>
+          <button type="button" onClick={() => setPanneau(true)} aria-expanded={panneau} aria-haspopup="dialog" aria-label="Voir les ingrédients">
+            <Icone nom="panier" className="h-4 w-4" />
+            Ingrédients
           </button>
         </div>
-
-        <div className="mx-auto mt-2 w-full max-w-md">
-          <div className="h-1.5 w-full overflow-hidden rounded-full bg-creme-profond">
-            <div
-              className="h-full rounded-full bg-vert-vif transition-[width] duration-300"
-              style={{ width: `${progression}%` }}
-            />
-          </div>
-          <p className="mt-1.5 text-center text-[0.8125rem] text-texte-doux">
-            Étape <span className="chiffre text-texte">{index + 1}</span> sur {total}
-          </p>
+        <div className={styles.progression} aria-hidden>
+          {etapes.map((e, i) => <span key={e.n} data-passe={i <= index} />)}
         </div>
       </header>
 
-      {/* ------------------------------------------------------------ l'étape */}
-      <div ref={zoneTexte} className="lecture min-h-0 flex-1 overflow-y-auto px-4 py-4">
-        <div key={index} className="mx-auto w-full max-w-md animate-monte">
-          <span className="chiffre flex h-11 w-11 items-center justify-center rounded-full bg-menthe text-[1.25rem] text-sapin">
-            {etape.n}
-          </span>
+      <div ref={zoneTexte} className={`lecture ${styles.lecture}`}>
+        <div key={index} className="animate-monte">
+          <div className={styles.etape}>
+            <h2>Étape {index + 1} sur {total}</h2>
+            <span>{portions} {portions === 1 ? "part" : "parts"}</span>
+          </div>
 
           {/* Le texte est la seule chose qu'on lit à cinquante centimètres, debout,
               les mains occupées : il prend toute la place qu'il veut. */}
-          <p className="mt-4 text-[clamp(1.625rem,6.2vw,2.125rem)] font-medium leading-[1.28] tracking-[-0.02em] text-sapin">
+          <p className={styles.instruction} aria-live="polite" aria-atomic="true">
+            <span className="sr-only">Étape {index + 1} sur {total}. </span>
             {etape.texte}
           </p>
+          {baseSiAjuste && (
+            <p className={styles.rappel}>
+              Texte pour {baseSiAjuste} parts. Retrouve les quantités ajustées dans « Ingrédients ».
+            </p>
+          )}
 
           {duree && (
             <div className="mt-6">
@@ -245,20 +221,20 @@ export function ModeCuisine({
                 <button
                   type="button"
                   onClick={lancerMinuteur}
-                  className="flex w-full items-center justify-center gap-2.5 rounded-full border-2 border-sapin/15 bg-carte py-4 text-[1.0625rem] font-semibold text-sapin shadow-carte transition-transform active:scale-[0.985]"
+                  className={styles.lancer}
                 >
                   <Icone nom="horloge" className="h-5 w-5" />
-                  Lancer le minuteur — {duree.libelle}
+                  Lancer le minuteur <span>{duree.libelle}</span>
                 </button>
               )}
             </div>
           )}
 
           {derniere && astuce && (
-            <div className="mt-6 flex items-start gap-3 rounded-carte bg-menthe px-4 py-4 text-[1.0625rem] leading-snug text-sapin">
-              <span className="text-xl leading-none">💡</span>
+            <div className="mt-6 flex items-start gap-3 rounded-xl bg-menthe px-4 py-4 text-[1.0625rem] leading-snug text-sapin">
+              <Icone nom="feuille" className="h-5 w-5 shrink-0" />
               <span>
-                <span className="block font-semibold">L&apos;astuce du chef</span>
+                <span className="block font-semibold">Le petit conseil</span>
                 {astuce}
               </span>
             </div>
@@ -268,8 +244,8 @@ export function ModeCuisine({
 
       {/* ------------------------------- les minuteurs des autres étapes */}
       {ailleurs.length > 0 && (
-        <div className="shrink-0 px-4 pb-1">
-          <div className="mx-auto flex w-full max-w-md flex-wrap gap-2">
+        <div className={styles.autres}>
+          <div className="flex gap-2">
             {ailleurs.map((m) => {
               const restant = (m.finA - maintenant) / 1000;
               const termine = restant <= 0;
@@ -278,16 +254,17 @@ export function ModeCuisine({
                   key={m.etape}
                   type="button"
                   onClick={() => (termine ? arreterMinuteur(m.etape) : aller(m.etape))}
-                  className={`flex items-center gap-2 rounded-full px-3.5 py-2 text-[0.875rem] font-semibold ${
+                  aria-label={termine ? `Arrêter le minuteur terminé de l’étape ${m.etape + 1}` : `Revenir au minuteur de l’étape ${m.etape + 1}`}
+                  className={`flex min-h-11 shrink-0 items-center gap-2 rounded-xl px-3.5 py-2 text-[0.875rem] font-semibold ${
                     termine
-                      ? "animate-pulse bg-corail text-white"
+                      ? "bg-[#9d3e1e] text-white"
                       : "bg-carte text-sapin shadow-carte"
                   }`}
                 >
                   <Icone nom="horloge" className="h-4 w-4" />
                   Étape {m.etape + 1}
                   <span className="chiffre">
-                    {termine ? "terminé" : compteARebours(restant)}
+                    {termine ? "terminé ×" : compteARebours(restant)}
                   </span>
                 </button>
               );
@@ -297,13 +274,23 @@ export function ModeCuisine({
       )}
 
       {/* ------------------------------------------------------------ le pied */}
-      <footer className="zone-sure shrink-0 px-4 pt-2">
-        <div className="mx-auto w-full max-w-md">
+      <footer className={styles.pied}>
+        {derniere && enCours && (
+          <p>En terminant, tu arrêtes aussi les minuteurs en cours.</p>
+        )}
+        <div>
           <button
             type="button"
-            onClick={suivante}
-            className="action flex h-16 w-full items-center justify-center gap-3 rounded-full text-[1.1875rem] font-semibold text-creme transition-transform active:scale-[0.985]"
+            onClick={() => aller(index - 1)}
+            disabled={index === 0}
+            className={styles.precedente}
+            aria-label="Étape précédente"
           >
+            <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+              <path d="M20 12H4m7-7-7 7 7 7" />
+            </svg>
+          </button>
+          <button type="button" onClick={suivante} className={styles.suivante}>
             {derniere ? (
               <>
                 <Icone nom="coche" className="h-6 w-6" />
@@ -312,30 +299,11 @@ export function ModeCuisine({
             ) : (
               <>
                 Étape suivante
-                <svg
-                  viewBox="0 0 24 24"
-                  className="h-6 w-6"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
+                <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                   <path d="M5 12h14M13 6l6 6-6 6" />
                 </svg>
               </>
             )}
-          </button>
-
-          {/* Le retour est volontairement discret : on avance en cuisinant, on ne
-              recule qu'en cas d'erreur. Mais il reste assez grand pour le pouce. */}
-          <button
-            type="button"
-            onClick={() => aller(index - 1)}
-            disabled={index === 0}
-            className="mt-1 h-11 w-full text-[0.9375rem] text-texte-doux transition-opacity disabled:opacity-0"
-          >
-            Étape précédente
           </button>
         </div>
       </footer>
@@ -348,7 +316,7 @@ export function ModeCuisine({
           onFermer={() => setPanneau(false)}
         />
       )}
-    </div>
+    </main>
   );
 }
 
@@ -371,10 +339,10 @@ function CarteMinuteur({
 
   if (termine) {
     return (
-      <div className="animate-monte rounded-carte bg-corail px-5 py-5 text-center text-white">
+      <div className="animate-monte rounded-xl bg-[#9d3e1e] p-4 text-center text-white" role="status">
         <p className="text-[1.375rem] font-bold">C&apos;est l&apos;heure&nbsp;!</p>
         <p className="mt-0.5 text-[0.9375rem] opacity-90">
-          Les {minuteur.libelle} sont écoulées.
+          Minuteur terminé : {minuteur.libelle}.
         </p>
         <div className="mt-4 flex gap-2">
           <button
@@ -383,7 +351,7 @@ function CarteMinuteur({
             // Blanc plein plutôt que blanc à 20 % : c'est le seul bouton du produit
             // qu'on cherche avec les mains sales, alerte sonore en cours. Un contraste
             // « fonctionnel mais limite » n'a rien à faire là.
-            className="h-12 flex-1 rounded-full bg-white font-semibold text-corail"
+            className="h-12 flex-1 rounded-xl bg-white font-semibold text-[#9d3e1e]"
           >
             J&apos;ai vu
           </button>
@@ -401,15 +369,15 @@ function CarteMinuteur({
   }
 
   return (
-    <div className="rounded-carte bg-carte px-5 py-5 shadow-carte">
-      <div className="flex items-center justify-between">
-        <span className="chiffre text-[2.75rem] leading-none text-sapin">
+    <div className="rounded-xl bg-carte p-4 shadow-carte">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <span role="timer" className="chiffre text-[clamp(2rem,10vw,2.75rem)] leading-none text-sapin">
           {compteARebours(restant)}
         </span>
         <button
           type="button"
           onClick={onArreter}
-          className="h-11 rounded-full border border-trait px-4 text-[0.9375rem] text-texte-doux"
+          className="h-11 rounded-xl border border-trait px-3 text-[0.9375rem] text-sapin"
         >
           Arrêter
         </button>
@@ -433,46 +401,49 @@ function PanneauIngredients({
   portions: number;
   onFermer: () => void;
 }) {
+  const dialogue = useRef<HTMLDialogElement>(null);
+
+  useEffect(() => {
+    const modale = dialogue.current;
+    modale?.showModal();
+    return () => modale?.close();
+  }, []);
+
   return (
-    <div className="absolute inset-0 z-10 flex flex-col justify-end">
-      <button
-        type="button"
-        aria-label="Fermer les ingrédients"
-        onClick={onFermer}
-        className="animate-fondu absolute inset-0 bg-sapin-encre/35"
-      />
-
-      <div className="animate-monte zone-sure relative mx-auto max-h-[75%] w-full max-w-md overflow-y-auto rounded-t-carte bg-carte px-5 pt-5 shadow-flottant">
-        <div className="flex items-baseline justify-between">
-          <h2 className="text-[1.375rem] text-sapin">Ingrédients</h2>
-          <span className="text-[0.875rem] text-texte-doux">pour {portions} personnes</span>
-        </div>
-
-        <ul className="mt-3 divide-y divide-trait">
+    <dialog
+      ref={dialogue}
+      className={styles.dialogue}
+      aria-labelledby="titre-ingredients"
+      onCancel={onFermer}
+      onClick={(event) => {
+        if (event.target === event.currentTarget) onFermer();
+      }}
+    >
+      <div className={styles.panneau}>
+        <header>
+          <h2 id="titre-ingredients">Ingrédients</h2>
+          <span>{portions} {portions === 1 ? "part" : "parts"}</span>
+        </header>
+        <ul className="divide-y divide-trait">
           {ingredients.map((i) => (
             <li key={i.nom} className="flex items-center gap-3 py-3">
-              <span className="text-[1.375rem] leading-none">{i.emoji}</span>
-              <span className="flex-1 text-[1.0625rem] text-texte">{i.nom}</span>
-              <span className="chiffre text-[1.0625rem] text-sapin">{i.quantite}</span>
+              <span className="text-xl leading-none" aria-hidden>{i.emoji}</span>
+              <span className="min-w-0 flex-1 text-[1rem] text-texte [overflow-wrap:anywhere]">{i.nom}</span>
+              <span className="chiffre whitespace-nowrap text-[1rem] text-sapin">{i.quantite}</span>
             </li>
           ))}
         </ul>
-
-        <button
-          type="button"
-          onClick={onFermer}
-          className="mt-4 h-14 w-full rounded-full bg-creme-profond font-semibold text-sapin"
-        >
+        <button type="button" onClick={onFermer} className={styles.suivante}>
           Fermer
         </button>
       </div>
-    </div>
+    </dialog>
   );
 }
 
-function EcranFin({ slug, millisecondes }: { slug: string; millisecondes: number }) {
+function EcranFin({ fiche, millisecondes }: { fiche: string; millisecondes: number }) {
   return (
-    <div className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-creme px-6 text-center">
+    <div className={styles.fin}>
       <div className="animate-monte w-full max-w-md">
         <span className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-menthe text-sapin">
           <Icone nom="coche" className="h-10 w-10" />
@@ -490,13 +461,13 @@ function EcranFin({ slug, millisecondes }: { slug: string; millisecondes: number
         <div className="mt-9 space-y-2.5">
           <Link
             href="/menu"
-            className="action flex h-14 w-full items-center justify-center rounded-full font-semibold text-creme"
+            className={styles.suivante}
           >
             Revenir au menu
           </Link>
           <Link
-            href={`/recette/${slug}`}
-            className="flex h-14 w-full items-center justify-center rounded-full border border-trait bg-carte font-semibold text-sapin"
+            href={fiche}
+            className="flex h-14 w-full items-center justify-center rounded-xl border border-trait bg-carte font-semibold text-sapin"
           >
             Revoir la recette
           </Link>
